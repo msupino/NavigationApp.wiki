@@ -7,6 +7,7 @@
 - [Map Layers](Map-Layers)
 - [Flight Plan](Flight-Plan)
 - [Print and Export](Print-and-Export)
+- [Google Earth](Google-Earth)
 - [Bilingual UI](Bilingual-UI)
 - [Offline and PWA](Offline-and-PWA)
 - [Settings and Persistence](Settings-and-Persistence)

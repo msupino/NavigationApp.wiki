@@ -20,6 +20,7 @@
 - [Map Layers](Map-Layers) — CVFR / Navigation / Low Altitude / Helicopters / Satellite / OSM
 - [Flight Plan](Flight-Plan) — using the Plan modal, editable speeds and altitudes
 - [Print and Export](Print-and-Export) — A3/A4 frames, PNG, JSON, Google Earth
+- [Google Earth](Google-Earth) — KML tour with per-leg altitudes, how to fly the route
 - [Bilingual UI](Bilingual-UI) — Hebrew + English, RTL handling, language picker
 - [Offline and PWA](Offline-and-PWA) — install on phone, use without internet
 - [Settings and Persistence](Settings-and-Persistence) — what's saved, where, and how to reset

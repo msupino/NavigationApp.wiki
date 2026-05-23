@@ -95,7 +95,7 @@ Speed and altitude are editable inputs; time and totals update live. **Print** s
 - **⬇ Export** — JSON file with the full route + notes. Filename is timestamped.
 - **⬆ Import** — load a route JSON.
 - **⬇ Save PNG** — A3 / A4 framed map + route as a high-resolution PNG. Tiles from flight-maps.com are pulled through `images.weserv.nl` so the export canvas stays CORS-clean. OSM and Esri tiles support CORS directly.
-- **✈️ Open route in Google Earth** — KML tour (`gx:Tour`) flying the route at the per-leg altitudes from your flight plan; the route line and waypoints are clamped to the ground.
+- **✈️ Open route in Google Earth** — KML tour (`gx:Tour`) flying the route at the per-leg altitudes from your flight plan; the route line and waypoints are clamped to the ground. See [Google Earth](Google-Earth).
 
 ## Bilingual UI
 
