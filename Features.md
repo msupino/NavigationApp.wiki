@@ -1,0 +1,108 @@
+# Features
+
+A guided tour of what NavAid can do, organised by toolbar section.
+
+## Hero overview
+
+![NavAid in English](img/01-overview-en.png)
+
+The toolbar (top-left, draggable) is grouped into collapsible sections:
+
+| Section | Purpose |
+| --- | --- |
+| **Edit** | Add waypoints, add notes, language picker |
+| **Map** | Base layer picker, nav-waypoint search and overlay |
+| **Route** | Reverse / clear / fit / export / import / open in Google Earth, plus per-leg toggles |
+| **Display** | Waypoint name visibility, label transparency, map opacity, waypoint size, magnetic variation |
+| **Print** | A3 / A4 page frames + Save PNG |
+
+Below the sections you'll see live totals — **Waypoints**, **Legs**, **Distance**, **Total time** — and the app version.
+
+## Routes
+
+- **Add Waypoint** — click the map to drop a numbered waypoint; legs are drawn between them automatically.
+- **Edit** — with no mode active, click or drag any existing waypoint, leg, or note to select it; the inspector opens on the right.
+- **Reverse Route** — invert direction. Each leg's altitude pair swaps and waypoint name text is rotated 180° so a chart held the other way still reads upright.
+- **Snap to nav waypoints** — drop or drag a waypoint near a published Israeli VFR reporting point and NavAid snaps it to the exact published coordinates and adopts the name.
+- **Fit** — frame the entire route in the visible area.
+- **Clear map** — remove all waypoints and notes (with a confirmation prompt).
+
+## Notes
+
+- **Add Note** — drop a free-text annotation box at the click point.
+- Inspector lets you change the **shape** (rectangle or oval), **colour**, and **text**.
+- Notes can be dragged anywhere; their colour follows the same yellow-with-opacity styling as label backgrounds, or you can pick a custom colour.
+
+## Map layers
+
+- **CVFR** (default) — Israeli combined VFR chart from flight-maps.com.
+- **Navigation**, **Low Altitude**, **Helicopters** — additional flight-maps.com chart series.
+- **Satellite (Esri)** — World Imagery.
+- **OpenStreetMap**.
+
+The selected layer is remembered across reloads. See [Map Layers](Map-Layers) for details.
+
+## Nav waypoints (Israeli VFR reporting points)
+
+- 238 official points, each with Hebrew + English names.
+- Toggle **Show Nav Waypoints** to overlay them.
+- The text label appears at higher zoom; below that you see only the dot.
+- A placed waypoint **hides** the dot of any nav-waypoint sharing its position (proximity-based, so it still works after rename).
+- The **search** box matches both Hebrew and English names, with `primary / alt` shown together.
+
+## Per-leg controls
+
+The **Route** section has three toggle switches that apply to every leg:
+
+- **Show return path** — also draws the outbound (reverse-direction) tick / arrow.
+- **Show leg dist** — yellow distance badge in the middle of each leg.
+- **Highlight diff** — purple halo on legs whose **altitude OR speed** differs from the adjacent leg, marking climb / descent / acceleration points.
+
+## Display
+
+- **Show Waypoint names** — when off, waypoints render as plain numbered circles. When on, the name (or the sequence number if no name set) is drawn inside the circle. Snapped nav waypoints carry their published name automatically.
+- **⟳** — rotate all waypoint name labels 90° (useful if you want labels reading along the route).
+- **Transparency** slider — opacity of every label background.
+- **Map opacity** slider — base map brightness; on screen only.
+- **Waypoint size** slider — waypoint name / number font + circle size.
+- **Mag var** — magnetic variation in the **value-added-to-true** convention. Israel ≈ −5°. The hint text shows the conventional `(5°E)` form.
+
+## Map rotation
+
+A small compass dial sits next to the zoom buttons (Google-Earth-style).
+
+- **Drag** the dial — set any bearing.
+- **Tap** the dial — cycle 0° / 90° / 180° / 270°.
+- The route overlay tracks the rotation. Bearing is persisted across reloads.
+- PNG export forces north-up; the on-screen bearing is restored after export.
+
+## Inspector
+
+Clicking a waypoint, leg label, or note opens the inspector on the right edge of the screen. The title doubles as the editable name. Editing a leg's altitude propagates along the same cruise level until a different altitude already exists.
+
+## Flight plan
+
+The **📋 Flight plan** button opens a per-leg table modal. Columns:
+
+| # | From | To | Hdg | Dist (NM) | Speed (kt) | Alt (ft) | Time |
+
+Speed and altitude are editable inputs; time and totals update live. **Print** sends the table to the OS print dialog (PDF or paper).
+
+![Flight Plan modal](img/04-flight-plan.png)
+
+## Export & import
+
+- **⬇ Export** — JSON file with the full route + notes. Filename is timestamped.
+- **⬆ Import** — load a route JSON.
+- **⬇ Save PNG** — A3 / A4 framed map + route as a high-resolution PNG. Tiles from flight-maps.com are pulled through `images.weserv.nl` so the export canvas stays CORS-clean. OSM and Esri tiles support CORS directly.
+- **✈️ Open route in Google Earth** — KML tour (`gx:Tour`) flying the route at the per-leg altitudes from your flight plan; the route line and waypoints are clamped to the ground.
+
+## Bilingual UI
+
+NavAid ships a fully translated Hebrew UI (RTL) and English UI. Switch via the language picker in the toolbar. See [Bilingual UI](Bilingual-UI).
+
+![NavAid Hebrew UI](img/02-overview-he.png)
+
+## PWA / Offline
+
+NavAid registers a service worker and a Web App Manifest, so you can install it to your phone or desktop and use it without an internet connection (the app shell + the last-loaded chart tiles are cached). See [Offline and PWA](Offline-and-PWA).

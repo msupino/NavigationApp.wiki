@@ -1,0 +1,36 @@
+# Quick Start
+
+NavAid is a website. There is nothing to install (PWA install is optional — see [Offline and PWA](Offline-and-PWA)).
+
+1. Open https://msupino.github.io/NavigationApp/.
+2. Click **✏️ Add Waypoint** in the toolbar.
+3. Click anywhere on the map. A numbered circle appears — that's a waypoint.
+4. Click again somewhere else. A second waypoint appears, automatically connected by a leg.
+5. Keep clicking to extend the route.
+6. Click **Add Waypoint** again to leave Add mode (or press **Esc**).
+
+Your route is auto-saved in the browser. Reload the page and it's still there.
+
+## First flight plan
+
+1. Build a route as above.
+2. Click **📋 Flight plan** in the toolbar (or "תכנית טיסה" in Hebrew).
+3. Edit the **Speed** and **Altitude** cells. Heading, distance, and time recompute live.
+4. Click **Print** to send the plan to your printer / save it as PDF.
+
+![Flight Plan modal](img/04-flight-plan.png)
+
+## First PNG export
+
+1. Click **A4** (or **A3**). Pick **Landscape** or **Portrait** in the dialog.
+2. A dashed page-frame rectangle appears on the map. Drag it to position your route inside.
+3. Click **⬇ Save PNG**. The chart + your route is rendered at the highest practical native zoom and saved as a PNG.
+
+The PNG is print-ready at 1:250 000 on the chosen paper size.
+
+## What now?
+
+- Add **notes** (📝 Add Note) for "climb 4500 ft" callouts.
+- Toggle **Show Nav Waypoints** to see the 238 published Israeli VFR reporting points.
+- Use the **search** box to jump to a reporting point by name (Hebrew or English).
+- Read the [Features](Features) page for everything else.

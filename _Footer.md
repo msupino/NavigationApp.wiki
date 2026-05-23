@@ -1,0 +1,1 @@
+NavAid — © Marco Supino. Charts © flight-maps.com / CAAI. [Repo](https://github.com/msupino/NavigationApp) · [Live](https://msupino.github.io/NavigationApp/) · [Issues](https://github.com/msupino/NavigationApp/issues)

@@ -1,0 +1,28 @@
+**[NavAid](Home)**
+
+**For pilots**
+- [Quick Start](Quick-Start)
+- [Features](Features)
+- [User Guide](User-Guide)
+- [Map Layers](Map-Layers)
+- [Flight Plan](Flight-Plan)
+- [Print and Export](Print-and-Export)
+- [Bilingual UI](Bilingual-UI)
+- [Offline and PWA](Offline-and-PWA)
+- [Settings and Persistence](Settings-and-Persistence)
+- [Keyboard and Touch](Keyboard-and-Touch)
+- [FAQ and Troubleshooting](FAQ-and-Troubleshooting)
+
+**For developers**
+- [Architecture](Architecture)
+- [LocalStorage Schema](LocalStorage-Schema)
+- [Service Worker](Service-Worker)
+- [Deployment](Deployment)
+- [Contributing](Contributing)
+- [Changelog](Changelog)
+
+---
+
+🌐 [Live](https://msupino.github.io/NavigationApp/)
+🧪 [Staging](https://msupino.github.io/NavigationApp/staging/)
+📦 [Repo](https://github.com/msupino/NavigationApp)

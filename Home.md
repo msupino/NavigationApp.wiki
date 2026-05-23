@@ -1,0 +1,67 @@
+# NavAid Wiki
+
+**NavAid** is a free, browser-based **CVFR flight-route planner** for the Israel area. It runs entirely client-side on top of Leaflet, with no installation and no build step. Hebrew (RTL) and English UIs are both first-class.
+
+![NavAid overview](img/01-overview-en.png)
+
+## Quick links
+
+- 🌐 **Live (production):** https://msupino.github.io/NavigationApp/
+- 🧪 **Live (staging):** https://msupino.github.io/NavigationApp/staging/
+- 📦 **Repo:** https://github.com/msupino/NavigationApp
+
+## Wiki contents
+
+### For pilots / users
+
+- [Quick Start](Quick-Start) — fly your first route in 60 seconds
+- [Features](Features) — full feature tour
+- [User Guide](User-Guide) — every button, every dialog, what each setting does
+- [Map Layers](Map-Layers) — CVFR / Navigation / Low Altitude / Helicopters / Satellite / OSM
+- [Flight Plan](Flight-Plan) — using the Plan modal, editable speeds and altitudes
+- [Print and Export](Print-and-Export) — A3/A4 frames, PNG, JSON, Google Earth
+- [Bilingual UI](Bilingual-UI) — Hebrew + English, RTL handling, language picker
+- [Offline and PWA](Offline-and-PWA) — install on phone, use without internet
+- [Settings and Persistence](Settings-and-Persistence) — what's saved, where, and how to reset
+- [Keyboard and Touch](Keyboard-and-Touch) — shortcuts, drag, snap, long-press
+- [FAQ and Troubleshooting](FAQ-and-Troubleshooting)
+
+### For contributors / developers
+
+- [Architecture](Architecture) — module layout, draw order, state shape
+- [LocalStorage Schema](LocalStorage-Schema) — every `navaid.*` key
+- [Service Worker](Service-Worker) — caching strategy, version pruning
+- [Deployment](Deployment) — GitHub Pages workflow, main vs dev
+- [Contributing](Contributing) — branches, PRs, review style, releasing
+- [Changelog](Changelog) — version history
+
+## What does it do?
+
+- Drag-and-drop **waypoints** on the Israeli VFR chart, with snapping to the 238 published reporting points.
+- Per-leg **headings** (true and magnetic), **distances**, **speed**, **altitude**, and **time** — totals updated live.
+- Editable **flight plan** modal you can print directly.
+- Editable, draggable **notes** with custom colours and rectangle / oval shapes.
+- **Map rotation** with a Google-Earth-style 360° dial.
+- High-resolution **PNG export** matching A3 / A4 print frames at 1:250 000.
+- **Google Earth** KML tour export with per-leg altitudes.
+- **Offline-capable PWA** — installable on iOS, Android, desktop.
+- **No login, no tracking** beyond Google Analytics page-views, no server side.
+
+## Visual tour
+
+Hebrew UI (RTL):
+
+![NavAid Hebrew UI](img/02-overview-he.png)
+
+Flight Plan modal:
+
+![Flight Plan modal](img/04-flight-plan.png)
+
+## License & data attribution
+
+- Charts: © **flight-maps.com / רת״א (CAAI)** — public deploys require permission.
+- Imagery: © **Esri** (World Imagery).
+- Map data: © **OpenStreetMap** contributors.
+- VFR reporting points: ICAO / CAAI public AIP data.
+
+The NavAid source code is published on GitHub for reference. Use of aviation charts is governed by the chart provider's terms.

@@ -1,0 +1,109 @@
+# User Guide
+
+A reference for every interactive element. For a quick tour see [Features](Features); to get started fast see [Quick Start](Quick-Start).
+
+## The toolbar
+
+The toolbar (top-left) is a vertical column with five collapsible sections. Behaviour:
+
+- **Drag handle (⋯)** — drag the toolbar anywhere on the screen. Position is persisted.
+- **Hamburger toggle (☰)** — collapse / expand the whole toolbar. State is persisted across reloads and language switches; default is **collapsed** on phones.
+- **Section headers** — click a section header to expand or collapse just that section.
+
+## Add modes
+
+Two togglable modes; clicking the active button again leaves the mode (so does pressing **Esc**).
+
+| Button | Behaviour |
+| --- | --- |
+| **✏️ Add Waypoint** | Click the map to drop a numbered waypoint; legs auto-connect to the previous one. |
+| **📝 Add Note** | Click the map to drop a free-text annotation box. |
+
+With no mode active, click or drag any existing element to select / move it.
+
+## Routes
+
+| Button | Action |
+| --- | --- |
+| **⇄ Reverse Route** | Reverse direction; swap each leg's altitude pair; rotate name text 180°. |
+| **🗑 Clear map** | Remove all waypoints and notes (with confirm). |
+| **⌖ Fit to screen** | Zoom and pan so the entire route fits the visible area. |
+| **⬇ Export** | Download a JSON file with the full route + notes. Filename includes a timestamp. |
+| **⬆ Import** | Upload a JSON file. Validates coordinates; rejects garbage rather than blanking the map. |
+| **📋 Flight plan** | Open the per-leg flight-plan modal. See [Flight Plan](Flight-Plan). |
+| **✈️ Open route in Google Earth** | Save a `.kml` tour with per-leg altitudes. |
+
+## Waypoint behaviour
+
+- A new waypoint snaps to a nearby published nav waypoint when one is within snap radius — both on **drop** and on **drag**.
+- A snapped waypoint adopts the nav-waypoint's name automatically. You can rename it in the inspector.
+- The waypoint circle shows the **name** when "Show Waypoint names" is on, otherwise the sequence number.
+- Editing a leg's altitude in the inspector **propagates** along the same cruise level until a different altitude already exists, so you don't have to click ten legs to change your cruise.
+- Deleting a waypoint removes the leg next to it so the remaining altitude / speed pairs stay aligned with the route.
+
+## Notes
+
+- Drop with **📝 Add Note**, click to select, drag to move.
+- Inspector controls: **text**, **colour**, **shape** (rectangle or oval).
+- Note background follows the global label transparency slider unless a custom colour is chosen.
+- Notes have a 56 px minimum width so empty ovals don't shrink to a vertical ellipse.
+
+## Map layers
+
+Switch base layers with the **Layer** dropdown. Choices:
+
+- CVFR (default)
+- Navigation
+- Low Altitude
+- Helicopters
+- Satellite (Esri)
+- OpenStreetMap
+
+The chosen layer is persisted; previous keys (`Nav`, `Heli`) are migrated automatically. See [Map Layers](Map-Layers).
+
+## Nav waypoints
+
+- Toggle **Show Nav Waypoints** — overlay all 238 published Israeli VFR reporting points.
+- A placed waypoint at (≈) the same coordinates as a nav waypoint hides that nav waypoint's dot, by proximity (so renaming the placed waypoint still keeps the dot hidden).
+- The **search** box matches both Hebrew and English names. The dropdown shows `primary / alt`. Click an entry to centre on it.
+
+## Per-leg display toggles
+
+| Toggle | What it does |
+| --- | --- |
+| **Show return path** | Adds an outbound-direction tick / arrow on each leg. |
+| **Show mid-leg dist** | Yellow badge with the leg distance at the midpoint. |
+| **Highlight alt/speed diff** | Purple halo on legs whose altitude **or** speed differs from the adjacent leg. |
+
+## Display sliders
+
+| Control | Range | Persists? | Notes |
+| --- | --- | --- | --- |
+| **Transparency** | 0 – 100 | Yes | Background opacity for label backgrounds (waypoint name, leg distance, notes). |
+| **Map opacity** | 10 – 100 | Yes | Base-map brightness on screen only. |
+| **Waypoint size** | 0.6 – 2.0 | Yes | Waypoint circle and name size. |
+
+## Magnetic variation
+
+Field is a number with the **value-added-to-true** sign convention. For Israel use **−5** (i.e. magnetic = true − 5).
+
+A small hint to the right of the input shows the equivalent in the conventional `(5°E)` form. Range is clamped to ±30°.
+
+## Page frames and PNG export
+
+- **A3** / **A4** buttons toggle a dashed page-frame rectangle at 1:250 000.
+- A modal asks for **Landscape** or **Portrait** orientation the first time.
+- Drag the frame to position your route inside it.
+- **⬇ Save PNG** renders the framed map + route as a high-resolution PNG, at the chosen layer's max native tile zoom. See [Print and Export](Print-and-Export).
+
+## Status footer
+
+Below the toolbar sections you'll see live totals — **Waypoints**, **Legs**, **Distance** (NM), **Total time** (HH:MM) — and the app version.
+
+## Hidden features / tips
+
+- **Long-press a waypoint** on touch devices selects it without adding a new one (when in Add mode, briefly leave the mode by pressing Esc).
+- **Esc** clears the current selection / inspector.
+- **Map rotation dial** — drag for any bearing; tap to cycle 0° / 90° / 180° / 270°.
+- The toolbar hamburger remembers separate state per language? No — collapse state is shared across languages.
+- The flight plan modal uses `change` (not `input`) for editable cells, so you can type freely; commit on blur or Tab.
