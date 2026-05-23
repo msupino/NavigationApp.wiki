@@ -20,7 +20,7 @@ docs/
 ├── ui.js                 # Toolbar wiring, layer picker, rotate dial, bootstrap
 ├── sw.js                 # Service worker (PWA caching)
 ├── manifest.json         # PWA manifest
-├── nav-waypoints.json    # 256 Israeli VFR reporting points (he + en names)
+├── nav-waypoints.json    # 256 Israeli VFR reporting points (he + en names), see [Nav-waypoints dataset](Nav-Waypoints-Dataset)
 ├── robots.txt
 ├── sitemap.xml
 ├── BingSiteAuth.xml      # Bing webmaster verification

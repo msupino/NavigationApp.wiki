@@ -17,6 +17,7 @@
 **For developers**
 - [Architecture](Architecture)
 - [LocalStorage Schema](LocalStorage-Schema)
+- [Nav-waypoints dataset](Nav-Waypoints-Dataset)
 - [Service Worker](Service-Worker)
 - [Deployment](Deployment)
 - [Contributing](Contributing)

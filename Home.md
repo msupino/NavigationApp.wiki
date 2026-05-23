@@ -31,6 +31,7 @@
 
 - [Architecture](Architecture) — module layout, draw order, state shape
 - [LocalStorage Schema](LocalStorage-Schema) — every `navaid.*` key
+- [Nav-waypoints dataset](Nav-Waypoints-Dataset) — `nav-waypoints.json` source, format, update flow
 - [Service Worker](Service-Worker) — caching strategy, version pruning
 - [Deployment](Deployment) — GitHub Pages workflow, main vs dev
 - [Contributing](Contributing) — branches, PRs, review style, releasing

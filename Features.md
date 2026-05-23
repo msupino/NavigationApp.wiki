@@ -52,6 +52,8 @@ The selected layer is remembered across reloads. See [Map Layers](Map-Layers) fo
 - A placed waypoint **hides** the dot of any nav-waypoint sharing its position (proximity-based, so it still works after rename).
 - The **search** box matches both Hebrew and English names, with `primary / alt` shown together.
 
+See [Nav-waypoints dataset](Nav-Waypoints-Dataset) for source / update procedure.
+
 ## Per-leg controls
 
 The **Route** section has three toggle switches that apply to every leg:
