@@ -31,7 +31,7 @@ With no mode active, click or drag any existing element to select / move it.
 | **⬇ Export** | Download a JSON file with the full route + notes. Filename includes a timestamp. |
 | **⬆ Import** | Upload a JSON file. Validates coordinates; rejects garbage rather than blanking the map. |
 | **📋 Flight plan** | Open the per-leg flight-plan modal. See [Flight Plan](Flight-Plan). |
-| **✈️ Open route in Google Earth** | Save a `.kml` tour with per-leg altitudes. |
+| **✈️ Open route in Google Earth** | Save a `.kml` tour with per-leg altitudes. See [Google Earth](Google-Earth). |
 
 ## Waypoint behaviour
 

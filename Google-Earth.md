@@ -1,56 +1,65 @@
-# Google Earth
+# Google Earth — fly your route
 
-NavAid can export the planned route as a `.kml` Google Earth tour that automatically flies along the route at the per-leg cruise altitudes from the flight plan, while the route line and waypoints stay clamped to the ground so they remain visible against the terrain.
+## What it does
 
-## Overview
+NavAid exports your route as a Google Earth `.kml` tour — a `gx:Tour` containing one `<Camera>` waypoint per leg. Open the file in **Google Earth Pro** and Earth flies the camera along your route at the per-leg altitudes from your flight plan, while the route line and waypoint markers stay clamped to the ground for context.
 
-The **✈️ Open route in Google Earth** button (Hebrew: `פתח מסלול ב-Google Earth`) writes a Google Earth `gx:Tour` to a downloaded `.kml` file. Open that file in Google Earth Pro (desktop) or web Google Earth and play the tour to fly the route end-to-end at your planned MSL altitudes — useful for previewing terrain clearance, briefing the route, or sharing a flythrough with someone who isn't a pilot.
+The toolbar button (in the **Route** section) is labelled:
 
-## How it works
+- English: **✈️ Open route in Google Earth**
+- Hebrew: **✈️ פתח מסלול ב-Google Earth**
 
-The export is built by the `flyRoute()` function in [`docs/io.js`](https://github.com/msupino/NavigationApp/blob/main/docs/io.js):
+## When to use it
 
-- **Per-leg cruise altitude.** Each waypoint's camera altitude is taken from the matching leg's `inboundAltitude` (feet MSL), converted to metres, and emitted with `<altitudeMode>absolute</altitudeMode>` — so the camera flies at the exact MSL level you set in the [Flight Plan](Flight-Plan) modal, not at a fixed AGL.
-- **Ground-clamped route line.** A single `LineString` Placemark draws the polyline. Coordinates are written with `,0` z and `<tessellate>1</tessellate>`, which keeps the line draped on the terrain regardless of the camera altitude.
-- **Ground-clamped waypoint markers.** One `Placemark` per waypoint, each a `Point` clamped to the ground and labelled with the NavAid waypoint name (or sequence number).
-- **`gx:Tour` with one `gx:FlyTo` per waypoint.** The first `gx:FlyTo` is a `bounce` to the start waypoint; subsequent legs are `smooth` `gx:FlyTo` segments whose duration scales with leg flight time (clamped to 4–45 s). Camera heading at each waypoint is the bearing toward the next.
-- **Opens at the start of the route.** A document-level `<Camera>` element points at waypoint 1 the moment the file loads, so you don't have to hunt for the route in Earth.
+- Pre-flight visualisation of the terrain along the route.
+- Briefing — showing passengers or students what the flight will look like from the cockpit.
+- Sanity-checking obstacle clearance against terrain at the planned cruise altitudes.
+- Teaching VFR navigation and pilotage.
 
-## How to fly the route
+## How to fly your route — step by step
 
-1. Build a route in NavAid and edit the per-leg altitudes in the **📋 Flight Plan** modal so each leg carries its intended cruise level.
-2. Click **✈️ Open route in Google Earth** (Hebrew: `פתח מסלול ב-Google Earth`) in the toolbar's **Route** section. Confirm the dialog.
-3. NavAid downloads a timestamped `.kml` (e.g. `navaid-flythrough-20260523-140530.kml`).
-4. Open **Google Earth Pro** (desktop) or **web Google Earth** and load the `.kml` — drag-and-drop the file onto the Earth window, or use **File → Open** (desktop).
-5. In the left **Places** panel, expand the imported document and double-click the **Tour** entry — Google Earth starts the flythrough automatically.
-6. Use the **play / pause / speed** controls in the bottom-left tour bar to scrub through the route.
+1. Build a route in NavAid (see [Quick Start](Quick-Start)).
+2. Open the **📋 Flight Plan** and set per-leg **Speed** and **Altitude** for each leg. The flythrough uses both — altitude for the camera height, speed (with leg distance) for how long Earth dwells on each leg.
+3. In the toolbar **Route** section, click **✈️ Open route in Google Earth** and confirm the prompt.
+4. NavAid downloads a timestamped file, e.g. `navaid-flythrough-2026-05-23.kml`.
+5. Open the file in **Google Earth Pro Desktop** (free download: <https://google.com/earth/versions>) — double-click the `.kml` or use *File → Open*. Earth zooms to the route start.
+6. In the **Places** panel on the left, find the imported `NavAid flythrough` document and expand it. Select the **Fly the route** tour, then press the **Play ▶** button at the bottom of the Places panel (the one with the clock icon). Earth flies the camera along the route.
 
-## Tips
+## What's in the KML
 
-- Adjust per-leg cruise altitude *before* exporting; the camera flies at the leg altitude, not a fixed AGL. Re-export after any altitude change.
-- The route polyline is ground-clamped, so it stays visible no matter the terrain underneath the camera.
-- Re-export after editing the route — the `.kml` is a snapshot, not a live link.
-- On macOS Google Earth Pro, set **Tools → Options → Touring → "Camera tilt angle"** to ~70° for a good cockpit-style view of the flythrough.
+NavAid writes a single `.kml` document containing:
 
-## Compatibility
+- A **`<name>`** of `NavAid flythrough` (Hebrew: `NavAid טיסה`).
+- A leading `<Camera>` so Earth opens already framed on the route start.
+- A **route polyline** — `<Placemark>` named `Route` (Hebrew: `מסלול`) with a `<LineString>` of the waypoint coordinates. The line is **clamped to the ground** (`tessellate=1`, no `altitudeMode=absolute`), styled magenta-cyan (`ff3399ff`), 3 px wide.
+- A **placemark per waypoint** — `<Placemark><Point>` at each waypoint, also at ground level (`,0` altitude in the coordinates).
+- A **`<gx:Tour>`** named `Fly the route` (Hebrew: `טוס את המסלול`) containing a `<gx:Playlist>` with one `<gx:FlyTo>` per waypoint:
+  - `<gx:flyToMode>` — `bounce` for the first waypoint, `smooth` for the rest.
+  - `<gx:duration>` — derived from the leg's distance ÷ speed (in hours), then `× 60 × 4` to get seconds, clamped to **4 – 45 s** so very short legs don't blur past and very long legs don't drag.
+  - `<Camera>` with `<longitude>`, `<latitude>`, `<altitude>` (the leg's `inboundAltitude` in **feet, converted to metres** via `× 0.3048`), `<heading>` (true bearing toward the next waypoint), `<tilt>` fixed at **85°**, `<roll>` 0, and finally `<altitudeMode>absolute</altitudeMode>` (MSL — order matters; if `altitudeMode` isn't last, Google Earth ignores it and the eye ends up miles up).
 
-- **Google Earth Pro** (desktop) on macOS / Windows / Linux — full `gx:Tour` playback, recommended.
-- **Web Google Earth** ([earth.google.com](https://earth.google.com)) — drag-and-drop the `.kml` onto the page; tours play in the browser.
-- **Mobile Google Earth** (iOS / Android) — supports `.kml` import from cloud storage (Drive / iCloud); the tour plays but the on-device controls are limited.
+The MIME type on the download is `application/vnd.google-earth.kml+xml`.
 
-## What gets exported
+## Tips & caveats
 
-The `.kml` file contains exactly:
+- **Altitudes are MSL**, not AGL — they are exactly the per-leg altitudes from your flight plan, just converted from feet to metres. If your flight plan is empty, NavAid falls back to **2000 ft MSL** per leg.
+- **The route line itself is on the ground** — only the camera moves at altitude. This keeps the visual reference (where the line meets the terrain) honest while the camera shows what you'd see from the cockpit.
+- **Google Earth Web** has limited and inconsistent tour playback. For a smooth flythrough, use **Google Earth Pro Desktop** (free).
+- The **camera tilt is a fixed 85°** (a near-horizontal forward view). You can adjust it interactively in Google Earth (mouse-drag the orientation widget or use *Shift + arrow keys*).
+- **High terrain** can momentarily clip the camera if a leg's altitude is below the terrain along that leg. Raise the leg's altitude in the Flight Plan and re-export.
+- The **first waypoint** uses a `bounce` flyTo so Earth jumps to the start; subsequent legs use `smooth` for a continuous flythrough.
+- Heading at each waypoint points toward the **next** waypoint; the last waypoint reuses the previous heading so the camera doesn't snap around at the end.
 
-- One `gx:Tour` element with one `gx:FlyTo` per leg (camera altitudes in metres MSL, `altitudeMode=absolute`).
-- One `LineString` Placemark for the route polyline (ground-clamped via `<tessellate>1</tessellate>`).
-- One `Placemark` per waypoint (ground-clamped `Point`, labelled with the waypoint name).
-- A single document-level `<Camera>` so Earth opens already framed on the start waypoint.
+## Troubleshooting
 
-Notes, the nav-waypoint overlay, the chart base map, and any other NavAid UI state are **not** exported — just the planned route.
+- *"Tour does nothing in Google Earth Web"* — open the same KML in **Google Earth Pro Desktop** instead. The `gx:Tour` extension isn't reliably supported on Earth Web.
+- *"Camera dives underground"* — a leg altitude is below the local terrain. Raise that leg's altitude in the Flight Plan and re-export.
+- *"Tour is too fast / too slow"* — leg duration is `distance ÷ speed`, clamped 4–45 s. To slow a leg down, lower its speed in the Flight Plan; to speed it up, raise its speed.
+- *"The eye ends up miles above the route"* — you may have edited the KML and reordered the `<Camera>` children; `<altitudeMode>` must come **last** for Google Earth to honour it.
+- *"Play button does nothing"* — make sure the `Fly the route` tour entry (clock icon) is selected in the **Places** panel before pressing Play.
 
 ## See also
 
-- [Flight Plan](Flight-Plan) — set the per-leg altitudes the camera will fly.
-- [Print and Export](Print-and-Export) — PNG, JSON, and the rest of the export menu.
-- [Features](Features) — full feature tour.
+- [Flight Plan](Flight-Plan) — set the per-leg altitudes and speeds the camera uses.
+- [Print and Export](Print-and-Export) — the broader export options (PNG, JSON, KML).
+- [User Guide](User-Guide) — every toolbar button explained.

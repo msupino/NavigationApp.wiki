@@ -67,3 +67,5 @@ See [Flight Plan](Flight-Plan). The **Print** button on the modal sends the tabl
 - The camera flies at the per-leg altitudes from your flight plan (MSL — `altitudeMode=absolute`).
 - The route line and waypoints are clamped to the ground.
 - Open the saved file in Google Earth Pro (desktop) for the tour; mobile clients accept the file but don't always play `gx:Tour`.
+
+See [Google Earth](Google-Earth) for the full step-by-step guide, KML schema, and troubleshooting.
