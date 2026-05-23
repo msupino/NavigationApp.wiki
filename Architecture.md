@@ -20,12 +20,12 @@ docs/
 ├── ui.js                 # Toolbar wiring, layer picker, rotate dial, bootstrap
 ├── sw.js                 # Service worker (PWA caching)
 ├── manifest.json         # PWA manifest
-├── nav-waypoints.json    # 238 Israeli VFR reporting points (he + en names)
+├── nav-waypoints.json    # 256 Israeli VFR reporting points (he + en names)
 ├── robots.txt
 ├── sitemap.xml
 ├── BingSiteAuth.xml      # Bing webmaster verification
 ├── favicon.svg
-├── icon-192.jpg, icon-512.jpg   # PWA icons
+├── icon-192.png, icon-512.png   # PWA icons
 └── og-preview.jpg
 ```
 
@@ -56,8 +56,8 @@ A single global namespace `window.NavAid` plus a few module-local variables. The
 
 ```js
 {
-  waypoints: [{ lat, lng, name, speed, altitude, mhdg }],
-  legs:      [{ inboundAltitude, outboundAltitude, speed,
+  waypoints: [{ lat, lng, name }],
+  legs:      [{ inboundAltitude, outboundAltitude, flightSpeed,
                 inLabel: { a, p }, outLabel: { a, p } }],
   notes:     [{ lat, lng, text, color, shape }]
 }

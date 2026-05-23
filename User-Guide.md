@@ -54,16 +54,16 @@ Switch base layers with the **Layer** dropdown. Choices:
 
 - CVFR (default)
 - Navigation
-- Low Altitude
+- Low Alt
 - Helicopters
 - Satellite (Esri)
 - OpenStreetMap
 
-The chosen layer is persisted; previous keys (`Nav`, `Heli`) are migrated automatically. See [Map Layers](Map-Layers).
+The chosen layer is persisted; previous keys (`Nav`, `Heli`, `OSM`) are migrated automatically. See [Map Layers](Map-Layers).
 
 ## Nav waypoints
 
-- Toggle **Show Nav Waypoints** — overlay all 238 published Israeli VFR reporting points.
+- Toggle **Show Nav Waypoints** — overlay all 256 published Israeli VFR reporting points.
 - A placed waypoint at (≈) the same coordinates as a nav waypoint hides that nav waypoint's dot, by proximity (so renaming the placed waypoint still keeps the dot hidden).
 - The **search** box matches both Hebrew and English names. The dropdown shows `primary / alt`. Click an entry to centre on it.
 
@@ -72,7 +72,7 @@ The chosen layer is persisted; previous keys (`Nav`, `Heli`) are migrated automa
 | Toggle | What it does |
 | --- | --- |
 | **Show return path** | Adds an outbound-direction tick / arrow on each leg. |
-| **Show mid-leg dist** | Yellow badge with the leg distance at the midpoint. |
+| **Show leg dist** | Yellow badge with the leg distance at the midpoint. |
 | **Highlight alt/speed diff** | Purple halo on legs whose altitude **or** speed differs from the adjacent leg. |
 
 ## Display sliders
@@ -82,6 +82,7 @@ The chosen layer is persisted; previous keys (`Nav`, `Heli`) are migrated automa
 | **Transparency** | 0 – 100 | Yes | Background opacity for label backgrounds (waypoint name, leg distance, notes). |
 | **Map opacity** | 10 – 100 | Yes | Base-map brightness on screen only. |
 | **Waypoint size** | 0.6 – 2.0 | Yes | Waypoint circle and name size. |
+| **Leg arrow size** | 0.3 – 2.0 | Yes | Leg info marker (heading / altitude / time) size. |
 
 ## Magnetic variation
 

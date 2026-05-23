@@ -10,11 +10,13 @@ The toolbar (top-left, draggable) is grouped into collapsible sections:
 
 | Section | Purpose |
 | --- | --- |
-| **Edit** | Add waypoints, add notes, language picker |
+| **Edit** | Add waypoints, add notes |
 | **Map** | Base layer picker, nav-waypoint search and overlay |
-| **Route** | Reverse / clear / fit / export / import / open in Google Earth, plus per-leg toggles |
-| **Display** | Waypoint name visibility, label transparency, map opacity, waypoint size, magnetic variation |
+| **Route** | Reverse / clear / fit / export / import / flight plan / open in Google Earth, plus per-leg toggles |
+| **Display** | Waypoint name visibility, label transparency, map opacity, waypoint size, leg arrow size, magnetic variation |
 | **Print** | A3 / A4 page frames + Save PNG |
+
+The language picker (🌐) sits above the sections; it's a quick toggle, not part of any section.
 
 Below the sections you'll see live totals — **Waypoints**, **Legs**, **Distance**, **Total time** — and the app version.
 
@@ -36,7 +38,7 @@ Below the sections you'll see live totals — **Waypoints**, **Legs**, **Distanc
 ## Map layers
 
 - **CVFR** (default) — Israeli combined VFR chart from flight-maps.com.
-- **Navigation**, **Low Altitude**, **Helicopters** — additional flight-maps.com chart series.
+- **Navigation**, **Low Alt**, **Helicopters** — additional flight-maps.com chart series.
 - **Satellite (Esri)** — World Imagery.
 - **OpenStreetMap**.
 
@@ -44,7 +46,7 @@ The selected layer is remembered across reloads. See [Map Layers](Map-Layers) fo
 
 ## Nav waypoints (Israeli VFR reporting points)
 
-- 238 official points, each with Hebrew + English names.
+- 256 official points, each with Hebrew + English names.
 - Toggle **Show Nav Waypoints** to overlay them.
 - The text label appears at higher zoom; below that you see only the dot.
 - A placed waypoint **hides** the dot of any nav-waypoint sharing its position (proximity-based, so it still works after rename).
@@ -65,6 +67,7 @@ The **Route** section has three toggle switches that apply to every leg:
 - **Transparency** slider — opacity of every label background.
 - **Map opacity** slider — base map brightness; on screen only.
 - **Waypoint size** slider — waypoint name / number font + circle size.
+- **Leg arrow size** slider — size of each leg's info marker (heading / altitude / time).
 - **Mag var** — magnetic variation in the **value-added-to-true** convention. Israel ≈ −5°. The hint text shows the conventional `(5°E)` form.
 
 ## Map rotation

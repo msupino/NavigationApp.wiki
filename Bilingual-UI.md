@@ -35,7 +35,7 @@ Adding a new translated string requires:
 
 ## Nav waypoint names
 
-All 238 nav waypoints carry both an English `name` and a Hebrew `he` field. The map label uses the locale's language; the search box matches both languages and renders `primary / alt`.
+All 256 nav waypoints carry both an English `name` and a Hebrew `he` field. The map label uses the locale's language; the search box matches both languages and renders `primary / alt`.
 
 ## Notes for translators
 

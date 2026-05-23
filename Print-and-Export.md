@@ -45,12 +45,12 @@ See [Flight Plan](Flight-Plan). The **Print** button on the modal sends the tabl
 ```json
 {
   "waypoints": [
-    { "lat": 32.084, "lng": 34.778, "name": "TLV", "speed": 90, "altitude": 3000 }
+    { "lat": 32.084, "lng": 34.778, "name": "TLV" }
   ],
   "legs": [
-    { "inboundAltitude": 3000, "outboundAltitude": 3000, "speed": 90,
+    { "inboundAltitude": 3000, "outboundAltitude": 3000, "flightSpeed": 90,
       "inLabel":  { "a": 0, "p": 44 },
-      "outLabel": { "a": 0, "p": 44 } }
+      "outLabel": { "a": 0, "p": -44 } }
   ],
   "notes": [
     { "lat": 32.55, "lng": 35.55, "text": "climb 4500ft",
@@ -59,7 +59,7 @@ See [Flight Plan](Flight-Plan). The **Print** button on the modal sends the tabl
 }
 ```
 
-`inLabel` / `outLabel` are leg-marker offsets — `a` (angle) and `p` (perpendicular distance in px) — used by the renderer; they're created automatically and rarely need hand-editing.
+Per-leg `flightSpeed` (kt) and `inboundAltitude` / `outboundAltitude` (ft MSL) live on the leg, not the waypoint. `inLabel` / `outLabel` are leg-marker offsets — `a` (along the leg) and `p` (perpendicular distance in px) — used by the renderer; they're created automatically and rarely need hand-editing.
 
 ## 4. Google Earth KML
 

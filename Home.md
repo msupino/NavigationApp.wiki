@@ -17,7 +17,7 @@
 - [Quick Start](Quick-Start) — fly your first route in 60 seconds
 - [Features](Features) — full feature tour
 - [User Guide](User-Guide) — every button, every dialog, what each setting does
-- [Map Layers](Map-Layers) — CVFR / Navigation / Low Altitude / Helicopters / Satellite / OSM
+- [Map Layers](Map-Layers) — CVFR / Navigation / Low Alt / Helicopters / Satellite / OSM
 - [Flight Plan](Flight-Plan) — using the Plan modal, editable speeds and altitudes
 - [Print and Export](Print-and-Export) — A3/A4 frames, PNG, JSON, Google Earth
 - [Google Earth](Google-Earth) — KML tour with per-leg altitudes, how to fly the route
@@ -38,7 +38,7 @@
 
 ## What does it do?
 
-- Drag-and-drop **waypoints** on the Israeli VFR chart, with snapping to the 238 published reporting points.
+- Drag-and-drop **waypoints** on the Israeli VFR chart, with snapping to the 256 published reporting points.
 - Per-leg **headings** (true and magnetic), **distances**, **speed**, **altitude**, and **time** — totals updated live.
 - Editable **flight plan** modal you can print directly.
 - Editable, draggable **notes** with custom colours and rectangle / oval shapes.

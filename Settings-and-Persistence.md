@@ -8,23 +8,22 @@ Everything NavAid remembers across reloads lives in `localStorage` under the `na
 | --- | --- | --- |
 | `navaid.route` | JSON | Waypoints, legs, notes. The complete route. |
 | `navaid.lang` | `"he"` / `"en"` | Last chosen language. |
-| `navaid.layer` | string | Base layer name (CVFR / Navigation / Low Altitude / Helicopters / Satellite / OpenStreetMap). |
+| `navaid.layer` | string | Base layer name (CVFR / Navigation / Low Alt / Helicopters / Satellite / OpenStreetMap). |
 | `navaid.bearing` | number | Map rotation in degrees. |
 | `navaid.toolbarPos` | `{ x, y }` | Toolbar screen position. |
 | `navaid.toolbarCollapsed` | `"0"` / `"1"` | Whether the toolbar is collapsed. |
+| `navaid.sec.<id>` | `"0"` / `"1"` | Expand/collapse state per toolbar section (`edit`, `map`, `route`, `display`, `print`). |
 | `navaid.yellowAlpha` | number | Label background opacity (0..1). |
 | `navaid.mapOpacity` | number | Base-map brightness on screen (0.1..1). |
 | `navaid.wpSize` | number | Waypoint circle / name size multiplier (0.6..2.0). |
+| `navaid.legArrowSize` | number | Leg info marker size multiplier (0.3..2.0). |
 | `navaid.magVar` | number | Magnetic variation (value-added-to-true convention, ±30°). |
 | `navaid.showNavWP` | `"0"` / `"1"` | Nav-waypoint overlay toggle. |
-| `navaid.showWpName` | `"0"` / `"1"` | "Show Waypoint names" toggle. |
-| `navaid.rotateWpName` | `"0"` / `"1"` | "Rotate waypoint names" 90° toggle. |
+| `navaid.showWpNames` | `"0"` / `"1"` | "Show Waypoint names" toggle. |
+| `navaid.wpNameAngle` | `"0"` / `"90"` / `"180"` / `"270"` | Rotation of waypoint name labels (cycled by the ⟳ button). |
 | `navaid.showReturn` | `"0"` / `"1"` | "Show return path" toggle. |
 | `navaid.showMidLeg` | `"0"` / `"1"` | "Show leg dist" toggle. |
 | `navaid.highlightDiff` | `"0"` / `"1"` | "Highlight alt/speed diff" toggle. |
-| `navaid.view` | `{ lat, lng, zoom }` | Last map view. |
-| `navaid.pageSize` | `"A3"` / `"A4"` | Last chosen print page size. |
-| `navaid.pageOrient` | `"L"` / `"P"` | Last chosen print orientation. |
 
 This is the authoritative list at the time of writing. New keys are added rarely; see the [Changelog](Changelog).
 

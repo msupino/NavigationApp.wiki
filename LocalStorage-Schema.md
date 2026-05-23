@@ -16,15 +16,14 @@ NavAid persists everything under the `navaid.*` key prefix. There is no other st
 | `navaid.mapOpacity` | number string | `"1"` | Base-map brightness 0.1..1 (live only, not export). |
 | `navaid.wpSize` | number string | `"1"` | Waypoint circle / name multiplier 0.6..2.0. |
 | `navaid.magVar` | number string | `"-5"` | Magnetic variation (value-added-to-true), ±30°. |
+| `navaid.legArrowSize` | number string | `"1"` | Leg info marker size multiplier 0.3..2.0. |
 | `navaid.showNavWP` | `"0"` / `"1"` | `"1"` | "Show Nav Waypoints" toggle. |
-| `navaid.showWpName` | `"0"` / `"1"` | `"1"` | "Show Waypoint names" toggle. |
-| `navaid.rotateWpName` | `"0"` / `"1"` | `"0"` | "Rotate waypoint names 90°" toggle. |
+| `navaid.showWpNames` | `"0"` / `"1"` | `"1"` | "Show Waypoint names" toggle. |
+| `navaid.wpNameAngle` | `"0"` / `"90"` / `"180"` / `"270"` | `"0"` | Rotation of waypoint name labels in degrees (cycled by the ⟳ button). |
 | `navaid.showReturn` | `"0"` / `"1"` | `"0"` | "Show return path" toggle. |
 | `navaid.showMidLeg` | `"0"` / `"1"` | `"0"` | "Show leg dist" toggle. |
 | `navaid.highlightDiff` | `"0"` / `"1"` | `"0"` | "Highlight alt/speed diff" toggle. |
-| `navaid.view` | JSON `{ lat, lng, zoom }` | n/a | Last map view. |
-| `navaid.pageSize` | `"A3"` / `"A4"` | n/a | Last chosen page size. |
-| `navaid.pageOrient` | `"L"` / `"P"` | n/a | Last chosen orientation. |
+| `navaid.sec.<id>` | `"0"` / `"1"` | `"0"` | Per-section expand/collapse state. `<id>` is one of `edit`, `map`, `route`, `display`, `print`. |
 
 This list is normative as of `v1.268`.
 
@@ -43,19 +42,16 @@ All access goes through small helpers in `core.js` / `ui.js` that catch and igno
     {
       "lat": 32.084,
       "lng": 34.778,
-      "name": "TLV",        // optional; defaults to sequence number
-      "speed": 90,           // kt; per-waypoint hint, mostly carried via legs
-      "altitude": 3000,      // ft MSL; per-waypoint
-      "mhdg": 0              // not authoritative; recomputed from leg geometry + magVar
+      "name": "TLV"          // optional; defaults to sequence number
     }
   ],
   "legs": [
     {
       "inboundAltitude": 3000,
       "outboundAltitude": 3000,
-      "speed": 90,
-      "inLabel":  { "a": 0, "p": 44 },  // marker offset: angle & perpendicular px
-      "outLabel": { "a": 0, "p": 44 }
+      "flightSpeed": 90,                // kt
+      "inLabel":  { "a": 0, "p": 44 },  // marker offset: along leg & perpendicular px
+      "outLabel": { "a": 0, "p": -44 }
     }
   ],
   "notes": [
