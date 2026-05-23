@@ -36,7 +36,7 @@ NavAid writes a single `.kml` document containing:
 - A **`<gx:Tour>`** named `Fly the route` (Hebrew: `טוס את המסלול`) containing a `<gx:Playlist>` with one `<gx:FlyTo>` per waypoint:
   - `<gx:flyToMode>` — `bounce` for the first waypoint, `smooth` for the rest.
   - `<gx:duration>` — derived from the leg's distance ÷ speed (in hours), then `× 60 × 4` to get seconds, clamped to **4 – 45 s** so very short legs don't blur past and very long legs don't drag.
-  - `<Camera>` with `<longitude>`, `<latitude>`, `<altitude>` (the leg's `inboundAltitude` in **feet, converted to metres** via `× 0.3048`), `<heading>` (true bearing toward the next waypoint), `<tilt>` fixed at **45°**, `<roll>` 0, and finally `<altitudeMode>absolute</altitudeMode>` (MSL — order matters; if `altitudeMode` isn't last, Google Earth ignores it and the eye ends up miles up).
+  - `<Camera>` with `<longitude>`, `<latitude>`, `<altitude>` (the leg's `inboundAltitude` in **feet, converted to metres** via `× 0.3048`), `<heading>` (true bearing toward the next waypoint), `<tilt>` fixed at **70°**, `<roll>` 0, and finally `<altitudeMode>absolute</altitudeMode>` (MSL — order matters; if `altitudeMode` isn't last, Google Earth ignores it and the eye ends up miles up).
 
 The MIME type on the download is `application/vnd.google-earth.kml+xml`.
 
@@ -45,7 +45,7 @@ The MIME type on the download is `application/vnd.google-earth.kml+xml`.
 - **Altitudes are MSL**, not AGL — they are exactly the per-leg altitudes from your flight plan, just converted from feet to metres. If your flight plan is empty, NavAid falls back to **2000 ft MSL** per leg.
 - **The route line itself is on the ground** — only the camera moves at altitude. This keeps the visual reference (where the line meets the terrain) honest while the camera shows what you'd see from the cockpit.
 - **Google Earth Web** has limited and inconsistent tour playback. For a smooth flythrough, use **Google Earth Pro Desktop** (free).
-- The **camera tilt is a fixed 45°** (a moderate forward-and-downward view, good for terrain context). You can adjust it interactively in Google Earth (mouse-drag the orientation widget or use *Shift + arrow keys*).
+- The **camera tilt is a fixed 70°** (a slightly tilted-forward view, balanced between forward visibility and terrain context). You can adjust it interactively in Google Earth (mouse-drag the orientation widget or use *Shift + arrow keys*).
 - **High terrain** can momentarily clip the camera if a leg's altitude is below the terrain along that leg. Raise the leg's altitude in the Flight Plan and re-export.
 - The **first waypoint** uses a `bounce` flyTo so Earth jumps to the start; subsequent legs use `smooth` for a continuous flythrough.
 - Heading at each waypoint points toward the **next** waypoint; the last waypoint reuses the previous heading so the camera doesn't snap around at the end.
