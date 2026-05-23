@@ -2,7 +2,7 @@
 
 The authoritative changelog lives in [`CHANGELOG.md`](https://github.com/msupino/NavigationApp/blob/main/CHANGELOG.md) in the repo. Highlights since the HTML5 rewrite:
 
-## v1.269 - PR #97 promotion bundle
+## v1.0 - PR #97 promotion bundle
 
 - **Toolbar UX:** language picker is always visible; GitHub and Wiki footer links were added; Hebrew UI keeps those brand names in English; leg inspector titles use `From -> To`.
 - **Bug-fix batch:** issues #70-#75 fixed drag cleanup, note hit-testing, retryable dataset fetches, corrupt-route preservation, PNG export locking, and invalid rotation persistence.

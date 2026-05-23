@@ -26,7 +26,7 @@ NavAid persists everything under the `navaid.*` key prefix. There is no other st
 | `navaid.highlightDiff` | `"0"` / `"1"` | `"0"` | "Highlight alt/speed diff" toggle. |
 | `navaid.sec.<id>` | `"0"` / `"1"` | `"0"` | Per-section expand/collapse state. `<id>` is one of `edit`, `map`, `route`, `display`, `print`. |
 
-This list is normative as of `v1.269`.
+This list is normative as of `v1.0`.
 
 ## Reading / writing
 

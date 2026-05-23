@@ -59,7 +59,7 @@ Sketch of `.github/workflows/deploy.yml`:
 1. Trigger on `push` to `main` or `dev`, or manual `workflow_dispatch`.
 2. Check out `main` into `m/` and `dev` into `d/`, with Git LFS enabled.
 3. For each branch, rewrite every `?v=` in `docs/index.html` to that branch's short commit SHA.
-4. For each branch, rewrite `NavAid.version` in `docs/core.js` from `x.y` to `x.y-<short-sha>` so the toolbar matches the deployed assets, for example `v1.269-abc1234`.
+4. For each branch, rewrite `NavAid.version` in `docs/core.js` from `1.0` to `1.0-<short-sha>` so the toolbar identifies the deployed commit, for example `v1.0-abc1234`.
 5. Copy `m/docs` -> `site/`, `d/docs` -> `site/staging/`.
 6. Upload `site` as the Pages artifact and deploy with `actions/deploy-pages@v4`.
 
@@ -80,7 +80,7 @@ Sketch of `.github/workflows/deploy.yml`:
 
 Source `docs/index.html` keeps a shared placeholder such as `?v=143`; authors do not bump it per commit. CI only enforces that all placeholders agree. Deploy rewrites those placeholders to the branch short SHA at upload time.
 
-Source `docs/core.js` keeps the bare app version, currently `1.269`. Deploy appends the same short SHA, so users see values such as `v1.269-abc1234` in the toolbar.
+Source `docs/core.js` keeps the stable app version `1.0`. Deploy appends the same short SHA, so users see values such as `v1.0-abc1234` in the toolbar. Do not manually increase the source version for each release.
 
 Dataset fetch URLs inside the app, such as `nav-waypoints.json?v=3` and `airfields.json?v=1`, are separate from the `index.html` rewrite. Bump those only when the dataset itself changes.
 

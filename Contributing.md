@@ -75,7 +75,10 @@ Use **one severity label** for bugs.
 
 ## Releases / versioning
 
-There is no strict semver. Source currently keeps a `v1.NNN` build number such as `1.269`; Deploy appends the branch short SHA in the published app, for example `v1.269-abc1234`. Updates to `CHANGELOG.md` accompany each promotion batch.
+The source app version intentionally stays at `1.0`. Deploy appends the
+branch short SHA in the published app, for example `v1.0-abc1234`, so the
+toolbar identifies the exact deployed commit without requiring manual version
+bumps. Updates to `CHANGELOG.md` still accompany promotion batches.
 
 ## Code of conduct
 
