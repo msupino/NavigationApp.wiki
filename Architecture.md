@@ -14,13 +14,14 @@ docs/
 │   └── strings.js        # English i18n dictionary
 ├── style.css
 ├── core.js               # Globals, state, Leaflet map, geo utilities
-├── draw.js               # All canvas rendering (waypoints, legs, notes, nav, page frame)
+├── draw.js               # All canvas rendering (waypoints, legs, notes, nav/airfields, page frame)
 ├── interact.js           # Hit-testing, mouse/touch handlers, drag, inspector
 ├── io.js                 # Save/Load JSON, PNG export, Flight Plan modal, KML
 ├── ui.js                 # Toolbar wiring, layer picker, rotate dial, bootstrap
 ├── sw.js                 # Service worker (PWA caching)
 ├── manifest.json         # PWA manifest
 ├── nav-waypoints.json    # 256 Israeli VFR reporting points (he + en names), see [Nav-waypoints dataset](Nav-Waypoints-Dataset)
+├── airfields.json        # 16 Israeli airfields + BYOP plate filenames, see [Airfields dataset](Airfields-Dataset)
 ├── robots.txt
 ├── sitemap.xml
 ├── BingSiteAuth.xml      # Bing webmaster verification
@@ -75,7 +76,8 @@ Each `draw()` call:
 2. Clear.
 3. Project all positions via `map.latLngToContainerPoint(...)` to current pixel coords.
 4. Paint **in this order** (back to front):
-   - Nav waypoints (if toggle on).
+   - Navigation waypoints (if toggle on).
+   - Airfields (if toggle on).
    - Legs (line, arrow, mid-leg distance badge, return arrow if toggle on, halo if highlight-diff).
    - Waypoints (circle + name / number).
    - Notes (background, then text).
@@ -89,10 +91,10 @@ Each `draw()` call:
 `interact.js` mirrors the paint order **in reverse** so the topmost element wins. Click coordinates are converted to map container pixels; each element type has a `hit*` function. The order is currently:
 
 ```
-hitLegLabel → hitWaypoint → hitNote → hitPageFrame
+hitNote -> hitWaypoint -> hitLegLabel -> hitLeg -> hitPageFrame
 ```
 
-Notes paint above waypoints but are currently checked **after** waypoints, which is a bug — see [issue #71](https://github.com/msupino/NavigationApp/issues/71).
+This matches the paint order so overlapping notes remain selectable above waypoints.
 
 ## Map rotation
 
@@ -105,10 +107,10 @@ Implemented in `io.js`:
 1. Snapshot the current page-frame geometry.
 2. Choose the target tile zoom: highest native zoom that keeps the rotated bounding box ≤ 10 000 × 10 000 px.
 3. Build a tile grid covering the rotated frame.
-4. Fetch each tile (direct for OSM / Esri; via `images.weserv.nl` for flight-maps.com).
-5. Composite tiles onto an offscreen canvas.
-6. Project + draw the route overlay on top.
-7. Convert to a Blob and trigger download.
+4. Clip flight-maps.com tile requests to published chart bounds and fetch each tile (direct for OSM / Esri; via `images.weserv.nl` for flight-maps.com). HTTP 404 tiles are expected blanks and are skipped.
+5. Composite tiles onto an offscreen canvas, honoring the Map opacity slider.
+6. Project + draw the overlay on top, including Navigation Waypoints and Airfields when enabled.
+7. Convert to a Blob, unlock map interaction, and trigger download.
 
 ## Service worker
 
@@ -120,4 +122,4 @@ See [Bilingual UI](Bilingual-UI). At the DOM level: `data-i18n="key"` / `data-i1
 
 ## Build / deploy
 
-No build. The `docs/` folder is the artifact. A GitHub Actions workflow assembles `main/docs/` → `/` and `dev/docs/` → `/staging/` and publishes to GitHub Pages. See [Deployment](Deployment).
+No build. The `docs/` folder is the artifact. A GitHub Actions workflow assembles `main/docs/` -> `/` and `dev/docs/` -> `/staging/`, rewrites `?v=` and `NavAid.version` to the branch short SHA, and publishes to GitHub Pages. See [Deployment](Deployment).

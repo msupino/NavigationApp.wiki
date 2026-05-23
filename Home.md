@@ -14,39 +14,41 @@
 
 ### For pilots / users
 
-- [Quick Start](Quick-Start) — fly your first route in 60 seconds
-- [Features](Features) — full feature tour
-- [User Guide](User-Guide) — every button, every dialog, what each setting does
-- [Map Layers](Map-Layers) — CVFR / Navigation / Low Alt / Helicopters / Satellite / OSM
-- [Flight Plan](Flight-Plan) — using the Plan modal, editable speeds and altitudes
-- [Print and Export](Print-and-Export) — A3/A4 frames, PNG, JSON, Google Earth
-- [Google Earth](Google-Earth) — KML tour with per-leg altitudes, how to fly the route
-- [Bilingual UI](Bilingual-UI) — Hebrew + English, RTL handling, language picker
-- [Offline and PWA](Offline-and-PWA) — install on phone, use without internet
-- [Settings and Persistence](Settings-and-Persistence) — what's saved, where, and how to reset
-- [Keyboard and Touch](Keyboard-and-Touch) — shortcuts, drag, snap, long-press
+- [Quick Start](Quick-Start) - fly your first route in 60 seconds
+- [Features](Features) - full feature tour
+- [User Guide](User-Guide) - every button, every dialog, what each setting does
+- [Map Layers](Map-Layers) - CVFR / Navigation / Low Alt / Helicopters / Satellite / OSM
+- [Flight Plan](Flight-Plan) - using the Plan modal, editable speeds and altitudes
+- [Print and Export](Print-and-Export) - A3/A4 frames, PNG, JSON, Google Earth
+- [Google Earth](Google-Earth) - KML tour with per-leg altitudes, how to fly the route
+- [Bilingual UI](Bilingual-UI) - Hebrew + English, RTL handling, language picker
+- [Offline and PWA](Offline-and-PWA) - install on phone, use without internet
+- [Settings and Persistence](Settings-and-Persistence) - what's saved, where, and how to reset
+- [Keyboard and Touch](Keyboard-and-Touch) - shortcuts, drag, snap, long-press
 - [FAQ and Troubleshooting](FAQ-and-Troubleshooting)
 
 ### For contributors / developers
 
-- [Architecture](Architecture) — module layout, draw order, state shape
-- [LocalStorage Schema](LocalStorage-Schema) — every `navaid.*` key
-- [Nav-waypoints dataset](Nav-Waypoints-Dataset) — `nav-waypoints.json` source, format, update flow
-- [Service Worker](Service-Worker) — caching strategy, version pruning
-- [Deployment](Deployment) — GitHub Pages workflow, main vs dev
-- [Contributing](Contributing) — branches, PRs, review style, releasing
-- [Changelog](Changelog) — version history
+- [Architecture](Architecture) - module layout, draw order, state shape
+- [LocalStorage Schema](LocalStorage-Schema) - every `navaid.*` key
+- [Nav-waypoints dataset](Nav-Waypoints-Dataset) - `nav-waypoints.json` source, format, update flow
+- [Airfields dataset](Airfields-Dataset) - `airfields.json`, BYOP plate filenames, provenance
+- [Service Worker](Service-Worker) - caching strategy, version pruning
+- [Deployment](Deployment) - GitHub Pages workflow, main vs dev
+- [Contributing](Contributing) - branches, PRs, review style, releasing
+- [Changelog](Changelog) - version history
 
 ## What does it do?
 
-- Drag-and-drop **waypoints** on the Israeli VFR chart, with snapping to the 256 published reporting points.
-- Per-leg **headings** (true and magnetic), **distances**, **speed**, **altitude**, and **time** — totals updated live.
+- Drag-and-drop **waypoints** on the Israeli VFR chart, with snapping to 256 published reporting points and 16 published airfields.
+- Per-leg **headings** (true and magnetic), **distances**, **speed**, **altitude**, and **time** - totals updated live.
 - Editable **flight plan** modal you can print directly.
 - Editable, draggable **notes** with custom colours and rectangle / oval shapes.
+- Optional **Navigation Waypoints** and **Airfields** overlays with bilingual search.
 - **Map rotation** with a Google-Earth-style 360° dial.
 - High-resolution **PNG export** matching A3 / A4 print frames at 1:250 000.
 - **Google Earth** KML tour export with per-leg altitudes.
-- **Offline-capable PWA** — installable on iOS, Android, desktop.
+- **Offline-capable PWA** - installable on iOS, Android, desktop.
 - **No login, no tracking** beyond Google Analytics page-views, no server side.
 
 ## Visual tour
@@ -61,9 +63,10 @@ Flight Plan modal:
 
 ## License & data attribution
 
-- Charts: © **flight-maps.com / רת״א (CAAI)** — public deploys require permission.
+- Charts: © **flight-maps.com / רת״א (CAAI)** - public deploys require permission.
 - Imagery: © **Esri** (World Imagery).
 - Map data: © **OpenStreetMap** contributors.
-- VFR reporting points: ICAO / CAAI public AIP data.
+- VFR reporting points: ForeFlight Israel Base Pack / CAAI AIP-derived data.
+- Airfields and BYOP plate filenames: ForeFlight Israel Base Pack `02-25` / CAAI AIP snapshot; always cross-check current official AIP data for operational use.
 
-The NavAid source code is published on GitHub for reference. Use of aviation charts is governed by the chart provider's terms.
+The NavAid source code is published on GitHub for reference. Use of aviation charts and aviation datasets is governed by the providers' terms.

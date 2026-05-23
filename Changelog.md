@@ -2,43 +2,47 @@
 
 The authoritative changelog lives in [`CHANGELOG.md`](https://github.com/msupino/NavigationApp/blob/main/CHANGELOG.md) in the repo. Highlights since the HTML5 rewrite:
 
-## Recent dev — in progress
+## v1.269 - PR #97 promotion bundle
 
-- Bug-fix batch — issues [#66](https://github.com/msupino/NavigationApp/issues/66)…[#69](https://github.com/msupino/NavigationApp/issues/69): waypoint-delete leg shift, rotate dial pointercancel, flight-plan speed clear, rotate-dial debounce.
-- Google Earth export uses per-leg altitudes; route line + waypoints clamped to ground.
-- Rotate dial tap cycles 0° / 90° / 180° / 270°.
-- Issues batch [#57](https://github.com/msupino/NavigationApp/issues/57)…[#62](https://github.com/msupino/NavigationApp/issues/62): import validation, flight-plan altitude cascade, timestamped JSON filename, PNG export CORS path, SW navigation response cloning.
+- **Toolbar UX:** language picker is always visible; GitHub and Wiki footer links were added; Hebrew UI keeps those brand names in English; leg inspector titles use `From -> To`.
+- **Bug-fix batch:** issues #70-#75 fixed drag cleanup, note hit-testing, retryable dataset fetches, corrupt-route preservation, PNG export locking, and invalid rotation persistence.
+- **Export fixes:** map opacity is honored in PNG export (#77); flight-maps.com tile grids are clipped to chart bounds and HTTP 404 tiles are skipped silently (#79); Airfields are included in PNG export overlays.
+- **Strict validation:** route, nav-waypoint, and airfield JSON validation requires documented fields and correct types while allowing extras (#101). Corrupt saved `navaid.route` data is preserved with a user warning instead of overwritten.
+- **Airfields:** `docs/airfields.json` adds 16 `LL*` airfields, a **Show Airfields** overlay, blue triangle markers, ICAO / English / Hebrew search, snap-on-drop / drag, hide-on-overlap, and `plates` filename metadata for future inspector integration.
+- **Google Earth:** KML flythrough camera tilt is fixed at **70°**.
+- **CI / Deploy:** CI lint checks JS, JSON, XML, HTML, cache-bust consistency, and service-worker cache naming. Deploy rewrites `?v=` and `NavAid.version` to the branch short SHA; both workflows support manual dispatch, and Deploy queues runs with `cancel-in-progress: false`.
+- **BYOP plates:** repo root `byop/` contains 141 PDFs via Git LFS (~133 MB) from the ForeFlight Israel Base Pack `02-25` / CAAI AIP snapshot. They are not served by Pages and are not opened by the app yet; UI integration is tracked separately (#105).
 
-## v1.268 — Bilingual + rotation polish
+## v1.268 - Bilingual + rotation polish
 
 - **Bilingual UI**: Hebrew root (`/`), English at `/?lang=en`; full string localisation; language picker.
-- **Map rotation**: 360° compass dial, bearing persisted; PNG export forces north-up.
+- **Map rotation**: 360° compass dial, bearing persisted; PNG export handles rotated views.
 - **Nav-waypoint search**: type to jump; Hebrew + English match; outside-click closes; Escape clears.
-- **Hebrew nav-waypoint names**: 238 points with `he` field; `nav-waypoints.json` cache-busted.
+- **Hebrew nav-waypoint names**: 256 points with `he` field; `nav-waypoints.json` cache-busted.
 - `⟳` button rotates waypoint name labels 90°.
 - **Google Earth tour** (renamed from "Fly Route"): confirm-then-save, timestamped filename.
 - **Export / Import** rename (was Save / Load).
 - **Flight Plan modal**: editable Speed and Altitude columns; Print button.
 - Toolbar collapse persistence across reloads and language switches; defaults collapsed on first visit.
-- Layer picker: `OSM` → `OpenStreetMap` (with migration).
+- Layer picker: `OSM` -> `OpenStreetMap` with migration.
 - SW cache bumped to `navaid-v3` / `v4`.
 
 ## 2026-05-21
 
-- **PR #11** — Editable flight-plan names; **Fly Route** writes Google Earth KML tour.
-- **PR #10** — Short / empty notes stay landscape (56 px min width).
-- **PR #9** — Split `app.js` into five ordered modules (`core` / `draw` / `interact` / `io` / `ui`); route-info panel into toolbar footer; layer picker into toolbar.
-- **PR #8** — PWA install + manifest + offline service worker + app icons; toolbar collapse on phones; per-note Rectangle / Oval; `exportPNG` timeout + failed-tile warning.
-- **PR #7** — Max-quality PNG export at the layer's max native zoom (z13 for CVFR).
-- **PR #6** — Draggable A3 / A4 page frame.
-- **PR #5** — New `og-preview.jpg` (bottom-to-top route).
-- **PR #4** — Production promote: snapping, modes, name toggle.
-- **PR #3** — Nav-waypoint snap on drop + drag; toolbar copy polish.
-- **PR #2** — NavAid rebrand, Pages workflow (`main` → `/`, `dev` → `/staging/`); "Show Nav Waypoints" overlay.
+- **PR #11** - Editable flight-plan names; **Fly Route** writes Google Earth KML tour.
+- **PR #10** - Short / empty notes stay landscape (56 px min width).
+- **PR #9** - Split `app.js` into five ordered modules (`core` / `draw` / `interact` / `io` / `ui`); route-info panel into toolbar footer; layer picker into toolbar.
+- **PR #8** - PWA install + manifest + offline service worker + app icons; toolbar collapse on phones; per-note Rectangle / Oval; `exportPNG` timeout + failed-tile warning.
+- **PR #7** - Max-quality PNG export at the layer's max native zoom (z13 for CVFR).
+- **PR #6** - Draggable A3 / A4 page frame.
+- **PR #5** - New `og-preview.jpg` (bottom-to-top route).
+- **PR #4** - Production promote: snapping, modes, name toggle.
+- **PR #3** - NavAid rebrand, Pages workflow (`main` -> `/`, `dev` -> `/staging/`); "Show Navigation Waypoints" overlay.
+- **PR #2** - Initial HTML5 deploy pipeline and staging/production split.
 
 ## Pre-rewrite
 
-- **PR #1** — Original Unity 2019 plotter — closed unmerged, lives on `original-plotter` branch.
+- **PR #1** - Original Unity 2019 plotter - closed unmerged, lives on `original-plotter` branch.
 
 ---
 

@@ -26,7 +26,7 @@ A **Total** row sums distance and time.
 - Edits commit on **blur** or **Tab** (i.e. `change`, not `input`), so you can type freely without losing focus.
 - Editing **Altitude** propagates along the same cruise level until a different altitude already exists — the same behaviour as the inspector. So you don't have to retype your cruise on every leg.
 - Editing a **From** / **To** name updates the waypoint name in the route too.
-- Clearing the **Speed** field reverts to the leg's current speed (it does not become zero). Clearing the **Altitude** field will keep the previous value rather than silently becoming `0 ft` — bug to watch for in older versions, see [issue #76](https://github.com/msupino/NavigationApp/issues/76).
+- Clearing the **Speed** field reverts to the leg's current speed (it does not become zero). Clearing **Altitude** keeps the previous value rather than silently becoming `0 ft`.
 
 ## Printing
 

@@ -25,7 +25,7 @@ Adding a new translated string requires:
 
 1. A new entry in **both** `he/strings.js` and `en/strings.js`.
 2. A `data-i18n="newKey"` on the element.
-3. A version bump (`?v=…`) on the affected files so the service worker fetches the new copy.
+3. No manual `docs/index.html` cache-bust bump is needed for app-script changes; Deploy rewrites the shared `?v=` placeholder to the branch short SHA. Dataset URL versions such as `airfields.json?v=N` are still bumped when the dataset changes.
 
 ## RTL handling
 
@@ -33,9 +33,11 @@ Adding a new translated string requires:
 - The toolbar swaps its handle / collapse icons via CSS logical properties (`inline-start` / `inline-end`).
 - The Hebrew page uses an entry-point HTML at `docs/he/index.html` that redirects to `/?lang=he` to preserve a stable, indexable Hebrew URL.
 
-## Nav waypoint names
+## Dataset names
 
-All 256 nav waypoints carry both an English `name` and a Hebrew `he` field. The map label uses the locale's language; the search box matches both languages and renders `primary / alt`.
+All 256 navigation waypoints carry both an English `name` and a Hebrew `he` field. The map label uses the locale's language; the search box matches both languages and renders `primary / alt`.
+
+Airfields carry ICAO `name`, Hebrew `he`, and English `en` fields. Search matches all three, and the marker label shows ICAO plus the localized name.
 
 ## Notes for translators
 
@@ -43,6 +45,7 @@ All 256 nav waypoints carry both an English `name` and a Hebrew `he` field. The 
 - The inspector strings are also visible and frequently used.
 - "Mag var" is a pilot term — in Hebrew use "נטייה מגנטית"; do not invent.
 - "CVFR" stays as is in both languages (it's an internationally-recognised acronym).
+- Brand labels `GitHub` and `Wiki` stay in English in the Hebrew UI.
 
 ## SEO
 

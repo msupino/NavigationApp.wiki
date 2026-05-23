@@ -8,7 +8,7 @@ NavAid is a small, opinionated project. Contributions are welcome — please kee
 - **No new runtime dependencies** beyond Leaflet (CDN), the leaflet-rotate plugin (CDN), and `images.weserv.nl` (CORS proxy for chart tiles).
 - **Bilingual or nothing**. Every user-visible string lives in both `he/strings.js` and `en/strings.js`.
 - **Persist via `navaid.*` keys only**. Document new keys in [LocalStorage Schema](LocalStorage-Schema).
-- **Always bump `?v=N`** in `docs/index.html` for any changed `core.js` / `draw.js` / `interact.js` / `io.js` / `ui.js` / `style.css` / `*/strings.js`. Stale-cache bugs are the most common Pages footgun.
+- **Keep `?v=` placeholders consistent** in `docs/index.html`; CI enforces one shared value and Deploy rewrites it to the branch short SHA. Do not manually bump it per commit. Dataset fetch URLs such as `airfields.json?v=N` are bumped only when that dataset changes.
 - **`dev` is the default**. Push features to `dev`. Promote to `main` via PR when ready.
 
 ## Workflow
@@ -48,8 +48,8 @@ gh pr create --base dev --head feature/<topic> --title "..."
 3. Wire the toolbar control in `index.html` with `data-i18n*` attributes.
 4. Add Hebrew + English strings.
 5. Implement in the relevant module (`core.js` / `draw.js` / `interact.js` / `io.js` / `ui.js`).
-6. Bump `?v=N` in `docs/index.html` (and the matching `he/index.html` / `en/strings.js` references where relevant).
-7. Push to `dev`, test in https://msupino.github.io/NavigationApp/staging/.
+6. Run the relevant local checks. At minimum, run `node --check` on changed JS files; CI runs the full JS / JSON / XML / HTML lint suite.
+7. Push to `dev`, confirm CI / Deploy ran, and test in https://msupino.github.io/NavigationApp/staging/.
 
 ## Reviewing
 
@@ -75,7 +75,7 @@ Use **one severity label** for bugs.
 
 ## Releases / versioning
 
-There is no semver. The footer in the toolbar shows a `v1.NNN` build number that's bumped on each meaningful `main` deploy. Updates to the `CHANGELOG.md` accompany each batch.
+There is no strict semver. Source currently keeps a `v1.NNN` build number such as `1.269`; Deploy appends the branch short SHA in the published app, for example `v1.269-abc1234`. Updates to `CHANGELOG.md` accompany each promotion batch.
 
 ## Code of conduct
 

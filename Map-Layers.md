@@ -22,7 +22,7 @@ Your selection is saved in `localStorage` under `navaid.layer`. Older saved valu
 
 ## Native zoom and PNG export quality
 
-PNG export renders each layer at its **maximum practical native tile zoom** (z13 for CVFR), not the on-screen zoom. So even a zoomed-out map view exports at full chart detail.
+PNG export renders each layer at its **maximum practical native tile zoom** (z13 for CVFR), not the on-screen zoom. So even a zoomed-out map view exports at full chart detail. The Map opacity slider is honored in the exported base map, and flight-maps.com tiles outside published chart bounds are skipped as expected blank areas.
 
 ## Attribution
 

@@ -1,6 +1,6 @@
 # Deployment
 
-NavAid deploys to **GitHub Pages** via a workflow (`.github/workflows/deploy.yml`). There is no build step — the workflow simply assembles two source folders and uploads them as the Pages artifact.
+NavAid deploys to **GitHub Pages** via `.github/workflows/deploy.yml`. There is no build step - the workflow assembles two source folders and uploads them as the Pages artifact.
 
 ## URLs
 
@@ -9,14 +9,14 @@ NavAid deploys to **GitHub Pages** via a workflow (`.github/workflows/deploy.yml
 | `main` (production) | https://msupino.github.io/NavigationApp/ |
 | `dev` (staging) | https://msupino.github.io/NavigationApp/staging/ |
 
-A single Pages site hosts both — the workflow checks out both branches in CI and assembles:
+A single Pages site hosts both. The workflow checks out both branches in CI and assembles:
 
-```
-main/docs/   →  /          (production)
-dev/docs/    →  /staging/  (staging)
+```text
+main/docs/   ->  /          (production)
+dev/docs/    ->  /staging/  (staging)
 ```
 
-So a push to either branch redeploys the whole site (taking the latest of the other branch as-is).
+So a push to either branch redeploys the whole site, taking the latest of the other branch as-is.
 
 ## Branches
 
@@ -30,8 +30,8 @@ So a push to either branch redeploys the whole site (taking the latest of the ot
 ## Typical workflow
 
 ```text
-   feature → dev  →  staging deploys, you test
-                  └─ PR → main → production deploys
+   feature -> dev  ->  staging deploys, you test
+                  └─ PR -> main -> production deploys
 ```
 
 Common one-liners (run from the repo root):
@@ -42,7 +42,7 @@ git switch dev
 # ...make changes, commit...
 git push origin dev
 
-# Open a PR dev → main
+# Open a PR dev -> main
 gh pr create --base main --head dev --title "<title>" --body "<body>"
 
 # After PR is merged, fast-forward dev so it matches main again
@@ -56,28 +56,59 @@ git push origin dev
 
 Sketch of `.github/workflows/deploy.yml`:
 
-1. Trigger on `push` to `main` or `dev`.
-2. Check out `main` into `./_prod` and `dev` into `./_stage`.
-3. Copy `_prod/docs` → `_site/`, `_stage/docs` → `_site/staging/`.
-4. Upload `_site` as the Pages artifact.
-5. Deploy to GitHub Pages.
+1. Trigger on `push` to `main` or `dev`, or manual `workflow_dispatch`.
+2. Check out `main` into `m/` and `dev` into `d/`, with Git LFS enabled.
+3. For each branch, rewrite every `?v=` in `docs/index.html` to that branch's short commit SHA.
+4. For each branch, rewrite `NavAid.version` in `docs/core.js` from `x.y` to `x.y-<short-sha>` so the toolbar matches the deployed assets, for example `v1.269-abc1234`.
+5. Copy `m/docs` -> `site/`, `d/docs` -> `site/staging/`.
+6. Upload `site` as the Pages artifact and deploy with `actions/deploy-pages@v4`.
 
-Cache busting is **per-asset** via the `?v=N` query string in `docs/index.html`. Bump it for any asset you changed. See [Service Worker](Service-Worker).
+`concurrency` is queued with `cancel-in-progress: false`, so a burst of pushes deploys each commit instead of cancelling intermediate staging builds.
+
+## CI workflow
+
+`.github/workflows/ci.yml` runs on PRs, pushes to `main` / `dev`, and manual `workflow_dispatch`. The current lint job checks:
+
+- JS syntax via `node --check` for app scripts, service worker, and locale strings.
+- JSON parse for `docs/manifest.json` and `docs/nav-waypoints.json`.
+- XML parse for `docs/sitemap.xml` and `docs/BingSiteAuth.xml`.
+- HTML well-formedness for `docs/index.html`, `docs/en/index.html`, and `docs/he/index.html`.
+- Cache-bust consistency: every `?v=` in `docs/index.html` must match.
+- Service-worker cache name sanity: `const CACHE = 'navaid-vN';`.
+
+## Cache busting and version display
+
+Source `docs/index.html` keeps a shared placeholder such as `?v=143`; authors do not bump it per commit. CI only enforces that all placeholders agree. Deploy rewrites those placeholders to the branch short SHA at upload time.
+
+Source `docs/core.js` keeps the bare app version, currently `1.269`. Deploy appends the same short SHA, so users see values such as `v1.269-abc1234` in the toolbar.
+
+Dataset fetch URLs inside the app, such as `nav-waypoints.json?v=3` and `airfields.json?v=1`, are separate from the `index.html` rewrite. Bump those only when the dataset itself changes.
+
+## Admin-bypass gotcha
+
+Admin pushes that bypass branch protection can occasionally record a bypass event without firing `CI` or `Deploy`. If no run appears within about 30 seconds after a push, dispatch manually:
+
+```bash
+gh workflow run CI --ref dev
+gh workflow run Deploy --ref dev
+```
+
+Prefer PRs when possible; pull-request events fire reliably.
 
 ## Custom domain
 
 Not configured at the time of writing. To enable:
 
-1. Add `docs/CNAME` containing the domain (e.g. `navaid.app`).
+1. Add `docs/CNAME` containing the domain, e.g. `navaid.app`.
 2. Configure DNS (CNAME / ALIAS) to point at `msupino.github.io`.
-3. In repo Settings → Pages, set the custom domain and enable HTTPS.
+3. In repo Settings -> Pages, set the custom domain and enable HTTPS.
 
 ## SEO / discoverability
 
 The site ships:
 
 - `docs/robots.txt`
-- `docs/sitemap.xml` (with `xhtml:link` hreflang annotations)
+- `docs/sitemap.xml` with `xhtml:link` hreflang annotations
 - `<link rel="canonical">`, `hreflang` (he/en/x-default), and a `WebApplication` JSON-LD block in `docs/index.html`
 - `docs/BingSiteAuth.xml` for Bing Webmaster Tools verification
 
@@ -87,12 +118,8 @@ Google Search Console verification uses the existing GA4 property; no extra meta
 
 If a `main` deploy breaks production:
 
-1. `git revert <bad-merge-sha>` on `main` (open as a PR).
+1. Revert the bad merge on `main` through a PR.
 2. Merge the revert PR.
 3. Pages redeploys to the previous good state.
 
-If the SW caches a bad asset:
-
-1. Bump the SW `CACHE` constant (`navaid-vN+1`).
-2. Bump `?v=` on affected assets in `index.html`.
-3. Push to `main`. Next visit clears the old cache.
+If the service worker caches a bad asset, bump `CACHE = 'navaid-vN'` in `docs/sw.js` and redeploy. The deploy workflow handles `docs/index.html` asset SHA rewriting automatically.

@@ -8,7 +8,7 @@ No. NavAid is a free hobby project. **Do not use it as the sole source for in-fl
 
 ### Does it work outside Israel?
 
-Yes for map display (you can pan anywhere; OSM / Esri cover the world). The **nav waypoints** are Israeli VFR reporting points only.
+Yes for map display (you can pan anywhere; OSM / Esri cover the world). The **Navigation Waypoints** and **Airfields** overlays are Israeli datasets only.
 
 ### Is my route uploaded somewhere?
 
@@ -16,23 +16,27 @@ No. Everything lives in your browser's `localStorage`. Google Analytics tracks p
 
 ### Can I use it offline?
 
-Yes — install as a PWA and load your route at least once online to cache the tiles. See [Offline and PWA](Offline-and-PWA).
+Yes - install as a PWA and load your route at least once online to cache the app shell, datasets, and the chart tiles you have viewed. See [Offline and PWA](Offline-and-PWA).
 
 ### Why are the chart tiles sometimes blurry?
 
-The chart provider serves a fixed tile pyramid (z13 max for CVFR). Above that zoom NavAid upscales tiles in the browser. For **printable detail**, use **Save PNG** — it renders at the layer's max native zoom regardless of on-screen zoom.
+The chart provider serves a fixed tile pyramid (z13 max for CVFR). Above that zoom NavAid upscales tiles in the browser. For **printable detail**, use **Save PNG** - it renders at the layer's max native zoom regardless of on-screen zoom.
 
 ### Why is the magnetic variation negative?
 
-NavAid uses the **value-added-to-true** convention: `magnetic = true + magVar`. Israel is roughly **5° east** of true north, so the value you add is `−5`. The hint next to the input shows the conventional `(5°E)` form for clarity.
+NavAid uses the **value-added-to-true** convention: `magnetic = true + magVar`. Israel is roughly **5° east** of true north, so the value you add is `-5`. The hint next to the input shows the conventional `(5°E)` form for clarity.
 
 ### How do I print just the flight plan, not the map?
 
-Open the Flight Plan modal (📋) and click **Print** — that prints only the table. To print the map, use the **A3** / **A4** frame and **⬇ Save PNG**, then print the PNG.
+Open the Flight Plan modal (📋) and click **Print** - that prints only the table. To print the map, use the **A3** / **A4** frame and **⬇ Save PNG**, then print the PNG.
 
 ### Can I share a route?
 
 **Export** a JSON file and send it. The recipient **Imports** it. There is no URL-shareable form yet.
+
+### Can NavAid open the BYOP airport PDFs?
+
+Not yet. The repo contains `byop/*.pdf` via Git LFS and `docs/airfields.json` records matching filenames in each airfield's `plates` array, but the app does not open those PDFs from the UI yet. Inspector integration is tracked separately in issue #105.
 
 ## Troubleshooting
 
@@ -40,30 +44,31 @@ Open the Flight Plan modal (📋) and click **Print** — that prints only the t
 
 Possible causes, in order of likelihood:
 
-1. **Private / Incognito mode** — `localStorage` is cleared when the window closes.
-2. **`localStorage` quota exceeded** — saves currently fail silently ([issue #80](https://github.com/msupino/NavigationApp/issues/80)). Try exporting a few routes and clearing them.
-3. **You're on a different browser** — `localStorage` is per-browser, per-device.
-4. (Rare) Corrupt saved route — older versions silently overwrote a corrupt blob on next save ([issue #73](https://github.com/msupino/NavigationApp/issues/73)).
+1. **Private / Incognito mode** - `localStorage` is cleared when the window closes.
+2. **`localStorage` quota exceeded** - saves currently fail silently ([issue #80](https://github.com/msupino/NavigationApp/issues/80)). Try exporting a few routes and clearing them.
+3. **You're on a different browser** - `localStorage` is per-browser, per-device.
+4. **Corrupt saved route** - current versions warn and preserve the original `localStorage["navaid.route"]` value instead of overwriting it. Export or inspect that value if you need to recover it manually.
 
 Always **Export** valuable routes to a JSON file as backup.
 
+### "Import says my route JSON is invalid"
+
+Route JSON validation is strict: documented fields must be present and correctly typed, and `legs.length` must match `waypoints.length - 1`. Extra fields are allowed, but missing fields such as waypoint `name`, leg `inLabel.p`, or note `shape` are rejected.
+
 ### "The Save PNG output looks wrong / blank / clipped"
 
-- Don't pan / zoom / rotate the map while the export is running ([issue #74](https://github.com/msupino/NavigationApp/issues/74)).
-- Very large rotated frames at the highest zoom can exceed the safe canvas size and silently fail ([issue #79](https://github.com/msupino/NavigationApp/issues/79)). Try a smaller frame.
-- Map opacity slider isn't applied to exports yet ([issue #77](https://github.com/msupino/NavigationApp/issues/77)).
+- NavAid locks map interaction during export so the overlay and tile grid stay aligned.
+- Map opacity is applied to the exported base map; overlays remain full opacity.
+- Flight-maps.com tiles outside chart coverage can return HTTP 404. Current export clips the tile grid to chart bounds and silently treats 404s as blank chart area, while still alerting on real failures such as network, CORS, 5xx, or decode errors.
+- Enabled Navigation Waypoints and Airfields overlays are included in the export.
 
-### "Map panning stops working after I drag a waypoint off-screen"
+### "Navigation-waypoint or airfield overlay disappeared and won't come back"
 
-Known blocker — releasing the mouse off the map can leave Leaflet's drag state disabled ([issue #70](https://github.com/msupino/NavigationApp/issues/70)). **Reload** to recover.
-
-### "Nav-waypoint overlay disappeared and won't come back"
-
-If the nav-waypoint file fails to load on first try (transient network), the retry path is broken and only a full reload recovers ([issue #72](https://github.com/msupino/NavigationApp/issues/72)).
+Toggle the overlay off and back on, or reload if the network is unavailable. Current loaders leave the dataset in a retryable state after transient failures.
 
 ### "A note placed on a waypoint won't select"
 
-Hit-test priority gives the waypoint first dibs even though the note paints on top ([issue #71](https://github.com/msupino/NavigationApp/issues/71)). Drag the waypoint or the note slightly apart for now.
+Current hit testing follows paint order, so notes above waypoints should be selectable. If selection still feels ambiguous, zoom in or drag one element slightly apart.
 
 ### "Hebrew text shows boxes / wrong characters"
 
@@ -75,10 +80,10 @@ Open the site once with internet so the service worker re-registers and re-cache
 
 ### "Bing / Google can't find NavAid"
 
-The site was recently set up for indexing. See SEO progress in the recent commits; you may need to wait a few days for full indexing.
+The site has SEO metadata, sitemap, hreflang, and Bing verification. Search indexing can still lag behind deploys by a few days.
 
 ## Reporting a bug
 
 1. Check the [open issues](https://github.com/msupino/NavigationApp/issues).
-2. If new, open one — include browser + OS, steps to reproduce, expected vs actual.
+2. If new, open one - include browser + OS, steps to reproduce, expected vs actual.
 3. If urgent and you can fix it, see [Contributing](Contributing).

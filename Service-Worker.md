@@ -24,7 +24,7 @@ if (e.request.mode === 'navigate') {
 }
 ```
 
-So a new `?v=N` is picked up immediately. Falls back to the cache when offline.
+So a newly deployed page is picked up immediately. Falls back to the cache when offline.
 
 > ⚠️ The `cache.put` is fire-and-forget and the response is cached regardless of `resp.ok` — tracked in [issue #84](https://github.com/msupino/NavigationApp/issues/84).
 
@@ -79,7 +79,7 @@ So bumping `CACHE = 'navaid-vN'` cleans up the previous cache fully.
 
 ## Updating in production
 
-You usually don't need to bump `CACHE`. Just bump the `?v=N` query string on whatever asset(s) you changed in `docs/index.html` (and the matching language entry); the next visit will fetch the new copy, cache it, and prune the older sibling.
+You usually do not need to bump `CACHE`. Source `docs/index.html` keeps consistent `?v=` placeholders and Deploy rewrites them to the branch short SHA; the next visit fetches the new copy, caches it, and prunes the older sibling. Dataset fetch URLs such as `nav-waypoints.json?v=N` and `airfields.json?v=N` are separate and are bumped when those datasets change.
 
 Bump `CACHE` only when:
 

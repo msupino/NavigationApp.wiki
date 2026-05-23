@@ -28,7 +28,7 @@ NavAid is a **Progressive Web App** — it can be installed on iOS, Android, and
 After the first online load:
 
 - The HTML / CSS / JS app shell (cached).
-- The `nav-waypoints.json` dataset (cached).
+- The `nav-waypoints.json` and `airfields.json` datasets once fetched (cached).
 - App icons and manifest.
 - The flight-maps.com chart tiles you've **already viewed** in this browser (Leaflet leaves them in the browser tile cache; NavAid doesn't pre-fetch tiles you haven't visited).
 
@@ -39,7 +39,7 @@ So: open your route once **with internet** before you go flying; the tiles you'v
 NavAid's service worker (`docs/sw.js`) uses two caches:
 
 1. **Versioned app assets** — cache-first, with **sibling pruning**: when a new `?v=N` arrives for the same path, the old version is deleted. So the cache doesn't grow forever as you deploy new versions.
-2. **HTML navigations** — network-first with a cache fallback so a fresh `?v=N` is picked up immediately on every visit.
+2. **HTML navigations** - network-first with a cache fallback so a newly deployed `index.html` is picked up immediately on every visit. Deploy rewrites source `?v=` placeholders to the branch short SHA.
 
 See [Service Worker](Service-Worker) for the wire-level details.
 
@@ -60,4 +60,4 @@ PWA install doesn't move your data. Your route, settings, and toolbar position l
 
 - Google Analytics (GA4) page-views only — no PII.
 - No accounts, no server, no telemetry beyond GA4.
-- Your route never leaves the browser unless you explicitly **Export** it or **Save PNG**.
+- Your route never leaves the browser unless you explicitly **Export** it or **Save PNG**. BYOP PDFs are repo files, not browser storage, and are not served by GitHub Pages.

@@ -31,6 +31,7 @@ The PNG is print-ready at 1:250 000 on the chosen paper size.
 ## What now?
 
 - Add **notes** (📝 Add Note) for "climb 4500 ft" callouts.
-- Toggle **Show Nav Waypoints** to see the 256 published Israeli VFR reporting points.
-- Use the **search** box to jump to a reporting point by name (Hebrew or English).
+- Toggle **Show Navigation Waypoints** to see the 256 published Israeli VFR reporting points.
+- Toggle **Show Airfields** to see 16 published Israeli airfields.
+- Use the **search** box to jump to a reporting point or airfield by name (Hebrew or English) or ICAO code.
 - Read the [Features](Features) page for everything else.

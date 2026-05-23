@@ -14,11 +14,12 @@ Everything NavAid remembers across reloads lives in `localStorage` under the `na
 | `navaid.toolbarCollapsed` | `"0"` / `"1"` | Whether the toolbar is collapsed. |
 | `navaid.sec.<id>` | `"0"` / `"1"` | Expand/collapse state per toolbar section (`edit`, `map`, `route`, `display`, `print`). |
 | `navaid.yellowAlpha` | number | Label background opacity (0..1). |
-| `navaid.mapOpacity` | number | Base-map brightness on screen (0.1..1). |
+| `navaid.mapOpacity` | number | Base-map brightness on screen and in PNG export (0.1..1). |
 | `navaid.wpSize` | number | Waypoint circle / name size multiplier (0.6..2.0). |
 | `navaid.legArrowSize` | number | Leg info marker size multiplier (0.3..2.0). |
 | `navaid.magVar` | number | Magnetic variation (value-added-to-true convention, ±30°). |
-| `navaid.showNavWP` | `"0"` / `"1"` | Nav-waypoint overlay toggle. |
+| `navaid.showNavWP` | `"0"` / `"1"` | Navigation-waypoint overlay toggle. |
+| `navaid.showAirfields` | `"0"` / `"1"` | Airfields overlay toggle. |
 | `navaid.showWpNames` | `"0"` / `"1"` | "Show Waypoint names" toggle. |
 | `navaid.wpNameAngle` | `"0"` / `"90"` / `"180"` / `"270"` | Rotation of waypoint name labels (cycled by the ⟳ button). |
 | `navaid.showReturn` | `"0"` / `"1"` | "Show return path" toggle. |
@@ -32,6 +33,7 @@ This is the authoritative list at the time of writing. New keys are added rarely
 - The currently-open inspector / selected element.
 - Modal state (Flight Plan, orientation picker).
 - Whether you're in **Add Waypoint** or **Add Note** mode.
+- BYOP PDFs; those are repo files, not browser storage.
 - Anything sent to the server (there is no server).
 
 ## Resetting
@@ -51,7 +53,9 @@ Or to wipe everything (including the service-worker caches):
 
 ## Quotas / errors
 
-If `localStorage` is full or write-blocked (private browsing, quota exceeded), saves currently fail silently — known limitation, see [issue #80](https://github.com/msupino/NavigationApp/issues/80). Export your route as JSON periodically if you have a very long session.
+If `localStorage` is full or write-blocked (private browsing, quota exceeded), saves currently fail silently - known limitation, see [issue #80](https://github.com/msupino/NavigationApp/issues/80). Export your route as JSON periodically if you have a very long session.
+
+If the saved route is invalid or corrupt, NavAid warns the user and preserves the original `localStorage["navaid.route"]` value instead of overwriting it with an empty route.
 
 ## Importing onto a different device
 

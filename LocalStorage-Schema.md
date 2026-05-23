@@ -13,11 +13,12 @@ NavAid persists everything under the `navaid.*` key prefix. There is no other st
 | `navaid.toolbarPos` | JSON `{ x, y }` | n/a | Toolbar screen position. |
 | `navaid.toolbarCollapsed` | `"0"` / `"1"` | `"1"` on phones, `"0"` desktop | Toolbar collapse state. |
 | `navaid.yellowAlpha` | number string | `"1"` | Label background opacity 0..1. |
-| `navaid.mapOpacity` | number string | `"1"` | Base-map brightness 0.1..1 (live only, not export). |
+| `navaid.mapOpacity` | number string | `"1"` | Base-map brightness 0.1..1 on screen and in PNG export. |
 | `navaid.wpSize` | number string | `"1"` | Waypoint circle / name multiplier 0.6..2.0. |
 | `navaid.magVar` | number string | `"-5"` | Magnetic variation (value-added-to-true), ±30°. |
 | `navaid.legArrowSize` | number string | `"1"` | Leg info marker size multiplier 0.3..2.0. |
-| `navaid.showNavWP` | `"0"` / `"1"` | `"1"` | "Show Nav Waypoints" toggle. |
+| `navaid.showNavWP` | `"0"` / `"1"` | `"1"` | "Show Navigation Waypoints" toggle. |
+| `navaid.showAirfields` | `"0"` / `"1"` | `"1"` | "Show Airfields" toggle. |
 | `navaid.showWpNames` | `"0"` / `"1"` | `"1"` | "Show Waypoint names" toggle. |
 | `navaid.wpNameAngle` | `"0"` / `"90"` / `"180"` / `"270"` | `"0"` | Rotation of waypoint name labels in degrees (cycled by the ⟳ button). |
 | `navaid.showReturn` | `"0"` / `"1"` | `"0"` | "Show return path" toggle. |
@@ -25,14 +26,14 @@ NavAid persists everything under the `navaid.*` key prefix. There is no other st
 | `navaid.highlightDiff` | `"0"` / `"1"` | `"0"` | "Highlight alt/speed diff" toggle. |
 | `navaid.sec.<id>` | `"0"` / `"1"` | `"0"` | Per-section expand/collapse state. `<id>` is one of `edit`, `map`, `route`, `display`, `print`. |
 
-This list is normative as of `v1.268`.
+This list is normative as of `v1.269`.
 
 ## Reading / writing
 
 All access goes through small helpers in `core.js` / `ui.js` that catch and ignore storage errors (private browsing, quota exceeded). Failure modes:
 
 - **Quota exceeded** — writes are currently silent ([issue #80](https://github.com/msupino/NavigationApp/issues/80)).
-- **JSON parse error on `navaid.route`** — older versions wiped the value silently ([issue #73](https://github.com/msupino/NavigationApp/issues/73)).
+- **JSON parse or schema error on `navaid.route`** - current versions warn and preserve the original saved blob instead of overwriting it with empty state.
 
 ## Schema of `navaid.route`
 
@@ -42,7 +43,7 @@ All access goes through small helpers in `core.js` / `ui.js` that catch and igno
     {
       "lat": 32.084,
       "lng": 34.778,
-      "name": "TLV"          // optional; defaults to sequence number
+      "name": "TLV"          // required string; use "" for unnamed waypoint
     }
   ],
   "legs": [
@@ -68,7 +69,7 @@ All access goes through small helpers in `core.js` / `ui.js` that catch and igno
 
 `legs.length === max(0, waypoints.length - 1)`.
 
-`inLabel` / `outLabel` are auto-created when a leg is rendered and may be edited by dragging the leg label. Missing keys default to `{ a: 0, p: 44 }`. Partial objects (e.g. `{ "a": 10 }` with no `p`) currently produce `NaN` offsets — fix tracked in [issue #82](https://github.com/msupino/NavigationApp/issues/82).
+`inLabel` / `outLabel` are marker offsets used by the renderer. Current route JSON validation is strict: all documented fields above are required and correctly typed; extras are allowed for forward compatibility.
 
 ## Reset / migration
 

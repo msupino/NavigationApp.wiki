@@ -7,7 +7,7 @@ NavAid is primarily a **map** app — most interaction is mouse / touch on the c
 | Action | Result |
 | --- | --- |
 | Click waypoint / note / leg label | Select; open inspector. |
-| Drag waypoint / note | Move it. Drag a waypoint near a published nav waypoint to snap it. |
+| Drag waypoint / note | Move it. Drag a waypoint near a published navigation waypoint or airfield to snap it. |
 | Drag map (no element under cursor) | Pan. |
 | Wheel | Zoom. |
 | Click in **Add Waypoint** mode | Drop a new waypoint. |
@@ -46,4 +46,4 @@ Modals do not yet close on **Esc** — tracked in [issue #86](https://github.com
 ## Performance tips
 
 - For very long routes (50+ waypoints) on a low-end device, turn **Highlight diff** off — the halo render is the most expensive draw call.
-- The export PNG render is the heaviest operation. Don't pan while it's running ([issue #74](https://github.com/msupino/NavigationApp/issues/74)).
+- The export PNG render is the heaviest operation. NavAid locks map interaction while it is running so the tile grid and overlay stay aligned.

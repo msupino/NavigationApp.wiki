@@ -35,8 +35,8 @@ With no mode active, click or drag any existing element to select / move it.
 
 ## Waypoint behaviour
 
-- A new waypoint snaps to a nearby published nav waypoint when one is within snap radius — both on **drop** and on **drag**.
-- A snapped waypoint adopts the nav-waypoint's name automatically. You can rename it in the inspector.
+- A new waypoint snaps to a nearby published navigation waypoint or airfield when one is within snap radius - both on **drop** and on **drag**. Airfields take priority over navigation waypoints.
+- A snapped waypoint adopts the published name automatically: localized navigation-waypoint name, or ICAO code for airfields. You can rename it in the inspector.
 - The waypoint circle shows the **name** when "Show Waypoint names" is on, otherwise the sequence number.
 - Editing a leg's altitude in the inspector **propagates** along the same cruise level until a different altitude already exists, so you don't have to click ten legs to change your cruise.
 - Deleting a waypoint removes the leg next to it so the remaining altitude / speed pairs stay aligned with the route.
@@ -61,11 +61,12 @@ Switch base layers with the **Layer** dropdown. Choices:
 
 The chosen layer is persisted; previous keys (`Nav`, `Heli`, `OSM`) are migrated automatically. See [Map Layers](Map-Layers).
 
-## Nav waypoints
+## Navigation waypoints and airfields
 
-- Toggle **Show Nav Waypoints** — overlay all 256 published Israeli VFR reporting points.
-- A placed waypoint at (≈) the same coordinates as a nav waypoint hides that nav waypoint's dot, by proximity (so renaming the placed waypoint still keeps the dot hidden).
-- The **search** box matches both Hebrew and English names. The dropdown shows `primary / alt`. Click an entry to centre on it.
+- Toggle **Show Navigation Waypoints** - overlay all 256 published Israeli VFR reporting points.
+- Toggle **Show Airfields** - overlay 16 published Israeli airfields as blue triangles.
+- A placed waypoint at approximately the same coordinates hides the matching navigation waypoint or airfield marker by proximity, so renaming the placed waypoint still keeps the marker hidden.
+- The **search** box matches navigation-waypoint Hebrew / English names and airfield ICAO / English / Hebrew labels. The dropdown shows `primary / alt`; click an entry to centre on it.
 
 ## Per-leg display toggles
 
@@ -79,8 +80,8 @@ The chosen layer is persisted; previous keys (`Nav`, `Heli`, `OSM`) are migrated
 
 | Control | Range | Persists? | Notes |
 | --- | --- | --- | --- |
-| **Transparency** | 0 – 100 | Yes | Background opacity for label backgrounds (waypoint name, leg distance, notes). |
-| **Map opacity** | 10 – 100 | Yes | Base-map brightness on screen only. |
+| **Label Transparency** | 0-100 | Yes | Background opacity for label backgrounds (waypoint name, leg distance, notes). |
+| **Map opacity** | 10-100 | Yes | Base-map brightness on screen and in PNG export. |
 | **Waypoint size** | 0.6 – 2.0 | Yes | Waypoint circle and name size. |
 | **Leg arrow size** | 0.3 – 2.0 | Yes | Leg info marker (heading / altitude / time) size. |
 
@@ -95,11 +96,11 @@ A small hint to the right of the input shows the equivalent in the conventional 
 - **A3** / **A4** buttons toggle a dashed page-frame rectangle at 1:250 000.
 - A modal asks for **Landscape** or **Portrait** orientation the first time.
 - Drag the frame to position your route inside it.
-- **⬇ Save PNG** renders the framed map + route as a high-resolution PNG, at the chosen layer's max native tile zoom. See [Print and Export](Print-and-Export).
+- **⬇ Save PNG** renders the framed map + route as a high-resolution PNG, at the chosen layer's max native tile zoom. It includes enabled Navigation Waypoints / Airfields overlays and locks map interaction while exporting. See [Print and Export](Print-and-Export).
 
 ## Status footer
 
-Below the toolbar sections you'll see live totals — **Waypoints**, **Legs**, **Distance** (NM), **Total time** (HH:MM) — and the app version.
+Below the toolbar sections you'll see live totals - **Waypoints**, **Legs**, **Distance** (NM), **Total time** (HH:MM) - the app version, and GitHub / Wiki links.
 
 ## Hidden features / tips
 
