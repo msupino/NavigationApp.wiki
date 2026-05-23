@@ -2,7 +2,7 @@
 
 **NavAid** is a free, browser-based **CVFR flight-route planner** for the Israel area. It runs entirely client-side on top of Leaflet, with no installation and no build step. Hebrew (RTL) and English UIs are both first-class.
 
-![NavAid overview](img/01-overview-en.png)
+![NavAid overview](img/01-overview-en.jpg)
 
 ## Quick links
 
@@ -51,11 +51,11 @@
 
 Hebrew UI (RTL):
 
-![NavAid Hebrew UI](img/02-overview-he.png)
+![NavAid Hebrew UI](img/02-overview-he.jpg)
 
 Flight Plan modal:
 
-![Flight Plan modal](img/04-flight-plan.png)
+![Flight Plan modal](img/04-flight-plan.jpg)
 
 ## License & data attribution
 

@@ -2,7 +2,7 @@
 
 NavAid ships a fully translated **Hebrew** (RTL) and **English** UI. Switch via the language picker in the toolbar (🌐).
 
-![NavAid Hebrew UI](img/02-overview-he.png)
+![NavAid Hebrew UI](img/02-overview-he.jpg)
 
 ## How language is chosen
 

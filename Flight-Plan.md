@@ -4,7 +4,7 @@ The Flight Plan modal turns your map route into a printable per-leg table.
 
 Open it with the **📋 Flight plan** button (or "תכנית טיסה" in Hebrew).
 
-![Flight Plan modal](img/04-flight-plan.png)
+![Flight Plan modal](img/04-flight-plan.jpg)
 
 ## Columns
 

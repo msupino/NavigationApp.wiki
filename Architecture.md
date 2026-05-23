@@ -25,7 +25,7 @@ docs/
 ├── sitemap.xml
 ├── BingSiteAuth.xml      # Bing webmaster verification
 ├── favicon.svg
-├── icon-192.png, icon-512.png   # PWA icons
+├── icon-192.jpg, icon-512.jpg   # PWA icons
 └── og-preview.jpg
 ```
 

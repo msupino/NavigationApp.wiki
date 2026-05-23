@@ -4,7 +4,7 @@ A guided tour of what NavAid can do, organised by toolbar section.
 
 ## Hero overview
 
-![NavAid in English](img/01-overview-en.png)
+![NavAid in English](img/01-overview-en.jpg)
 
 The toolbar (top-left, draggable) is grouped into collapsible sections:
 
@@ -88,7 +88,7 @@ The **📋 Flight plan** button opens a per-leg table modal. Columns:
 
 Speed and altitude are editable inputs; time and totals update live. **Print** sends the table to the OS print dialog (PDF or paper).
 
-![Flight Plan modal](img/04-flight-plan.png)
+![Flight Plan modal](img/04-flight-plan.jpg)
 
 ## Export & import
 
@@ -101,7 +101,7 @@ Speed and altitude are editable inputs; time and totals update live. **Print** s
 
 NavAid ships a fully translated Hebrew UI (RTL) and English UI. Switch via the language picker in the toolbar. See [Bilingual UI](Bilingual-UI).
 
-![NavAid Hebrew UI](img/02-overview-he.png)
+![NavAid Hebrew UI](img/02-overview-he.jpg)
 
 ## PWA / Offline
 
