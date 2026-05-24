@@ -12,7 +12,7 @@ The toolbar (top-left, draggable) is grouped into collapsible sections:
 | --- | --- |
 | **Edit** | Add waypoints, add notes |
 | **Map** | Base layer picker, Navigation Waypoint / airfield search, and overlays |
-| **Route** | Reverse / clear / fit / export / import / flight plan / open in Google Earth, plus per-leg toggles |
+| **Route** | Reverse / clear / fit / export / import / flight plan / charts browser / open in Google Earth, plus per-leg toggles |
 | **Display** | Waypoint name visibility, label transparency, map opacity, waypoint size, leg arrow size, magnetic variation |
 | **Print** | A3 / A4 page frames + Save PNG |
 
@@ -57,6 +57,12 @@ See [Nav-waypoints dataset](Nav-Waypoints-Dataset) and [Airfields dataset](Airfi
 
 ## Airfield charts
 
+### Charts toolbar button
+
+The **🗺️ Charts** button in the Route section opens a standalone modal listing every airfield that has published charts. Each airfield is a collapsible section; expand it to see chips grouped by category. No waypoint needs to be selected.
+
+### Inspector charts panel
+
 Click a waypoint whose name matches an airfield ICAO code (e.g. `LLBG`, `LLHA`). If that airfield has published charts in the BYOP dataset, the inspector shows a **Charts** section with chips grouped by category:
 
 | Category | Meaning |
@@ -74,7 +80,7 @@ Click any chip to open the PDF in a full-screen modal viewer:
 - **Download** — save the PDF locally.
 - **Open in new tab** — open the PDF in a separate browser tab.
 
-The PDFs are fetched from GitHub's LFS CDN and rendered in the browser's built-in PDF viewer. Charts are © CAAI / Ministry of Transport.
+The PDFs are served from GitHub Pages CDN (`docs/byop/`) and rendered in the browser's built-in PDF viewer. Charts are © CAAI / Ministry of Transport.
 
 ![Airfield charts in inspector](img/05-charts.jpg)
 

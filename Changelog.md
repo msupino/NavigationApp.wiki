@@ -5,6 +5,8 @@ The authoritative changelog lives in [`CHANGELOG.md`](https://github.com/msupino
 ## v1.1 — Plates viewer + bug-fix batch
 
 - **Airfield charts viewer** (#105): clicking a waypoint whose name matches an airfield ICAO shows its BYOP charts in the inspector, grouped by category (Approach, SID, STAR, Ground, VFR/Airport, Other). Click a chip to open the PDF in a full-screen modal with Close, Download, and Open-in-Tab.
+- **Charts toolbar button** — 🗺️ button in the Route section opens a standalone modal listing all airfields with BYOP plates in collapsible per-airport sections, grouped by category. No waypoint selection required.
+- **BYOP PDFs moved from Git LFS to `docs/byop/`** — served directly from GitHub Pages CDN (no monthly bandwidth quota). 14 charts with `Rotate:270` metadata flattened upright via `qpdf --flatten-rotation`.
 - **Escape key** closes Flight Plan, orientation picker, and charts viewer modals (#86).
 - **Google Earth mode selection** — Web vs App choice on download (#128).
 - **A3/A4 auto-fit** — `fitPageFrame()` zooms the page frame to the route bounds (#119).
