@@ -30,11 +30,14 @@ This is the authoritative list at the time of writing. New keys are added rarely
 
 ## What's **not** saved
 
-- The currently-open inspector / selected element.
 - Modal state (Flight Plan, orientation picker).
 - Whether you're in **Add Waypoint** or **Add Note** mode.
 - BYOP PDFs; those are repo files, not browser storage.
 - Anything sent to the server (there is no server).
+
+### Temporary cross-navigation state
+
+The selected waypoint is saved to `sessionStorage` (key `navaid.selected`) before a language switch or page refresh, and restored on the next page load. It is **not** persisted in localStorage — closing the tab discards it. This is transparent to the user; the inspector re-opens automatically after the reload if a waypoint was selected.
 
 ## Resetting
 

@@ -34,9 +34,9 @@ Open the Flight Plan modal (📋) and click **Print** - that prints only the tab
 
 **Export** a JSON file and send it. The recipient **Imports** it. There is no URL-shareable form yet.
 
-### Can NavAid open the BYOP airport PDFs?
+### Can NavAid open the BYOP airport charts?
 
-Not yet. The repo contains `byop/*.pdf` via Git LFS and `docs/airfields.json` records matching filenames in each airfield's `plates` array, but the app does not open those PDFs from the UI yet. Inspector integration is tracked separately in issue #105.
+Yes. Click a waypoint whose name matches an airfield ICAO (e.g. `LLBG`), and the inspector shows the available charts grouped by category (Approach, SID, STAR, Ground, VFR/Airport, Other). Click a chip to open the PDF in a full-screen viewer with Close, Download, and Open-in-Tab buttons.
 
 ## Troubleshooting
 

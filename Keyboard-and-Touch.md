@@ -35,7 +35,7 @@ Touch parity matches mouse for all of the above. Specifics:
 | **Enter** | Commit an inspector / plan field; close some search results. |
 | **Arrow keys** | Move focus inside the toolbar where it's a `role=button`. |
 
-Modals do not yet close on **Esc** — tracked in [issue #86](https://github.com/msupino/NavigationApp/issues/86).
+Modals (Flight Plan, orientation picker, charts viewer) close on **Esc**.
 
 ## Accessibility notes
 

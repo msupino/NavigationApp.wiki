@@ -2,6 +2,21 @@
 
 The authoritative changelog lives in [`CHANGELOG.md`](https://github.com/msupino/NavigationApp/blob/main/CHANGELOG.md) in the repo. Highlights since the HTML5 rewrite:
 
+## v1.1 — Plates viewer + bug-fix batch
+
+- **Airfield charts viewer** (#105): clicking a waypoint whose name matches an airfield ICAO shows its BYOP charts in the inspector, grouped by category (Approach, SID, STAR, Ground, VFR/Airport, Other). Click a chip to open the PDF in a full-screen modal with Close, Download, and Open-in-Tab.
+- **Escape key** closes Flight Plan, orientation picker, and charts viewer modals (#86).
+- **Google Earth mode selection** — Web vs App choice on download (#128).
+- **A3/A4 auto-fit** — `fitPageFrame()` zooms the page frame to the route bounds (#119).
+- **Removed unused `normLegLabel()`** from core.js (#126).
+- **Mag var clamping** — the clamped value is written back to the input field (#85).
+- **Language bootstrap** preserves existing query-string parameters (#87).
+- **Search dropdown** splits the 12-slot budget evenly (6 nav-waypoints + 6 airfields) instead of filling with one type (#124).
+- **PR preview deployments** — any open PR targeting `main` or `dev` is auto-deployed to `/pr/NNN/` and `/branch/BRANCH_NAME/`.
+- **Lint gate** in deploy.yml — build and deploy only proceed after a lint pass.
+- **Cancel-in-progress** enabled on the Pages deploy group so a burst of pushes cancels stale builds.
+- **Review workflow** — ESLint, Semgrep, CodeQL, and Lighthouse run on every push and PR (advisory, not blocking).
+
 ## v1.0 - PR #97 promotion bundle
 
 - **Toolbar UX:** language picker is always visible; GitHub and Wiki footer links were added; Hebrew UI keeps those brand names in English; leg inspector titles use `From -> To`.

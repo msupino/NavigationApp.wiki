@@ -39,6 +39,27 @@ All 256 navigation waypoints carry both an English `name` and a Hebrew `he` fiel
 
 Airfields carry ICAO `name`, Hebrew `he`, and English `en` fields. Search matches all three, and the marker label shows ICAO plus the localized name.
 
+## Airfield charts strings
+
+The charts viewer adds the following i18n keys (both `he/strings.js` and `en/strings.js`):
+
+| Key | EN | HE |
+| --- | --- | --- |
+| `plates` | Charts | דפיות |
+| `plateCategoryApproach` | Approach | גישה |
+| `plateCategorySid` | SID | SID |
+| `plateCategoryStar` | STAR | STAR |
+| `plateCategoryGround` | Ground | קרקע |
+| `plateCategoryVfr` | VFR / Airport | VFR / שדה תעופה |
+| `plateCategoryOther` | Other | אחר |
+| `plateOpen` | Open | פתח |
+| `plateDownload` | Download | הורד |
+| `plateOpenTab` | Open in new tab | פתח בלשונית חדשה |
+| `plateClose` | Close | סגור |
+| `platesNone` | No charts available — see official AIP | אין דפיות — ראה AIP הרשמי |
+| `plateLoadError` | Failed to load chart. | טעינת הדפית נכשלה. |
+| `plateAttribution` | Charts © Israel CAAI / Ministry of Transport — published in the AIP. Snapshot from ForeFlight Israel Base Pack 02-25 edition. | מפות © רשות התעופה האזרחית / משרד התחבורה — מפורסם ב-AIP. תצלום מחבילת ForeFlight ישראל גרסה 02-25. |
+
 ## Notes for translators
 
 - The toolbar buttons and titles are user-visible and reviewed; pick the shortest natural phrasing — the toolbar is narrow.

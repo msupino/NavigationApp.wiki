@@ -34,4 +34,5 @@ The PNG is print-ready at 1:250 000 on the chosen paper size.
 - Toggle **Show Navigation Waypoints** to see the 256 published Israeli VFR reporting points.
 - Toggle **Show Airfields** to see 16 published Israeli airfields.
 - Use the **search** box to jump to a reporting point or airfield by name (Hebrew or English) or ICAO code.
+- Select a waypoint whose name matches an airfield ICAO (e.g. `LLBG`) to view its **approach plates, SIDs, STARs, and airport charts** in the inspector.
 - Read the [Features](Features) page for everything else.

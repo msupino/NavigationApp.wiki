@@ -4,19 +4,23 @@ NavAid deploys to **GitHub Pages** via `.github/workflows/deploy.yml`. There is 
 
 ## URLs
 
-| Branch | URL |
+| Deploy target | URL |
 | --- | --- |
 | `main` (production) | https://msupino.github.io/NavigationApp/ |
 | `dev` (staging) | https://msupino.github.io/NavigationApp/staging/ |
+| Open PR → `main` or `dev` | https://msupino.github.io/NavigationApp/pr/NNN/ |
+| Open PR → `main` or `dev` | https://msupino.github.io/NavigationApp/branch/BRANCH_NAME/ |
 
-A single Pages site hosts both. The workflow checks out both branches in CI and assembles:
+A single Pages site hosts all. The workflow checks out `main` and `dev`, then polls `gh pr list --state open` for any PR targeting `main` or `dev`. Each is archived into `site/pr/NNN/` and `site/branch/BRANCH_NAME/`:
 
 ```text
-main/docs/   ->  /          (production)
-dev/docs/    ->  /staging/  (staging)
+main/docs/                       ->  /                     (production)
+dev/docs/                        ->  /staging/             (staging)
+PR branch docs/                  ->  /pr/NNN/              (preview)
+PR branch docs/ (same)           ->  /branch/BRANCH_NAME/  (preview)
 ```
 
-So a push to either branch redeploys the whole site, taking the latest of the other branch as-is.
+So a push to either main or dev redeploys the whole site, taking the latest of the other branch as-is, plus any open PR branches.
 
 ## Branches
 
@@ -26,12 +30,14 @@ So a push to either branch redeploys the whole site, taking the latest of the ot
 | `dev` | Staging. Default working branch for AI agents and humans. |
 | `original-plotter` | Frozen Unity 2019 reference (renamed from `master`). Don't commit web changes here. |
 | `export-leg-attributes` | Old draft PR branch. Leave alone. |
+| `feature/*` | Feature branches off `dev` — auto-deployed as PR preview when a PR is open. |
 
 ## Typical workflow
 
 ```text
-   feature -> dev  ->  staging deploys, you test
-                  └─ PR -> main -> production deploys
+   feature -> PR -> dev  ->  staging deploys, you test
+                    PR preview auto-deploys (/pr/NNN/, /branch/BRANCH_NAME/)
+                    └─ PR -> main -> production deploys
 ```
 
 Common one-liners (run from the repo root):
@@ -56,18 +62,23 @@ git push origin dev
 
 Sketch of `.github/workflows/deploy.yml`:
 
-1. Trigger on `push` to `main` or `dev`, or manual `workflow_dispatch`.
-2. Check out `main` into `m/` and `dev` into `d/`, with Git LFS enabled.
-3. For each branch, rewrite every `?v=` in `docs/index.html` to that branch's short commit SHA.
-4. For each branch, rewrite `NavAid.version` in `docs/core.js` from `1.0` to `1.0-<short-sha>` so the toolbar identifies the deployed commit, for example `v1.0-abc1234`.
-5. Copy `m/docs` -> `site/`, `d/docs` -> `site/staging/`.
-6. Upload `site` as the Pages artifact and deploy with `actions/deploy-pages@v4`.
+1. **Lint job** — runs `node --check` on all JS, validates JSON, checks `?v=` consistency. Build and deploy only proceed if lint passes.
+2. **Build job** (`needs: lint`):
+   1. Check out `main` into `m/` and `dev` into `d/`, with Git LFS enabled.
+   2. Copy `m/docs` -> `site/`, `d/docs` -> `site/staging/`.
+   3. Poll `gh pr list --state open` for PRs targeting `main` or `dev`. For each, archive its `docs/` into `site/pr/NNN/` and `site/branch/BRANCH_NAME/`, rewriting `?v=` and `NavAid.version` to the branch short SHA.
+   4. Upload `site` as the Pages artifact.
+3. **Deploy job** (`needs: build`) — runs `actions/deploy-pages@v4`.
 
-`concurrency` is queued with `cancel-in-progress: false`, so a burst of pushes deploys each commit instead of cancelling intermediate staging builds.
+`concurrency` uses `cancel-in-progress: true` (group `pages`), so a new push cancels any in-flight build and starts fresh.
+
+### Review workflow
+
+`.github/workflows/review.yml` runs deeper advisory checks in parallel (ESLint, Semgrep, CodeQL, Lighthouse) on every push to `main`/`dev` and every PR. Its results are advisory — they don't gate the deploy.
 
 ## CI workflow
 
-`.github/workflows/ci.yml` runs on PRs, pushes to `main` / `dev`, and manual `workflow_dispatch`. The current lint job checks:
+`.github/workflows/ci.yml` runs on PRs, pushes to `main` / `dev`, and manual `workflow_dispatch`. The same lint checks are also part of `deploy.yml` (the build gate). The current lint job checks:
 
 - JS syntax via `node --check` for app scripts, service worker, and locale strings.
 - JSON parse for `docs/manifest.json` and `docs/nav-waypoints.json`.

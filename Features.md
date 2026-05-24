@@ -55,6 +55,29 @@ The selected layer is remembered across reloads. See [Map Layers](Map-Layers) fo
 
 See [Nav-waypoints dataset](Nav-Waypoints-Dataset) and [Airfields dataset](Airfields-Dataset) for source / update procedures.
 
+## Airfield charts
+
+Click a waypoint whose name matches an airfield ICAO code (e.g. `LLBG`, `LLHA`). If that airfield has published charts in the BYOP dataset, the inspector shows a **Charts** section with chips grouped by category:
+
+| Category | Meaning |
+| --- | --- |
+| Approach | Instrument approach plates (ILS, LOC, VOR, NDB per runway) |
+| SID | Standard Instrument Departures |
+| STAR | Standard Terminal Arrivals |
+| Ground | Ground movement / parking diagrams |
+| VFR / Airport | VFR aerodrome chart, circuit pattern, text info |
+| Other | ATC / SMAC documents, misc |
+
+Click any chip to open the PDF in a full-screen modal viewer:
+
+- **Close** (or **Esc**) — dismiss the viewer and return to the inspector.
+- **Download** — save the PDF locally.
+- **Open in new tab** — open the PDF in a separate browser tab.
+
+The PDFs are fetched from GitHub's LFS CDN and rendered in the browser's built-in PDF viewer. Charts are © CAAI / Ministry of Transport.
+
+![Airfield charts in inspector](img/05-charts.jpg)
+
 ## Per-leg controls
 
 The **Route** section has three toggle switches that apply to every leg:

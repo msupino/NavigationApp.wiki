@@ -85,6 +85,29 @@ The chosen layer is persisted; previous keys (`Nav`, `Heli`, `OSM`) are migrated
 | **Waypoint size** | 0.6 – 2.0 | Yes | Waypoint circle and name size. |
 | **Leg arrow size** | 0.3 – 2.0 | Yes | Leg info marker (heading / altitude / time) size. |
 
+## Airfield charts
+
+When you select a waypoint whose name matches an airfield ICAO code (e.g. `LLBG`), and that airfield has published charts in the BYOP dataset, the inspector shows a **Charts** section.
+
+The charts are grouped by category:
+
+| Category | Meaning |
+| --- | --- |
+| Approach | Instrument approach plates (ILS, LOC, VOR, NDB) |
+| SID | Standard Instrument Departures |
+| STAR | Standard Terminal Arrivals |
+| Ground | Ground movement / parking diagrams |
+| VFR / Airport | VFR aerodrome chart, circuit pattern, text info |
+| Other | ATC / SMAC documents |
+
+Click a chip (e.g. `ILS 30`) to open the PDF in the charts viewer modal:
+
+- **Close** or **Esc** — dismiss the viewer.
+- **Download** — save the PDF to your device.
+- **Open in new tab** — view in a separate browser tab.
+
+The viewer fetches the PDF from GitHub's LFS CDN via `fetch()` (CORS is enabled), wraps it in a `blob:` URL to bypass `x-frame-options: deny`, and renders in the browser's built-in PDF viewer.
+
 ## Magnetic variation
 
 Field is a number with the **value-added-to-true** sign convention. For Israel use **−5** (i.e. magnetic = true − 5).

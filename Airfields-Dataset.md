@@ -46,7 +46,7 @@ Field semantics:
 - `he`, `en` - localized airfield labels.
 - `lat`, `lng` - decimal degrees, WGS84.
 - `elev_ft` - field elevation in feet.
-- `plates` - matching `byop/*.pdf` filenames for future inspector integration.
+- `plates` - matching `byop/*.pdf` filenames for the charts viewer in the inspector.
 
 The app validates every documented field and type. Extra fields are allowed for forward compatibility.
 
@@ -57,6 +57,7 @@ The app validates every documented field and type. Extra fields are allowed for 
 3. **Search** - the search box matches ICAO, English name, and Hebrew name. Airfields are listed before nav-waypoint matches.
 4. **Hide-on-overlap** - a placed route waypoint at approximately the same coordinates hides the airfield marker.
 5. **PNG export** - airfields are drawn into the exported overlay when the toggle is on.
+6. **Charts viewer** - clicking a waypoint that matches an airfield shows its BYOP charts grouped by category in the inspector.
 
 ## BYOP plates
 
@@ -68,7 +69,9 @@ They are **not served by GitHub Pages**. After a file is merged to `main`, direc
 https://media.githubusercontent.com/media/msupino/NavigationApp/main/byop/<file>.pdf
 ```
 
-The current app does **not** open these PDFs from the UI. The `plates` array only records matching filenames so a future inspector can show relevant airport plates. UI integration is tracked separately in issue #105.
+When you select a waypoint whose name matches an airfield ICAO code (e.g. `LLBG`), the inspector shows the airfield's charts grouped by category (Approach, SID, STAR, Ground, VFR/Airport, Other). Click a chip to open the PDF in a full-screen modal viewer with Close, Download, and Open-in-Tab buttons.
+
+The PDFs are fetched via `fetch()` from the media CDN (CORS-enabled), wrapped in a `blob:` URL to bypass `x-frame-options: deny` on the CDN, and displayed in the browser's built-in PDF viewer inside an `<iframe>`.
 
 ## Updating the dataset
 

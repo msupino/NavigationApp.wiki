@@ -36,7 +36,7 @@ A **Total** row sums distance and time.
 ## Closing
 
 - **Close** button.
-- Currently `Esc` does **not** dismiss the modal — tracked in [issue #86](https://github.com/msupino/NavigationApp/issues/86).
+- **Esc** dismisses the Flight Plan modal (as well as the orientation picker and charts viewer).
 - Avoid opening the modal twice — the modal can stack in current versions ([issue #78](https://github.com/msupino/NavigationApp/issues/78)).
 
 ## Tips

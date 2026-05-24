@@ -45,6 +45,7 @@
 - Editable **flight plan** modal you can print directly.
 - Editable, draggable **notes** with custom colours and rectangle / oval shapes.
 - Optional **Navigation Waypoints** and **Airfields** overlays with bilingual search.
+- **Airfield charts viewer** — click a waypoint matching an airfield ICAO to view its published BYOP approach plates, SIDs, STARs, ground diagrams, and airport charts.
 - **Map rotation** with a Google-Earth-style 360° dial.
 - High-resolution **PNG export** matching A3 / A4 print frames at 1:250 000.
 - **Google Earth** KML tour export with per-leg altitudes.
