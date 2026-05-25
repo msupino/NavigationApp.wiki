@@ -24,9 +24,11 @@ NavAid persists everything under the `navaid.*` key prefix. There is no other st
 | `navaid.showReturn` | `"0"` / `"1"` | `"0"` | "Show return path" toggle. |
 | `navaid.showMidLeg` | `"0"` / `"1"` | `"0"` | "Show leg dist" toggle. |
 | `navaid.highlightDiff` | `"0"` / `"1"` | `"0"` | "Highlight alt/speed diff" toggle. |
-| `navaid.sec.<id>` | `"0"` / `"1"` | `"0"` | Per-section expand/collapse state. `<id>` is one of `edit`, `map`, `route`, `display`, `print`. |
+| `navaid.sec.<id>` | `"0"` / `"1"` | `"0"` | Per-section expand/collapse state. `<id>` is one of `build`, `view`, `numbers`, `export`, `display`, `print` (the older `edit`, `map`, `route` keys are still read for back-compat with v1.1 layouts). |
+| `navaid.pageOrient` | `"portrait"` / `"landscape"` | `"portrait"` | Print page orientation, flipped via the ▭/▯ button next to A3 / A4. Saved on every flip; restored on boot. |
+| `navaid.forceSnap` | `"0"` / `"1"` | `"0"` | Force-snap mode — every click snaps to the nearest published nav-WP / airfield regardless of distance. |
 
-This list is normative as of `v1.0`.
+This list is normative as of `v1.2`.
 
 ## Reading / writing
 
