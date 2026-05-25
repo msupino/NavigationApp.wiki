@@ -60,7 +60,7 @@ Hebrew UI (RTL):
 
 Flight Plan modal:
 
-![Flight Plan modal](img/04-flight-plan.jpg)
+![Flight Plan modal](img/03-flight-plan.jpg)
 
 ## License & data attribution
 

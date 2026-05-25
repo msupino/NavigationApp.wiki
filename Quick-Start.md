@@ -18,7 +18,7 @@ Your route is auto-saved in the browser. Reload the page and it's still there.
 3. Edit the **Speed** and **Altitude** cells. Heading, distance, and time recompute live.
 4. Click **Print** to send the plan to your printer / save it as PDF.
 
-![Flight Plan modal](img/04-flight-plan.jpg)
+![Flight Plan modal](img/03-flight-plan.jpg)
 
 ## First PNG export
 
