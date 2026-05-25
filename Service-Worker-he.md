@@ -1,3 +1,5 @@
+<div dir="rtl">
+
 # Service Worker
 
 NavAid משתמש ב-Service Worker (ב- `docs/sw.js`) לאפשר עבודה במצב לא מקוון ולשיפור הביצועים.
@@ -43,3 +45,5 @@ NavAid משתמש ב-Service Worker (ב- `docs/sw.js`) לאפשר עבודה ב�
 ## ניקוי נתוני אתר
 
 DevTools → Application → Storage → **Clear site data** ינקה גם את מטמון ה-Service Worker וגם את localStorage.
+
+</div>

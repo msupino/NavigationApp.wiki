@@ -1,3 +1,5 @@
+<div dir="rtl">
+
 # NavAid — מתכנן טיסות CVFR
 
 ![NavAid](img/01-overview.jpg)
@@ -32,3 +34,5 @@
 - [דיווח על באג](https://github.com/msupino/NavigationApp/issues) — פתחו Issue ב-GitHub.
 
 הפרויקט בקוד פתוח ב-[GitHub](https://github.com/msupino/NavigationApp).
+
+</div>

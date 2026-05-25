@@ -1,3 +1,5 @@
+<div dir="rtl">
+
 # מדריך למשתמש
 
 ## סקירה כללית
@@ -60,3 +62,5 @@
 - [התחלה מהירה](Quick-Start-he)
 - [נקודות ציון והערות](Waypoints-and-Notes-he)
 - [מסלול וקטעי טיסה](Route-and-Legs-he)
+
+</div>

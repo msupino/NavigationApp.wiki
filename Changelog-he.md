@@ -1,3 +1,5 @@
+<div dir="rtl">
+
 # יומן שינויים
 
 ## [1.0] — 2024
@@ -52,3 +54,5 @@
 ---
 
 ראו את [רשימת ה-Issues](https://github.com/msupino/NavigationApp/issues) ב-GitHub לפרטים על תכונות מתוכננות ובאגים ידועים.
+
+</div>
