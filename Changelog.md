@@ -2,6 +2,20 @@
 
 The authoritative changelog lives in [`CHANGELOG.md`](https://github.com/msupino/NavigationApp/blob/main/CHANGELOG.md) in the repo. Highlights since the HTML5 rewrite:
 
+## v1.2 — Activity-based toolbar, floating search, UI cleanup
+
+- **Toolbar reorganised** by activity: 5 sections (Edit / Map / Route / Display / Print) → 4 (Build / View / Charts / Export) plus Display + Print kept (#192). Sections retitled around what you're trying to do rather than what kind of widget lives there.
+- **Floating search overlay** (#194): the nav-WP search moved out of the toolbar Build section into a top-center overlay. Press **Ctrl-F / Cmd-F** anywhere, or click the **🔍 Find** button. Escape or ✕ to close.
+- **Modal close affordance unified** to a top-right **✕** corner button — flight plan, plate viewer, and charts modal all match the inspector pattern (#193).
+- **Magnetic Variation** — full word in the Display section (was "Mag Var").
+- **Orientation toggle** next to A3 / A4: replaces the per-click chooser modal. Single ▭ / ▯ button flips between landscape and portrait. Default is **portrait** (most CVFR routes are tall); persisted across reloads — fixed by changing `let pageOrient` → `var` so the boot restore reaches the toggle's lexical binding (#195).
+- **Numbers → Charts** rename of the section containing 📋 Flight Plan + 🗺️ Airport Charts (#193).
+- **Ctrl-F hijacks** native find-in-page — the canvas has no text to search anyway, so the key now opens the nav-WP overlay.
+- **Bug fix batch**: needsHalo('out') checks outboundSpeed (#173); toHMS extracts hours so totals >60 min display correctly (#174); waypoint/note drag paths round coords to 5 dp (#175); Escape keydown listener leak in plate + charts modals (#176); exportPNG octx restore in try/finally (#177); SW awaits cache.put + cache.delete and falls back to cached `/` for offline navigation (#178/#179/#180).
+- **Test coverage**: 115+ Playwright specs across 13 files. Notable additions: route persistence, JSON import rejection, Google Earth KML coordinate match, PWA cache, GA-blocking fixture, all six bug regressions, search overlay, orient persistence + PNG filename, full toolbar surface.
+- **GA blocking** in test runs (`tests/_setup.js`) — every Google Analytics / GTM request aborts and `window.dataLayer.push` is stubbed so CI and dev runs never pollute the production GA4 property.
+- **Pages artifact size** dropped from ~1.8 GB to ~140 MB (#169) — docs/byop/ now ships only at the production root; staging and PR previews `rm -rf <preview>/byop` and `sed` PLATE_BASE to `/NavigationApp/byop/`.
+
 ## v1.1 — Plates viewer + bug-fix batch
 
 - **Airfield charts viewer** (#105): clicking a waypoint whose name matches an airfield ICAO shows its BYOP charts in the inspector, grouped by category (Approach, SID, STAR, Ground, VFR/Airport, Other). Click a chip to open the PDF in a full-screen modal with Close, Download, and Open-in-Tab.

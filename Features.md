@@ -10,15 +10,18 @@ The toolbar (top-left, draggable) is grouped into collapsible sections:
 
 | Section | Purpose |
 | --- | --- |
-| **Edit** | Add waypoints, add notes |
-| **Map** | Base layer picker, Navigation Waypoint / airfield search, and overlays |
-| **Route** | Reverse / clear / fit / export / import / flight plan / charts browser / open in Google Earth, plus per-leg toggles |
-| **Display** | Waypoint name visibility, label transparency, map opacity, waypoint size, leg arrow size, magnetic variation |
-| **Print** | A3 / A4 page frames + Save PNG |
+| **Build** (✏️) | Add waypoint, add note, search, reverse, clear, fit |
+| **View** (👁) | Base layer, Show Nav-WP / Show Airfields, Show return path, Show leg dist, Highlight diff |
+| **Charts** (📋) | Flight plan table, airport approach charts viewer |
+| **Export** (📤) | Save / import JSON, ✈️ Google Earth, 🔗 share link |
+| **Display** (👁) | Waypoint name visibility, label transparency, map opacity, waypoint size, leg arrow size, Magnetic Variation |
+| **Print** (🖨) | A3 / A4 page frame + ▭/▯ orientation toggle + Save PNG |
 
 The language picker (🌐) sits above the sections; it's a quick toggle, not part of any section.
 
 Below the sections you'll see live totals — **Waypoints**, **Legs**, **Distance**, **Total time** — and the app version.
+
+> Sections used to be named Edit / Map / Route / Display / Print. The activity-based names (Build / View / Charts / Export) shipped in May 2026 — see #192. UI cleanup batch followed: ✕ close buttons on every modal, Magnetic Variation full word, orient toggle replaces the picker modal, Ctrl-F surfaces a floating search overlay.
 
 ## Routes
 
@@ -50,8 +53,10 @@ The selected layer is remembered across reloads. See [Map Layers](Map-Layers) fo
 - **Show Airfields** overlays 16 published Israeli airfields as blue triangle markers.
 - Labels appear at higher zoom; below that you see only the dot or triangle.
 - A placed waypoint hides any nav-waypoint or airfield marker sharing its position (proximity-based, so it still works after rename).
-- The **search** box matches nav-waypoint Hebrew / English names and airfield ICAO / English / Hebrew labels, with airfields listed first.
-- Snap-on-drop and snap-on-drag use both datasets; airfields take priority when both are nearby.
+- The **search** opens as a floating overlay (top-center) — press **Ctrl-F / Cmd-F** anywhere, or click the **🔍 Find** button in the Build section. Matches nav-waypoint Hebrew / English names and airfield ICAO / English / Hebrew labels; the 12-result budget is split 6/6 between airfields and nav-WPs. Enter jumps to the first match; Escape closes.
+- Snap-on-drop and snap-on-drag use both datasets; airfields take priority when both are nearby. **Force snap** toggle (Build section) makes every click snap to the absolute nearest known point regardless of distance.
+
+![Floating search overlay](img/04-search.jpg)
 
 See [Nav-waypoints dataset](Nav-Waypoints-Dataset) and [Airfields dataset](Airfields-Dataset) for source / update procedures.
 
@@ -121,16 +126,19 @@ The **📋 Flight plan** button opens a per-leg table modal. Columns:
 
 | # | From | To | Hdg | Dist (NM) | Speed (kt) | Alt (ft) | Time |
 
-Speed and altitude are editable inputs; time and totals update live. **Print** sends the table to the OS print dialog (PDF or paper).
+Speed and altitude are editable inputs; time and totals update live. The modal can be **dragged** by its title bar, scrolls when tall, and uses a corner **✕** to close. With **Show return path** on, a second sub-table appears below the forward route with reciprocal headings and the inverse altitude pair.
 
-![Flight Plan modal](img/04-flight-plan.jpg)
+![Flight Plan modal](img/03-flight-plan.jpg)
 
 ## Export & import
 
+Live in the **📤 Export** section:
+
 - **⬇ Export** — JSON file with the full route + notes. Filename is timestamped.
-- **⬆ Import** — load a route JSON.
-- **⬇ Save PNG** - A3 / A4 framed map + route as a high-resolution PNG. Map opacity is honored, airfields/nav-waypoints are included when enabled, map interaction is locked during export, and flight-maps.com 404 tiles outside chart coverage are skipped silently. Tiles from flight-maps.com are pulled through `images.weserv.nl` so the export canvas stays CORS-clean; OSM and Esri tiles support CORS directly.
+- **⬆ Import** — load a route JSON. Strict schema check rejects malformed input with a field-path error; file size is capped at 2 MB before parsing (#146).
+- **🔗 Share** — copies a self-contained URL of the current route to the clipboard. Polyline-encoded coords + base64url names, fits up to 64 waypoints. Recipient pastes the link, NavAid opens with the same route. Toast confirmation (no popup).
 - **✈️ Open route in Google Earth** — KML tour (`gx:Tour`) flying the route at the per-leg altitudes from your flight plan; the route line and waypoints are clamped to the ground. See [Google Earth](Google-Earth).
+- **⬇ Save PNG** (Print section) — A3 / A4 framed map + route as a high-resolution PNG. Orientation picked via the inline ▭/▯ toggle next to A3/A4 (default portrait, persisted). Map opacity is honored, airfields/nav-waypoints are included when enabled, map interaction is locked during export, and flight-maps.com 404 tiles outside chart coverage are skipped silently. Tiles from flight-maps.com are pulled through `images.weserv.nl` so the export canvas stays CORS-clean; OSM and Esri tiles support CORS directly.
 
 ## Bilingual UI
 

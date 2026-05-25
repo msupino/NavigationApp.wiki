@@ -29,13 +29,14 @@ Touch parity matches mouse for all of the above. Specifics:
 
 | Key | Action |
 | --- | --- |
-| **Esc** | Clear the current selection / inspector; leave **Add** modes. |
+| **Ctrl-F / Cmd-F** | Open the floating nav-WP search overlay. Hijacks the browser's native find-in-page — the map has no text to find anyway. |
+| **Esc** | Close the search overlay / modal; clear current selection / inspector; leave **Add** modes. |
 | **Delete** | Delete the currently selected waypoint or note. |
 | **Tab** | Move focus across editable inputs in the inspector and flight plan. |
-| **Enter** | Commit an inspector / plan field; close some search results. |
+| **Enter** | Commit an inspector / plan field; jump to the first search result. |
 | **Arrow keys** | Move focus inside the toolbar where it's a `role=button`. |
 
-Modals (Flight Plan, orientation picker, charts viewer) close on **Esc**.
+Modals (Flight Plan, charts viewer, plate viewer) close on **Esc** or via the corner **✕** button. The flight-plan modal is also draggable by its title bar.
 
 ## Accessibility notes
 

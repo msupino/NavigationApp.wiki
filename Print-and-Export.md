@@ -12,7 +12,7 @@ NavAid produces four things you might want to save or print:
 ### Setting the frame
 
 1. Click **A4** (or **A3**) in the **Print** section of the toolbar.
-2. The first time, a modal asks **Landscape** vs **Portrait**.
+2. Orientation comes from the inline **▭/▯** toggle next to A3 / A4 — click it to flip between landscape and portrait. Default is **portrait** and the choice persists across reloads.
 3. A dashed page-frame rectangle appears on the map. **Drag** it to position your route inside it.
 4. Tap **A4** / **A3** again to clear the frame.
 
