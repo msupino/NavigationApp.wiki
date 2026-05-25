@@ -62,7 +62,6 @@ Keep the entry count and the format consistent — a clean diff makes review eas
 
 - The **ForeFlight Israel Base Pack** is © Tomer Goldenberg / ForeFlight Israel and is published for personal pilot use. NavAid bundles a derivative subset with attribution.
 - The underlying **AIP** data is © CAAI / Israeli MoT. ICAO publishes equivalent metadata on its public reporting-point database.
-- For commercial / public deploys, secure permission from the chart provider per the same rules as the CVFR chart layers.
 
 ## See also
 

@@ -64,7 +64,7 @@ Flight Plan modal:
 
 ## License & data attribution
 
-- Charts: © **flight-maps.com / רת״א (CAAI)** - public deploys require permission.
+- Charts: © **flight-maps.com / רת״א (CAAI)**.
 - Imagery: © **Esri** (World Imagery).
 - Map data: © **OpenStreetMap** contributors.
 - VFR reporting points: ForeFlight Israel Base Pack / CAAI AIP-derived data.

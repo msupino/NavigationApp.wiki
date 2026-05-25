@@ -26,4 +26,4 @@ PNG export renders each layer at its **maximum practical native tile zoom** (z13
 
 ## Attribution
 
-Charts and imagery remain © their providers. NavAid is not affiliated with flight-maps.com / CAAI / Esri / OSM. Public deploys of the chart layers require permission from the chart provider.
+Charts and imagery remain © their providers. NavAid is not affiliated with flight-maps.com / CAAI / Esri / OSM.
