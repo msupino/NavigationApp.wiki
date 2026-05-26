@@ -11,6 +11,7 @@
 - 🌐 **Live (production):** https://msupino.github.io/NavigationApp/
 - 🧪 **Live (staging):** https://msupino.github.io/NavigationApp/staging/
 - 📦 **Repo:** https://github.com/msupino/NavigationApp
+- 💡 **Ideas / bugs:** https://github.com/msupino/NavigationApp/issues
 
 ## Wiki contents
 

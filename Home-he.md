@@ -33,7 +33,7 @@
 - [מדריך למשתמש](User-Guide-he) — כל כפתור בסרגל הכלים מוסבר.
 - [התחלה מהירה](Quick-Start-he) — יצירת מסלול צעד אחר צעד.
 - [שאלות ותשובות](FAQ-and-Troubleshooting-he) — בעיות נפוצות.
-- [דיווח על באג](https://github.com/msupino/NavigationApp/issues) — פתחו Issue ב-GitHub.
+- [רעיון לשיפור / דיווח על באג](https://github.com/msupino/NavigationApp/issues) — פתחו Issue ב-GitHub.
 
 הפרויקט בקוד פתוח ב-[GitHub](https://github.com/msupino/NavigationApp).
 

@@ -29,3 +29,4 @@
 🌐 [Live](https://msupino.github.io/NavigationApp/)
 🧪 [Staging](https://msupino.github.io/NavigationApp/staging/)
 📦 [Repo](https://github.com/msupino/NavigationApp)
+💡 [Ideas / bugs](https://github.com/msupino/NavigationApp/issues)

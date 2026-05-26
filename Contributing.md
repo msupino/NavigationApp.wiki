@@ -61,6 +61,9 @@ gh pr create --base dev --head feature/<topic> --title "..."
 
 ## Issues
 
+Have an idea for an enhancement or want to submit a bug?  
+Open an issue at **[github.com/msupino/NavigationApp/issues](https://github.com/msupino/NavigationApp/issues)**.
+
 Severity labels:
 
 | Label | Meaning |
