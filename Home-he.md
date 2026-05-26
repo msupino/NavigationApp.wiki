@@ -5,7 +5,7 @@
 
 # NavAid — מתכנן טיסות CVFR
 
-![NavAid](img/01-overview.jpg)
+![NavAid](img/02-overview-he.jpg)
 
 **NavAid** הוא מתכנן טיסות CVFR ( Controlled Visual Flight Rules) חינמי וקוד פתוח לישראל. הוא רץ בדפדפן — אין צורך בהתקנה, אין שרת, אין חשבון.
 
