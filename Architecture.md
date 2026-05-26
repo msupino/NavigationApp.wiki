@@ -1,3 +1,5 @@
+🇮🇱 [עברית](Home-he)
+
 # Architecture
 
 NavAid is plain HTML / CSS / JavaScript on top of Leaflet. **No build step**, no bundler, no transpiler. What ships in `docs/` is exactly what runs.

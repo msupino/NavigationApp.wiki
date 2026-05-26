@@ -1,5 +1,8 @@
 <div dir="rtl">
 
+
+🇬🇧 [English](Home)
+
 # שכבות
 
 ## שכבת בסיס

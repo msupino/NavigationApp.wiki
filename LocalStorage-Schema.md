@@ -1,3 +1,5 @@
+🇮🇱 [עברית](Home-he)
+
 # LocalStorage Schema
 
 NavAid persists everything under the `navaid.*` key prefix. There is no other storage (no IndexedDB, no cookies).

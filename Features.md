@@ -1,3 +1,5 @@
+🇮🇱 [עברית](Home-he)
+
 # Features
 
 A guided tour of what NavAid can do, organised by toolbar section.

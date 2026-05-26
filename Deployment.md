@@ -1,3 +1,5 @@
+🇮🇱 [עברית](Home-he)
+
 # Deployment
 
 NavAid deploys to **GitHub Pages** via `.github/workflows/deploy.yml`. There is no build step - the workflow assembles two source folders and uploads them as the Pages artifact.

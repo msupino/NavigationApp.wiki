@@ -1,3 +1,5 @@
+🇮🇱 [עברית](Home-he)
+
 # Map Layers
 
 NavAid ships six base-map layers. Pick one with the **Layer** dropdown in the toolbar's **Map** section.
