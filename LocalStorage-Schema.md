@@ -23,9 +23,17 @@ NavAid persists everything under the `navaid.*` key prefix. There is no other st
 | `navaid.showReturn` | `"0"` / `"1"` | `"0"` | "Show return path" toggle. |
 | `navaid.showMidLeg` | `"0"` / `"1"` | `"0"` | "Show leg dist" toggle. |
 | `navaid.highlightDiff` | `"0"` / `"1"` | `"0"` | "Highlight alt/speed diff" toggle. |
-| `navaid.sec.<id>` | `"0"` / `"1"` | `"0"` | Per-section expand/collapse state. `<id>` is one of `build`, `view`, `numbers`, `export`, `display`, `print` (the older `edit`, `map`, `route` keys are still read for back-compat with v1.1 layouts). |
+| `navaid.sec.<id>` | `"0"` / `"1"` | `"0"` | Per-section expand/collapse state. `<id>` is one of `build`, `view`, `display`, `charts`, `export`, `print`. Accordion: opening one section sets the others to `"0"`. |
 | `navaid.pageOrient` | `"portrait"` / `"landscape"` | `"portrait"` | Print page orientation, flipped via the ▭/▯ button next to A3 / A4. Saved on every flip; restored on boot. |
-| `navaid.forceSnap` | `"0"` / `"1"` | `"0"` | Force-snap mode — every click snaps to the nearest published nav-WP / airfield regardless of distance. |
+| `navaid.aircraft` | JSON `{ gph, taxiGal }` | `{ gph: 8, taxiGal: 1.1 }` | Fuel calculator settings. Filled by the Flight Plan modal's Gallons per Hour + Taxi/T.O. (gal) inputs. |
+| `navaid.fpPos` | JSON `{ x, y }` | n/a | Flight-Plan modal screen position (draggable via the title bar). |
+
+`sessionStorage` (per-tab, cleared on tab close):
+
+| Key | Notes |
+|---|---|
+| `navaid.fpOpen` | `"1"` while the Flight Plan modal is open — restored across a language switch. |
+| `navaid.selected` | JSON of the currently selected leg/waypoint/note — restored across a language switch. |
 
 This list is normative as of `v1.2`.
 
