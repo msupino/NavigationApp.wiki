@@ -1,3 +1,5 @@
+🇮🇱 [עברית](Service-Worker-he)
+
 # Service Worker
 
 NavAid's service worker (`docs/sw.js`) makes the app installable, fast on repeat visits, and usable offline.
@@ -26,7 +28,6 @@ if (e.request.mode === 'navigate') {
 
 So a newly deployed page is picked up immediately. Falls back to the cache when offline.
 
-> ⚠️ The `cache.put` is fire-and-forget and the response is cached regardless of `resp.ok` — tracked in [issue #84](https://github.com/msupino/NavigationApp/issues/84).
 
 ### Versioned assets — cache-first with sibling pruning
 
@@ -88,8 +89,6 @@ Bump `CACHE` only when:
 
 ## Known issues
 
-- Navigation responses cached regardless of `resp.ok` → can pin a 404 page offline ([issue #84](https://github.com/msupino/NavigationApp/issues/84)).
-- Navigation `cache.put` not awaited / `waitUntil`'d → can lose intermittent caches on slow devices ([issue #84](https://github.com/msupino/NavigationApp/issues/84)).
 - See the open issues tagged `bug` / `medium` for the full list.
 
 ## Debugging

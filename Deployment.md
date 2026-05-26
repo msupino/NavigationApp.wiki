@@ -28,7 +28,7 @@ So a push to either main or dev redeploys the whole site, taking the latest of t
 | --- | --- |
 | `main` | Production. Protected: PR required, admin can override (`enforce_admins: false`). Force-pushes blocked. Branch deletion blocked. |
 | `dev` | Staging. Default working branch for AI agents and humans. |
-| `original-plotter` | Frozen Unity 2019 reference (renamed from `master`). Don't commit web changes here. |
+| `original-plotter` | Frozen Unity 2019 reference. Don't commit web changes here. |
 | `export-leg-attributes` | Old draft PR branch. Leave alone. |
 | `feature/*` | Feature branches off `dev` — auto-deployed as PR preview when a PR is open. |
 

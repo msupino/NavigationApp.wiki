@@ -1,3 +1,5 @@
+🇮🇱 [עברית](Settings-and-Persistence-he)
+
 # Settings and Persistence
 
 Everything NavAid remembers across reloads lives in `localStorage` under the `navaid.*` prefix. There is no server, no account, no cookie — it's all on your device.
@@ -17,7 +19,6 @@ Everything NavAid remembers across reloads lives in `localStorage` under the `na
 | `navaid.mapOpacity` | number | Base-map brightness on screen and in PNG export (0.1..1). |
 | `navaid.wpSize` | number | Waypoint circle / name size multiplier (0.6..2.0). |
 | `navaid.legArrowSize` | number | Leg info marker size multiplier (0.3..2.0). |
-| `navaid.magVar` | number | Magnetic variation (value-added-to-true convention, ±30°). |
 | `navaid.showNavWP` | `"0"` / `"1"` | Navigation-waypoint overlay toggle. |
 | `navaid.showAirfields` | `"0"` / `"1"` | Airfields overlay toggle. |
 | `navaid.showWpNames` | `"0"` / `"1"` | "Show Waypoint names" toggle. |
@@ -56,16 +57,21 @@ Or to wipe everything (including the service-worker caches):
 
 ## Quotas / errors
 
-If `localStorage` is full or write-blocked (private browsing, quota exceeded), saves currently fail silently - known limitation, see [issue #80](https://github.com/msupino/NavigationApp/issues/80). Export your route as JSON periodically if you have a very long session.
+If `localStorage` is full or write-blocked (private browsing, quota exceeded), NavAid surfaces an alert so the user can export the route as JSON before continuing. Export periodically for very long sessions in any case.
 
 If the saved route is invalid or corrupt, NavAid warns the user and preserves the original `localStorage["navaid.route"]` value instead of overwriting it with an empty route.
 
 ## Importing onto a different device
 
-There is no automatic sync. The recommended workflow:
+There is no automatic sync. Two workflows:
 
+**File transfer:**
 1. **⬇ Export** the route JSON on the source device.
 2. Transfer the file (AirDrop, email, file-share).
 3. **⬆ Import** on the destination device.
+
+**Share link (faster, no file):**
+1. **🔗 Share** on the source device copies a URL that encodes the route in the query string.
+2. Open the URL on the destination device (max 64 waypoints; longer routes fall back to file transfer).
 
 Toolbar position, slider values, language, etc. are per-device.

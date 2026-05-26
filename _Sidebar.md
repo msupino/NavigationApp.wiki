@@ -1,4 +1,4 @@
-**[NavAid](Home)**
+**[NavAid](Home)** · 🇮🇱 [עברית](Home-he)
 
 **For pilots**
 - [Quick Start](Quick-Start)

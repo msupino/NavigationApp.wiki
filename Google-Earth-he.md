@@ -1,5 +1,8 @@
 <div dir="rtl">
 
+
+🇬🇧 [English](Google-Earth)
+
 # Google Earth — טוסו את המסלול
 
 ## מה זה עושה

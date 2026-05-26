@@ -14,14 +14,12 @@ The toolbar (top-left, draggable) is grouped into collapsible sections:
 | **View** (👁) | Base layer, Show Nav-WP / Show Airfields, Show return path, Show leg dist, Highlight diff |
 | **Charts** (📋) | Flight plan table, airport approach charts viewer |
 | **Export** (📤) | Save / import JSON, ✈️ Google Earth, 🔗 share link |
-| **Display** (👁) | Waypoint name visibility, label transparency, map opacity, waypoint size, leg arrow size, Magnetic Variation |
+| **Display** (👁) | Waypoint name visibility, label transparency, map opacity, waypoint size, leg arrow size |
 | **Print** (🖨) | A3 / A4 page frame + ▭/▯ orientation toggle + Save PNG |
 
 The language picker (🌐) sits above the sections; it's a quick toggle, not part of any section.
 
 Below the sections you'll see live totals — **Waypoints**, **Legs**, **Distance**, **Total time** — and the app version.
-
-> Sections used to be named Edit / Map / Route / Display / Print. The activity-based names (Build / View / Charts / Export) shipped in May 2026 — see #192. UI cleanup batch followed: ✕ close buttons on every modal, Magnetic Variation full word, orient toggle replaces the picker modal, Ctrl-F surfaces a floating search overlay.
 
 ## Routes
 
@@ -135,7 +133,7 @@ Speed and altitude are editable inputs; time and totals update live. The modal c
 Live in the **📤 Export** section:
 
 - **⬇ Export** — JSON file with the full route + notes. Filename is timestamped.
-- **⬆ Import** — load a route JSON. Strict schema check rejects malformed input with a field-path error; file size is capped at 2 MB before parsing (#146).
+- **⬆ Import** — load a route JSON. Strict schema check rejects malformed input with a field-path error; file size is capped at 2 MB before parsing.
 - **🔗 Share** — copies a self-contained URL of the current route to the clipboard. Polyline-encoded coords + base64url names, fits up to 64 waypoints. Recipient pastes the link, NavAid opens with the same route. Toast confirmation (no popup).
 - **✈️ Open route in Google Earth** — KML tour (`gx:Tour`) flying the route at the per-leg altitudes from your flight plan; the route line and waypoints are clamped to the ground. See [Google Earth](Google-Earth).
 - **⬇ Save PNG** (Print section) — A3 / A4 framed map + route as a high-resolution PNG. Orientation picked via the inline ▭/▯ toggle next to A3/A4 (default portrait, persisted). Map opacity is honored, airfields/nav-waypoints are included when enabled, map interaction is locked during export, and flight-maps.com 404 tiles outside chart coverage are skipped silently. Tiles from flight-maps.com are pulled through `images.weserv.nl` so the export canvas stays CORS-clean; OSM and Esri tiles support CORS directly.

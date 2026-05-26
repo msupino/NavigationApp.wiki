@@ -1,3 +1,5 @@
+🇮🇱 [עברית](Offline-and-PWA-he)
+
 # Offline and PWA
 
 NavAid is a **Progressive Web App** — it can be installed on iOS, Android, and desktop, and works without an internet connection once the app shell has been cached.

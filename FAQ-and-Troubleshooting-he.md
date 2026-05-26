@@ -1,5 +1,8 @@
 <div dir="rtl">
 
+
+🇬🇧 [English](FAQ-and-Troubleshooting)
+
 # שאלות ותשובות ופתרון בעיות
 
 ## שאלות נפוצות

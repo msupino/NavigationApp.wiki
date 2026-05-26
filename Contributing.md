@@ -1,3 +1,5 @@
+🇮🇱 [עברית](Contributing-he)
+
 # Contributing
 
 NavAid is a small, opinionated project. Contributions are welcome — please keep them focused.

@@ -1,3 +1,5 @@
+🇮🇱 [עברית](Google-Earth-he)
+
 # Google Earth — fly your route
 
 ## What it does

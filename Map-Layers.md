@@ -5,11 +5,11 @@ NavAid ships six base-map layers. Pick one with the **Layer** dropdown in the to
 | Layer | Source | Notes |
 | --- | --- | --- |
 | **CVFR** | flight-maps.com | Default. Israeli combined VFR chart with airspace, NAVAIDs, terrain. |
-| **Navigation** | flight-maps.com | Renamed from "Nav" — nav-focused chart series. |
-| **Low Alt** | flight-maps.com | Low-altitude IFR-style chart. |
-| **Helicopters** | flight-maps.com | Renamed from "Heli" — helicopter-relevant chart. |
+| **Navigation** | flight-maps.com | Nav-focused chart series. |
+| **Low Alt** | flight-maps.com | Low-altitude chart for ultralights. |
+| **Helicopters** | flight-maps.com | Helicopter-relevant chart. |
 | **Satellite** | Esri World Imagery | Satellite imagery, no labels. |
-| **OpenStreetMap** | openstreetmap.org | OSM road / city base. Migrated from older `"OSM"` value. |
+| **OpenStreetMap** | openstreetmap.org | OSM road / city base. |
 
 ## Persistence
 

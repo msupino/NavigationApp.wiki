@@ -8,14 +8,13 @@ NavAid persists everything under the `navaid.*` key prefix. There is no other st
 | --- | --- | --- | --- |
 | `navaid.route` | JSON string | `null` | Full route state: `{ waypoints, legs, notes }`. |
 | `navaid.lang` | `"he"` / `"en"` | `"he"` | Last chosen language. |
-| `navaid.layer` | string | `"CVFR"` | Base layer; migrated from older `"Nav"` / `"Heli"` keys. |
+| `navaid.layer` | string | `"CVFR"` | Base layer. |
 | `navaid.bearing` | number string | `"0"` | Map rotation in degrees. |
 | `navaid.toolbarPos` | JSON `{ x, y }` | n/a | Toolbar screen position. |
 | `navaid.toolbarCollapsed` | `"0"` / `"1"` | `"1"` on phones, `"0"` desktop | Toolbar collapse state. |
 | `navaid.yellowAlpha` | number string | `"1"` | Label background opacity 0..1. |
 | `navaid.mapOpacity` | number string | `"1"` | Base-map brightness 0.1..1 on screen and in PNG export. |
 | `navaid.wpSize` | number string | `"1"` | Waypoint circle / name multiplier 0.6..2.0. |
-| `navaid.magVar` | number string | `"-5"` | Magnetic variation (value-added-to-true), ±30°. |
 | `navaid.legArrowSize` | number string | `"1"` | Leg info marker size multiplier 0.3..2.0. |
 | `navaid.showNavWP` | `"0"` / `"1"` | `"1"` | "Show Navigation Waypoints" toggle. |
 | `navaid.showAirfields` | `"0"` / `"1"` | `"1"` | "Show Airfields" toggle. |
@@ -34,7 +33,7 @@ This list is normative as of `v1.2`.
 
 All access goes through small helpers in `core.js` / `ui.js` that catch and ignore storage errors (private browsing, quota exceeded). Failure modes:
 
-- **Quota exceeded** — writes are currently silent ([issue #80](https://github.com/msupino/NavigationApp/issues/80)).
+- **Quota exceeded** — NavAid surfaces an alert (errStorageFull) so the user can export the route before continuing.
 - **JSON parse or schema error on `navaid.route`** - current versions warn and preserve the original saved blob instead of overwriting it with empty state.
 
 ## Schema of `navaid.route`

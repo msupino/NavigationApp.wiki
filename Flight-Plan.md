@@ -1,3 +1,5 @@
+🇮🇱 [עברית](Flight-Plan-he)
+
 # Flight Plan
 
 The Flight Plan modal turns your map route into a printable per-leg table.
@@ -37,7 +39,6 @@ A **Total** row sums distance and time.
 
 - **Close** button.
 - **Esc** dismisses the Flight Plan modal (as well as the orientation picker and charts viewer).
-- Avoid opening the modal twice — the modal can stack in current versions ([issue #78](https://github.com/msupino/NavigationApp/issues/78)).
 
 ## Tips
 

@@ -1,3 +1,5 @@
+🇮🇱 [עברית](Bilingual-UI-he)
+
 # Bilingual UI
 
 NavAid ships a fully translated **Hebrew** (RTL) and **English** UI. Switch via the language picker in the toolbar (🌐).

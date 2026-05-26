@@ -1,3 +1,5 @@
+🇮🇱 [עברית](Keyboard-and-Touch-he)
+
 # Keyboard and Touch
 
 NavAid is primarily a **map** app — most interaction is mouse / touch on the canvas. The keyboard shortcuts that exist are noted here.

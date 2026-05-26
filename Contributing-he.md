@@ -1,5 +1,8 @@
 <div dir="rtl">
 
+
+🇬🇧 [English](Contributing)
+
 # תרומה לפרויקט
 
 תודה על התעניינותכם בתרומה ל-NavAid! זהו פרויקט קוד פתוח שמבוסס על JavaScript פשוט (ללא build steps, ללא bundler, ללא transpiler).

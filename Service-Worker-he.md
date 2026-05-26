@@ -1,5 +1,8 @@
 <div dir="rtl">
 
+
+🇬🇧 [English](Service-Worker)
+
 # Service Worker
 
 NavAid משתמש ב-Service Worker (ב- `docs/sw.js`) לאפשר עבודה במצב לא מקוון ולשיפור הביצועים.

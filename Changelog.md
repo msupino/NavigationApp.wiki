@@ -1,3 +1,5 @@
+🇮🇱 [עברית](Changelog-he)
+
 # Changelog
 
 The authoritative changelog lives in [`CHANGELOG.md`](https://github.com/msupino/NavigationApp/blob/main/CHANGELOG.md) in the repo. Highlights since the HTML5 rewrite:
@@ -7,7 +9,6 @@ The authoritative changelog lives in [`CHANGELOG.md`](https://github.com/msupino
 - **Toolbar reorganised** by activity: 5 sections (Edit / Map / Route / Display / Print) → 4 (Build / View / Charts / Export) plus Display + Print kept (#192). Sections retitled around what you're trying to do rather than what kind of widget lives there.
 - **Floating search overlay** (#194): the nav-WP search moved out of the toolbar Build section into a top-center overlay. Press **Ctrl-F / Cmd-F** anywhere, or click the **🔍 Find** button. Escape or ✕ to close.
 - **Modal close affordance unified** to a top-right **✕** corner button — flight plan, plate viewer, and charts modal all match the inspector pattern (#193).
-- **Magnetic Variation** — full word in the Display section (was "Mag Var").
 - **Orientation toggle** next to A3 / A4: replaces the per-click chooser modal. Single ▭ / ▯ button flips between landscape and portrait. Default is **portrait** (most CVFR routes are tall); persisted across reloads — fixed by changing `let pageOrient` → `var` so the boot restore reaches the toggle's lexical binding (#195).
 - **Numbers → Charts** rename of the section containing 📋 Flight Plan + 🗺️ Airport Charts (#193).
 - **Ctrl-F hijacks** native find-in-page — the canvas has no text to search anyway, so the key now opens the nav-WP overlay.

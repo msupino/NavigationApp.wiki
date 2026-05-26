@@ -1,3 +1,5 @@
+🇮🇱 [עברית](Print-and-Export-he)
+
 # Print and Export
 
 NavAid produces four things you might want to save or print:

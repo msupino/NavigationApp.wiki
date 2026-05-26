@@ -1,3 +1,5 @@
+🇮🇱 [עברית](Quick-Start-he)
+
 # Quick Start
 
 NavAid is a website. There is nothing to install (PWA install is optional — see [Offline and PWA](Offline-and-PWA)).
