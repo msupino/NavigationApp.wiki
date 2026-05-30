@@ -60,7 +60,7 @@ The charts viewer adds the following i18n keys (both `he/strings.js` and `en/str
 | `plateClose` | Close | סגור |
 | `platesNone` | No charts available — see official AIP | אין דפיות — ראה AIP הרשמי |
 | `plateLoadError` | Failed to load chart. | טעינת הדפית נכשלה. |
-| `plateAttribution` | Charts © Israel CAAI / Ministry of Transport — published in the AIP. Snapshot from ForeFlight Israel Base Pack 02-25 edition. | מפות © רשות התעופה האזרחית / משרד התחבורה — מפורסם ב-AIP. תצלום מחבילת ForeFlight ישראל גרסה 02-25. |
+| `plateAttribution` | Charts © Israel CAAI / Ministry of Transport — published in the AIP. | מפות © רשות התעופה האזרחית / משרד התחבורה — מפורסם ב-AIP. |
 
 ## Notes for translators
 

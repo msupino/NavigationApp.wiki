@@ -10,7 +10,7 @@ The current dataset contains **16 `LL*`** Israeli airfields. They render as blue
 
 ## Source and verification
 
-The airfield list was assembled from the ForeFlight Israel Base Pack `02-25` / CAAI AIP snapshot and cross-checked against public airport metadata.
+The airfield list was assembled from the CAAI AIP `02-25` snapshot and cross-checked against public airport metadata.
 
 - `LLBG`, `LLHA`, and `LLER` were tightened to official AIP ARP coordinates.
 - The other 13 entries currently use OurAirports or secondary public sources and should be re-checked against the official AIP during future refreshes.
@@ -63,7 +63,7 @@ The app validates every documented field and type. Extra fields are allowed for 
 
 ## BYOP plates
 
-The repo root `byop/` directory contains **141 PDFs** via Git LFS, about **133 MB**, sourced from the ForeFlight Israel Base Pack `02-25` / CAAI AIP snapshot.
+The repo `docs/byop/` directory contains **141 PDFs** as regular git blobs, about **133 MB**, sourced from the CAAI AIP `02-25` snapshot.
 
 They are **not served by GitHub Pages**. After a file is merged to `main`, direct PDF URLs use:
 
@@ -77,7 +77,7 @@ The PDFs are fetched via `fetch()` from the media CDN (CORS-enabled), wrapped in
 
 ## Updating the dataset
 
-1. Refresh the source list from the latest CAAI AIP / ForeFlight Israel pack.
+1. Refresh the source list from the latest CAAI AIP edition.
 2. Verify ARP coordinates, especially for entries that still come from secondary sources.
 3. Replace `docs/airfields.json` and keep all documented fields present.
 4. Update `airfields.json?v=N` in the app strings/defaults when the dataset changes so installed PWAs refetch it.

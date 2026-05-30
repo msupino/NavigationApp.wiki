@@ -43,7 +43,7 @@ The authoritative changelog lives in [`CHANGELOG.md`](https://github.com/msupino
 - **Airfields:** `docs/airfields.json` adds 16 `LL*` airfields, a **Show Airfields** overlay, blue triangle markers, ICAO / English / Hebrew search, snap-on-drop / drag, hide-on-overlap, and `plates` filename metadata for future inspector integration.
 - **Google Earth:** KML flythrough camera tilt is fixed at **70°**.
 - **CI / Deploy:** CI lint checks JS, JSON, XML, HTML, cache-bust consistency, and service-worker cache naming. Deploy rewrites `?v=` and `NavAid.version` to the branch short SHA; both workflows support manual dispatch, and Deploy queues runs with `cancel-in-progress: false`.
-- **BYOP plates:** repo root `byop/` contains 141 PDFs via Git LFS (~133 MB) from the ForeFlight Israel Base Pack `02-25` / CAAI AIP snapshot. They are not served by Pages and are not opened by the app yet; UI integration is tracked separately (#105).
+- **BYOP plates:** `docs/byop/` contains 141 PDFs as regular git blobs (~133 MB) from the CAAI AIP `02-25` snapshot. They are not served by Pages and are not opened by the app yet; UI integration is tracked separately (#105).
 
 ## v1.268 - Bilingual + rotation polish
 

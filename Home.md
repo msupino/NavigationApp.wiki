@@ -70,7 +70,7 @@ Flight Plan modal:
 - Charts: © **flight-maps.com / רת״א (CAAI)**.
 - Imagery: © **Esri** (World Imagery).
 - Map data: © **OpenStreetMap** contributors.
-- VFR reporting points: ForeFlight Israel Base Pack / CAAI AIP-derived data.
-- Airfields and BYOP plate filenames: ForeFlight Israel Base Pack `02-25` / CAAI AIP snapshot; always cross-check current official AIP data for operational use.
+- VFR reporting points: CAAI AIP-derived data.
+- Airfields and BYOP plate filenames: CAAI AIP `02-25` snapshot; always cross-check current official AIP data for operational use.
 
 The NavAid source code is published on GitHub for reference. Use of aviation charts and aviation datasets is governed by the providers' terms.

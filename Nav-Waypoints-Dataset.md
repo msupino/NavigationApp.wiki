@@ -8,7 +8,7 @@
 
 ## Source
 
-The 256 reporting points come from the **ForeFlight Israel Base Pack** by Tomer Goldenberg — https://www.foreflightisrael.xyz/. That pack is itself derived from the official Israel **AIP / VFR chart published by CAAI** (the Civil Aviation Authority of Israel). NavAid extracts the reporting-point subset, normalises field names, and bundles it as a single JSON file at `docs/nav-waypoints.json`.
+The reporting points come from the official Israel **AIP / VFR chart published by CAAI** (the Civil Aviation Authority of Israel) — specifically the CVFR chart waypoint reference table (page 113, 2025 edition). NavAid extracts the reporting-point subset, normalises field names, and bundles it as a single JSON file at `docs/nav-waypoints.json`.
 
 ## File location
 
@@ -52,7 +52,7 @@ The file is unsorted — search and overlay code use linear scans (cheap at this
 
 When the AIP changes or new reporting points are added by CAAI:
 
-1. Pull the latest pack from https://www.foreflightisrael.xyz/.
+1. Pull the latest CVFR chart / waypoint table from the official AIP — https://www.gov.il/en/Departments/Guides/aip-israel.
 2. Re-extract the reporting-point set and convert it to the format above. Keep `name` ALL-CAPS and `he` UTF-8.
 3. Replace `docs/nav-waypoints.json` in a PR.
 4. **Bump the dataset URL version** - increment `nav-waypoints.json?v=N` in the app defaults / locale strings so existing PWA installs re-fetch.
@@ -62,8 +62,7 @@ Keep the entry count and the format consistent — a clean diff makes review eas
 
 ## License & attribution
 
-- The **ForeFlight Israel Base Pack** is © Tomer Goldenberg / ForeFlight Israel and is published for personal pilot use. NavAid bundles a derivative subset with attribution.
-- The underlying **AIP** data is © CAAI / Israeli MoT. ICAO publishes equivalent metadata on its public reporting-point database.
+- The **AIP** data is © CAAI / Israeli MoT and is published for personal pilot use. ICAO publishes equivalent metadata on its public reporting-point database. NavAid bundles a derivative subset with attribution.
 
 ## See also
 
