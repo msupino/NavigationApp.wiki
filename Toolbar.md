@@ -11,7 +11,7 @@ Sections collapse to a single header row when closed; opening one closes the oth
 | Order | Section | Contents |
 |---|---|---|
 | 1 | **Build** (✏️) | Add Waypoint, Add Note, Find, Reverse Route, Clear map, Fit to screen |
-| 2 | **View** (👁) | Base-map layer + every overlay toggle: Show Waypoint Names, Show/Pin Navigation Waypoints, Show/Pin Airfields, Show Return, Show Mid-Leg distance, Highlight altitude/speed diff |
+| 2 | **View** (👁) | Base-map layer + every overlay toggle: Show Waypoint Names, Show/Pin Navigation Waypoints, Show/Pin Airfields, Show/Add Freq Changes, legend, Show Return, Show Mid-Leg distance, Highlight altitude/speed diff |
 | 3 | **Display** (👁) | Sliders only: label transparency, map opacity, waypoint size, leg arrow size |
 | 4 | **Charts** (📋) | Flight Plan, Airfield Charts |
 | 5 | **Export / Import** (📤) | Export route as JSON, Import route JSON, Share link, Open in Google Earth |
@@ -36,6 +36,8 @@ Sections collapse to a single header row when closed; opening one closes the oth
 | **Show Waypoint Names** | Toggles waypoint name labels on the map (off = empty circle). The `⟳` button rotates the labels around the waypoint. |
 | **Show / Pin Navigation Waypoints** | Overlays the 256 published Israeli VFR reporting points. |
 | **Show / Pin Airfields** | Overlays the 16 published Israeli airfields. |
+| **Show/Add Freq Changes** | Shows red rings on known ATC-change reporting points and creates/restores lightning callouts for matching route waypoints. Default: on. |
+| **Legend** | Explains airfield triangles, waypoint circles, and ATC-change red rings. It is UI-only and is not exported to PNG. |
 | **Show return route** | Adds the reverse leg's data (outbound altitude / speed) under each forward leg. |
 | **Show mid-leg distance** | Adds a small distance badge in the middle of each leg. |
 | **Highlight altitude / speed diff** | Highlights legs whose altitude or speed differs from the adjacent leg. |

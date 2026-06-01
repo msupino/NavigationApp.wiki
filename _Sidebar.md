@@ -4,6 +4,7 @@
 - [Quick Start](Quick-Start)
 - [Features](Features)
 - [User Guide](User-Guide)
+- [Frequency Changes](Frequency-Changes)
 - [Map Layers](Map-Layers)
 - [Flight Plan](Flight-Plan)
 - [Print and Export](Print-and-Export)

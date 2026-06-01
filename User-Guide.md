@@ -67,8 +67,19 @@ The chosen layer is persisted; previous keys (`Nav`, `Heli`, `OSM`) are migrated
 
 - Toggle **Show Navigation Waypoints** - overlay all 256 published Israeli VFR reporting points.
 - Toggle **Show Airfields** - overlay 16 published Israeli airfields as blue triangles.
+- Toggle **Show/Add Freq Changes** - overlay red ATC-change rings and create/restore editable lightning callouts for route waypoints that match known comm-change points. This toggle defaults on.
+- The **Legend** in the View section explains the airfield triangle, waypoint circle, and red ATC-change ring. It is not included in PNG export.
 - A placed waypoint at approximately the same coordinates hides the matching navigation waypoint or airfield marker by proximity, so renaming the placed waypoint still keeps the marker hidden.
 - The **search** box matches navigation-waypoint Hebrew / English names and airfield ICAO / English / Hebrew labels. The dropdown shows `primary / alt`; click an entry to centre on it.
+
+## Frequency changes
+
+- A frequency callout is added only when the route waypoint is snapped to, or remains within about 18 px of, a known comm-change point.
+- The lightning callout can be dragged around the waypoint: the point stays near the waypoint and the far tail controls rotation and distance.
+- Selecting the callout opens **Waypoint**, **Call sign**, and **Frequency** fields. The call-sign dropdown fills its default primary frequency; the frequency stays editable.
+- Deleting a waypoint deletes its linked frequency callout. Deleting the frequency callout leaves the waypoint in place.
+
+See [Frequency Changes](Frequency-Changes).
 
 ## Per-leg display toggles
 
@@ -86,6 +97,8 @@ The chosen layer is persisted; previous keys (`Nav`, `Heli`, `OSM`) are migrated
 | **Map opacity** | 10-100 | Yes | Base-map brightness on screen and in PNG export. |
 | **Waypoint size** | 0.6 – 2.0 | Yes | Waypoint circle and name size. |
 | **Leg arrow size** | 0.3 – 2.0 | Yes | Leg info marker (heading / altitude / time) size. |
+
+Developer preview only: add `?tune=1` to the URL to open the hidden tuning panel. It exposes drawing constants, including frequency-callout size, bends, rotation, and text settings. These preview values are not persisted.
 
 ## Airfield charts
 

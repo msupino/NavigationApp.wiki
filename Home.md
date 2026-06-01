@@ -20,6 +20,7 @@
 - [Quick Start](Quick-Start) - fly your first route in 60 seconds
 - [Features](Features) - full feature tour
 - [User Guide](User-Guide) - every button, every dialog, what each setting does
+- [Frequency Changes](Frequency-Changes) - ATC-change rings, lightning callouts, call-sign dropdowns
 - [Map Layers](Map-Layers) - CVFR / Navigation / Low Alt / Helicopters / Satellite / OSM
 - [Flight Plan](Flight-Plan) - using the Plan modal, editable speeds and altitudes
 - [Print and Export](Print-and-Export) - A3/A4 frames, PNG, JSON, Google Earth
@@ -48,6 +49,7 @@
 - Editable **flight plan** modal you can print directly.
 - Editable, draggable **notes** with custom colours and rectangle / oval shapes.
 - Optional **Navigation Waypoints** and **Airfields** overlays with bilingual search.
+- Optional **ATC frequency-change** rings and editable lightning callouts for known reporting points.
 - **Airfield charts viewer** — click a waypoint matching an airfield ICAO to view its published BYOP approach plates, SIDs, STARs, ground diagrams, and airport charts.
 - **Map rotation** with a Google-Earth-style 360° dial.
 - High-resolution **PNG export** matching A3 / A4 print frames at 1:250 000.

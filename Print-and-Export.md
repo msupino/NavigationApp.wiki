@@ -30,7 +30,8 @@ NavAid produces four things you might want to save or print:
 - Output is 2x device pixel ratio by default.
 - The export preserves the on-screen map bearing and restores interaction when done.
 - The **Map opacity** slider is applied to the exported base map; route labels, notes, Navigation Waypoints, and Airfields remain full opacity.
-- Enabled **Show Navigation Waypoints** and **Show Airfields** overlays are included in the PNG overlay.
+- Enabled **Show Navigation Waypoints**, **Show Airfields**, and route frequency callouts are included in the PNG overlay.
+- The View-section **Legend** is interface chrome and is not included in PNG export.
 - flight-maps.com tile requests are clipped to the published chart bounds. HTTP 404 tiles outside coverage are skipped silently as blank chart area; real failures still trigger a warning.
 
 ## 2. Flight plan print

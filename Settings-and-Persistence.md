@@ -21,6 +21,7 @@ Everything NavAid remembers across reloads lives in `localStorage` under the `na
 | `navaid.legArrowSize` | number | Leg info marker size multiplier (0.3..2.0). |
 | `navaid.showNavWP` | `"0"` / `"1"` | Navigation-waypoint overlay toggle. |
 | `navaid.showAirfields` | `"0"` / `"1"` | Airfields overlay toggle. |
+| `navaid.showFreqChanges` | `"0"` / `"1"` | Show/Add Freq Changes overlay and lightning callouts. Default on. Replaces the old `navaid.showCommChange` key; old stored-off values are ignored. |
 | `navaid.showWpNames` | `"0"` / `"1"` | "Show Waypoint names" toggle. |
 | `navaid.wpNameAngle` | `"0"` / `"90"` / `"180"` / `"270"` | Rotation of waypoint name labels (cycled by the ⟳ button). |
 | `navaid.showReturn` | `"0"` / `"1"` | "Show return path" toggle. |
@@ -35,6 +36,9 @@ This is the authoritative list at the time of writing. New keys are added rarely
 - Whether you're in **Add Waypoint** or **Add Note** mode.
 - BYOP PDFs; those are repo files, not browser storage.
 - Anything sent to the server (there is no server).
+- Hidden `?tune=1` preview values. Tuning changes are intentionally page-local.
+
+Frequency-callout edits are saved in `navaid.route`, because the callouts are route notes tagged with `cc`, `freqName`, and `freq`.
 
 ### Temporary cross-navigation state
 

@@ -20,6 +20,7 @@ NavAid persists everything under the `navaid.*` key prefix. There is no other st
 | `navaid.legArrowSize` | number string | `"1"` | Leg info marker size multiplier 0.3..2.0. |
 | `navaid.showNavWP` | `"0"` / `"1"` | `"1"` | "Show Navigation Waypoints" toggle. |
 | `navaid.showAirfields` | `"0"` / `"1"` | `"1"` | "Show Airfields" toggle. |
+| `navaid.showFreqChanges` | `"0"` / `"1"` | `"1"` | "Show/Add Freq Changes" overlay and linked lightning callouts. Replaces legacy `navaid.showCommChange`; old stored-off values are ignored. |
 | `navaid.showWpNames` | `"0"` / `"1"` | `"1"` | "Show Waypoint names" toggle. |
 | `navaid.wpNameAngle` | `"0"` / `"90"` / `"180"` / `"270"` | `"0"` | Rotation of waypoint name labels in degrees (cycled by the ⟳ button). |
 | `navaid.showReturn` | `"0"` / `"1"` | `"0"` | "Show return path" toggle. |
@@ -73,6 +74,16 @@ All access goes through small helpers in `core.js` / `ui.js` that catch and igno
       "text": "climb 4500ft",
       "color": "#ffd84a",
       "shape": "rect"   // or "oval"
+    },
+    {
+      "lat": 32.30,
+      "lng": 34.95,
+      "text": "Freq change",
+      "color": "#ffd84a",
+      "shape": "rect",
+      "cc": "TYONA",
+      "freqName": "PLUTO_WEST",
+      "freq": "118.40"
     }
   ]
 }
@@ -80,7 +91,7 @@ All access goes through small helpers in `core.js` / `ui.js` that catch and igno
 
 `legs.length === max(0, waypoints.length - 1)`.
 
-`inLabel` / `outLabel` are marker offsets used by the renderer. Current route JSON validation is strict: all documented fields above are required and correctly typed; extras are allowed for forward compatibility.
+`inLabel` / `outLabel` are marker offsets used by the renderer. Frequency-change callouts are stored as notes so export/import and localStorage preserve the user's chosen call sign, frequency, and callout tail position. Current route JSON validation is strict for known fields while allowing extras for forward compatibility.
 
 ## Reset / migration
 

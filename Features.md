@@ -13,7 +13,7 @@ The toolbar (top-left, draggable) is grouped into collapsible sections:
 | Section | Purpose |
 | --- | --- |
 | **Build** (✏️) | Add waypoint, add note, search, reverse, clear, fit |
-| **View** (👁) | Base layer, Show Nav-WP / Show Airfields, Show return path, Show leg dist, Highlight diff |
+| **View** (👁) | Base layer, Show Nav-WP / Show Airfields / Show/Add Freq Changes, legend, Show return path, Show leg dist, Highlight diff |
 | **Charts** (📋) | Flight plan table, airport approach charts viewer |
 | **Export** (📤) | Save / import JSON, ✈️ Google Earth, 🔗 share link |
 | **Display** (👁) | Waypoint name visibility, label transparency, map opacity, waypoint size, leg arrow size |
@@ -51,6 +51,8 @@ The selected layer is remembered across reloads. See [Map Layers](Map-Layers) fo
 
 - **Show Navigation Waypoints** overlays 256 Israeli VFR reporting points, each with Hebrew + English names.
 - **Show Airfields** overlays 16 published Israeli airfields as blue triangle markers.
+- **Show/Add Freq Changes** overlays known ATC-change reporting points with red rings. Matching route waypoints get editable lightning callouts with call sign and frequency text.
+- The **Legend** in the View section explains airfield triangles, waypoint circles, and ATC-change red rings.
 - Labels appear at higher zoom; below that you see only the dot or triangle.
 - A placed waypoint hides any nav-waypoint or airfield marker sharing its position (proximity-based, so it still works after rename).
 - The **search** opens as a floating overlay (top-center) — press **Ctrl-F / Cmd-F** anywhere, or click the **🔍 Find** button in the Build section. Matches nav-waypoint Hebrew / English names and airfield ICAO / English / Hebrew labels; the 12-result budget is split 6/6 between airfields and nav-WPs. Enter jumps to the first match; Escape closes.
@@ -59,6 +61,12 @@ The selected layer is remembered across reloads. See [Map Layers](Map-Layers) fo
 ![Floating search overlay](img/04-search.jpg)
 
 See [Nav-waypoints dataset](Nav-Waypoints-Dataset) and [Airfields dataset](Airfields-Dataset) for source / update procedures.
+
+## Frequency changes
+
+Frequency changes use `docs/comm-change.json`: a call-sign catalog plus a per-waypoint list of allowed call signs. When **Show/Add Freq Changes** is enabled, NavAid only adds lightning callouts to route waypoints that are snapped to, or still within about 18 px of, a known comm-change point. Selecting the callout opens fields for **Waypoint**, **Call sign**, and **Frequency**; the call-sign dropdown fills the default primary frequency, and the frequency remains editable.
+
+See [Frequency Changes](Frequency-Changes) for the full behavior.
 
 ## Airfield charts
 
@@ -106,6 +114,7 @@ The **Route** section has three toggle switches that apply to every leg:
 - **Waypoint size** slider — waypoint name / number font + circle size.
 - **Leg arrow size** slider — size of each leg's info marker (heading / altitude / time).
 - **Mag var** — magnetic variation in the **value-added-to-true** convention. Israel ≈ −5°. The hint text shows the conventional `(5°E)` form.
+- **Hidden tuning panel** — add `?tune=1` to preview every drawing constant, including drift dashes and frequency-callout geometry/text sizes. Tuning previews are local to the page and are not saved.
 
 ## Map rotation
 
@@ -139,6 +148,7 @@ Live in the **📤 Export** section:
 - **🔗 Share** — copies a self-contained URL of the current route to the clipboard. Polyline-encoded coords + base64url names, fits up to 64 waypoints. Recipient pastes the link, NavAid opens with the same route. Toast confirmation (no popup).
 - **✈️ Open route in Google Earth** — KML tour (`gx:Tour`) flying the route at the per-leg altitudes from your flight plan; the route line and waypoints are clamped to the ground. See [Google Earth](Google-Earth).
 - **⬇ Save PNG** (Print section) — A3 / A4 framed map + route as a high-resolution PNG. Orientation picked via the inline ▭/▯ toggle next to A3/A4 (default portrait, persisted). Map opacity is honored, airfields/nav-waypoints are included when enabled, map interaction is locked during export, and flight-maps.com 404 tiles outside chart coverage are skipped silently. Tiles from flight-maps.com are pulled through `images.weserv.nl` so the export canvas stays CORS-clean; OSM and Esri tiles support CORS directly.
+- The View-section legend is interface chrome and is not included in exported PNG files.
 
 ## Bilingual UI
 

@@ -1,0 +1,56 @@
+🇮🇱 [עברית](Frequency-Changes-he)
+
+# Frequency Changes
+
+NavAid can mark reporting points where an ATC frequency change is expected and can attach an editable frequency callout to matching route waypoints.
+
+## View-layer toggle
+
+Use **View → Show/Add Freq Changes**.
+
+- The layer is **on by default**.
+- Published comm-change reporting points render with a red ring.
+- Turning the layer off hides the rings and linked callouts without deleting route data.
+- Turning it back on restores existing callouts and seeds missing callouts for matching route waypoints.
+
+## Lightning callouts
+
+When a route waypoint is snapped to, or within about 18 px of, a known comm-change point, NavAid creates a large black lightning-style callout:
+
+- The pointed end sits outside the waypoint circle so the waypoint remains selectable independently.
+- The far tail can be dragged around the waypoint to rotate the callout and move it nearer or farther.
+- The call sign is drawn above the line and the frequency below it, aligned to the callout rotation.
+- Deleting the route waypoint deletes its linked frequency callout.
+- Deleting the frequency callout does **not** delete the route waypoint.
+- Moving the waypoint away from the known comm-change location removes the linked callout.
+
+These callouts are saved inside `navaid.route` as note entries tagged with `cc`, plus editable `freqName` and `freq` fields.
+
+## Inspector
+
+Select a frequency callout to edit it in the inspector.
+
+| Field | Meaning |
+| --- | --- |
+| **Waypoint** | The reporting point / route waypoint name. |
+| **Call sign** | Dropdown of allowed call signs for that waypoint. |
+| **Frequency** | Editable frequency. Choosing a call sign fills the default primary frequency, but you can override it. |
+
+In Hebrew, call-sign choices use the Hebrew label from the catalog when available.
+
+## Data source
+
+The deployed data lives in `docs/comm-change.json` in the app repository. It contains:
+
+- A call-sign catalog with primary / secondary frequencies.
+- A per-waypoint list of allowed call signs.
+- 48 current comm-change points.
+
+The repo also keeps human-readable summaries:
+
+- [`known-frequencies.md`](https://github.com/msupino/NavigationApp/blob/dev/known-frequencies.md)
+- [`known-freq-points.md`](https://github.com/msupino/NavigationApp/blob/dev/known-freq-points.md)
+
+## Tuning
+
+Open the app with `?tune=1` to preview visual constants without saving them. The frequency-callout constants include the red ring size, lightning line width, lightning bend positions, lightning rotation, arrow/tail gap, text sizes, text gap, and halo settings.

@@ -4,6 +4,15 @@
 
 The authoritative changelog lives in [`CHANGELOG.md`](https://github.com/msupino/NavigationApp/blob/main/CHANGELOG.md) in the repo. Highlights since the HTML5 rewrite:
 
+## Staging — Frequency callouts and map legend
+
+- **Show/Add Freq Changes** defaults on and uses the new `navaid.showFreqChanges` key, ignoring old stored-off `navaid.showCommChange` values so existing users see the layer.
+- **ATC-change rings and lightning callouts**: known comm-change points render as red rings; matching route waypoints get editable lightning callouts with waypoint, call sign, and frequency inspector fields.
+- **Call-sign catalog**: `docs/comm-change.json` now includes default frequencies and Hebrew labels; waypoint mappings restrict the inspector dropdown to allowed call signs.
+- **Route-safe lifecycle**: deleting a waypoint removes its linked frequency callout, deleting a callout leaves the waypoint, and moving a waypoint away from its comm-change point removes the stale callout.
+- **View legend**: triangle = airfield, circle = waypoint, red circle = ATC change. The legend is DOM-only and is excluded from exported PNGs.
+- **Hidden tuning panel**: `?tune=1` exposes visual constants, including drift dashes and frequency-callout geometry/text settings, as page-local previews.
+
 ## v1.2 — Activity-based toolbar, floating search, UI cleanup
 
 - **Toolbar reorganised** by activity: 5 sections (Edit / Map / Route / Display / Print) → 4 (Build / View / Charts / Export) plus Display + Print kept (#192). Sections retitled around what you're trying to do rather than what kind of widget lives there.
