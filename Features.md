@@ -52,7 +52,7 @@ The selected layer is remembered across reloads. See [Map Layers](Map-Layers) fo
 - **Show Navigation Waypoints** overlays 256 Israeli VFR reporting points, each with Hebrew + English names.
 - **Show Airfields** overlays 16 published Israeli airfields as blue triangle markers.
 - **Show/Add Freq Changes** overlays known ATC-change reporting points with red rings. Matching route waypoints get editable lightning callouts with call sign and frequency text.
-- The **Legend** in the View section explains airfield triangles, waypoint circles, and ATC-change red rings.
+- The **Legend** sits as a floating Leaflet control (bottom-left) showing airfield triangles, waypoint circles, and freq-change red rings.
 - Labels appear at higher zoom; below that you see only the dot or triangle.
 - A placed waypoint hides any nav-waypoint or airfield marker sharing its position (proximity-based, so it still works after rename).
 - The **search** opens as a floating overlay (top-center) — press **Ctrl-F / Cmd-F** anywhere, or click the **🔍 Find** button in the Build section. Matches nav-waypoint Hebrew / English names and airfield ICAO / English / Hebrew labels; the 12-result budget is split 6/6 between airfields and nav-WPs. Enter jumps to the first match; Escape closes.
@@ -64,7 +64,7 @@ See [Nav-waypoints dataset](Nav-Waypoints-Dataset) and [Airfields dataset](Airfi
 
 ## Frequency changes
 
-Frequency changes use `docs/comm-change.json`: a call-sign catalog plus a per-waypoint list of allowed call signs. When **Show/Add Freq Changes** is enabled, NavAid only adds lightning callouts to route waypoints that are snapped to, or still within about 18 px of, a known comm-change point. Selecting the callout opens fields for **Waypoint**, **Call sign**, and **Frequency**; the call-sign dropdown fills the default primary frequency, and the frequency remains editable.
+Frequency changes use `docs/comm-change.json`: a call-sign catalog plus a per-waypoint list of allowed call signs. When **Show/Add Freq Changes** is enabled, NavAid only adds lightning callouts to route waypoints that are snapped to, or still within about 18 px of, a known comm-change point. The waypoint inspector shows inline editing for the callout (call sign dropdown, frequency input, reset-callout-location) instead of a read-only badge. Deleted callouts survive reload via route-level suppression tracking.
 
 See [Frequency Changes](Frequency-Changes) for the full behavior.
 
@@ -114,7 +114,7 @@ The **Route** section has three toggle switches that apply to every leg:
 - **Waypoint size** slider — waypoint name / number font + circle size.
 - **Leg arrow size** slider — size of each leg's info marker (heading / altitude / time).
 - **Mag var** — magnetic variation in the **value-added-to-true** convention. Israel ≈ −5°. The hint text shows the conventional `(5°E)` form.
-- **Hidden tuning panel** — add `?tune=1` to preview every drawing constant, including drift dashes and frequency-callout geometry/text sizes. Tuning previews are local to the page and are not saved.
+- **Hidden tuning panel** — add `?tune=1` to preview every drawing constant (drift dashes, kite geometry, colors, font sizes, frequency-callout settings). `?tune=0` disables it. Each slider has a ↻ reset button. Tuning previews are page-local and are not saved.
 
 ## Map rotation
 
