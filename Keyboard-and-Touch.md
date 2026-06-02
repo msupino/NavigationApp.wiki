@@ -33,7 +33,10 @@ Touch parity matches mouse for all of the above. Specifics:
 | --- | --- |
 | **Ctrl-F / Cmd-F** | Open the floating nav-WP search overlay. Hijacks the browser's native find-in-page — the map has no text to find anyway. |
 | **Esc** | Close the search overlay / modal; clear current selection / inspector; leave **Add** modes. |
-| **Delete** | Delete the currently selected waypoint or note. |
+| **D** | Delete the selected waypoint or note (never deletes a frequency-change callout alone). |
+| **X** | Delete the frequency-change callout on the selected waypoint. |
+| **Z** | Add a frequency-change callout to the selected comm-change waypoint. |
+| **Delete / Backspace** | Delete the selected item — frequency callout, waypoint, or note. |
 | **Tab** | Move focus across editable inputs in the inspector and flight plan. |
 | **Enter** | Commit an inspector / plan field; jump to the first search result. |
 | **Arrow keys** | Move focus inside the toolbar where it's a `role=button`. |

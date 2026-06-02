@@ -4,14 +4,22 @@
 
 The authoritative changelog lives in [`CHANGELOG.md`](https://github.com/msupino/NavigationApp/blob/main/CHANGELOG.md) in the repo. Highlights since the HTML5 rewrite:
 
-## Staging — Frequency callouts and map legend
+## Staging — Keyboard shortcuts, cumulative-time kites, freq-change refinements
 
+- **Keyboard shortcuts split**: `D` deletes waypoints/notes only, `X` deletes a frequency-change callout, `Z` adds one, and `Delete`/`Backspace` handles all selected-item deletion.
+- **Cumulative-time kites per leg**: each leg shows an inbound cumulative-time pentagon at B and an optional return kite at A, both draggable around their anchor waypoint. Gated by a View-section toggle (`showCumTime`), default on.
+- **Leg line-width slider**: `legLineWidth` and `driftLineWidth` in the Display section control stroke weight for the route line and drift dashes (restored from saved preferences).
+- **Hidden tuning panel**: `?tune=1` exposes visual constants (drift dashes, kite geometry, colors, font sizes, frequency-callout settings) as page-local previews. `?tune=0` explicitly disables it. Each slider group has a ↻ reset button. A "Colors" group covers ink, selected, kite text, leg halo, and airfield/nav-WP tints.
+- **Legend**: moved from View menu to a floating Leaflet control (bottom-left). Updated to say "Freq change" instead of "ATC change" and "nav waypoints" for the short label.
+- **Map legend**: triangle = airfield, circle = waypoint, red circle = Freq change. DOM-only, excluded from PNG exports.
 - **Show/Add Freq Changes** defaults on and uses the new `navaid.showFreqChanges` key, ignoring old stored-off `navaid.showCommChange` values so existing users see the layer.
 - **ATC-change rings and lightning callouts**: known comm-change points render as red rings; matching route waypoints get editable lightning callouts with waypoint, call sign, and frequency inspector fields.
 - **Call-sign catalog**: `docs/comm-change.json` now includes default frequencies and Hebrew labels; waypoint mappings restrict the inspector dropdown to allowed call signs.
+- **Route-aware defaults**: `commRouteCalloutDefaultsMap()` picks the correct call sign based on route order, neighbouring freq-change boundaries, and nearby airfields.
+- **Deleted-callout persistence**: callouts deleted by the user are suppressed on reload via `navaid.route.suppressedCC`. "Add freq change" clears the suppression and re-creates the callout. Suppressions clear when the waypoint moves away, the route is cleared, or a new file loads.
 - **Route-safe lifecycle**: deleting a waypoint removes its linked frequency callout, deleting a callout leaves the waypoint, and moving a waypoint away from its comm-change point removes the stale callout.
-- **View legend**: triangle = airfield, circle = waypoint, red circle = ATC change. The legend is DOM-only and is excluded from exported PNGs.
-- **Hidden tuning panel**: `?tune=1` exposes visual constants, including drift dashes and frequency-callout geometry/text settings, as page-local previews.
+- **United inspector**: waypoint inspector shows inline freq-change editing (call sign dropdown, frequency input, reset location) instead of a read-only badge — shared with the note inspector via `appendFreqEdit()`.
+- **Export-PNG "Include cumulative time"** checkbox (default on) controls whether cumulative-time kites appear in the exported image.
 
 ## v1.2 — Activity-based toolbar, floating search, UI cleanup
 
