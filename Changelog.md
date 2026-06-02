@@ -21,7 +21,7 @@ The authoritative changelog lives in [`CHANGELOG.md`](https://github.com/msupino
 - **United inspector**: waypoint inspector shows inline freq-change editing (call sign dropdown, frequency input, reset location) instead of a read-only badge — shared with the note inspector via `appendFreqEdit()`.
 - **Export-PNG "Include cumulative time"** checkbox (default on) controls whether cumulative-time kites appear in the exported image.
 
-## v1.2 — Activity-based toolbar, floating search, UI cleanup
+## Activity-based toolbar, floating search, UI cleanup
 
 - **Toolbar reorganised** by activity: 5 sections (Edit / Map / Route / Display / Print) → 4 (Build / View / Charts / Export) plus Display + Print kept (#192). Sections retitled around what you're trying to do rather than what kind of widget lives there.
 - **Floating search overlay** (#194): the nav-WP search moved out of the toolbar Build section into a top-center overlay. Press **Ctrl-F / Cmd-F** anywhere, or click the **🔍 Find** button. Escape or ✕ to close.
@@ -34,7 +34,7 @@ The authoritative changelog lives in [`CHANGELOG.md`](https://github.com/msupino
 - **GA blocking** in test runs (`tests/_setup.js`) — every Google Analytics / GTM request aborts and `window.dataLayer.push` is stubbed so CI and dev runs never pollute the production GA4 property.
 - **Pages artifact size** dropped from ~1.8 GB to ~140 MB (#169) — docs/byop/ now ships only at the production root; staging and PR previews `rm -rf <preview>/byop` and `sed` PLATE_BASE to `/NavigationApp/byop/`.
 
-## v1.1 — Plates viewer + bug-fix batch
+## Plates viewer + bug-fix batch
 
 - **Airfield charts viewer** (#105): clicking a waypoint whose name matches an airfield ICAO shows its BYOP charts in the inspector, grouped by category (Approach, SID, STAR, Ground, VFR/Airport, Other). Click a chip to open the PDF in a full-screen modal with Close, Download, and Open-in-Tab.
 - **Charts toolbar button** — 🗺️ button in the Route section opens a standalone modal listing all airfields with BYOP plates in collapsible per-airport sections, grouped by category. No waypoint selection required.
@@ -51,7 +51,7 @@ The authoritative changelog lives in [`CHANGELOG.md`](https://github.com/msupino
 - **Cancel-in-progress** enabled on the Pages deploy group so a burst of pushes cancels stale builds.
 - **Review workflow** — ESLint, Semgrep, CodeQL, and Lighthouse run on every push and PR (advisory, not blocking).
 
-## v1.0 - PR #97 promotion bundle
+## PR #97 promotion bundle
 
 - **Toolbar UX:** language picker is always visible; GitHub and Wiki footer links were added; Hebrew UI keeps those brand names in English; leg inspector titles use `From -> To`.
 - **Bug-fix batch:** issues #70-#75 fixed drag cleanup, note hit-testing, retryable dataset fetches, corrupt-route preservation, PNG export locking, and invalid rotation persistence.
@@ -62,7 +62,7 @@ The authoritative changelog lives in [`CHANGELOG.md`](https://github.com/msupino
 - **CI / Deploy:** CI lint checks JS, JSON, XML, HTML, cache-bust consistency, and service-worker cache naming. Deploy rewrites `?v=` and `NavAid.version` to the branch short SHA; both workflows support manual dispatch, and Deploy queues runs with `cancel-in-progress: false`.
 - **BYOP plates:** `docs/byop/` contains 141 PDFs as regular git blobs (~133 MB) from the CAAI AIP `02-25` snapshot. They are not served by Pages and are not opened by the app yet; UI integration is tracked separately (#105).
 
-## v1.268 - Bilingual + rotation polish
+## Bilingual + rotation polish
 
 - **Bilingual UI**: Hebrew root (`/`), English at `/?lang=en`; full string localisation; language picker.
 - **Map rotation**: 360° compass dial, bearing persisted; PNG export handles rotated views.
