@@ -38,6 +38,14 @@ NavAid produces four things you might want to save or print:
 
 See [Flight Plan](Flight-Plan). The **Print** button on the modal sends the table to your printer / OS print-to-PDF.
 
+### CSV export
+
+The Flight Plan modal also has a **CSV** button that downloads the same table as a spreadsheet file, named `flight-plan-<timestamp>.csv`.
+
+- One row per leg, with the same columns as the on-screen table.
+- Written as UTF-8 with a leading byte-order mark (BOM) so Hebrew column headers and waypoint names open correctly in Excel.
+- CRLF line endings and standard CSV quoting for cells containing commas, quotes, or newlines.
+
 ## 3. Route JSON
 
 - **⬇ Export** - downloads `route-YYYYMMDD-HHmmss.json` with the entire route + notes.

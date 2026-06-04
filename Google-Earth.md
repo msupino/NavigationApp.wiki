@@ -35,10 +35,12 @@ NavAid writes a single `.kml` document containing:
 - A leading `<Camera>` so Earth opens already framed on the route start.
 - A **route polyline** — `<Placemark>` named `Route` (Hebrew: `מסלול`) with a `<LineString>` of the waypoint coordinates. The line is **clamped to the ground** (`tessellate=1`, no `altitudeMode=absolute`), styled magenta-cyan (`ff3399ff`), 3 px wide.
 - A **placemark per waypoint** — `<Placemark><Point>` at each waypoint, also at ground level (`,0` altitude in the coordinates).
-- A **`<gx:Tour>`** named `Fly the route` (Hebrew: `טוס את המסלול`) containing a `<gx:Playlist>` with one `<gx:FlyTo>` per waypoint:
-  - `<gx:flyToMode>` — `bounce` for the first waypoint, `smooth` for the rest.
-  - `<gx:duration>` — derived from the leg's distance ÷ speed (in hours), then `× 60 × 4` to get seconds, clamped to **4 – 45 s** so very short legs don't blur past and very long legs don't drag.
-  - `<Camera>` with `<longitude>`, `<latitude>`, `<altitude>` (the leg's `inboundAltitude` in **feet, converted to metres** via `× 0.3048`), `<heading>` (true bearing toward the next waypoint), `<tilt>` fixed at **70°**, `<roll>` 0, and finally `<altitudeMode>absolute</altitudeMode>` (MSL — order matters; if `altitudeMode` isn't last, Google Earth ignores it and the eye ends up miles up).
+- A **`<gx:Tour>`** named `Fly the route` (Hebrew: `טוס את המסלול`) containing a `<gx:Playlist>` of `<gx:FlyTo>` cameras. Rather than one camera per waypoint, NavAid samples **multiple cameras along each leg** (roughly one every 1.5 nm) so the flythrough glides continuously instead of hopping point-to-point:
+  - `<gx:flyToMode>` — `smooth` throughout, including the opening shot, so the camera eases into the start instead of bouncing.
+  - `<gx:duration>` — the leg's distance ÷ speed (hours) `× 60 × 4` to get seconds, clamped to **4 – 45 s**, then split across that leg's sample points; each segment is floored at **0.6 s**.
+  - **Grounded endpoints** — when the first or last waypoint sits on a known airfield, that camera's altitude snaps to the field elevation (`elev_ft` from `airfields.json`, converted to metres) so the tour starts and ends near the runway rather than at cruise height. Intermediate cameras use the leg's `inboundAltitude`.
+  - **Inbound headings + turn blending** — each camera looks down the leg it is flying (the inbound bearing). Approaching a waypoint the heading is smoothly interpolated over a short turn buffer (≈15 % of the inbound leg, capped at 0.5 nm) toward the next leg's bearing, and headings are kept continuous (no 360°→0° snap) so the camera never whips around at a turn.
+  - `<Camera>` with `<longitude>`, `<latitude>`, `<altitude>` (in **metres**), `<heading>`, `<tilt>` fixed at **70°**, `<roll>` 0, and finally `<altitudeMode>absolute</altitudeMode>` (MSL — order matters; if `altitudeMode` isn't last, Google Earth ignores it and the eye ends up miles up).
 
 The MIME type on the download is `application/vnd.google-earth.kml+xml`.
 
@@ -49,8 +51,9 @@ The MIME type on the download is `application/vnd.google-earth.kml+xml`.
 - **Google Earth Web** has limited and inconsistent tour playback. For a smooth flythrough, use **Google Earth Pro Desktop** (free).
 - The **camera tilt is a fixed 70°** (a slightly tilted-forward view, balanced between forward visibility and terrain context). You can adjust it interactively in Google Earth (mouse-drag the orientation widget or use *Shift + arrow keys*).
 - **High terrain** can momentarily clip the camera if a leg's altitude is below the terrain along that leg. Raise the leg's altitude in the Flight Plan and re-export.
-- The **first waypoint** uses a `bounce` flyTo so Earth jumps to the start; subsequent legs use `smooth` for a continuous flythrough.
-- Heading at each waypoint points toward the **next** waypoint; the last waypoint reuses the previous heading so the camera doesn't snap around at the end.
+- **The whole tour is `smooth`** — including the opening shot, so the camera eases into the start instead of jumping.
+- **Headings follow the inbound leg and blend through turns** — the camera looks down the leg it is flying and rotates smoothly toward the next leg's bearing over a short turn buffer, so it never snaps around at a waypoint.
+- **Airfield endpoints are grounded** — if the route starts or ends on a known airfield, those cameras sit at the field elevation (from `airfields.json`) rather than at cruise height, so the tour opens and closes near the runway.
 
 ## Troubleshooting
 

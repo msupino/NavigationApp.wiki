@@ -30,6 +30,7 @@ NavAid persists everything under the `navaid.*` key prefix. There is no other st
 | `navaid.pageOrient` | `"portrait"` / `"landscape"` | `"portrait"` | Print page orientation, flipped via the ▭/▯ button next to A3 / A4. Saved on every flip; restored on boot. |
 | `navaid.aircraft` | JSON `{ gph, taxiGal }` | `{ gph: 8, taxiGal: 1.1 }` | Fuel calculator settings. Filled by the Flight Plan modal's Gallons per Hour + Taxi/T.O. (gal) inputs. |
 | `navaid.fpPos` | JSON `{ x, y }` | n/a | Flight-Plan modal screen position (draggable via the title bar). |
+| `navaid.commFreqOverrides` | JSON `{ [callSignId]: freq }` | n/a | Local frequency overrides per call sign, set via the inspector or the **📡 Freq table**. Keys are upper-cased call-sign IDs; values are validated MHz strings. Removed entirely when the last override is cleared. |
 
 `sessionStorage` (per-tab, cleared on tab close):
 

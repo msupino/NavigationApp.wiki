@@ -14,7 +14,7 @@ The toolbar (top-left, draggable) is grouped into collapsible sections:
 | --- | --- |
 | **Build** (✏️) | Add waypoint, add note, search, reverse, clear, fit |
 | **View** (👁) | Base layer, Show Nav-WP / Show Airfields / Show/Add Freq Changes, legend, Show return path, Show leg dist, Highlight diff |
-| **Charts** (📋) | Flight plan table, airport approach charts viewer |
+| **Charts** (📋) | Flight plan table (+ CSV export), frequency-defaults table, altitude-pairs table, airport approach charts viewer |
 | **Export** (📤) | Save / import JSON, ✈️ Google Earth, 🔗 share link |
 | **Display** (👁) | Waypoint name visibility, label transparency, map opacity, waypoint size, leg arrow size |
 | **Print** (🖨) | A3 / A4 page frame + ▭/▯ orientation toggle + Save PNG |
@@ -65,6 +65,8 @@ See [Nav-waypoints dataset](Nav-Waypoints-Dataset) and [Airfields dataset](Airfi
 ## Frequency changes
 
 Frequency changes use `docs/comm-change.json`: a call-sign catalog plus a per-waypoint list of allowed call signs. When **Show/Add Freq Changes** is enabled, NavAid only adds lightning callouts to route waypoints that are snapped to, or still within about 18 px of, a known comm-change point. The waypoint inspector shows inline editing for the callout (call sign dropdown, frequency input, reset-callout-location) instead of a read-only badge. Deleted callouts survive reload via route-level suppression tracking.
+
+The frequency input is validated to the 118 – 136.975 MHz band, and the **📡 Freq table** button in the Charts section opens a searchable editor for *local* frequency defaults: override any call sign's frequency (persisted in `localStorage`, applied everywhere it is used), reset a single row, or **Restore originals** to clear all overrides.
 
 See [Frequency Changes](Frequency-Changes) for the full behavior.
 
@@ -137,7 +139,13 @@ The **📋 Flight plan** button opens a per-leg table modal. Columns:
 
 Speed and altitude are editable inputs; time and totals update live. The modal can be **dragged** by its title bar, scrolls when tall, and uses a corner **✕** to close. With **Show return path** on, a second sub-table appears below the forward route with reciprocal headings and the inverse altitude pair.
 
+A **CSV** button on the modal downloads the same table as a spreadsheet file (UTF-8 with BOM so Hebrew opens correctly in Excel). See [Print and Export](Print-and-Export#csv-export).
+
 ![Flight Plan modal](img/03-flight-plan.jpg)
+
+## Altitude pairs
+
+The **🧭 Alt pairs** button in the Charts section opens a searchable table of the learned CVFR altitude pairs (the cruise-altitude conventions NavAid applies as you build a route). Use **Copy JSON** to copy the dataset to the clipboard.
 
 ## Export & import
 

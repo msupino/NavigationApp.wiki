@@ -6,6 +6,10 @@ The authoritative changelog lives in [`CHANGELOG.md`](https://github.com/msupino
 
 ## Staging — Keyboard shortcuts, cumulative-time kites, freq-change refinements
 
+- **Local frequency overrides**: the new **📡 Freq table** (Charts section) is a searchable editor for per-call-sign frequency defaults — override a frequency, reset a row, or **Restore originals**. Overrides persist under `navaid.commFreqOverrides` and apply everywhere a call sign is used. The inspector and table frequency inputs are validated to the 118 – 136.975 MHz band, with a **Template** row and **↻** reset showing/restoring the catalog default.
+- **Flight-plan CSV export**: a **CSV** button on the Flight Plan modal downloads the table as UTF-8 (with BOM, so Hebrew opens correctly in Excel), CRLF line endings, standard CSV quoting.
+- **Google Earth fly-through overhaul**: the tour now samples multiple cameras per leg (~every 1.5 nm) for a continuous glide, blends headings smoothly through turns (no snap), keeps a continuous heading across the 360° wrap, opens with a `smooth` shot instead of a bounce, and **grounds the start/end cameras to airfield field elevation** (`elev_ft`). Airfield elevations were sourced from Wikipedia and added to `airfields.json`.
+- **Freq-reset button fix**: the inspector / Freq-table **↻** reset bound the same handler to `pointerdown` and `click`, firing twice per tap; a pointer-handled flag now makes it fire once while keeping keyboard activation.
 - **Keyboard shortcuts split**: `D` deletes waypoints/notes only, `X` deletes a frequency-change callout, `Z` adds one, and `Delete`/`Backspace` handles all selected-item deletion.
 - **Cumulative-time kites per leg**: each leg shows an inbound cumulative-time pentagon at B and an optional return kite at A, both draggable around their anchor waypoint. Gated by a View-section toggle (`showCumTime`), default on.
 - **Leg line-width slider**: `legLineWidth` and `driftLineWidth` in the Display section control stroke weight for the route line and drift dashes (restored from saved preferences).
