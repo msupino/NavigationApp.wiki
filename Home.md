@@ -35,6 +35,7 @@
 ### For contributors / developers
 
 - [Architecture](Architecture) - module layout, draw order, state shape
+- [Directory Structure](Directory-Structure) - current `docs/` folders and where new files belong
 - [LocalStorage Schema](LocalStorage-Schema) - every `navaid.*` key
 - [Nav-waypoints dataset](Nav-Waypoints-Dataset) - `nav-waypoints.json` source, format, update flow
 - [Airfields dataset](Airfields-Dataset) - `airfields.json`, BYOP plate filenames, provenance

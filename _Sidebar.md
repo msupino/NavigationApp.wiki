@@ -18,6 +18,7 @@
 
 **For developers**
 - [Architecture](Architecture)
+- [Directory Structure](Directory-Structure)
 - [LocalStorage Schema](LocalStorage-Schema)
 - [Nav-waypoints dataset](Nav-Waypoints-Dataset)
 - [Airfields dataset](Airfields-Dataset)

@@ -6,48 +6,24 @@ NavAid is plain HTML / CSS / JavaScript on top of Leaflet. **No build step**, no
 
 ## File layout
 
-```
-docs/
-├── index.html            # Hebrew default entry; redirects/sets ?lang on load
-├── he/
-│   ├── index.html        # Stable Hebrew URL (redirect)
-│   └── strings.js        # Hebrew i18n dictionary
-├── en/
-│   └── strings.js        # English i18n dictionary
-├── style.css
-├── core.js               # Globals, state, Leaflet map, geo utilities
-├── draw.js               # All canvas rendering (waypoints, legs, notes, nav/airfields, page frame)
-├── interact.js           # Hit-testing, mouse/touch handlers, drag, inspector
-├── io.js                 # Save/Load JSON, PNG export, Flight Plan modal, KML
-├── ui.js                 # Toolbar wiring, layer picker, rotate dial, bootstrap
-├── sw.js                 # Service worker (PWA caching)
-├── manifest.json         # PWA manifest
-├── nav-waypoints.json    # 256 Israeli VFR reporting points (he + en names), see [Nav-waypoints dataset](Nav-Waypoints-Dataset)
-├── airfields.json        # 16 Israeli airfields + BYOP plate filenames, see [Airfields dataset](Airfields-Dataset)
-├── robots.txt
-├── sitemap.xml
-├── BingSiteAuth.xml      # Bing webmaster verification
-├── favicon.svg
-├── icon-192.png, icon-512.png   # PWA icons
-└── og-preview.jpg
-```
+See [Directory Structure](Directory-Structure) for the current `docs/` tree. In short: runtime source lives in `docs/app/`, datasets in `docs/data/`, locale bundles in `docs/i18n/`, browser images in `docs/assets/`, and legacy static-map files in `docs/legacy/`.
 
 ## Module load order
 
 `<script>` tags in `index.html` load in this exact order — there are no `import`s:
 
 ```text
-strings.js (locale-specific)
+i18n/<lang>/strings.js
   └── sets window.S = { … } for i18n
-core.js
+app/core.js
   └── window.NavAid namespace, map = L.map(...), helpers
-draw.js
+app/draw.js
   └── draw(), scheduleDraw() (rAF-coalesced)
-interact.js
+app/interact.js
   └── canvas overlay event handlers, hit-test, drag
-io.js
+app/io.js
   └── save/load, exportPNG, flight plan, KML
-ui.js
+app/ui.js
   └── toolbar wiring, layer picker, rotate dial, bootstrap
 ```
 
