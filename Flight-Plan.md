@@ -21,6 +21,10 @@ Open it with the **📋 Flight Plan** button in the Charts section of the toolba
 | **Alt (ft)** | Cruise altitude (MSL ft). | Yes |
 | **Time** | Computed as `Dist / Speed`, formatted `M:SS` for sub-hour legs and `H:MM:SS` once a leg goes over an hour. | No |
 | **Fuel (gal)** | Leg fuel burn = `Time × GPH`. The first-leg cell adds the Taxi/T.O. allowance and is marked with `*` when the departure waypoint is a known airfield. | No |
+| **Cum. time** | Running elapsed time from the beginning of the route. | No |
+| **Cum. fuel** | Running fuel total. | No |
+| **Radial** | Magnetic radial from the selected VOR to the leg's **From** point. Includes a per-leg VOR override dropdown. | Selector only |
+| **DME** | DME from the selected VOR to the leg's **From** point, in nautical miles. | No |
 
 A **Total** row sums distance, time and fuel.
 
@@ -30,10 +34,22 @@ Above the table:
 
 - **Gallons per Hour** — defaults to `8`; persisted to `localStorage['navaid.aircraft']`.
 - **Taxi/T.O. (gal)** — startup + taxi + takeoff allowance; defaults to `1.1`. Only added to the total when the origin waypoint matches an entry in `airfields.json` (by name OR by coordinates within ~100 m).
+- **VOR** — optional reference VOR for Radial/DME columns. It syncs with the toolbar's **VOR ref** selector and persists to `navaid.vorRef`.
+
+## Radial / DME
+
+When a global VOR reference or a per-leg VOR override is selected, the table shows **Radial** and **DME** columns.
+
+- Values are calculated to the leg's **From** point.
+- The small dropdown inside each Radial cell overrides the global reference for that leg only.
+- Blank per-leg dropdown = use the global VOR ref.
+- With no global or per-leg VOR, the Radial/DME columns collapse.
 
 ## Return route
 
 Tick **Show return route** in the View section to add a second table for the reverse leg, with its own per-leg outbound altitude / speed and totals.
+
+The return table also shows Radial/DME when a VOR is active, calculated to the start point of each return leg.
 
 ## Editing behaviour
 
@@ -51,7 +67,7 @@ Tick **Show return route** in the View section to add a second table for the rev
 ## Printing
 
 - Click **Print** to invoke the OS print dialog. The modal switches to a clean print-only layout (no app chrome). Save as PDF or send to paper.
-- Page size and orientation come from your printer dialog — NavAid does not force paper size for the plan (only for the map PNG via the toolbar A3 / A4 buttons).
+- The flight-plan print view targets A4 landscape with compact columns so the Radial/DME table fits the page. You can still choose another paper size in the printer dialog.
 
 ## Closing
 

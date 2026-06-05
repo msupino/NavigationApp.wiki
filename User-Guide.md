@@ -67,6 +67,7 @@ The chosen layer is persisted; previous keys (`Nav`, `Heli`, `OSM`) are migrated
 
 - Toggle **Show Navigation Waypoints** - overlay all 256 published Israeli VFR reporting points.
 - Toggle **Show Airfields** - overlay 16 published Israeli airfields as blue triangles.
+- Toggle **Show VOR stations** - overlay Israeli VOR/DME stations. The nearby **VOR ref** selector drives radial/DME readouts even when the station markers are hidden.
 - Toggle **Show/Add Freq Changes** - overlay red ATC-change rings and create/restore editable lightning callouts for route waypoints that match known comm-change points. This toggle defaults on.
 - The **Legend** in the View section explains the airfield triangle, waypoint circle, and red ATC-change ring. It is not included in PNG export.
 - A placed waypoint at approximately the same coordinates hides the matching navigation waypoint or airfield marker by proximity, so renaming the placed waypoint still keeps the marker hidden.
@@ -80,6 +81,14 @@ The chosen layer is persisted; previous keys (`Nav`, `Heli`, `OSM`) are migrated
 - Deleting a waypoint deletes its linked frequency callout. Deleting the frequency callout leaves the waypoint in place.
 
 See [Frequency Changes](Frequency-Changes).
+
+## VOR and radial/DME
+
+- Select **VOR ref** in the View section, or click a VOR station marker and choose **Use as reference VOR**.
+- The selected VOR drives the separate bottom readout, inspector radial/DME rows and Flight Plan Radial/DME columns.
+- The Flight Plan calculates Radial/DME to each leg's start point and allows a per-leg VOR override in the Radial cell.
+
+See [VOR and Radial/DME](VOR-and-Radial-DME).
 
 ## Per-leg display toggles
 

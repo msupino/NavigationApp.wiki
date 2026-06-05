@@ -21,6 +21,7 @@
 - [Features](Features) - full feature tour
 - [User Guide](User-Guide) - every button, every dialog, what each setting does
 - [Frequency Changes](Frequency-Changes) - ATC-change rings, lightning callouts, call-sign dropdowns
+- [VOR and Radial/DME](VOR-and-Radial-DME) - station overlay, reference selector, map/inspector/flight-plan readouts
 - [Map Layers](Map-Layers) - CVFR / Navigation / Low Alt / Helicopters / Satellite / OSM
 - [Flight Plan](Flight-Plan) - using the Plan modal, editable speeds and altitudes
 - [Print and Export](Print-and-Export) - A3/A4 frames, PNG, JSON, Google Earth
@@ -50,6 +51,7 @@
 - Editable, draggable **notes** with custom colours and rectangle / oval shapes.
 - Optional **Navigation Waypoints** and **Airfields** overlays with bilingual search.
 - Optional **ATC frequency-change** rings and editable lightning callouts for known reporting points.
+- Optional **VOR/DME station** overlay with a persistent reference VOR for radial/DME readouts.
 - **Airfield charts viewer** — click a waypoint matching an airfield ICAO to view its published BYOP approach plates, SIDs, STARs, ground diagrams, and airport charts.
 - **Map rotation** with a Google-Earth-style 360° dial.
 - High-resolution **PNG export** matching A3 / A4 print frames at 1:250 000.

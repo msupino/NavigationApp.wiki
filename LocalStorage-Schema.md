@@ -20,6 +20,8 @@ NavAid persists everything under the `navaid.*` key prefix. There is no other st
 | `navaid.legArrowSize` | number string | `"1"` | Leg info marker size multiplier 0.3..2.0. |
 | `navaid.showNavWP` | `"0"` / `"1"` | `"1"` | "Show Navigation Waypoints" toggle. |
 | `navaid.showAirfields` | `"0"` / `"1"` | `"1"` | "Show Airfields" toggle. |
+| `navaid.showVor` | `"0"` / `"1"` | `"0"` | "Show VOR stations" marker overlay toggle. Radial/DME readouts can still work when markers are hidden. |
+| `navaid.vorRef` | string | `null` | Global reference VOR ident for map, inspector and Flight Plan radial/DME readouts. Removed when no VOR is selected. |
 | `navaid.showFreqChanges` | `"0"` / `"1"` | `"1"` | "Show/Add Freq Changes" overlay and linked lightning callouts. Replaces legacy `navaid.showCommChange`; old stored-off values are ignored. |
 | `navaid.showWpNames` | `"0"` / `"1"` | `"1"` | "Show Waypoint names" toggle. |
 | `navaid.wpNameAngle` | `"0"` / `"90"` / `"180"` / `"270"` | `"0"` | Rotation of waypoint name labels in degrees (cycled by the ⟳ button). |
@@ -64,6 +66,7 @@ All access goes through small helpers in `core.js` / `ui.js` that catch and igno
       "inboundAltitude": 3000,
       "outboundAltitude": 3000,
       "flightSpeed": 90,                // kt
+      "vorRef": "NAT",                  // optional per-leg VOR override
       "inLabel":  { "a": 0, "p": 44 },  // marker offset: along leg & perpendicular px
       "outLabel": { "a": 0, "p": -44 }
     }
@@ -92,7 +95,7 @@ All access goes through small helpers in `core.js` / `ui.js` that catch and igno
 
 `legs.length === max(0, waypoints.length - 1)`.
 
-`inLabel` / `outLabel` are marker offsets used by the renderer. Frequency-change callouts are stored as notes so export/import and localStorage preserve the user's chosen call sign, frequency, and callout tail position. Current route JSON validation is strict for known fields while allowing extras for forward compatibility.
+`inLabel` / `outLabel` are marker offsets used by the renderer. `vorRef` on a leg is optional; when present, it overrides the global `navaid.vorRef` for that leg's Flight Plan Radial/DME cells. Frequency-change callouts are stored as notes so export/import and localStorage preserve the user's chosen call sign, frequency, and callout tail position. Current route JSON validation is strict for known fields while allowing extras for forward compatibility.
 
 ## Reset / migration
 

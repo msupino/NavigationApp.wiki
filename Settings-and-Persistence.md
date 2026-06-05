@@ -21,6 +21,8 @@ Everything NavAid remembers across reloads lives in `localStorage` under the `na
 | `navaid.legArrowSize` | number | Leg info marker size multiplier (0.3..2.0). |
 | `navaid.showNavWP` | `"0"` / `"1"` | Navigation-waypoint overlay toggle. |
 | `navaid.showAirfields` | `"0"` / `"1"` | Airfields overlay toggle. |
+| `navaid.showVor` | `"0"` / `"1"` | VOR/DME station marker overlay toggle. Does not control radial/DME calculations. |
+| `navaid.vorRef` | string | Global reference VOR ident for map, inspector and Flight Plan radial/DME readouts. Removed when no VOR is selected. |
 | `navaid.showFreqChanges` | `"0"` / `"1"` | Show/Add Freq Changes overlay and lightning callouts. Default on. Replaces the old `navaid.showCommChange` key; old stored-off values are ignored. |
 | `navaid.showWpNames` | `"0"` / `"1"` | "Show Waypoint names" toggle. |
 | `navaid.wpNameAngle` | `"0"` / `"90"` / `"180"` / `"270"` | Rotation of waypoint name labels (cycled by the ⟳ button). |
@@ -39,6 +41,8 @@ This is the authoritative list at the time of writing. New keys are added rarely
 - Hidden `?tune=1` preview values. Tuning changes are intentionally page-local.
 
 Frequency-callout edits are saved in `navaid.route`, because the callouts are route notes tagged with `cc`, `freqName`, and `freq`.
+
+Per-leg VOR overrides are also saved in `navaid.route` as `legs[i].vorRef`. The global `navaid.vorRef` stays device-local.
 
 ### Temporary cross-navigation state
 

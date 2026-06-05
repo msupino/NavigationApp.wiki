@@ -5,6 +5,7 @@
 - [Features](Features)
 - [User Guide](User-Guide)
 - [Frequency Changes](Frequency-Changes)
+- [VOR and Radial/DME](VOR-and-Radial-DME)
 - [Map Layers](Map-Layers)
 - [Flight Plan](Flight-Plan)
 - [Print and Export](Print-and-Export)

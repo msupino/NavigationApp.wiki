@@ -13,7 +13,7 @@ The toolbar (top-left, draggable) is grouped into collapsible sections:
 | Section | Purpose |
 | --- | --- |
 | **Build** (✏️) | Add waypoint, add note, search, reverse, clear, fit |
-| **View** (👁) | Base layer, Show Nav-WP / Show Airfields / Show/Add Freq Changes, legend, Show return path, Show leg dist, Highlight diff |
+| **View** (👁) | Base layer, Show Nav-WP / Show Airfields / Show VOR stations + VOR ref / Show/Add Freq Changes, legend, Show return path, Show leg dist, Highlight diff |
 | **Charts** (📋) | Flight plan table (+ CSV export), frequency-defaults table, altitude-pairs table, airport approach charts viewer |
 | **Export** (📤) | Save / import JSON, ✈️ Google Earth, 🔗 share link |
 | **Display** (👁) | Waypoint name visibility, label transparency, map opacity, waypoint size, leg arrow size |
@@ -51,6 +51,7 @@ The selected layer is remembered across reloads. See [Map Layers](Map-Layers) fo
 
 - **Show Navigation Waypoints** overlays 256 Israeli VFR reporting points, each with Hebrew + English names.
 - **Show Airfields** overlays 16 published Israeli airfields as blue triangle markers.
+- **Show VOR stations** overlays Israeli VOR/DME stations. The adjacent **VOR ref** selector chooses the reference used for radial/DME readouts, and stays available even when station markers are hidden.
 - **Show/Add Freq Changes** overlays known ATC-change reporting points with red rings. Matching route waypoints get editable lightning callouts with call sign and frequency text.
 - The **Legend** sits as a floating Leaflet control (bottom-left) showing airfield triangles, waypoint circles, and freq-change red rings.
 - Labels appear at higher zoom; below that you see only the dot or triangle.
@@ -61,6 +62,17 @@ The selected layer is remembered across reloads. See [Map Layers](Map-Layers) fo
 ![Floating search overlay](img/04-search.jpg)
 
 See [Nav-waypoints dataset](Nav-Waypoints-Dataset) and [Airfields dataset](Airfields-Dataset) for source / update procedures.
+
+## VOR and radial/DME
+
+Selecting a **VOR ref** enables radial/DME readouts across the app:
+
+- a separate bottom-right VOR readout follows the mouse or map centre;
+- waypoint, nav-waypoint and airfield inspectors show a "From `<VOR>`" radial/DME row;
+- the Flight Plan table shows Radial and DME columns, calculated to each leg's start point;
+- individual flight-plan legs can override the global VOR reference.
+
+The VOR station overlay is only for showing markers. Radial/DME readouts continue to work when **Show VOR stations** is off. See [VOR and Radial/DME](VOR-and-Radial-DME).
 
 ## Frequency changes
 
@@ -135,7 +147,7 @@ Clicking a waypoint, leg label, or note opens the inspector on the right edge of
 
 The **📋 Flight plan** button opens a per-leg table modal. Columns:
 
-| # | From | To | Hdg | Dist (NM) | Speed (kt) | Alt (ft) | Time |
+| # | From | To | Hdg | Dist (NM) | Speed (kt) | Alt (ft) | Time | Fuel | Cum. time | Cum. fuel | Radial | DME |
 
 Speed and altitude are editable inputs; time and totals update live. The modal can be **dragged** by its title bar, scrolls when tall, and uses a corner **✕** to close. With **Show return path** on, a second sub-table appears below the forward route with reciprocal headings and the inverse altitude pair.
 
