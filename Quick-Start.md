@@ -11,6 +11,8 @@ NavAid is a website. There is nothing to install (PWA install is optional — se
 5. Keep clicking to extend the route.
 6. Click **Add Waypoint** again to leave Add mode (or press **Esc**).
 
+Need to add a point in the middle of an existing route? Leave Add mode and double-click the leg. NavAid inserts a new `WP #` waypoint at the clicked location and selects it so you can rename or drag it.
+
 Your route is auto-saved in the browser. Reload the page and it's still there.
 
 ## First flight plan

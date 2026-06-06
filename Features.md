@@ -27,6 +27,7 @@ Below the sections you'll see live totals — **Waypoints**, **Legs**, **Distanc
 
 - **Add Waypoint** — click the map to drop a numbered waypoint; legs are drawn between them automatically.
 - **Edit** — with no mode active, click or drag any existing waypoint, leg, or note to select it; the inspector opens on the right.
+- **Split leg** — double-click a route leg to insert a blank `WP #` waypoint at that exact coordinate. The original leg's speed, altitude pair, return / one-way flags and per-leg VOR reference are copied to both new legs.
 - **Reverse Route** — invert direction. Each leg's altitude pair swaps and waypoint name text is rotated 180° so a chart held the other way still reads upright.
 - **Snap to published points** - drop or drag a waypoint near a published Israeli VFR reporting point or airfield and NavAid snaps it to the exact coordinates. Airfields adopt the ICAO code; nav-waypoints adopt the localized name.
 - **Fit** — frame the entire route in the visible area.

@@ -9,6 +9,7 @@ NavAid is primarily a **map** app — most interaction is mouse / touch on the c
 | Action | Result |
 | --- | --- |
 | Click waypoint / note / leg label | Select; open inspector. |
+| Double-click route leg | Split the leg at the clicked map coordinate and select the inserted `WP #` waypoint. |
 | Drag waypoint / note | Move it. Drag a waypoint near a published navigation waypoint or airfield to snap it. |
 | Drag map (no element under cursor) | Pan. |
 | Wheel | Zoom. |
@@ -21,7 +22,7 @@ NavAid is primarily a **map** app — most interaction is mouse / touch on the c
 
 ## Touch
 
-Touch parity matches mouse for all of the above. Specifics:
+Touch parity matches mouse for selection, dragging, pan, zoom, and toolbar controls. Leg splitting is currently a mouse double-click gesture only. Specifics:
 
 - Tap-and-hold thresholds are tuned for stylus / finger use; the rotate dial uses an 8 px movement threshold so a sloppy tap still cycles.
 - The toolbar scrolls smoothly on iOS (`-webkit-overflow-scrolling: touch`) and stops at its edges (`overscroll-behavior: contain`) so you don't accidentally scroll the page underneath.

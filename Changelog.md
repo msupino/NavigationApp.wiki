@@ -6,6 +6,7 @@ The authoritative changelog lives in [`CHANGELOG.md`](https://github.com/msupino
 
 ## Staging — Keyboard shortcuts, cumulative-time kites, freq-change refinements
 
+- **Split route leg by double-click**: double-click an existing route leg to insert a blank `WP #` waypoint at that coordinate. The inserted waypoint is selected immediately; both new legs inherit the original leg's speed, altitude pair, return / one-way flags and per-leg VOR reference, with leg-marker offsets reset for the new geometry.
 - **VOR/DME reference and radial/DME readouts**: new `docs/vor.json` dataset, View-section **Show VOR stations** overlay, persistent **VOR ref** selector, separate bottom VOR readout, inspector radial/DME rows, and Flight Plan Radial/DME columns with per-leg VOR overrides. Marker visibility is independent from radial/DME calculations.
 - **Local frequency overrides**: the new **📡 Freq table** (Charts section) is a searchable editor for per-call-sign frequency defaults — override a frequency, reset a row, or **Restore originals**. Overrides persist under `navaid.commFreqOverrides` and apply everywhere a call sign is used. The inspector and table frequency inputs are validated to the 118 – 136.975 MHz band, with a **Template** row and **↻** reset showing/restoring the catalog default.
 - **Flight-plan CSV export**: a **CSV** button on the Flight Plan modal downloads the table as UTF-8 (with BOM, so Hebrew opens correctly in Excel), CRLF line endings, standard CSV quoting.
