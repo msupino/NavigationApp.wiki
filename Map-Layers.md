@@ -26,6 +26,10 @@ Your selection is saved in `localStorage` under `navaid.layer`. Older saved valu
 
 PNG export renders each layer at its **maximum practical native tile zoom** (z13 for CVFR), not the on-screen zoom. So even a zoomed-out map view exports at full chart detail. The Map opacity slider is honored in the exported base map, and flight-maps.com tiles outside published chart bounds are skipped as expected blank areas.
 
+## Expanded satellite view
+
+From a waypoint inspector you can open an **expanded satellite view** — a real Leaflet map centred on the point, with pan, a zoom control (the same black-on-white bottom-right control as the main map), a layer dropdown, and a recentre (⌖) button. The four flight-maps.com charts are only selectable up to their tile range; past that zoom they're disabled and the view falls back to Satellite. See [Inspector](Inspector-he).
+
 ## Attribution
 
 Charts and imagery remain © their providers. NavAid is not affiliated with flight-maps.com / CAAI / Esri / OSM.

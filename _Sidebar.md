@@ -29,6 +29,41 @@
 
 ---
 
+<div dir="rtl">
+
+**🇮🇱 [עברית](Home-he)**
+
+**לטייסים**
+- [התחלה מהירה](Quick-Start-he)
+- [תכונות](Features-he)
+- [מדריך למשתמש](User-Guide-he)
+- [שינויי תדר](Frequency-Changes-he)
+- [VOR ו-Radial/DME](VOR-and-Radial-DME-he)
+- [שכבות מפה](Map-Layers-he)
+- [תוכנית טיסה](Flight-Plan-he)
+- [הדפסה וייצוא](Print-and-Export-he)
+- [Google Earth](Google-Earth-he)
+- [ממשק דו-לשוני](Bilingual-UI-he)
+- [לא מקוון ו-PWA](Offline-and-PWA-he)
+- [הגדרות ושמירה](Settings-and-Persistence-he)
+- [מקלדת ומגע](Keyboard-and-Touch-he)
+- [שאלות נפוצות ופתרון תקלות](FAQ-and-Troubleshooting-he)
+
+**למפתחים**
+- [ארכיטקטורה](Architecture-he)
+- [מבנה התיקיות](Directory-Structure-he)
+- [סכמת LocalStorage](LocalStorage-Schema-he)
+- [מאגר נקודות הניווט](Nav-Waypoints-Dataset-he)
+- [מאגר שדות התעופה](Airfields-Dataset-he)
+- [Service Worker](Service-Worker-he)
+- [פריסה](Deployment-he)
+- [תרומה לפרויקט](Contributing-he)
+- [יומן שינויים](Changelog-he)
+
+</div>
+
+---
+
 🌐 [Live](https://msupino.github.io/NavigationApp/)
 🧪 [Staging](https://msupino.github.io/NavigationApp/staging/)
 📦 [Repo](https://github.com/msupino/NavigationApp)

@@ -6,7 +6,7 @@ NavAid produces four things you might want to save or print:
 
 1. A **PNG of the map + route**, framed for A3 or A4.
 2. A **flight plan table**, sent to your printer / saved as PDF.
-3. A **route file (JSON)** you can re-load, share, or version-control.
+3. A **route file (JSON / GPX / PLN)** you can re-load, share, fly in a sim, or version-control.
 4. A **Google Earth tour (KML)** you can fly through.
 
 ## 1. PNG of the framed map
@@ -46,10 +46,17 @@ The Flight Plan modal also has a **CSV** button that downloads the same table as
 - Written as UTF-8 with a leading byte-order mark (BOM) so Hebrew column headers and waypoint names open correctly in Excel.
 - CRLF line endings and standard CSV quoting for cells containing commas, quotes, or newlines.
 
-## 3. Route JSON
+## 3. Route files (JSON / GPX / PLN)
 
-- **⬇ Export** - downloads `route-YYYYMMDD-HHmmss.json` with the entire route + notes.
-- **⬆ Import** - loads a route JSON. Validation is strict: all documented fields are required and correctly typed, `legs.length` must equal `waypoints.length - 1`, and extra fields are allowed.
+- **⬇ Export** is a **format dropdown** — pick one and the file downloads, then the dropdown resets to its placeholder:
+  - **JSON** — `route-<timestamp>.json` with the entire route + notes (NavAid native).
+  - **GPX** — `route-<timestamp>.gpx` with one `<rtept>` per waypoint and per-leg altitude as `<ele>` (metres).
+  - **PLN** — `route-<timestamp>.pln`, an MSFS / FSX flight plan (AceXML). One `<ATCWaypoint>` per waypoint (`Airport` type at known airfields, `User` elsewhere), a DMS `<WorldPosition>`, and departure / destination metadata. `AppVersionMajor` is **12** so Microsoft Flight Simulator 2024 accepts the file.
+- **⬆ Import** — load **JSON, GPX, or PLN** (dispatched by file extension):
+  - **JSON** — strict validation: all documented fields are required and correctly typed, `legs.length` must equal `waypoints.length - 1`, extras allowed.
+  - **GPX** — reads `<rtept>` points.
+  - **PLN** — reads each `ATCWaypoint`'s DMS `WorldPosition` (decimal `lat,lng` accepted as a fallback), names waypoints from `ICAOIdent`.
+  - File size is capped at 2 MB before parsing.
 - If a saved `localStorage["navaid.route"]` blob is invalid or corrupt, NavAid warns and preserves the original value instead of overwriting it with empty state.
 
 ### JSON schema (simplified)

@@ -15,7 +15,7 @@ The toolbar (top-left, draggable) is grouped into collapsible sections:
 | **Build** (✏️) | Add waypoint, add note, search, reverse, clear, fit |
 | **View** (👁) | Base layer, Show Nav-WP / Show Airfields / Show VOR stations + VOR ref / Show/Add Freq Changes, legend, Show return path, Show leg dist, Highlight diff |
 | **Charts** (📋) | Flight plan table (+ CSV export), frequency-defaults table, altitude-pairs table, airport approach charts viewer |
-| **Export** (📤) | Save / import JSON, ✈️ Google Earth, 🔗 share link |
+| **Export** (📤) | Export / import JSON / GPX / PLN, ✈️ Google Earth, 🔗 share link |
 | **Display** (👁) | Waypoint name visibility, label transparency, map opacity, waypoint size, leg arrow size |
 | **Print** (🖨) | A3 / A4 page frame + ▭/▯ orientation toggle + Save PNG |
 
@@ -144,6 +144,10 @@ A small compass dial sits next to the zoom buttons (Google-Earth-style).
 
 Clicking a waypoint, leg label, or note opens the inspector on the right edge of the screen. The title doubles as the editable name. Editing a leg's altitude propagates along the same cruise level until a different altitude already exists.
 
+### Satellite preview / expand
+
+A waypoint inspector shows a small satellite thumbnail. Clicking it (or **Expand**) opens a real Leaflet map centred on the point: **drag to pan**, a black-on-white **zoom control** bottom-right (matching the main map), a **layer dropdown** (the same base layers as the View section), and a **recentre** button (⌖) that snaps back to the waypoint. The four flight-maps.com charts are only selectable up to their tile range; past that zoom they're disabled and the view falls back to Satellite. See [Map Layers](Map-Layers) and [Inspector](Inspector-he).
+
 ## Flight plan
 
 The **📋 Flight plan** button opens a per-leg table modal. Columns:
@@ -164,8 +168,8 @@ The **🧭 Alt pairs** button in the Charts section opens a searchable table of 
 
 Live in the **📤 Export** section:
 
-- **⬇ Export** — JSON file with the full route + notes. Filename is timestamped.
-- **⬆ Import** — load a route JSON. Strict schema check rejects malformed input with a field-path error; file size is capped at 2 MB before parsing.
+- **⬇ Export** — a format dropdown: **JSON** (full route + notes), **GPX** (route points), or **PLN** (MSFS / FSX flight plan). The dropdown resets to its placeholder after firing. Filename is timestamped.
+- **⬆ Import** — load a route from **JSON / GPX / PLN**. Strict schema check rejects malformed input with a field-path error; file size is capped at 2 MB before parsing. `.pln` is parsed from each `ATCWaypoint`'s DMS `WorldPosition`.
 - **🔗 Share** — copies a self-contained URL of the current route to the clipboard. Polyline-encoded coords + base64url names, fits up to 64 waypoints. Recipient pastes the link, NavAid opens with the same route. Toast confirmation (no popup).
 - **✈️ Open route in Google Earth** — KML tour (`gx:Tour`) flying the route at the per-leg altitudes from your flight plan; the route line and waypoints are clamped to the ground. See [Google Earth](Google-Earth).
 - **⬇ Save PNG** (Print section) — A3 / A4 framed map + route as a high-resolution PNG. Orientation picked via the inline ▭/▯ toggle next to A3/A4 (default portrait, persisted). Map opacity is honored, airfields/nav-waypoints are included when enabled, map interaction is locked during export, and flight-maps.com 404 tiles outside chart coverage are skipped silently. Tiles from flight-maps.com are pulled through `images.weserv.nl` so the export canvas stays CORS-clean; OSM and Esri tiles support CORS directly.
