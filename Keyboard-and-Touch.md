@@ -33,6 +33,7 @@ Touch parity matches mouse for selection, dragging, pan, zoom, and toolbar contr
 | Key | Action |
 | --- | --- |
 | **Ctrl-F / Cmd-F** | Open the floating nav-WP search overlay. Hijacks the browser's native find-in-page — the map has no text to find anyway. |
+| **?** | Open the in-app **keyboard-shortcuts cheat-sheet** (also reachable via the **Shortcuts** button in the toolbar footer). |
 | **Ctrl-Z / Cmd-Z** | Undo the last edit, move, or delete. |
 | **M** | Toggle the magnifying-glass loupe (zoomed view at the cursor). |
 | **+ / −** | While the loupe is open, adjust its zoom factor. |
