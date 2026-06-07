@@ -12,11 +12,11 @@ The toolbar (top-left, draggable) is grouped into collapsible sections:
 
 | Section | Purpose |
 | --- | --- |
-| **Build** (✏️) | Add waypoint, add note, search, reverse, clear, fit |
-| **View** (👁) | Base layer, Show Nav-WP / Show Airfields / Show VOR stations + VOR ref / Show/Add Freq Changes, legend, Show return path, Show leg dist, Highlight diff |
-| **Charts** (📋) | Flight plan table (+ CSV export), frequency-defaults table, altitude-pairs table, airport approach charts viewer |
+| **Build** (✏️) | Add waypoint, add note, search, reverse, **undo**, clear, fit, **reset all marker positions**, **reset all waypoint names**, **magnifier** |
+| **View** (👁) | Base layer, Show Nav-WP / Show Airfields / Show VOR stations + VOR ref / Show/Add Freq Changes, **Show cumulative time**, **Show drift lines**, **Show mandatory reports**, **Force snap**, legend, Show return path, Show leg dist, Highlight diff |
+| **Charts** (📋) | **Route templates**, flight plan table (+ CSV export), frequency-defaults table, altitude-pairs table, airport approach charts viewer |
 | **Export** (📤) | Export / import JSON / GPX / PLN, ✈️ Google Earth, 🔗 share link |
-| **Display** (👁) | Waypoint name visibility, label transparency, map opacity, waypoint size, leg arrow size |
+| **Display** (👁) | **Light mode**, waypoint name visibility, label transparency, map opacity, waypoint size, leg arrow size, **leg line width**, **drift line width** |
 | **Print** (🖨) | A3 / A4 page frame + ▭/▯ orientation toggle + Save PNG |
 
 The language picker (🌐) sits above the sections; it's a quick toggle, not part of any section.
@@ -32,6 +32,11 @@ Below the sections you'll see live totals — **Waypoints**, **Legs**, **Distanc
 - **Snap to published points** - drop or drag a waypoint near a published Israeli VFR reporting point or airfield and NavAid snaps it to the exact coordinates. Airfields adopt the ICAO code; nav-waypoints adopt the localized name.
 - **Fit** — frame the entire route in the visible area.
 - **Clear map** — remove all waypoints and notes (with a confirmation prompt).
+- **↶ Undo** (**Ctrl-Z**) — step back the last edit, move, or delete.
+- **↺ Reset all marker positions** — return every leg's info-marker offset (heading / altitude / time kite) to its default spot.
+- **↺ Reset all waypoint names** — set each name to its nearest reference point, or clear it when off-grid.
+- **🔍 Magnifier** (**M**) — see [Magnifier](#magnifier) below.
+- **Go to coordinates** — click the bottom-right coordinate readout and type or paste a coordinate (e.g. `32°00'17"N 34°43'38"E`, or plain decimals) to recentre the map there.
 
 ## Notes
 
@@ -114,22 +119,37 @@ The PDFs are served from GitHub Pages CDN (`docs/byop/`) and rendered in the bro
 
 ## Per-leg controls
 
-The **Route** section has three toggle switches that apply to every leg:
+The **View** section has toggle switches that apply to every leg:
 
 - **Show return path** — also draws the outbound (reverse-direction) tick / arrow.
 - **Show leg dist** — yellow distance badge in the middle of each leg.
 - **Highlight diff** — purple halo on legs whose **altitude OR speed** differs from the adjacent leg, marking climb / descent / acceleration points.
+- **Show cumulative time** — a running total-flight-time kite after each leg.
+- **Show drift lines** — 10° drift reference lines at each leg end (thickness set by the **Drift line width** slider).
+- **Show mandatory reports** — badges route waypoints that are mandatory (חובה) reporting points; the inspector also flags mandatory vs on-request points.
+- **Force snap** — every click snaps to the nearest airfield or nav-waypoint regardless of distance (otherwise snapping uses an 18 px radius).
+
+## Magnifier
+
+The **🔍 Magnifying glass** (toolbar button or the **M** key) opens a loupe — a zoomed-in view of the map that follows the cursor, useful for reading dense chart labels. While it's open, **+ / −** adjust the loupe zoom factor; the **Magnifier** settings panel exposes the same zoom control. Press **M** again to close.
+
+## Route templates
+
+The **🧭 Templates** button in the Charts section opens a list of ready-made routes (from `data/route-templates.json`). Pick one, set a cruise speed, and **Build route** replaces the current route with the template (with a confirmation prompt if a route already exists).
 
 ## Display
 
+- **Light mode** — switch the toolbar and panels to a light theme (persisted).
 - **Show Waypoint names** — when off, waypoints render as plain numbered circles. When on, the name (or the sequence number if no name set) is drawn inside the circle. Snapped nav waypoints carry their published name automatically.
 - **⟳** — rotate all waypoint name labels 90° (useful if you want labels reading along the route).
 - **Label Transparency** slider - opacity of every label background.
 - **Map opacity** slider - base map brightness on screen and in PNG export.
 - **Waypoint size** slider — waypoint name / number font + circle size.
 - **Leg arrow size** slider — size of each leg's info marker (heading / altitude / time).
+- **Leg line width** slider — route line thickness.
+- **Drift line width** slider — thickness of the 10° drift reference lines (when **Show drift lines** is on).
 - **Mag var** — magnetic variation in the **value-added-to-true** convention. Israel ≈ −5°. The hint text shows the conventional `(5°E)` form.
-- **Hidden tuning panel** — add `?tune=1` to preview every drawing constant (drift dashes, kite geometry, colors, font sizes, frequency-callout settings). `?tune=0` disables it. Each slider has a ↻ reset button. Tuning previews are page-local and are not saved.
+- **Hidden tuning panel** — add `?tune=1` to preview every drawing constant. See [Tuning Panel](Tuning-Panel).
 
 ## Map rotation
 

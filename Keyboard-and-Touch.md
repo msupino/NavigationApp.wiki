@@ -33,6 +33,9 @@ Touch parity matches mouse for selection, dragging, pan, zoom, and toolbar contr
 | Key | Action |
 | --- | --- |
 | **Ctrl-F / Cmd-F** | Open the floating nav-WP search overlay. Hijacks the browser's native find-in-page — the map has no text to find anyway. |
+| **Ctrl-Z / Cmd-Z** | Undo the last edit, move, or delete. |
+| **M** | Toggle the magnifying-glass loupe (zoomed view at the cursor). |
+| **+ / −** | While the loupe is open, adjust its zoom factor. |
 | **Esc** | Close the search overlay / modal; clear current selection / inspector; leave **Add** modes. |
 | **D** | Delete the selected waypoint or note (never deletes a frequency-change callout alone). |
 | **X** | Delete the frequency-change callout on the selected waypoint. |

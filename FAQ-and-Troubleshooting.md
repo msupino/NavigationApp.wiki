@@ -34,7 +34,10 @@ Open the Flight Plan modal (📋) and click **Print** - that prints only the tab
 
 ### Can I share a route?
 
-**Export** a JSON file and send it. The recipient **Imports** it. There is no URL-shareable form yet.
+Yes, two ways:
+
+- **🔗 Share** — copies a self-contained URL of the current route to the clipboard (polyline-encoded coordinates + base64url names, up to 64 waypoints). The recipient just opens the link and NavAid loads the same route.
+- **Export / Import a file** — export **JSON** (or **GPX** / **PLN**) and send it; the recipient **Imports** it.
 
 ### Can NavAid open the BYOP airport charts?
 

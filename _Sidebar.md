@@ -19,6 +19,7 @@
 **For developers**
 - [Architecture](Architecture)
 - [Directory Structure](Directory-Structure)
+- [Tuning Panel](Tuning-Panel)
 - [LocalStorage Schema](LocalStorage-Schema)
 - [Nav-waypoints dataset](Nav-Waypoints-Dataset)
 - [Airfields dataset](Airfields-Dataset)
@@ -52,6 +53,7 @@
 **למפתחים**
 - [ארכיטקטורה](Architecture-he)
 - [מבנה התיקיות](Directory-Structure-he)
+- [פאנל הכוונון](Tuning-Panel-he)
 - [סכמת LocalStorage](LocalStorage-Schema-he)
 - [מאגר נקודות הניווט](Nav-Waypoints-Dataset-he)
 - [מאגר שדות התעופה](Airfields-Dataset-he)
