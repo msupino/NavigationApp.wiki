@@ -1,3 +1,5 @@
+<div dir="rtl">
+
 🇬🇧 [English](Simulator-Connect)
 
 # חיבור סימולטור
@@ -74,3 +76,5 @@ NavAid יכול להציג את **מיקום המטוס בזמן אמת** על �
 - **[cvfr-bridge](https://github.com/msupino/cvfr-bridge)** — גשר X-Plane 12 (פלאגין C + Python UDP, מתוחזק עבור NavAid)
 - **[CVFR Map SimConnect](https://github.com/arielbider/cvfr-map)** — מימוש ייחוס
 - כל שרת HTTP המחזיר `{ latitude, longitude, altitude, heading, ias }`
+
+</div>
