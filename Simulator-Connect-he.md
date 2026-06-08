@@ -16,7 +16,7 @@ NavAid יכול להציג את **מיקום המטוס בזמן אמת** על �
 
 ### שלב 1 — הפעל את גשר SimConnect
 
-**Little NavMap** הוא הגשר הנפוץ ביותר. ב-Little NavMap:
+**Little NavMap** הוא הגשר הנפוץ ביותר עבור MSFS. עבור **X-Plane 12**, השתמש ב-**[cvfr-bridge](https://github.com/msupino/cvfr-bridge)** — פלאגין C ייעודי (או גשר Python UDP) שחושף את אותה נקודת קצה JSON. ב-Little NavMap:
 
 1. פתח **Tools → Options → Simulator Aircraft**
 2. הפעל **Fetch Aircraft Data**
@@ -71,5 +71,6 @@ NavAid יכול להציג את **מיקום המטוס בזמן אמת** על �
 ## גשרים תואמים
 
 - **[Little NavMap](https://albar965.github.io/littlenavmap.html)** (MSFS 2020/2024, X-Plane, P3D, FSX) — מומלץ
+- **[cvfr-bridge](https://github.com/msupino/cvfr-bridge)** — גשר X-Plane 12 (פלאגין C + Python UDP, מתוחזק עבור NavAid)
 - **[CVFR Map SimConnect](https://github.com/arielbider/cvfr-map)** — מימוש ייחוס
 - כל שרת HTTP המחזיר `{ latitude, longitude, altitude, heading, ias }`

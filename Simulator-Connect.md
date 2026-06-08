@@ -71,5 +71,6 @@ When **Connected** was on before the page was refreshed, NavAid automatically re
 ## Compatible bridges
 
 - **[Little NavMap](https://albar965.github.io/littlenavmap.html)** (MSFS 2020/2024, X-Plane, P3D, FSX) — recommended
+- **[cvfr-bridge](https://github.com/msupino/cvfr-bridge)** — X-Plane 12 bridge (C plugin + Python UDP, maintained for NavAid)
 - **[CVFR Map SimConnect](https://github.com/arielbider/cvfr-map)** — reference implementation
 - Any HTTP server returning `{ latitude, longitude, altitude, heading, ias }`
