@@ -1,0 +1,75 @@
+🇮🇱 [עברית](Simulator-Connect-he)
+
+# Simulator Connect
+
+NavAid can display your **live aircraft position** on the map by polling a local SimConnect HTTP bridge running alongside your flight simulator. The aircraft is drawn as a top-down airplane icon that rotates to match your real heading.
+
+## Requirements
+
+| Component | Details |
+|-----------|---------|
+| **Flight simulator** | Microsoft Flight Simulator 2020/2024, X-Plane 11/12, or any simulator supported by Little NavMap |
+| **SimConnect bridge** | [Little NavMap](https://albar965.github.io/littlenavmap.html) with SimConnect integration enabled, or a compatible bridge on port 2020 |
+| **NavAid** | Running locally (`http://localhost:8000`) or on the web — any origin works as long as the bridge is reachable from the browser |
+
+## Setup
+
+### 1 — Start your SimConnect bridge
+
+**Little NavMap** is the most common bridge. In Little NavMap:
+
+1. Open **Tools → Options → Simulator Aircraft**
+2. Enable **Fetch Aircraft Data**
+3. Start the **SimConnect** connection (Connect button in the toolbar)
+
+The bridge exposes a JSON endpoint on `http://localhost:2020` by default.
+
+> **No Little NavMap?** Any HTTP server that returns the following JSON on a GET request works:
+> ```json
+> { "latitude": 32.0, "longitude": 34.9, "altitude": 1500, "heading": 350, "ias": 90 }
+> ```
+
+### 2 — Open the Simulator section in NavAid
+
+1. In the NavAid toolbar, click the **✈ Simulator** section header to expand it.
+2. Check **Connect to simulator** — NavAid starts polling every second.
+3. The status indicator shows **✅ Connected** when data arrives, **⚠ No data** if the bridge is unreachable.
+
+### 3 — Fly
+
+Your aircraft appears on the map as a **red top-down airplane icon** that rotates with your heading. If the map is rotated (via the bearing dial), the icon compensates so it always points in the correct screen direction.
+
+## Options
+
+| Control | Description |
+|---------|-------------|
+| **Bridge URL** | URL of the SimConnect HTTP endpoint. Default `http://localhost:2020`. Change this if your bridge runs on a different machine or port. |
+| **Follow aircraft** | When checked, the map re-centres every second to keep your aircraft in the middle of the screen. Zoom level is preserved. |
+
+## Persistence
+
+All simulator settings survive a page refresh:
+
+| Setting | Stored key |
+|---------|------------|
+| Bridge URL | `navaid.simUrl` |
+| Connected state | `navaid.simOn` |
+| Follow aircraft | `navaid.simFollow` |
+
+When **Connected** was on before the page was refreshed, NavAid automatically reconnects and re-opens the Simulator section on the next load.
+
+## Troubleshooting
+
+| Symptom | Likely cause | Fix |
+|---------|-------------|-----|
+| **⚠ No data** instantly | Bridge not running or wrong URL | Start Little NavMap and check the URL |
+| **⚠ No data** after a few seconds | Simulator not connected to bridge | Click Connect in Little NavMap |
+| Aircraft icon jumps | Bridge returning stale/cached data | Restart the bridge |
+| Icon visible but wrong heading | Heading field missing from bridge JSON | Ensure bridge returns `heading` in degrees true |
+| CORS error in browser console | Bridge blocks cross-origin requests | Use NavAid locally (`localhost:8000`) or configure CORS on the bridge |
+
+## Compatible bridges
+
+- **[Little NavMap](https://albar965.github.io/littlenavmap.html)** (MSFS 2020/2024, X-Plane, P3D, FSX) — recommended
+- **[CVFR Map SimConnect](https://github.com/arielbider/cvfr-map)** — reference implementation
+- Any HTTP server returning `{ latitude, longitude, altitude, heading, ias }`

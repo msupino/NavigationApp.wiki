@@ -16,6 +16,7 @@ The toolbar (top-left, draggable) is grouped into collapsible sections:
 | **View** (👁) | Base layer, Show Nav-WP / Show Airfields / Show VOR stations + VOR ref / Show/Add Freq Changes, **Show cumulative time**, **Show drift lines**, **Show mandatory reports**, **Force snap**, **magnifier**, legend, Show return path, Show leg dist, Highlight diff |
 | **Charts** (📋) | **Route templates**, flight plan table (+ CSV export), frequency-defaults table, altitude-pairs table, airport approach charts viewer |
 | **Export** (📤) | Export / import JSON / GPX / PLN, ✈️ Google Earth, 🔗 share link |
+| **Simulator** (✈) | Live aircraft position from SimConnect bridge (Little NavMap / MSFS / X-Plane), heading-rotated icon, Follow aircraft toggle — see [Simulator Connect](Simulator-Connect) |
 | **Display** (👁) | **Light mode**, waypoint name visibility, label transparency, map opacity, waypoint size, leg arrow size, **leg line width**, **drift line width** |
 | **Print** (🖨) | A3 / A4 page frame + ▭/▯ orientation toggle + Save PNG |
 
