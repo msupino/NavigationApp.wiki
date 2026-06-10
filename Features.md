@@ -165,6 +165,10 @@ A small compass dial sits next to the zoom buttons (Google-Earth-style).
 
 Clicking a waypoint, leg label, or note opens the inspector on the right edge of the screen. The title doubles as the editable name. Editing a leg's altitude propagates along the same cruise level until a different altitude already exists.
 
+### Minimum safe altitude (MSA)
+
+When a terrain grid is loaded (`data/terrain.json`), a **leg** inspector shows an **MSA (ft)** row = `ceil((max terrain along the leg + 1000 ft) / 100) × 100`. It turns **red** when either planned altitude (inbound / outbound) is below it. The grid ships as the Israel area at ~2 km cells, built from SRTM via `scripts/build_terrain.py`; if no grid is present, no MSA is shown (never a false "safe"). **Planning aid only — not terrain avoidance.**
+
 ### Satellite preview / expand
 
 A waypoint inspector shows a small satellite thumbnail. Clicking it (or **Expand**) opens a real Leaflet map centred on the point: **drag to pan**, a black-on-white **zoom control** bottom-right (matching the main map), a **layer dropdown** (the same base layers as the View section), and a **recentre** button (⌖) that snaps back to the waypoint. The four flight-maps.com charts are only selectable up to their tile range; past that zoom they're disabled and the view falls back to Satellite. See [Map Layers](Map-Layers) and [Inspector](Inspector-he).
