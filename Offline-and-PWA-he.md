@@ -11,14 +11,14 @@ NavAid הוא **יישום רשת פרוגרסיבי (PWA)** — ניתן להת
 
 ### iOS Safari
 
-1. פתחו את https://msupino.github.io/NavigationApp/ ב-Safari (לא ב-Chrome).
+1. פתחו את https://navaid.supino.org/ ב-Safari (לא ב-Chrome).
 2. לחצו על סמל **שיתוף**.
 3. בחרו **הוסף למסך הבית**.
 4. NavAid יופיע כסמל אפליקציה וייפתח במסך מלא.
 
 ### Android Chrome
 
-1. פתחו את https://msupino.github.io/NavigationApp/ ב-Chrome.
+1. פתחו את https://navaid.supino.org/ ב-Chrome.
 2. תפריט → **הוסף למסך הבית** / **התקן אפליקציה**.
 3. הסמל יופיע במסך הבית.
 

@@ -10,10 +10,10 @@ NavAid נפרס ל-**GitHub Pages** דרך `.github/workflows/deploy.yml`. אי�
 
 | יעד פריסה | כתובת |
 | --- | --- |
-| `main` (ייצור) | https://msupino.github.io/NavigationApp/ |
-| `dev` (staging) | https://msupino.github.io/NavigationApp/staging/ |
-| PR פתוח ‎-> `main` או `dev` | https://msupino.github.io/NavigationApp/pr/NNN/ |
-| PR פתוח ‎-> `main` או `dev` | https://msupino.github.io/NavigationApp/branch/BRANCH_NAME/ |
+| `main` (ייצור) | https://navaid.supino.org/ |
+| `dev` (staging) | https://navaid.supino.org/staging/ |
+| PR פתוח ‎-> `main` או `dev` | https://navaid.supino.org/pr/NNN/ |
+| PR פתוח ‎-> `main` או `dev` | https://navaid.supino.org/branch/BRANCH_NAME/ |
 
 אתר Pages יחיד מארח את כולם. תהליך העבודה מוציא checkout ל-`main` ול-`dev`, ואז סוקר `gh pr list --state open` עבור כל PR שמכוון ל-`main` או `dev`. כל אחד מאורכב ל-`site/pr/NNN/` ו-`site/branch/BRANCH_NAME/`:
 

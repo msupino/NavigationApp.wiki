@@ -8,14 +8,14 @@ NavAid is a **Progressive Web App** — it can be installed on iOS, Android, and
 
 ### iOS Safari
 
-1. Open https://msupino.github.io/NavigationApp/ in Safari (not Chrome / not in-app browsers).
+1. Open https://navaid.supino.org/ in Safari (not Chrome / not in-app browsers).
 2. Tap the **Share** icon.
 3. Choose **Add to Home Screen**.
 4. NavAid appears as an app icon and launches full-screen with no browser chrome.
 
 ### Android Chrome
 
-1. Open https://msupino.github.io/NavigationApp/ in Chrome.
+1. Open https://navaid.supino.org/ in Chrome.
 2. Open the menu → **Add to Home screen** / **Install app**.
 3. The icon appears on your launcher.
 

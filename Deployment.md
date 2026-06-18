@@ -8,10 +8,10 @@ NavAid deploys to **GitHub Pages** via `.github/workflows/deploy.yml`. There is 
 
 | Deploy target | URL |
 | --- | --- |
-| `main` (production) | https://msupino.github.io/NavigationApp/ |
-| `dev` (staging) | https://msupino.github.io/NavigationApp/staging/ |
-| Open PR → `main` or `dev` | https://msupino.github.io/NavigationApp/pr/NNN/ |
-| Open PR → `main` or `dev` | https://msupino.github.io/NavigationApp/branch/BRANCH_NAME/ |
+| `main` (production) | https://navaid.supino.org/ |
+| `dev` (staging) | https://navaid.supino.org/staging/ |
+| Open PR → `main` or `dev` | https://navaid.supino.org/pr/NNN/ |
+| Open PR → `main` or `dev` | https://navaid.supino.org/branch/BRANCH_NAME/ |
 
 A single Pages site hosts all. The workflow checks out `main` and `dev`, then polls `gh pr list --state open` for any PR targeting `main` or `dev`. Each is archived into `site/pr/NNN/` and `site/branch/BRANCH_NAME/`:
 

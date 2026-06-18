@@ -53,7 +53,7 @@ The selected waypoint is saved to `sessionStorage` (key `navaid.selected`) befor
 To wipe all NavAid state without affecting other sites:
 
 ```js
-// In DevTools console at https://msupino.github.io/NavigationApp/
+// In DevTools console at https://navaid.supino.org/
 Object.keys(localStorage).filter(k => k.startsWith('navaid.')).forEach(k => localStorage.removeItem(k));
 location.reload();
 ```

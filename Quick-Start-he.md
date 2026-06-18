@@ -9,7 +9,7 @@
 
 ## 1. פתחו את NavAid
 
-פתחו את [האפליקציה](https://msupino.github.io/NavigationApp/) בדפדפן מודרני (Chrome, Safari, Firefox, Edge).
+פתחו את [האפליקציה](https://navaid.supino.org/) בדפדפן מודרני (Chrome, Safari, Firefox, Edge).
 
 ## 2. הוסיפו נקודת ציון ראשונה
 

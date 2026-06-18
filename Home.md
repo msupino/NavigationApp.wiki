@@ -8,8 +8,8 @@
 
 ## Quick links
 
-- 🌐 **Live (production):** https://msupino.github.io/NavigationApp/
-- 🧪 **Live (staging):** https://msupino.github.io/NavigationApp/staging/
+- 🌐 **Live (production):** https://navaid.supino.org/
+- 🧪 **Live (staging):** https://navaid.supino.org/staging/
 - 📦 **Repo:** https://github.com/msupino/NavigationApp
 - 💡 **Ideas / bugs:** https://github.com/msupino/NavigationApp/issues
 

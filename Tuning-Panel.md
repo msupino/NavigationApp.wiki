@@ -15,7 +15,7 @@ The panel is **off by default**. Enable it with a URL parameter:
 | `#tune` | Same — hash switch. |
 | `?tune=0` (or `false` / `no` / `off`) | Explicitly **disable** it (overrides a bare `?tune`). |
 
-Example: `https://msupino.github.io/NavigationApp/?tune=1`.
+Example: `https://navaid.supino.org/?tune=1`.
 
 The panel is a floating window — **drag it by its header** to reposition. Its position is the one thing it persists, under `localStorage["navaid.tunePanelPos"]`.
 

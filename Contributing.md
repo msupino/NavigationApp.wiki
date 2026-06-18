@@ -51,7 +51,7 @@ gh pr create --base dev --head feature/<topic> --title "..."
 4. Add Hebrew + English strings.
 5. Implement in the relevant module (`core.js` / `draw.js` / `interact.js` / `io.js` / `ui.js`).
 6. Run the relevant local checks. At minimum, run `node --check` on changed JS files; CI runs the full JS / JSON / XML / HTML lint suite.
-7. Push to `dev`, confirm CI / Deploy ran, and test in https://msupino.github.io/NavigationApp/staging/.
+7. Push to `dev`, confirm CI / Deploy ran, and test in https://navaid.supino.org/staging/.
 
 ## Reviewing
 

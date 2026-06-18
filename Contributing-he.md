@@ -26,7 +26,7 @@
    ```bash
    git push origin תכונה-שלי
    ```
-4. בכל PR נפתחת תצוגה מקדימה אוטומטית ב- `https://msupino.github.io/NavigationApp/pr/NNN/`.
+4. בכל PR נפתחת תצוגה מקדימה אוטומטית ב- `https://navaid.supino.org/pr/NNN/`.
 
 ## תקני קוד
 

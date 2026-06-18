@@ -4,7 +4,7 @@
 
 NavAid is a website. There is nothing to install (PWA install is optional — see [Offline and PWA](Offline-and-PWA)).
 
-1. Open https://msupino.github.io/NavigationApp/.
+1. Open https://navaid.supino.org/.
 2. Click **✏️ Add Waypoint** in the toolbar.
 3. Click anywhere on the map. A numbered circle appears — that's a waypoint.
 4. Click again somewhere else. A second waypoint appears, automatically connected by a leg.

@@ -17,7 +17,7 @@
 | `#tune` | זהה — מתג hash. |
 | `?tune=0` (או `false` / `no` / `off`) | **השבתה** מפורשת (גובר על `?tune` ריק). |
 
-דוגמה: `https://msupino.github.io/NavigationApp/?tune=1`.
+דוגמה: `https://navaid.supino.org/?tune=1`.
 
 הפאנל הוא חלון צף — **גוררים אותו מהכותרת** כדי למקם מחדש. מיקומו הוא הדבר היחיד שנשמר, תחת `localStorage["navaid.tunePanelPos"]`.
 

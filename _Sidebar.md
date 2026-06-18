@@ -68,7 +68,7 @@
 
 ---
 
-🌐 [Live](https://msupino.github.io/NavigationApp/)
-🧪 [Staging](https://msupino.github.io/NavigationApp/staging/)
+🌐 [Live](https://navaid.supino.org/)
+🧪 [Staging](https://navaid.supino.org/staging/)
 📦 [Repo](https://github.com/msupino/NavigationApp)
 💡 [Ideas / bugs](https://github.com/msupino/NavigationApp/issues)
