@@ -6,7 +6,7 @@ A reference for every interactive element. For a quick tour see [Features](Featu
 
 ## The toolbar
 
-The toolbar (top-left) is a vertical column with five collapsible sections. Behaviour:
+The toolbar (top-left) is a vertical column with seven collapsible sections (Edit, View/Set, Display, Charts, Export/import, Simulator, Print). Behaviour:
 
 - **Drag handle (⋯)** — drag the toolbar anywhere on the screen. Position is persisted.
 - **Hamburger toggle (☰)** — collapse / expand the whole toolbar. State is persisted across reloads and language switches; default is **collapsed** on phones.
@@ -68,8 +68,8 @@ The chosen layer is persisted; previous keys (`Nav`, `Heli`, `OSM`) are migrated
 
 ## Navigation waypoints and airfields
 
-- Toggle **Show Navigation Waypoints** - overlay all 256 published Israeli VFR reporting points.
-- Toggle **Show Airfields** - overlay 16 published Israeli airfields as blue triangles.
+- Toggle **Show Navigation Waypoints** - overlay all 172 published Israeli VFR reporting points.
+- Toggle **Show Airfields** - overlay 27 published Israeli airfields as blue triangles.
 - Toggle **Show VOR stations** - overlay Israeli VOR/DME stations. The nearby **VOR ref** selector drives radial/DME readouts even when the station markers are hidden.
 - Toggle **Show/Add Freq Changes** - overlay red ATC-change rings and create/restore editable lightning callouts for route waypoints that match known comm-change points. This toggle defaults on.
 - The **Legend** in the View section explains the airfield triangle, waypoint circle, and red ATC-change ring. It is not included in PNG export.

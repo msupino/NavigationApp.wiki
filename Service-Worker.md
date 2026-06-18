@@ -7,7 +7,7 @@ NavAid's service worker (`docs/sw.js`) makes the app installable, fast on repeat
 ## Cache name
 
 ```js
-const CACHE = 'navaid-v4';
+const CACHE = 'navaid-v5';
 ```
 
 Increment the suffix when you change the SW logic itself. Versioned **asset** URLs are handled separately (see below) — they don't require a cache bump.
@@ -37,7 +37,7 @@ e.respondWith(
     const hit = await cache.match(e.request);
     if (hit) return hit;
     const resp = await fetch(e.request);
-    if (resp && (resp.ok || resp.type === 'opaque')) {
+    if (resp && resp.ok) {
       cache.put(e.request, resp.clone());
       if (url.search.includes('v=')) {
         const keys = await cache.keys();

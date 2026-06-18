@@ -14,14 +14,14 @@ Everything NavAid remembers across reloads lives in `localStorage` under the `na
 | `navaid.bearing` | number | Map rotation in degrees. |
 | `navaid.toolbarPos` | `{ x, y }` | Toolbar screen position. |
 | `navaid.toolbarCollapsed` | `"0"` / `"1"` | Whether the toolbar is collapsed. |
-| `navaid.sec.<id>` | `"0"` / `"1"` | Expand/collapse state per toolbar section (`edit`, `map`, `route`, `display`, `print`). |
+| `navaid.sec.<id>` | `"0"` / `"1"` | Expand/collapse state per toolbar section (`build`, `view`, `display`, `charts`, `export`, `print`, `sim`). |
 | `navaid.yellowAlpha` | number | Label background opacity (0..1). |
-| `navaid.mapOpacity` | number | Base-map brightness on screen and in PNG export (0.1..1). |
+| `navaid.mapOpacity.v2` | number | Base-map brightness on screen and in PNG export (0.1..1). |
 | `navaid.wpSize` | number | Waypoint circle / name size multiplier (0.6..2.0). |
 | `navaid.legArrowSize` | number | Leg info marker size multiplier (0.3..2.0). |
 | `navaid.showNavWP` | `"0"` / `"1"` | Navigation-waypoint overlay toggle. |
 | `navaid.showAirfields` | `"0"` / `"1"` | Airfields overlay toggle. |
-| `navaid.showVor` | `"0"` / `"1"` | VOR/DME station marker overlay toggle. Does not control radial/DME calculations. |
+| `navaid.showVorStations` | `"0"` / `"1"` | VOR/DME station marker overlay toggle. Does not control radial/DME calculations. (`navaid.showVor` is the migrated legacy key.) |
 | `navaid.vorRef` | string | Global reference VOR ident for map, inspector and Flight Plan radial/DME readouts. Removed when no VOR is selected. |
 | `navaid.showFreqChanges` | `"0"` / `"1"` | Show/Add Freq Changes overlay and lightning callouts. Default on. Replaces the old `navaid.showCommChange` key; old stored-off values are ignored. |
 | `navaid.showWpNames` | `"0"` / `"1"` | "Show Waypoint names" toggle. |

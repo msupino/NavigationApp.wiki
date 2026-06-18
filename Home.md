@@ -46,7 +46,7 @@
 
 ## What does it do?
 
-- Drag-and-drop **waypoints** on the Israeli VFR chart, with snapping to 256 published reporting points and 16 published airfields.
+- Drag-and-drop **waypoints** on the Israeli VFR chart, with snapping to 172 published reporting points and 27 published airfields.
 - Per-leg **headings** (true and magnetic), **distances**, **speed**, **altitude**, and **time** - totals updated live.
 - Editable **flight plan** modal you can print directly.
 - Editable, draggable **notes** with custom colours and rectangle / oval shapes.

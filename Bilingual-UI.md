@@ -12,20 +12,20 @@ The choice (on every page load) is:
 
 1. `?lang=he` or `?lang=en` in the URL, **else**
 2. `navaid.lang` in `localStorage`, **else**
-3. Default to Hebrew.
+3. Default to English.
 
 When chosen, the bootstrap sets `<html lang>` and `<html dir>`, persists the choice to `localStorage`, and adds `?lang=…` to the URL so the picked language is shareable.
 
 ## Where strings live
 
-- `docs/he/strings.js` — Hebrew dictionary.
-- `docs/en/strings.js` — English dictionary.
+- `docs/i18n/he/strings.js` — Hebrew overrides.
+- `docs/i18n/en/strings.js` — empty (`window.S = {}`); English is the default locale defined inline in `docs/app/core.js`.
 
-Both export a `window.S = { … }` object with keys like `tbAddWp`, `tbReverseTitle`, etc. The HTML uses `data-i18n="key"` / `data-i18n-title="key"` / `data-i18n-placeholder="key"` attributes. A small init pass walks the DOM and fills text / title / placeholder from `S`.
+The locale file loads first; `core.js` then merges the English defaults beneath it (`window.S = Object.assign({ …defaults… }, window.S || {})`), so a key like `tbAddWp` resolves to the locale value when present, else English. The HTML uses `data-i18n="key"` / `data-i18n-title="key"` / `data-i18n-placeholder="key"` attributes. A small init pass walks the DOM and fills text / title / placeholder from `S`.
 
 Adding a new translated string requires:
 
-1. A new entry in **both** `he/strings.js` and `en/strings.js`.
+1. A new entry in `docs/app/core.js` (the English default) and, if translated, an override in `docs/i18n/he/strings.js`.
 2. A `data-i18n="newKey"` on the element.
 3. No manual `docs/index.html` cache-bust bump is needed for app-script changes; Deploy rewrites the shared `?v=` placeholder to the branch short SHA. Dataset URL versions such as `airfields.json?v=N` are still bumped when the dataset changes.
 
@@ -37,13 +37,13 @@ Adding a new translated string requires:
 
 ## Dataset names
 
-All 256 navigation waypoints carry both an English `name` and a Hebrew `he` field. The map label uses the locale's language; the search box matches both languages and renders `primary / alt`.
+All 172 navigation waypoints carry `name`, English `en`, and Hebrew `he` fields. The map label uses the locale's language; the search box matches both languages and renders `primary / alt`.
 
 Airfields carry ICAO `name`, Hebrew `he`, and English `en` fields. Search matches all three, and the marker label shows ICAO plus the localized name.
 
 ## Airfield charts strings
 
-The charts viewer adds the following i18n keys (both `he/strings.js` and `en/strings.js`):
+The charts viewer adds the following i18n keys (English defaults in `docs/app/core.js`, Hebrew overrides in `docs/i18n/he/strings.js`):
 
 | Key | EN | HE |
 | --- | --- | --- |

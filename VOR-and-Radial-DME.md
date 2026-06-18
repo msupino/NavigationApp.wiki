@@ -4,7 +4,7 @@
 
 NavAid includes Israeli VOR/DME stations as a reference overlay and can compute magnetic radial + DME from a selected reference VOR to any route point.
 
-The data lives in `docs/vor.json`. Station identifiers, names and types come from the IAA eAIP radio-navigation list; frequencies and approximate antenna coordinates come from the OurAirports navaid dataset, with RAM filled from a NOTAM-level coordinate. Always verify current official eAIP data for operational use.
+The data lives in `docs/data/vor.json`. Station identifiers, names and types come from the IAA eAIP radio-navigation list; frequencies and approximate antenna coordinates come from the OurAirports navaid dataset, with RAM filled from a NOTAM-level coordinate. Always verify current official eAIP data for operational use.
 
 ## Controls
 
@@ -59,7 +59,7 @@ CSV export includes the displayed radial/DME values. The print layout is compres
 
 | Storage | Meaning |
 | --- | --- |
-| `navaid.showVor` | Whether VOR station markers are shown. |
+| `navaid.showVorStations` | Whether VOR station markers are shown (`navaid.showVor` is the migrated legacy key). |
 | `navaid.vorRef` | The selected global reference VOR ident. |
 | `state.legs[i].vorRef` | Optional per-leg reference VOR override, saved inside `navaid.route`. |
 

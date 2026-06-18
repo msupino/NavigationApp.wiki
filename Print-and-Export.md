@@ -6,7 +6,7 @@ NavAid produces four things you might want to save or print:
 
 1. A **PNG of the map + route**, framed for A3 or A4.
 2. A **flight plan table**, sent to your printer / saved as PDF.
-3. A **route file (JSON / GPX / PLN)** you can re-load, share, fly in a sim, or version-control.
+3. A **route file (JSON / GPX / PLN / FDR)** you can re-load, share, fly in a sim, or version-control.
 4. A **Google Earth tour (KML)** you can fly through.
 
 ## 1. PNG of the framed map
@@ -14,7 +14,7 @@ NavAid produces four things you might want to save or print:
 ### Setting the frame
 
 1. Click **A4** (or **A3**) in the **Print** section of the toolbar.
-2. Orientation comes from the inline **▭/▯** toggle next to A3 / A4 — click it to flip between landscape and portrait. Default is **portrait** and the choice persists across reloads.
+2. Orientation comes from the inline **▭/▯** toggle next to A3 / A4 — click it to flip between landscape and portrait. Default is **landscape** and the choice persists across reloads.
 3. A dashed page-frame rectangle appears on the map. **Drag** it to position your route inside it.
 4. Tap **A4** / **A3** again to clear the frame.
 
@@ -22,7 +22,7 @@ NavAid produces four things you might want to save or print:
 
 - Click **⬇ Save PNG**.
 - The chart + your route is composited at the chosen layer's **maximum practical native tile zoom** (e.g. z13 for CVFR), not the on-screen zoom - so the export is print-sharp even if your map view is zoomed out.
-- flight-maps.com tiles are pulled through `images.weserv.nl` to satisfy CORS. OSM and Esri tiles support CORS directly.
+- Export pulls each layer's CORS-enabled export tiles from `navaid-tiles.supino.org`; OSM and Esri tiles support CORS directly.
 - A `Saving...` indicator shows while tiles are being fetched and composited. Map interaction is locked during this async export so tiles and overlays stay aligned.
 
 ### Quality notes
@@ -52,6 +52,7 @@ The Flight Plan modal also has a **CSV** button that downloads the same table as
   - **JSON** — `route-<timestamp>.json` with the entire route + notes (NavAid native).
   - **GPX** — `route-<timestamp>.gpx` with one `<rtept>` per waypoint and per-leg altitude as `<ele>` (metres).
   - **PLN** — `route-<timestamp>.pln`, an MSFS / FSX flight plan (AceXML). One `<ATCWaypoint>` per waypoint (`Airport` type at known airfields, `User` elsewhere), a DMS `<WorldPosition>`, and departure / destination metadata. `AppVersionMajor` is **12** so Microsoft Flight Simulator 2024 accepts the file.
+  - **FDR** — `route-<timestamp>.fdr`, an X-Plane flight-data-recorder replay track.
 - **⬆ Import** — load **JSON, GPX, or PLN** (dispatched by file extension):
   - **JSON** — strict validation: all documented fields are required and correctly typed, `legs.length` must equal `waypoints.length - 1`, extras allowed.
   - **GPX** — reads `<rtept>` points.

@@ -36,7 +36,13 @@ Touch parity matches mouse for selection, dragging, pan, zoom, and toolbar contr
 | **?** | Open the in-app **keyboard-shortcuts cheat-sheet** (also reachable via the **Shortcuts** button in the toolbar footer). |
 | **Ctrl-Z / Cmd-Z** | Undo the last edit, move, or delete. |
 | **M** | Toggle the magnifying-glass loupe (zoomed view at the cursor). |
-| **+ / −** | While the loupe is open, adjust its zoom factor. |
+| **+ / − / =** | Zoom the map in / out (numpad ± too). While the magnifier is on, adjusts the loupe zoom instead. |
+| **F** | Fit route to view. |
+| **A** | Toggle add-waypoint mode. |
+| **N** | Toggle add-note mode. |
+| **C** | Clear the map (all waypoints and notes). |
+| **R** | Reverse route direction. |
+| **B** | Toggle show return path (both directions). |
 | **Esc** | Close the search overlay / modal; clear current selection / inspector; leave **Add** modes. |
 | **D** | Delete the selected waypoint or note (never deletes a frequency-change callout alone). |
 | **X** | Delete the frequency-change callout on the selected waypoint. |

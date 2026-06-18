@@ -13,14 +13,14 @@ NavAid persists everything under the `navaid.*` key prefix. There is no other st
 | `navaid.layer` | string | `"CVFR"` | Base layer. |
 | `navaid.bearing` | number string | `"0"` | Map rotation in degrees. |
 | `navaid.toolbarPos` | JSON `{ x, y }` | n/a | Toolbar screen position. |
-| `navaid.toolbarCollapsed` | `"0"` / `"1"` | `"1"` on phones, `"0"` desktop | Toolbar collapse state. |
+| `navaid.toolbarCollapsed` | `"0"` / `"1"` | `"0"` | Toolbar collapse state. |
 | `navaid.yellowAlpha` | number string | `"1"` | Label background opacity 0..1. |
-| `navaid.mapOpacity` | number string | `"1"` | Base-map brightness 0.1..1 on screen and in PNG export. |
+| `navaid.mapOpacity.v2` | number string | `"1"` | Base-map brightness 0.1..1 on screen and in PNG export. |
 | `navaid.wpSize` | number string | `"1"` | Waypoint circle / name multiplier 0.6..2.0. |
 | `navaid.legArrowSize` | number string | `"1"` | Leg info marker size multiplier 0.3..2.0. |
 | `navaid.showNavWP` | `"0"` / `"1"` | `"1"` | "Show Navigation Waypoints" toggle. |
 | `navaid.showAirfields` | `"0"` / `"1"` | `"1"` | "Show Airfields" toggle. |
-| `navaid.showVor` | `"0"` / `"1"` | `"0"` | "Show VOR stations" marker overlay toggle. Radial/DME readouts can still work when markers are hidden. |
+| `navaid.showVorStations` | `"0"` / `"1"` | `"0"` | "Show VOR stations" marker overlay toggle. Radial/DME readouts can still work when markers are hidden. `navaid.showVor` is a legacy key migrated once to this and removed. |
 | `navaid.vorRef` | string | `null` | Global reference VOR ident for map, inspector and Flight Plan radial/DME readouts. Removed when no VOR is selected. |
 | `navaid.showFreqChanges` | `"0"` / `"1"` | `"1"` | "Show/Add Freq Changes" overlay and linked lightning callouts. Replaces legacy `navaid.showCommChange`; old stored-off values are ignored. |
 | `navaid.showWpNames` | `"0"` / `"1"` | `"1"` | "Show Waypoint names" toggle. |
@@ -28,7 +28,7 @@ NavAid persists everything under the `navaid.*` key prefix. There is no other st
 | `navaid.showReturn` | `"0"` / `"1"` | `"0"` | "Show return path" toggle. |
 | `navaid.showMidLeg` | `"0"` / `"1"` | `"0"` | "Show leg dist" toggle. |
 | `navaid.highlightDiff` | `"0"` / `"1"` | `"0"` | "Highlight alt/speed diff" toggle. |
-| `navaid.sec.<id>` | `"0"` / `"1"` | `"0"` | Per-section expand/collapse state. `<id>` is one of `build`, `view`, `display`, `charts`, `export`, `print`. Accordion: opening one section sets the others to `"0"`. |
+| `navaid.sec.<id>` | `"0"` / `"1"` | `"0"` | Per-section expand/collapse state. `<id>` is one of `build`, `view`, `display`, `charts`, `export`, `print`, `sim`. Accordion: opening one section sets the others to `"0"`. |
 | `navaid.pageOrient` | `"portrait"` / `"landscape"` | `"portrait"` | Print page orientation, flipped via the ▭/▯ button next to A3 / A4. Saved on every flip; restored on boot. |
 | `navaid.aircraft` | JSON `{ gph, taxiGal }` | `{ gph: 8, taxiGal: 1.1 }` | Fuel calculator settings. Filled by the Flight Plan modal's Gallons per Hour + Taxi/T.O. (gal) inputs. |
 | `navaid.fpPos` | JSON `{ x, y }` | n/a | Flight-Plan modal screen position (draggable via the title bar). |

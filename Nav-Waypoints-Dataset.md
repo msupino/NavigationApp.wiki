@@ -4,15 +4,15 @@
 
 ## Overview
 
-`docs/nav-waypoints.json` is the file that powers the **Show Navigation Waypoints** overlay, nav-waypoint matches in the toolbar search box, and the snap-on-drop / snap-on-drag behavior on the map. It contains the 256 published Israeli VFR reporting points with their Hebrew and English names and WGS84 coordinates. The file is loaded once on first activation of the overlay or search, then cached by the service worker for offline use.
+`docs/data/nav-waypoints.json` is the file that powers the **Show Navigation Waypoints** overlay, nav-waypoint matches in the toolbar search box, and the snap-on-drop / snap-on-drag behavior on the map. It contains the 256 published Israeli VFR reporting points with their Hebrew and English names and WGS84 coordinates. The file is loaded once on first activation of the overlay or search, then cached by the service worker for offline use.
 
 ## Source
 
-The reporting points come from the official Israel **AIP / VFR chart published by CAAI** (the Civil Aviation Authority of Israel) — specifically the CVFR chart waypoint reference table (page 113, 2025 edition). NavAid extracts the reporting-point subset, normalises field names, and bundles it as a single JSON file at `docs/nav-waypoints.json`.
+The reporting points come from the official Israel **AIP / VFR chart published by CAAI** (the Civil Aviation Authority of Israel) — specifically the CVFR chart waypoint reference table (page 113, 2025 edition). NavAid extracts the reporting-point subset, normalises field names, and bundles it as a single JSON file at `docs/data/nav-waypoints.json`.
 
 ## File location
 
-`docs/nav-waypoints.json` — bundled with the deployed app, fetched lazily by the browser the first time the overlay or search is activated. URL pattern: `nav-waypoints.json?v=N` (this dataset fetch URL invalidates the service-worker cache when the dataset changes; it is separate from the `docs/index.html` cache-bust placeholders that Deploy rewrites automatically).
+`docs/data/nav-waypoints.json` — bundled with the deployed app, fetched lazily by the browser the first time the overlay or search is activated. URL pattern: `nav-waypoints.json?v=N` (this dataset fetch URL invalidates the service-worker cache when the dataset changes; it is separate from the `docs/index.html` cache-bust placeholders that Deploy rewrites automatically).
 
 ## Format
 
@@ -36,7 +36,7 @@ Field semantics:
 There are exactly 256 entries, verifiable from the repo root via:
 
 ```bash
-node -e 'console.log(JSON.parse(require("fs").readFileSync("docs/nav-waypoints.json","utf8")).waypoints.length)'
+node -e 'console.log(JSON.parse(require("fs").readFileSync("docs/data/nav-waypoints.json","utf8")).waypoints.length)'
 ```
 
 The file is unsorted — search and overlay code use linear scans (cheap at this size).
@@ -54,7 +54,7 @@ When the AIP changes or new reporting points are added by CAAI:
 
 1. Pull the latest CVFR chart / waypoint table from the official AIP — https://www.gov.il/en/Departments/Guides/aip-israel.
 2. Re-extract the reporting-point set and convert it to the format above. Keep `name` ALL-CAPS and `he` UTF-8.
-3. Replace `docs/nav-waypoints.json` in a PR.
+3. Replace `docs/data/nav-waypoints.json` in a PR.
 4. **Bump the dataset URL version** - increment `nav-waypoints.json?v=N` in the app defaults / locale strings so existing PWA installs re-fetch.
 5. Bump `CACHE = 'navaid-vN'` in `docs/sw.js` only if the service-worker logic itself changes.
 

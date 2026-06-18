@@ -38,7 +38,7 @@ So: open your route once **with internet** before you go flying; the tiles you'v
 
 ## Cache strategy
 
-NavAid's service worker (`docs/sw.js`) uses two caches:
+NavAid's service worker (`docs/sw.js`) uses one cache (`navaid-v5`) with two strategies:
 
 1. **Versioned app assets** — cache-first, with **sibling pruning**: when a new `?v=N` arrives for the same path, the old version is deleted. So the cache doesn't grow forever as you deploy new versions.
 2. **HTML navigations** - network-first with a cache fallback so a newly deployed `index.html` is picked up immediately on every visit. Deploy rewrites source `?v=` placeholders to the branch short SHA.

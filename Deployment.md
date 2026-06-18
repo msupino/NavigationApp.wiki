@@ -72,7 +72,7 @@ Sketch of `.github/workflows/deploy.yml`:
    4. Upload `site` as the Pages artifact.
 3. **Deploy job** (`needs: build`) — runs `actions/deploy-pages@v4`.
 
-`concurrency` uses `cancel-in-progress: true` (group `pages`), so a new push cancels any in-flight build and starts fresh.
+`concurrency` uses `cancel-in-progress: false` (group `pages`), so deploys are serialized/queued — the newest pending run wins and no in-flight publish is aborted.
 
 ### Review workflow
 
@@ -83,7 +83,7 @@ Sketch of `.github/workflows/deploy.yml`:
 `.github/workflows/ci.yml` runs on PRs, pushes to `main` / `dev`, and manual `workflow_dispatch`. The same lint checks are also part of `deploy.yml` (the build gate). The current lint job checks:
 
 - JS syntax via `node --check` for app scripts, service worker, and locale strings.
-- JSON parse for `docs/manifest.json` and `docs/nav-waypoints.json`.
+- JSON parse for `docs/manifest.json` and `docs/data/nav-waypoints.json`.
 - XML parse for `docs/sitemap.xml` and `docs/BingSiteAuth.xml`.
 - HTML well-formedness for `docs/index.html`, `docs/en/index.html`, and `docs/he/index.html`.
 - Cache-bust consistency: every `?v=` in `docs/index.html` must match.
@@ -93,7 +93,7 @@ Sketch of `.github/workflows/deploy.yml`:
 
 Source `docs/index.html` keeps a shared placeholder such as `?v=143`; authors do not bump it per commit. CI only enforces that all placeholders agree. Deploy rewrites those placeholders to the branch short SHA at upload time.
 
-Source `docs/core.js` keeps the stable app version `1.0`. Deploy appends the same short SHA, so users see values such as `v1.0-abc1234` in the toolbar. Do not manually increase the source version for each release.
+Source `docs/app/core.js` keeps the stable app version `1.0`. Deploy appends the same short SHA, so users see values such as `v1.0-abc1234` in the toolbar. Do not manually increase the source version for each release.
 
 Dataset fetch URLs inside the app, such as `nav-waypoints.json?v=3` and `airfields.json?v=1`, are separate from the `index.html` rewrite. Bump those only when the dataset itself changes.
 

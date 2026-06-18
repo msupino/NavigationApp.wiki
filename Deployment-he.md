@@ -85,7 +85,7 @@ git push origin dev
 `.github/workflows/ci.yml` רץ על PRs, דחיפות ל-`main` / `dev`, ו-`workflow_dispatch` ידני. אותן בדיקות lint הן גם חלק מ-`deploy.yml` (שער הבנייה). משימת ה-lint הנוכחית בודקת:
 
 - תחביר JS דרך `node --check` עבור סקריפטי האפליקציה, ה-service worker ומחרוזות השפה.
-- JSON parse עבור `docs/manifest.json` ו-`docs/nav-waypoints.json`.
+- JSON parse עבור `docs/manifest.json` ו-`docs/data/nav-waypoints.json`.
 - XML parse עבור `docs/sitemap.xml` ו-`docs/BingSiteAuth.xml`.
 - תקינות HTML עבור `docs/index.html`, `docs/en/index.html` ו-`docs/he/index.html`.
 - עקביות ביטול-מטמון: כל `?v=` ב-`docs/index.html` חייב להתאים.
@@ -95,7 +95,7 @@ git push origin dev
 
 מקור `docs/index.html` שומר מציין משותף כמו `?v=143`; כותבים לא מעלים אותו לכל commit. CI אוכף רק שכל המצייָנים מסכימים. הפריסה משכתבת מצייָנים אלו ל-short SHA של הענף בזמן ההעלאה.
 
-מקור `docs/core.js` שומר את גרסת האפליקציה היציבה `1.0`. הפריסה מצרפת את אותו short SHA, כך שמשתמשים רואים ערכים כמו `v1.0-abc1234` בסרגל הכלים. אל תעלו ידנית את גרסת המקור לכל שחרור.
+מקור `docs/app/core.js` שומר את גרסת האפליקציה היציבה `1.0`. הפריסה מצרפת את אותו short SHA, כך שמשתמשים רואים ערכים כמו `v1.0-abc1234` בסרגל הכלים. אל תעלו ידנית את גרסת המקור לכל שחרור.
 
 כתובות משיכת מאגר בתוך האפליקציה, כמו `nav-waypoints.json?v=3` ו-`airfields.json?v=1`, נפרדות משכתוב `index.html`. העלו אותן רק כשהמאגר עצמו משתנה.
 

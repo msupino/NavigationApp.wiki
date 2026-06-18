@@ -18,10 +18,10 @@ NavAid מציע מספר אפשרויות להדפסה וייצוא של המס�
 מבנה קובץ ה-JSON:
 ```json
 {
-  "waypoints": [{ "name": "WP1", "lat": 32.0, "lng": 34.8, "note": "", "color": "#4CAF50" }],
-  "legs": [{ "alt": 2000, "spd": 90, "note": "", "altColor": false, "spdColor": false }],
-  "notes": [{ "text": "", "lat": 32.1, "lng": 34.7, "shape": "square", "color": "#ff9800" }],
-  "magVar": -5
+  "waypoints": [{ "lat": 32.084, "lng": 34.778, "name": "TLV" }],
+  "legs": [{ "inboundAltitude": 3000, "outboundAltitude": 3000, "flightSpeed": 90,
+             "inLabel": { "a": 0, "p": 44 }, "outLabel": { "a": 0, "p": -44 } }],
+  "notes": [{ "lat": 32.55, "lng": 35.55, "text": "climb 4500ft", "color": "#ffd84a", "shape": "rect" }]
 }
 ```
 

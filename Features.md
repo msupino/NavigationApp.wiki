@@ -56,8 +56,8 @@ The selected layer is remembered across reloads. See [Map Layers](Map-Layers) fo
 
 ## Navigation waypoints and airfields
 
-- **Show Navigation Waypoints** overlays 256 Israeli VFR reporting points, each with Hebrew + English names.
-- **Show Airfields** overlays 16 published Israeli airfields as blue triangle markers.
+- **Show Navigation Waypoints** overlays 172 Israeli VFR reporting points, each with Hebrew + English names.
+- **Show Airfields** overlays 27 published Israeli airfields as blue triangle markers.
 - **Show VOR stations** overlays Israeli VOR/DME stations. The adjacent **VOR ref** selector chooses the reference used for radial/DME readouts, and stays available even when station markers are hidden.
 - **Show/Add Freq Changes** overlays known ATC-change reporting points with red rings. Matching route waypoints get editable lightning callouts with call sign and frequency text.
 - The **Legend** sits as a floating Leaflet control (bottom-left) showing airfield triangles, waypoint circles, and freq-change red rings.

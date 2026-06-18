@@ -34,7 +34,7 @@ Select a frequency callout to edit it in the inspector.
 | --- | --- |
 | **Waypoint** | The reporting point / route waypoint name. |
 | **Call sign** | Dropdown of allowed call signs for that waypoint. |
-| **Frequency** | Editable frequency. Choosing a call sign fills the default primary frequency, but you can override it. A **Template** row shows the catalog default whenever the current value differs, and a **↻** button resets the field back to that template. |
+| **Frequency** | Editable frequency. Choosing a call sign fills the default primary frequency, but you can override it. A **Default** row shows the catalog default whenever the current value differs, and a **↻** button resets the field back to that default. |
 
 The frequency field is a validated numeric MHz input: it accepts 118.000 – 136.975 (3-digit MHz, up to 3 decimals) and flags anything out of range as invalid instead of saving it.
 
@@ -44,19 +44,19 @@ In Hebrew, call-sign choices use the Hebrew label from the catalog when availabl
 
 The **📡 Freq table** button in the toolbar **Charts** section opens a standalone editor for your *local* frequency defaults — handy when a station's published frequency differs from the shipped catalog.
 
-- A searchable table lists every call sign with its **Template** (catalog default) and an editable **Override** column.
+- A searchable table lists each call sign in use (plus airfield Clearance/ATIS and VOR rows) with its **Default** (catalog) value and an editable **Override** column.
 - Type a new MHz value to override a call sign everywhere it is used on the map; overridden rows are highlighted and the override persists in `localStorage` under `navaid.commFreqOverrides`.
-- Each row has a **↻** reset, and **Restore originals** clears every override at once.
+- Each row has a **↻** reset, and **Restore originals** clears every override at once (call-sign, airfield Clearance/ATIS, and VOR).
 - Overrides are validated against the same 118 – 136.975 MHz range; invalid entries are marked and not saved.
 - Because overrides are keyed by call sign (not by waypoint), changing one here updates every callout that uses that station.
 
 ## Data source
 
-The deployed data lives in `docs/comm-change.json` in the app repository. It contains:
+The deployed data lives in `docs/data/comm-change.json` in the app repository. It contains:
 
 - A call-sign catalog with primary / secondary frequencies.
 - A per-waypoint list of allowed call signs.
-- 48 current comm-change points.
+- 52 current comm-change points.
 
 The repo also keeps human-readable summaries:
 

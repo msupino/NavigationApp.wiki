@@ -17,12 +17,18 @@ i18n/<lang>/strings.js
   └── sets window.S = { … } for i18n
 app/core.js
   └── window.NavAid namespace, map = L.map(...), helpers
+app/terrain.js
+  └── terrain grid + MSA (minimum safe altitude) helpers
 app/draw.js
   └── draw(), scheduleDraw() (rAF-coalesced)
 app/interact.js
   └── canvas overlay event handlers, hit-test, drag
 app/io.js
   └── save/load, exportPNG, flight plan, KML
+app/alt-pair-directions.js
+  └── altitude-pair direction helpers
+app/gdrive.js
+  └── optional Google Drive route library
 app/ui.js
   └── toolbar wiring, layer picker, rotate dial, bootstrap
 ```
@@ -85,7 +91,7 @@ Implemented in `io.js`:
 1. Snapshot the current page-frame geometry.
 2. Choose the target tile zoom: highest native zoom that keeps the rotated bounding box ≤ 10 000 × 10 000 px.
 3. Build a tile grid covering the rotated frame.
-4. Clip flight-maps.com tile requests to published chart bounds and fetch each tile (direct for OSM / Esri; via `images.weserv.nl` for flight-maps.com). HTTP 404 tiles are expected blanks and are skipped.
+4. Clip flight-maps.com tile requests to published chart bounds and fetch each tile (direct for OSM / Esri; via the `navaid-tiles.supino.org` export mirror for the chart layers). HTTP 404 tiles are expected blanks and are skipped.
 5. Composite tiles onto an offscreen canvas, honoring the Map opacity slider.
 6. Project + draw the overlay on top, including Navigation Waypoints and Airfields when enabled.
 7. Convert to a Blob, unlock map interaction, and trigger download.

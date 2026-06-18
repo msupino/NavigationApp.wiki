@@ -33,7 +33,7 @@ A **Total** row sums distance, time and fuel.
 Above the table:
 
 - **Gallons per Hour** — defaults to `8`; persisted to `localStorage['navaid.aircraft']`.
-- **Taxi/T.O. (gal)** — startup + taxi + takeoff allowance; defaults to `1.1`. Only added to the total when the origin waypoint matches an entry in `airfields.json` (by name OR by coordinates within ~100 m).
+- **Taxi and Takeoff (gal)** — startup + taxi + takeoff allowance; defaults to `1.1`. Only added to the total when the origin waypoint matches an entry in `airfields.json` (by name OR by coordinates within ~100 m).
 - **VOR** — optional reference VOR for Radial/DME columns. It syncs with the toolbar's **VOR ref** selector and persists to `navaid.vorRef`.
 
 ## Radial / DME
@@ -71,7 +71,7 @@ The return table also shows Radial/DME when a VOR is active, calculated to the s
 
 ## Closing
 
-- **Close** button.
+- **✕** icon in the modal corner.
 - **Esc** dismisses the Flight Plan modal (and any other open modal).
 
 ## Tips

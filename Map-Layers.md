@@ -2,7 +2,7 @@
 
 # Map Layers
 
-NavAid ships six base-map layers. Pick one with the **Layer** dropdown in the toolbar's **Map** section.
+NavAid ships six base-map layers. Pick one with the **Layer** dropdown in the toolbar's **View** section.
 
 | Layer | Source | Notes |
 | --- | --- | --- |

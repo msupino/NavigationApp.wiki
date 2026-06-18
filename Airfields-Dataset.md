@@ -4,7 +4,7 @@
 
 ## Overview
 
-`docs/airfields.json` powers the **Show Airfields** overlay, airfield matches in the toolbar search box, snap-on-drop / snap-on-drag near published airfields, and airfield rendering in PNG export. It is separate from `docs/nav-waypoints.json`.
+`docs/data/airfields.json` powers the **Show Airfields** overlay, airfield matches in the toolbar search box, snap-on-drop / snap-on-drag near published airfields, and airfield rendering in PNG export. It is separate from `docs/nav-waypoints.json`.
 
 The current dataset contains **16 `LL*`** Israeli airfields. They render as blue triangle markers, with ICAO + localized name labels at higher zoom. A route waypoint placed on the same coordinates hides the airfield marker by proximity.
 
@@ -18,7 +18,7 @@ The airfield list was assembled from the CAAI AIP `02-25` snapshot and cross-che
 
 ## File location
 
-`docs/airfields.json` - bundled with the deployed app and fetched lazily through `airfields.json?v=1` when the overlay, search, or snap logic needs it.
+`docs/data/airfields.json` - bundled with the deployed app and fetched lazily through `airfields.json?v=1` when the overlay, search, or snap logic needs it.
 
 The dataset is not the same thing as the BYOP PDFs under `byop/`; those PDFs live at the repo root and are not served by GitHub Pages.
 
@@ -63,7 +63,7 @@ The app validates every documented field and type. Extra fields are allowed for 
 
 ## BYOP plates
 
-The repo `docs/byop/` directory contains **141 PDFs** as regular git blobs, about **133 MB**, sourced from the CAAI AIP `02-25` snapshot.
+The repo `docs/byop/` directory contains **142 PDFs** as regular git blobs, about **97 MB**, sourced from the CAAI AIP `02-25` snapshot.
 
 They are **not served by GitHub Pages**. After a file is merged to `main`, direct PDF URLs use:
 
@@ -79,7 +79,7 @@ The PDFs are fetched via `fetch()` from the media CDN (CORS-enabled), wrapped in
 
 1. Refresh the source list from the latest CAAI AIP edition.
 2. Verify ARP coordinates, especially for entries that still come from secondary sources.
-3. Replace `docs/airfields.json` and keep all documented fields present.
+3. Replace `docs/data/airfields.json` and keep all documented fields present.
 4. Update `airfields.json?v=N` in the app strings/defaults when the dataset changes so installed PWAs refetch it.
 5. Update this page and `byop/README.md` if the BYOP pack or plate filenames change.
 

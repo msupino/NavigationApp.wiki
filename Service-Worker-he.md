@@ -9,7 +9,7 @@ NavAid משתמש ב-Service Worker (ב- `docs/sw.js`) לאפשר עבודה ב�
 
 ## אסטרטגיית מטמון
 
-ה-Service Worker משתמש בשני מטמונים נפרדים:
+ה-Service Worker משתמש במטמון יחיד עם שתי אסטרטגיות (network-first ל-HTML, cache-first לנכסים מגורסְים):
 
 ### 1. נכסי אפליקציה (מטמון-ראשון)
 

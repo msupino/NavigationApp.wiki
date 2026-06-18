@@ -7,8 +7,8 @@ NavAid is a small, opinionated project. Contributions are welcome — please kee
 ## Ground rules
 
 - **No build step**. Plain HTML / CSS / JavaScript. No bundler, no transpiler, no JSX, no TypeScript. If you need a build for your idea, NavAid is the wrong project.
-- **No new runtime dependencies** beyond Leaflet (CDN), the leaflet-rotate plugin (CDN), and `images.weserv.nl` (CORS proxy for chart tiles).
-- **Bilingual or nothing**. Every user-visible string lives in both `he/strings.js` and `en/strings.js`.
+- **No new runtime dependencies** beyond Leaflet (CDN), the leaflet-rotate plugin (CDN), and `navaid-tiles.supino.org` (export tile mirror for chart layers).
+- **Bilingual or nothing**. Every user-visible string lives in both `docs/i18n/he/strings.js` and `docs/i18n/en/strings.js`.
 - **Persist via `navaid.*` keys only**. Document new keys in [LocalStorage Schema](LocalStorage-Schema).
 - **Keep `?v=` placeholders consistent** in `docs/index.html`; CI enforces one shared value and Deploy rewrites it to the branch short SHA. Do not manually bump it per commit. Dataset fetch URLs such as `airfields.json?v=N` are bumped only when that dataset changes.
 - **`dev` is the default**. Push features to `dev`. Promote to `main` via PR when ready.
