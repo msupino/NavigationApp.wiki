@@ -4,6 +4,17 @@
 
 The authoritative changelog lives in [`CHANGELOG.md`](https://github.com/msupino/NavigationApp/blob/main/CHANGELOG.md) in the repo. Highlights since the HTML5 rewrite:
 
+## Weather section, IMS overlays, gist config, mobile shell
+
+- **Weather toolbar section** (before Simulator) groups SIGMET, wind (+ Fetch wind), the IMS PWX overlay, and the SIGWX viewer. See [Weather](Weather).
+- **IMS PWX wind/temperature overlay**: full-page chart georeferenced onto the map, by flight level (FL050/FL030) and valid time (Z), with a **Sign opacity** slider (default 60 %) + reset and a model-run readout. Mirrored hourly from IMS (CORS-blocked PDFs → PNGs on the `ims-data` branch) with retries and last-good retention.
+- **IMS SIGWX viewer**: significant-weather charts in an in-app image viewer by valid time; stays visible (and reports "unavailable") rather than hiding when a run can't fetch them.
+- **Runtime config from a gist**: `loadRemoteConfig` applies a `{ key: value }` gist over the baked-in tuning defaults at boot (cache-busted), so visual constants — including the IMS overlay opacity / offset / scale — can be tuned without a redeploy.
+- **More tunable constants**: live-aircraft size, go-to & satellite markers, profile axis/padding, alt-pair opacity, map-label min-zoom, and default wind dir/speed (now calm `000/0`).
+- **Waypoint inspector opens on release**: grabbing a waypoint highlights it but only opens the inspector on a clean click — dragging to reposition no longer pops the panel.
+- **Clear store** moved to the Edit section and now wipes the current route too (it used to re-persist on reload).
+- **Capacitor mobile shell** (`mobile/`): native iOS/Android wrapper around the web app.
+
 ## Staging — Keyboard shortcuts, cumulative-time kites, freq-change refinements
 
 - **Split route leg by double-click**: double-click an existing route leg to insert a blank `WP #` waypoint at that coordinate. The inserted waypoint is selected immediately; both new legs inherit the original leg's speed, altitude pair, return / one-way flags and per-leg VOR reference, with leg-marker offsets reset for the new geometry.

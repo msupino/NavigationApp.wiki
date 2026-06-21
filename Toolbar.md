@@ -10,13 +10,14 @@ Sections collapse to a single header row when closed; opening one closes the oth
 
 | Order | Section | Contents |
 |---|---|---|
-| 1 | **Edit** (✏️) | Add waypoint, Add note, Find, Reverse route, Undo, Clear map, Fit to screen, Reset all marker positions, Reset all waypoint names |
-| 2 | **View/Set** (👁) | Base layer + overlay toggles (nav-WP, airfields, VOR + VOR ref, SIGMET, waypoint names, cumulative time, drift lines, wind effect, freq changes, return path, mid-leg distance, highlight diff, keep kites inside leg, MSA, mandatory reports, snap to nearest), magnifier |
-| 3 | **Display** (👁) | Light mode + sliders: label opacity, map opacity, waypoint size, leg arrow size, leg line width, drift line width; Clear store |
+| 1 | **Edit** (✏️) | Add waypoint, Add note, Find, Reverse route, Undo, Clear map, Fit to screen, Reset all marker positions, Reset all waypoint names, Clear store |
+| 2 | **View/Set** (👁) | Base layer + overlay toggles (nav-WP, airfields, VOR + VOR ref, waypoint names, cumulative time, drift lines, freq changes, return path, mid-leg distance, highlight diff, keep kites inside leg, MSA, mandatory reports, snap to nearest), magnifier |
+| 3 | **Display** (👁) | Light mode + sliders: label opacity, map opacity, waypoint size, leg arrow size, leg line width, drift line width |
 | 4 | **Charts** (📋) | Templates, Flight plan, Freq table, Alt pairs, Airport charts |
 | 5 | **Export/import** (📤) | Export (JSON / GPX / PLN / FDR), Import (JSON / GPX / PLN), Saved routes, Share link, Open in Google Earth |
-| 6 | **Simulator** (✈) | Connect to simulator, sim URL, Follow aircraft, status |
-| 7 | **Print** (🖨) | A3 / A4 page frame, Landscape / Portrait toggle, Save PNG |
+| 6 | **Weather** (🌦) | Show SIGMET, Show wind + Fetch wind, IMS PWX wind/temp overlay, SIGWX charts viewer — see [Weather](Weather) |
+| 7 | **Simulator** (✈) | Connect to simulator, sim URL, Follow aircraft, status |
+| 8 | **Print** (🖨) | A3 / A4 page frame, Landscape / Portrait toggle, Save PNG |
 
 ## Edit
 
@@ -31,6 +32,7 @@ Sections collapse to a single header row when closed; opening one closes the oth
 | **⌖ Fit to screen** (F) | Zooms the map so all waypoints are visible (capped so two close waypoints don't snap to a tight view). |
 | **↺ Reset all marker positions** | Returns every leg's info-marker offset (heading / altitude / time kite) to its default spot. |
 | **↺ Reset all waypoint names** | Sets each name to its nearest reference point, or clears it when off-grid. |
+| **🗑 Clear store** (danger) | Wipes all NavAid data on this device — saved routes, the current route, and settings — after confirmation, then reloads clean. |
 
 ## View/Set
 
@@ -50,8 +52,6 @@ Sections collapse to a single header row when closed; opening one closes the oth
 | **Show leg distance** | A small distance badge in the middle of each leg. |
 | **Highlight altitude / speed diff** | Highlights legs whose altitude or speed differs from the adjacent leg. |
 | **Show mandatory reports** | Badges route waypoints that are mandatory (חובה) reporting points. |
-| **Show SIGMET** | Overlays active SIGMET areas. |
-| **Show wind effect** | Reveals wind direction / speed inputs and a Fetch-wind button; applies wind to leg headings / times. |
 | **Keep kites inside leg** | Constrains per-leg info markers (kites) to stay within their leg. |
 | **Show MSA** | Shows the minimum-safe-altitude row on each leg. |
 | **🔍 Magnifying glass** (M) | Opens a loupe at the cursor (opens at **1×** — detail only; raise its zoom slider to magnify). **+ / −** adjust the loupe zoom while it's on. See [Features](Features#magnifier). |
@@ -91,6 +91,18 @@ Sections collapse to a single header row when closed; opening one closes the oth
 | **💾 Saved routes** | Opens the route library to save / load / manage named routes. |
 | **🔗 Share** | Copies a shareable URL that encodes the route in the query string (≤ 64 waypoints). |
 | **✈️ Open in Google Earth** | Saves a `.kml` flythrough tour; prompts to open Pro (KML) or Web. See [Google Earth](Google-Earth). |
+
+## Weather
+
+Planning aids, layered on the map. Full detail in [Weather](Weather).
+
+| Control | What it does |
+|---|---|
+| **Show SIGMET** | Overlays active SIGMET hazard areas (Israel region) + a count readout; click to decode. Mirrored from NOAA AWC. |
+| **Show wind** | Per-leg wind arrows, route-wide wind readout, and the wind-triangle row in the leg inspector. Default route wind is calm (`000/0`, tunable). |
+| **Fetch wind** | Pulls forecast winds aloft and sets a per-leg wind (midpoint + altitude). |
+| **IMS wind/temp chart** | Overlays the IMS PWX wind/temperature chart — flight level (FL050/FL030), valid time (Z), **Sign opacity** slider (default 60 %) + reset, and the model-run time. |
+| **🌐 SIGWX charts** | Opens an in-app viewer for IMS significant-weather charts by valid time (no map overlay). |
 
 ## Simulator
 
