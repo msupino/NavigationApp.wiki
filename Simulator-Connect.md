@@ -29,11 +29,17 @@ The bridge exposes a JSON endpoint on `http://localhost:2020` by default.
 > { "latitude": 32.0, "longitude": 34.9, "altitude": 1500, "heading": 350, "ias": 90 }
 > ```
 
-### 2 — Open the Simulator section in NavAid
+### 2 — Open the Simulator panel in NavAid
 
-1. In the NavAid toolbar, click the **✈ Simulator** section header to expand it.
-2. Check **Connect to simulator** — NavAid starts polling every second.
+1. Click the small **✈ plane icon** in the toolbar footer (next to Terms /
+   Privacy) — it opens the Simulator panel.
+2. Click **Connect to simulator** — NavAid starts polling every second.
 3. The status indicator shows **✅ Connected** when data arrives, **⚠ No data** if the bridge is unreachable.
+
+The panel is a vertical menu of three buttons — **Connect to simulator**,
+**Follow aircraft**, **Center on aircraft** — plus the Bridge URL field and the
+status line. Connect and Follow show a green active state; Center flashes on
+click (green when it recenters, amber when there's no live position yet).
 
 ### 3 — Fly
 
@@ -44,7 +50,8 @@ Your aircraft appears on the map as a **red top-down airplane icon** that rotate
 | Control | Description |
 |---------|-------------|
 | **Bridge URL** | URL of the SimConnect HTTP endpoint. Default `http://localhost:2020`. Change this if your bridge runs on a different machine or port. |
-| **Follow aircraft** | When checked, the map re-centres every second to keep your aircraft in the middle of the screen. Zoom level is preserved. |
+| **Follow aircraft** | When active, the map re-centres every second to keep your aircraft in the middle of the screen. Zoom level is preserved. |
+| **Center on aircraft** | One-shot recenter on the live aircraft (distinct from continuous Follow). |
 
 ## Persistence
 
@@ -56,7 +63,7 @@ All simulator settings survive a page refresh:
 | Connected state | `navaid.simOn` |
 | Follow aircraft | `navaid.simFollow` |
 
-When **Connected** was on before the page was refreshed, NavAid automatically reconnects and re-opens the Simulator section on the next load.
+When **Connected** was on before the page was refreshed, NavAid automatically reconnects on the next load (open the footer ✈ panel to see the status).
 
 ## Troubleshooting
 

@@ -12,8 +12,9 @@ NavAid persists everything under the `navaid.*` key prefix. There is no other st
 | `navaid.lang` | `"he"` / `"en"` | `"he"` | Last chosen language. |
 | `navaid.layer` | string | `"CVFR"` | Base layer. |
 | `navaid.bearing` | number string | `"0"` | Map rotation in degrees. |
-| `navaid.toolbarPos` | JSON `{ x, y }` | n/a | Toolbar screen position. |
+| `navaid.toolbarPos.<lang>` / `navaid.toolbarPosDesktop.<lang>` | JSON `{ x, y }` | n/a | Toolbar screen position, **per language** (`.he` / `.en`) — RTL and LTR layouts mirror, so each keeps its own spot. |
 | `navaid.toolbarCollapsed` | `"0"` / `"1"` | `"0"` | Toolbar collapse state. |
+| `navaid.theme` | `"light"` / `"dark"` | `"light"` | Display theme — **defaults to light**; a stored choice wins. |
 | `navaid.yellowAlpha` | number string | `"1"` | Label background opacity 0..1. |
 | `navaid.mapOpacity.v2` | number string | `"1"` | Base-map brightness 0.1..1 on screen and in PNG export. |
 | `navaid.wpSize` | number string | `"1"` | Waypoint circle / name multiplier 0.6..2.0. |

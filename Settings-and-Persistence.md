@@ -12,7 +12,7 @@ Everything NavAid remembers across reloads lives in `localStorage` under the `na
 | `navaid.lang` | `"he"` / `"en"` | Last chosen language. |
 | `navaid.layer` | string | Base layer name (CVFR / Navigation / Low Alt / Helicopters / Satellite / OpenStreetMap). |
 | `navaid.bearing` | number | Map rotation in degrees. |
-| `navaid.toolbarPos` | `{ x, y }` | Toolbar screen position. |
+| `navaid.toolbarPos.<lang>` | `{ x, y }` | Toolbar screen position, per language (`.he` / `.en`) — the RTL/LTR layouts mirror, so each keeps its own dragged spot. |
 | `navaid.toolbarCollapsed` | `"0"` / `"1"` | Whether the toolbar is collapsed. |
 | `navaid.sec.<id>` | `"0"` / `"1"` | Expand/collapse state per toolbar section (`build`, `view`, `display`, `charts`, `export`, `print`, `sim`). |
 | `navaid.yellowAlpha` | number | Label background opacity (0..1). |

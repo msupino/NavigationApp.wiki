@@ -10,14 +10,17 @@ Sections collapse to a single header row when closed; opening one closes the oth
 
 | Order | Section | Contents |
 |---|---|---|
-| 1 | **Edit** (✏️) | Add waypoint, Add note, Find, Reverse route, Undo, Clear map, Fit to screen, Reset all marker positions, Reset all waypoint names, Clear store |
+| 1 | **Edit** (✏️) | Add waypoint, Add note, Find, Reverse route, Undo, Clear map, Fit to screen, Reset all marker positions, Reset all waypoint names, Clear local store |
 | 2 | **View/Set** (👁) | Base layer + overlay toggles (nav-WP, airfields, VOR + VOR ref, waypoint names, cumulative time, drift lines, freq changes, return path, mid-leg distance, highlight diff, keep kites inside leg, MSA, mandatory reports, snap to nearest), magnifier |
-| 3 | **Display** (👁) | Light mode + sliders: label opacity, map opacity, waypoint size, leg arrow size, leg line width, drift line width |
-| 4 | **Charts** (📋) | Templates, Flight plan, Freq table, Alt pairs, Airport charts |
+| 3 | **Display** (👁) | Light mode (default) + sliders: label opacity, map opacity, waypoint size, leg arrow size, leg line width, drift line width |
+| 4 | **Charts** (📋) | Templates, Flight plan, Freq table, Alt pairs, Airport charts, 🌐 SIGWX charts, 🌬 Wind/temp charts, 📋 NOTAM list |
 | 5 | **Export/import** (📤) | Export (JSON / GPX / PLN / FDR), Import (JSON / GPX / PLN), Saved routes, Share link, Open in Google Earth |
-| 6 | **Weather** (🌦) | Show SIGMET, Show wind + Fetch wind, IMS PWX wind/temp overlay, SIGWX charts viewer — see [Weather](Weather) |
-| 7 | **Simulator** (✈) | Connect to simulator, sim URL, Follow aircraft, status |
-| 8 | **Print** (🖨) | A3 / A4 page frame, Landscape / Portrait toggle, Save PNG |
+| 6 | **Information** (ℹ️) | Show SIGMET, Show NOTAMs (+ timeline), Show wind effect + Fetch wind, Show wind field, Show wind/temp (PWX), Show SIGWX — see [Information](Weather) |
+| 7 | **Print** (🖨) | A3 / A4 page frame, Landscape / Portrait toggle, Save PNG |
+
+The **Simulator** is no longer a section — it's a small ✈ icon in the toolbar
+footer (next to Terms / Privacy) that opens the [Simulator](Simulator-Connect)
+panel.
 
 ## Edit
 
@@ -32,7 +35,7 @@ Sections collapse to a single header row when closed; opening one closes the oth
 | **⌖ Fit to screen** (F) | Zooms the map so all waypoints are visible (capped so two close waypoints don't snap to a tight view). |
 | **↺ Reset all marker positions** | Returns every leg's info-marker offset (heading / altitude / time kite) to its default spot. |
 | **↺ Reset all waypoint names** | Sets each name to its nearest reference point, or clears it when off-grid. |
-| **🗑 Clear store** (danger) | Wipes all NavAid data on this device — saved routes, the current route, and settings — after confirmation, then reloads clean. |
+| **🗑 Clear local store** (danger) | Wipes all NavAid data on this device — saved routes, the current route, and settings — after confirmation, then reloads clean. |
 
 ## View/Set
 
@@ -62,7 +65,7 @@ Sections collapse to a single header row when closed; opening one closes the oth
 
 | Control | Effect |
 |---|---|
-| **Light mode** | Switches the toolbar and panels to a light theme. |
+| **Light mode** | Light theme is the **default**; this toggles dark ⇄ light (persisted to `navaid.theme`). |
 | **Label opacity** | Background opacity of waypoint and leg labels. |
 | **Map opacity** | Brightness of the base-map tiles (on screen and in PNG export). |
 | **Waypoint size** | Scale of the waypoint circle and name label. |
@@ -81,6 +84,9 @@ Sections collapse to a single header row when closed; opening one closes the oth
 | **📡 Freq table** | Searchable editor for local frequency defaults — override any call sign's frequency, reset a row, or restore originals. See [Frequency Changes](Frequency-Changes). |
 | **🧭 Alt pairs** | Searchable table of the learned CVFR altitude pairs; Copy JSON to clipboard. |
 | **🗺️ Airport charts** | Charts modal: accordion of airfields, each expands to plates grouped by category (Approach / SID / STAR / Ground / VFR / Other). Click a plate to open the in-app PDF viewer. |
+| **🌐 SIGWX charts** | In-app viewer for the IMS significant-weather chart by valid time. |
+| **🌬 Wind/temp charts** | In-app viewer for the IMS PWX wind/temp chart by flight level + valid time. |
+| **📋 NOTAM list** | Full active-NOTAM text list (decoded, with a Raw toggle). Appears once NOTAM data loads. |
 
 ## Export/import
 
@@ -92,25 +98,30 @@ Sections collapse to a single header row when closed; opening one closes the oth
 | **🔗 Share** | Copies a shareable URL that encodes the route in the query string (≤ 64 waypoints). |
 | **✈️ Open in Google Earth** | Saves a `.kml` flythrough tour; prompts to open Pro (KML) or Web. See [Google Earth](Google-Earth). |
 
-## Weather
+## Information
 
-Planning aids, layered on the map. Full detail in [Weather](Weather).
+Planning aids, layered on the map. Full detail in [Information](Weather).
 
 | Control | What it does |
 |---|---|
 | **Show SIGMET** | Overlays active SIGMET hazard areas (Israel region) + a count readout; click to decode. Mirrored from NOAA AWC. |
-| **Show wind** | Per-leg wind arrows, route-wide wind readout, and the wind-triangle row in the leg inspector. Default route wind is calm (`000/0`, tunable). |
+| **Show NOTAMs** | Overlays active Israel-FIR NOTAMs (areas / lines / airport badges); click to read (decoded, with Raw toggle). Timeline slider scrubs by time; full list in **Charts**. Source: autorouter. |
+| **Show wind effect** | Per-leg wind arrows, route-wide wind readout, wind-triangle row in the leg inspector. Default route wind is calm (`000/0`, tunable). |
 | **Fetch wind** | Pulls forecast winds aloft and sets a per-leg wind (midpoint + altitude). |
-| **IMS wind/temp chart** | Overlays the IMS PWX wind/temperature chart — flight level (FL050/FL030), valid time (Z), **Sign opacity** slider (default 60 %) + reset, and the model-run time. |
-| **🌐 SIGWX charts** | Opens an in-app viewer for IMS significant-weather charts by valid time (no map overlay). |
+| **Show wind field** | Animated live winds-aloft field (~3000 ft) with altitude / time / opacity. |
+| **Show wind/temp** | Overlays the IMS PWX chart — all flight levels (FL030–FL180, default FL030), valid time auto-set to nearest now, opacity slider. |
+| **Show SIGWX** | Overlays the IMS low-level significant-weather chart (map panel + table + header), base layer shows through in dark mode. |
 
-## Simulator
+## Simulator (footer ✈ icon)
+
+Opened from the small plane icon in the toolbar footer — a vertical panel:
 
 | Control | What it does |
 |---|---|
-| **Connect to simulator** | Polls a local SimConnect bridge (e.g. Little NavMap / cvfr-bridge) for live aircraft position. |
-| **Sim URL** | Bridge address (default `http://localhost:2020`). |
-| **Follow aircraft** | Keeps the map centred on the live aircraft position. |
+| **Connect to simulator** | Polls a local SimConnect bridge (e.g. Little NavMap / cvfr-bridge) for live aircraft position. Green when active. |
+| **Bridge URL** | Bridge address (default `http://localhost:2020`). |
+| **Follow aircraft** | Keeps the map centred on the live aircraft. Green when active. |
+| **Center on aircraft** | One-shot recenter; flashes on click. |
 
 ## Print
 
