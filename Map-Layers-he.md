@@ -9,10 +9,10 @@
 | שכבה | מקור | הערות |
 | --- | --- | --- |
 | **CVFR** | flight-maps.com | ברירת מחדל. מפת ה-VFR המשולבת לישראל עם מרחב אווירי, אמצעי ניווט ותבליט. |
-| **Navigation** | flight-maps.com | סדרת מפות בדגש ניווט. |
-| **Low Alt** | flight-maps.com | מפת גובה נמוך לכלי טיס קלים. |
-| **Helicopters** | flight-maps.com | מפה רלוונטית למסוקים. |
-| **Satellite** | Esri World Imagery | תצלום לוויין, ללא תוויות. |
+| **ניווט** | flight-maps.com | סדרת מפות בדגש ניווט. |
+| **גובה נמוך** | flight-maps.com | מפת גובה נמוך לכלי טיס קלים. |
+| **מסוקים** | flight-maps.com | מפה רלוונטית למסוקים. |
+| **לוויין** | Esri World Imagery | תצלום לוויין, ללא תוויות. |
 | **OpenStreetMap** | openstreetmap.org | מפת בסיס של כבישים/ערים. |
 
 ## שמירה
