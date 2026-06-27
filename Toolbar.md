@@ -15,7 +15,7 @@ Sections collapse to a single header row when closed; opening one closes the oth
 | 3 | **Display** (👁) | Light mode (default) + sliders: label opacity, map opacity, waypoint size, leg arrow size, leg line width, drift line width |
 | 4 | **Charts** (📋) | Templates, Flight plan, Freq table, Alt pairs, Airport charts, 🌐 SIGWX charts, 🌬 Wind/temp charts, 📋 NOTAM list |
 | 5 | **Export/import** (📤) | Export (JSON / GPX / PLN / FDR), Import (JSON / GPX / PLN), Saved routes, Share link, Open in Google Earth |
-| 6 | **Information** (ℹ️) | Show SIGMET, Show NOTAMs (+ timeline), Show wind effect + Fetch wind, Show wind field, Show wind/temp (PWX), Show SIGWX — see [Information](Weather) |
+| 6 | **Extra layers** (🗂) | Show SIGMET, Show NOTAMs (+ timeline), Show wind effect + Fetch wind, Show wind field, Show wind/temp (PWX), Show SIGWX — see [Extra layers](Extra-Layers) |
 | 7 | **Print** (🖨) | A3 / A4 page frame, Landscape / Portrait toggle, Save PNG |
 
 The **Simulator** is no longer a section — it's a small ✈ icon in the toolbar
@@ -98,9 +98,9 @@ panel.
 | **🔗 Share** | Copies a shareable URL that encodes the route in the query string (≤ 64 waypoints). |
 | **✈️ Open in Google Earth** | Saves a `.kml` flythrough tour; prompts to open Pro (KML) or Web. See [Google Earth](Google-Earth). |
 
-## Information
+## Extra layers
 
-Planning aids, layered on the map. Full detail in [Information](Weather).
+Planning aids, layered on the map. Full detail in [Extra layers](Extra-Layers).
 
 | Control | What it does |
 |---|---|

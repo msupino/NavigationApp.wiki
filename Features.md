@@ -16,7 +16,7 @@ The toolbar (top-left, draggable) is grouped into collapsible sections:
 | **View** (👁) | Base layer, Show Nav-WP / Show Airfields / Show VOR stations + VOR ref / Show/Add Freq Changes, **Show cumulative time**, **Show drift lines**, **Show mandatory reports**, **Force snap**, **magnifier**, legend, Show return path, Show leg dist, Highlight diff |
 | **Charts** (📋) | **Route templates**, flight plan table (+ CSV export), frequency-defaults table, altitude-pairs table, airport approach charts viewer, **SIGWX charts**, **wind/temp charts**, **NOTAM list** |
 | **Export** (📤) | Export / import JSON / GPX / PLN, ✈️ Google Earth, 🔗 share link |
-| **Information** (ℹ️) | Show SIGMET, **Show NOTAMs** (areas/lines/badges, decoded text, timeline), Show wind effect + Fetch wind, **Show wind field** (live), **Show wind/temp** (PWX, FL030–FL180), **Show SIGWX** — see [Information](Weather) |
+| **Extra layers** (🗂) | Show SIGMET, **Show NOTAMs** (areas/lines/badges, decoded text, timeline), Show wind effect + Fetch wind, **Show wind field** (live), **Show wind/temp** (PWX, FL030–FL180), **Show SIGWX** — see [Extra layers](Extra-Layers) |
 | **Simulator** (✈) | Footer ✈ icon → panel: live aircraft from SimConnect bridge, heading-rotated icon, **Connect / Follow / Center** — see [Simulator Connect](Simulator-Connect) |
 | **Display** (👁) | **Light mode (default)**, waypoint name visibility, label transparency, map opacity, waypoint size, leg arrow size, **leg line width**, **drift line width** |
 | **Print** (🖨) | A3 / A4 page frame + ▭/▯ orientation toggle + Save PNG |

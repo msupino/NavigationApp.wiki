@@ -4,9 +4,25 @@
 
 The authoritative changelog lives in [`CHANGELOG.md`](https://github.com/msupino/NavigationApp/blob/main/CHANGELOG.md) in the repo. Highlights since the HTML5 rewrite:
 
+## Extra layers menu + uniform toolbar look
+
+- **Renamed** the *Weather* → *Information* → **🗂 Extra layers** section. Every
+  map layer (SIGMET, NOTAM, wind effect, wind field, wind/temp PWX, SIGWX) is now
+  a uniform card: a **Show …** toggle on top, controls below, identical spacing
+  and slider widths. See [Extra layers](Extra-Layers).
+- **One look for every menu**: all section dropdowns share the same button /
+  card style — left-aligned, flat in dark mode, bordered in light. The Export
+  menu is no longer centre-aligned and the Extra-layers cards no longer show a
+  stray border in dark mode.
+- **NOTAM list filter** by airfield or global (FIR); clicking a NOTAM in the list
+  pans/zooms to it and blinks it on the map.
+- **Time sliders matched**: the NOTAM timeline and wind-field time slider read the
+  same — `+Nh · HH:MMZ` (bare clock at 0); a fixed-width slider no longer resizes
+  as its value changes.
+
 ## Weather section, IMS overlays, gist config, mobile shell
 
-- **Weather toolbar section** (before Simulator) groups SIGMET, wind (+ Fetch wind), the IMS PWX overlay, and the SIGWX viewer. See [Weather](Weather).
+- **Weather toolbar section** (before Simulator) groups SIGMET, wind (+ Fetch wind), the IMS PWX overlay, and the SIGWX viewer. See [Extra layers](Extra-Layers).
 - **IMS PWX wind/temperature overlay**: full-page chart georeferenced onto the map, by flight level (FL050/FL030) and valid time (Z), with a **Sign opacity** slider (default 60 %) + reset and a model-run readout. Mirrored hourly from IMS (CORS-blocked PDFs → PNGs on the `ims-data` branch) with retries and last-good retention.
 - **IMS SIGWX viewer**: significant-weather charts in an in-app image viewer by valid time; stays visible (and reports "unavailable") rather than hiding when a run can't fetch them.
 - **Runtime config from a gist**: `loadRemoteConfig` applies a `{ key: value }` gist over the baked-in tuning defaults at boot (cache-busted), so visual constants — including the IMS overlay opacity / offset / scale — can be tuned without a redeploy.

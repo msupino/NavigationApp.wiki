@@ -1,14 +1,21 @@
-🇮🇱 [עברית](Weather-he)
+🇮🇱 [עברית](Extra-Layers-he)
 
-# Information (weather, NOTAMs & overlays)
+# Extra layers (weather, NOTAMs & overlays)
 
-These tools live in the toolbar's **Information** section (formerly *Weather*).
-They are planning aids layered on top of the route — none of them change the
-route itself. The original IMS charts (SIGWX, wind/temp) open from the
-**Charts** section; the on-map overlays toggle here in **Information**.
+These tools live in the toolbar's **🗂 Extra layers** section. They are planning
+aids layered on top of the route — none of them change the route itself. The
+original IMS charts (SIGWX, wind/temp) open from the **Charts** section; the
+on-map overlays toggle here in **Extra layers**.
+
+Every layer is a uniform card: a **Show …** toggle on top, its controls
+(sliders / selects) below, with identical spacing and widths across all of
+them. The cards render flat in dark mode and bordered in light, matching every
+other toolbar menu.
 
 > All map-layer toggles read consistently: **Show SIGMET**, **Show NOTAMs**,
 > **Show wind effect**, **Show wind field**, **Show wind/temp**, **Show SIGWX**.
+
+![Extra layers menu](img/07-extra-layers.jpg)
 
 ## SIGMET
 
