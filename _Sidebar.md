@@ -3,6 +3,7 @@
 **For pilots**
 - [Quick Start](Quick-Start)
 - [Features](Features)
+- [AI Assistant](AI-Assistant)
 - [User Guide](User-Guide)
 - [Frequency Changes](Frequency-Changes)
 - [VOR and Radial/DME](VOR-and-Radial-DME)
@@ -39,6 +40,7 @@
 **לטייסים**
 - [התחלה מהירה](Quick-Start-he)
 - [תכונות](Features-he)
+- [עוזר AI](AI-Assistant-he)
 - [מדריך למשתמש](User-Guide-he)
 - [שינויי תדר](Frequency-Changes-he)
 - [VOR ו-Radial/DME](VOR-and-Radial-DME-he)

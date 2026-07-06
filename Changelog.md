@@ -4,6 +4,24 @@
 
 The authoritative changelog lives in [`CHANGELOG.md`](https://github.com/msupino/NavigationApp/blob/main/CHANGELOG.md) in the repo. Highlights since the HTML5 rewrite:
 
+## AI assistant (BYOK chat)
+
+- **New [AI Assistant](AI-Assistant)** — a 💬 chat panel that answers questions
+  and plans routes in plain language using your own LLM key. Runs fully in the
+  browser (no backend); the key stays local.
+- **Four providers**: Google Gemini (free tier), Anthropic (Claude), OpenRouter,
+  and DeepSeek — provider-agnostic adapters over one tool layer; per-provider
+  key/model.
+- **Tooling over the app**: NOTAMs, weather, airfield/VOR lookups, full per-leg
+  route detail, and route building/editing. Route planning follows real CVFR
+  routing — a curated template, else the published leg network (reporting points
+  inserted) — and never draws a "direct" leg that isn't an actual route.
+- **Tiered safety**: reads are free, route edits apply immediately but are
+  Undo-able, and save asks for confirmation; the assistant never invents a
+  NOTAM/weather/frequency (planning aid only).
+- **Movable UI**: launcher docked in the bottom-right control column; the panel
+  is draggable and resizable, with position/size remembered.
+
 ## Extra layers menu + uniform toolbar look
 
 - **Renamed** the *Weather* → *Information* → **🗂 Extra layers** section. Every

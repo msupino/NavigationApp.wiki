@@ -34,6 +34,12 @@ NavAid persists everything under the `navaid.*` key prefix. There is no other st
 | `navaid.aircraft` | JSON `{ gph, taxiGal }` | `{ gph: 8, taxiGal: 1.1 }` | Fuel calculator settings. Filled by the Flight Plan modal's Gallons per Hour + Taxi/T.O. (gal) inputs. |
 | `navaid.fpPos` | JSON `{ x, y }` | n/a | Flight-Plan modal screen position (draggable via the title bar). |
 | `navaid.commFreqOverrides` | JSON `{ [callSignId]: freq }` | n/a | Local frequency overrides per call sign, set via the inspector or the **📡 Freq table**. Keys are upper-cased call-sign IDs; values are validated MHz strings. Removed entirely when the last override is cleared. |
+| `navaid.ai.provider` | string | `"gemini"` | Active [AI Assistant](AI-Assistant) LLM provider (`gemini` / `anthropic` / `openrouter` / `deepseek`). |
+| `navaid.ai.key.<provider>` | string | n/a | The user's own API key per provider (BYOK). Sent only to that provider; never to a NavAid server. |
+| `navaid.ai.model.<provider>` | string | per provider | Model id per provider (defaults `gemini-2.5-flash` / `claude-sonnet-5` / `openai/gpt-4o-mini` / `deepseek-chat`). |
+| `navaid.ai.baseUrl` | string | n/a | Base-URL override for the OpenAI-compatible providers (OpenRouter / DeepSeek), e.g. a CORS proxy. |
+| `navaid.ai.panelPos` | JSON `{ x, y }` | n/a | Dragged position of the assistant panel. |
+| `navaid.ai.panelSize` | JSON `{ w, h }` | n/a | Resized size of the assistant panel. |
 
 `sessionStorage` (per-tab, cleared on tab close):
 
