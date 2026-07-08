@@ -26,8 +26,9 @@
 - [Flight Plan](Flight-Plan) - using the Plan modal, editable speeds and altitudes
 - [Print and Export](Print-and-Export) - A3/A4 frames, PNG, JSON, Google Earth
 - [Google Earth](Google-Earth) - KML tour with per-leg altitudes, how to fly the route
+- [GPS Track Recording](GPS-Track-Recording) - record the flown path, show live location, one-at-a-time track overlays
 - [Bilingual UI](Bilingual-UI) - Hebrew + English, RTL handling, language picker
-- [Offline and PWA](Offline-and-PWA) - install on phone, use without internet
+- [Offline and PWA](Offline-and-PWA) - install on phone, use without internet, offline map packs, Android APK
 - [Settings and Persistence](Settings-and-Persistence) - what's saved, where, and how to reset
 - [Keyboard and Touch](Keyboard-and-Touch) - shortcuts, drag, snap, long-press
 - [FAQ and Troubleshooting](FAQ-and-Troubleshooting)
@@ -57,7 +58,10 @@
 - **Map rotation** with a Google-Earth-style 360° dial.
 - High-resolution **PNG export** matching A3 / A4 print frames at 1:250 000.
 - **Google Earth** KML tour export with per-leg altitudes.
-- **Offline-capable PWA** - installable on iOS, Android, desktop.
+- **GPS track recording** — record the flown path (with lock-screen recording on Android), saved as a track overlay and exportable as GPX.
+- **Offline map packs** — pre-download a chart layer so the map works with no internet at all.
+- **Google Drive sync** — optional backup of saved routes to your own private Drive app-data area.
+- **Offline-capable PWA** - installable on iOS, Android, desktop; also a self-updating Android APK.
 - **No login, no tracking** beyond Google Analytics page-views, no server side.
 
 ## Visual tour

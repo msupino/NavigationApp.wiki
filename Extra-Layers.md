@@ -101,6 +101,26 @@ prog-chart on the map by valid time (also auto-set to nearest now).
 The original full chart opens from **Charts → 🌐 SIGWX charts** (image viewer by
 valid time).
 
+## LSA bubbles (Low Alt layer)
+
+Toggle **Show LSA bubbles** to overlay LSA airspace areas — "bubbles" — as
+filled rings under the waypoints. This control only appears on the **Low Alt**
+base layer; the bubbles exist nowhere else, so on other layers the toggle is
+hidden. The toggle defaults **on** and its state is remembered.
+
+- **Legend colours** — matching the official chart:
+  - **always** = green outline + pale-green fill (in force every day);
+  - **weekend** = black outline + tan fill (in force on the Israel weekend,
+    Fri–Sat, only).
+- **Named bubbles** — a bubble's name is drawn at its centroid once you're
+  zoomed in enough to read it (Hebrew name on the Hebrew UI, English otherwise).
+- **📋 LSA bubbles** — a list button in the **Charts** section (shown only while
+  the overlay is on and areas have loaded on the Low Alt layer). It opens a list
+  of the bubbles (weekend ones tagged); **click a row to zoom to that bubble**,
+  which flashes amber briefly so you can spot it.
+
+The bubble data comes from `data/lsa-areas.json`.
+
 ## Notes
 
 - IMS / NOAA / autorouter / Eurocontrol data is advisory and may lag; always

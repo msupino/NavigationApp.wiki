@@ -36,6 +36,27 @@ After the first online load:
 
 So: open your route once **with internet** before you go flying; the tiles you've seen will be available offline. Tiles you haven't visited won't be.
 
+## Offline map packs (pre-download the chart)
+
+The passive tile cache above only holds tiles you happened to view. To make a
+chart fully usable with **no internet at all**, pre-download the whole thing:
+
+- **⬇ Download offline maps** — in the toolbar's **Charts** section (shown only
+  when a flight-maps.com chart layer is selected — CVFR / Navigation / Low Alt /
+  Helicopters; not Satellite / OSM). It fetches the current chart layer's tiles
+  for the whole published chart extent at zoom 7–13 (full native detail) into a
+  dedicated offline cache. Before it starts, a prompt shows the approximate size.
+- **Progress + cancel** — while downloading, the button shows a percentage and
+  a saved-tile count; **tap it again to cancel**.
+- **🗑 Delete offline maps** — removes the downloaded pack. A status line shows
+  the number of offline tiles currently stored.
+
+Once a pack exists, the service worker serves the map's normal tile requests
+**cache-first**, so the chart draws with the network off. Packs survive
+service-worker upgrades. This is a separate mechanism from the passive tile
+cache and from the PWA app-shell cache described above — you can download packs
+for more than one chart layer by switching layer and downloading each.
+
 ## Cache strategy
 
 NavAid's service worker (`docs/sw.js`) uses one cache (`navaid-v5`) with two strategies:
@@ -57,6 +78,29 @@ If you suspect a stuck cache:
 ## Storage
 
 PWA install doesn't move your data. Your route, settings, and toolbar position live in `localStorage` (key prefix `navaid.*`) regardless of how you launched the app. See [Settings and Persistence](Settings-and-Persistence).
+
+## Mobile app (Android APK)
+
+Besides installing the PWA, NavAid also ships as a native **Android APK**,
+available from the repo's [GitHub Releases](https://github.com/msupino/NavigationApp/releases).
+
+- It's a thin **Capacitor shell** that loads the **live site**
+  (`https://navaid.supino.org`), so the installed app **updates itself with
+  every web deploy** — you don't reinstall for normal updates.
+- On top of the web app it adds:
+  - **lock-screen GPS recording** — an Android foreground service keeps
+    [GPS track recording](GPS-Track-Recording) and live location running while
+    the phone is locked;
+  - **offline map packs** — the same *Download offline maps* feature above;
+  - **native Google Drive sign-in** — the [Drive sync](Features#google-drive-sync)
+    uses the platform's native Google Sign-In (the browser OAuth popup is blocked
+    inside a WebView).
+
+To install: download the APK asset from a release and open it (you may need to
+allow installing from your browser / file manager). Building the shell yourself
+is documented in the repo's
+[`mobile/README.md`](https://github.com/msupino/NavigationApp/blob/main/mobile/README.md).
+An iOS project exists too but is not distributed.
 
 ## Privacy
 

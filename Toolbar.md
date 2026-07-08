@@ -13,9 +13,9 @@ Sections collapse to a single header row when closed; opening one closes the oth
 | 1 | **Edit** (✏️) | Add waypoint, Add note, Find, Reverse route, Undo, Clear map, Fit to screen, Reset all marker positions, Reset all waypoint names, Clear local store |
 | 2 | **View/Set** (👁) | Base layer + overlay toggles (nav-WP, airfields, VOR + VOR ref, waypoint names, cumulative time, drift lines, freq changes, return path, mid-leg distance, highlight diff, keep kites inside leg, MSA, mandatory reports, snap to nearest), magnifier |
 | 3 | **Display** (👁) | Light mode (default) + sliders: label opacity, map opacity, waypoint size, leg arrow size, leg line width, drift line width |
-| 4 | **Charts** (📋) | Templates, Flight plan, Freq table, Alt pairs, Airport charts, 🌐 SIGWX charts, 🌬 Wind/temp charts, 📋 NOTAM list |
-| 5 | **Export/import** (📤) | Export (JSON / GPX / PLN / FDR), Import (JSON / GPX / PLN), Saved routes, Share link, Open in Google Earth |
-| 6 | **Extra layers** (🗂) | Show SIGMET, Show NOTAMs (+ timeline), Show wind effect + Fetch wind, Show wind field, Show wind/temp (PWX), Show SIGWX — see [Extra layers](Extra-Layers) |
+| 4 | **Charts** (📋) | Templates, Flight plan, Freq table, Alt pairs, Airport charts, 🌐 SIGWX charts, 🌬 Wind/temp charts, 📋 NOTAM list, 📋 LSA bubbles (Low Alt only), ⬇ Download / 🗑 Delete offline maps (chart layers only) |
+| 5 | **Export/import** (📤) | Export (JSON / GPX / PLN / FDR), Import (JSON / GPX / PLN), Saved routes (+ Sync with Google Drive), Share link, Open in Google Earth |
+| 6 | **Extra layers** (🗂) | Show SIGMET, Show NOTAMs (+ timeline), Show wind effect + Fetch wind, Show wind field, Show wind/temp (PWX), Show SIGWX, Show LSA bubbles (Low Alt only) — see [Extra layers](Extra-Layers) |
 | 7 | **Print** (🖨) | A3 / A4 page frame, Landscape / Portrait toggle, Save PNG |
 
 The **Simulator** is no longer a section — it's a small ✈ icon in the toolbar
@@ -87,6 +87,8 @@ panel.
 | **🌐 SIGWX charts** | In-app viewer for the IMS significant-weather chart by valid time. |
 | **🌬 Wind/temp charts** | In-app viewer for the IMS PWX wind/temp chart by flight level + valid time. |
 | **📋 NOTAM list** | Full active-NOTAM text list (decoded, with a Raw toggle). Appears once NOTAM data loads. |
+| **📋 LSA bubbles** | Lists the LSA airspace bubbles; click one to zoom to it. Only shown on the **Low Alt** layer while **Show LSA bubbles** is on. See [Extra layers](Extra-Layers#lsa-bubbles-low-alt-layer). |
+| **⬇ Download offline maps** | Pre-downloads the current chart layer's tiles (zoom 7–13) so the map works with no internet; tap again to cancel; shows progress + a stored-tile count. **🗑 Delete offline maps** removes the pack. Chart layers only (CVFR / Navigation / Low Alt / Helicopters). See [Offline and PWA](Offline-and-PWA#offline-map-packs-pre-download-the-chart). |
 
 ## Export/import
 
@@ -94,7 +96,7 @@ panel.
 |---|---|
 | **⬇ Export** | A format dropdown — **JSON** (NavAid route + notes), **GPX** (GPS track), **PLN** (MSFS / P3D flight plan), or **FDR** (X-Plane replay). Filename is timestamped. See [Print and Export](Print-and-Export). |
 | **⬆ Import** | Loads a route from **JSON / GPX / PLN** (dispatched by file extension). Strict schema check for JSON; file size capped at 2 MB before parsing. |
-| **💾 Saved routes** | Opens the route library to save / load / manage named routes. |
+| **💾 Saved routes** | Opens the route library to save / load / manage named routes and recorded [GPS tracks](GPS-Track-Recording). Includes **Sync with Google Drive** (when configured) — backs up the library to the user's own private Drive app-data area. See [Features](Features#google-drive-sync). |
 | **🔗 Share** | Copies a shareable URL that encodes the route in the query string (≤ 64 waypoints). |
 | **✈️ Open in Google Earth** | Saves a `.kml` flythrough tour; prompts to open Pro (KML) or Web. See [Google Earth](Google-Earth). |
 
@@ -111,6 +113,7 @@ Planning aids, layered on the map. Full detail in [Extra layers](Extra-Layers).
 | **Show wind field** | Animated live winds-aloft field (~3000 ft) with altitude / time / opacity. |
 | **Show wind/temp** | Overlays the IMS PWX chart — all flight levels (FL030–FL180, default FL030), valid time auto-set to nearest now, opacity slider. |
 | **Show SIGWX** | Overlays the IMS low-level significant-weather chart (map panel + table + header), base layer shows through in dark mode. |
+| **Show LSA bubbles** | Overlays LSA airspace areas (bubbles) on the map. **Low Alt layer only** (hidden on other layers). Weekend / always types with distinct legend colours; the **📋 LSA bubbles** list (Charts section) zooms to any bubble. See [Extra layers](Extra-Layers#lsa-bubbles-low-alt-layer). |
 
 ## Simulator (footer ✈ icon)
 
@@ -139,3 +142,10 @@ Opened from the small plane icon in the toolbar footer — a vertical panel:
 ## Footer
 
 App version (commit short SHA appended at deploy time), **GitHub** link, **Wiki** link, **Issues / Requests** link, and a **Shortcuts** button (or the **?** key) that opens the keyboard-shortcuts cheat-sheet. The 🌐 language picker sits above the sections.
+
+The footer also holds the **GPS** controls and the Simulator ✈ icon:
+
+| Control | What it does |
+|---|---|
+| **⏺ Record GPS track** | Records your flown path from the device GPS; the label becomes **⏹ Stop & save**, which stores it as a track overlay in Saved routes. A live readout shows points · elapsed · ground speed · altitude. Showing a track now shows only one at a time, fits the map to it, and glows it amber for 10 s. See [GPS track recording](GPS-Track-Recording). |
+| **📍 Show my location** | Shows your live own-ship on the map without recording; the label becomes **Hide my location**. |

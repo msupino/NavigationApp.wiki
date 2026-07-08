@@ -148,6 +148,44 @@ A small hint to the right of the input shows the equivalent in the conventional 
 - Drag the frame to position your route inside it.
 - **⬇ Save PNG** renders the framed map + route as a high-resolution PNG, at the chosen layer's max native tile zoom. It includes enabled Navigation Waypoints / Airfields overlays and locks map interaction while exporting. See [Print and Export](Print-and-Export).
 
+## GPS track recording
+
+The toolbar footer has two GPS buttons:
+
+- **⏺ Record GPS track** — records your flown path from the device GPS. The label
+  becomes **⏹ Stop & save**; a readout beside it shows points, elapsed time,
+  ground speed, and altitude. Stopping saves the flown line as a **track overlay**
+  (a coloured line, not a waypoint route) in Saved routes.
+- **📍 Show my location** — shows your live position on the map without recording;
+  the label becomes **Hide my location**.
+
+Showing a recorded track (from Saved routes, or right after recording stops)
+shows **one at a time**, fits the map to it, and highlights it amber for 10
+seconds. Each saved track offers **Show / Hide** and a **GPX** export in the
+Saved routes list. On Android the recording keeps running with the phone locked.
+See [GPS track recording](GPS-Track-Recording).
+
+## Saved routes and Google Drive sync
+
+**💾 Saved routes** (Export/import section) opens the library of named routes and
+recorded GPS tracks — save, load, rename, duplicate, delete, and export/import
+the whole library.
+
+If Google Drive sync is enabled, a **Sync with Google Drive** button backs the
+library up to **your own** Drive, using only the private per-app `drive.appdata`
+area — NavAid cannot see your other Drive files. It merges local and remote
+(newest wins; deletes propagate), so multiple devices can share one library. The
+web app uses a Google sign-in popup; the Android APK uses native Google Sign-In.
+
+## Offline maps
+
+**⬇ Download offline maps** (Charts section, shown only on flight-maps.com chart
+layers) pre-downloads the current chart so it works with no internet. It confirms
+an approximate size, then shows progress and a stored-tile count while running;
+tap it again to cancel. **🗑 Delete offline maps** removes the pack. This is
+separate from the automatic PWA/app-shell caching. See
+[Offline and PWA](Offline-and-PWA#offline-map-packs-pre-download-the-chart).
+
 ## Status footer
 
 Below the toolbar sections you'll see live totals - **Waypoints**, **Legs**, **Distance** (NM), **Total time** (HH:MM) - the app version, and GitHub / Wiki links.

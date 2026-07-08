@@ -4,6 +4,41 @@
 
 The authoritative changelog lives in [`CHANGELOG.md`](https://github.com/msupino/NavigationApp/blob/main/CHANGELOG.md) in the repo. Highlights since the HTML5 rewrite:
 
+## 2026-07-08 — GPS tracks, offline map packs, Drive sync, LSA bubbles, Android APK
+
+- **GPS track recording** (`docs/app/gps.js`): footer **⏺ Record GPS track** /
+  **⏹ Stop & save** records the flown path from the device GPS and stores it as a
+  **track overlay** (a coloured polyline, not a waypoint route) in Saved routes,
+  exportable as GPX; **📍 Show my location** shows live own-ship without
+  recording. A live readout shows points · elapsed · ground speed · altitude. See
+  [GPS track recording](GPS-Track-Recording).
+- **Track show = one-at-a-time + zoom + glow**: showing a recorded track (Saved
+  routes → Show, or right after a recording stops) now shows only one track at a
+  time (showing one hides the rest), fits the map to it, and highlights it with an
+  amber glow for 10 seconds before reverting to the plain line.
+- **Offline downloadable map packs** (`docs/app/offline-tiles.js`): **⬇ Download
+  offline maps** (Charts section, chart layers only) pre-downloads the current
+  chart layer's tiles (zoom 7–13) so the map works with no internet; a tile
+  count / progress + cancel are shown, and **🗑 Delete offline maps** removes
+  them. Distinct from the PWA app-shell caching. See
+  [Offline and PWA](Offline-and-PWA#offline-map-packs-pre-download-the-chart).
+- **Google Drive sync** (`docs/app/gdrive.js`): **Sync with Google Drive** in the
+  Saved routes dialog backs the library up to the user's own Drive using only the
+  private `drive.appdata` area (NavAid can't see other Drive files), with a
+  newest-wins two-way merge. Works in the web app (Google Identity Services popup)
+  and in the Android APK (native Google Sign-In). See
+  [Features](Features#google-drive-sync).
+- **LSA bubbles overlay** (`docs/app/draw.js`, `data/lsa-areas.json`): **Show LSA
+  bubbles** (Extra layers) overlays LSA airspace areas on the **Low Alt** layer,
+  with weekend / always types in distinct legend colours (green = always, tan +
+  black outline = weekend) and named bubbles; **📋 LSA bubbles** (Charts) lists
+  them, click one to zoom to it. See
+  [Extra layers](Extra-Layers#lsa-bubbles-low-alt-layer).
+- **Android APK** (`mobile/`): NavAid now ships as a self-updating Android APK (a
+  Capacitor shell loading the live site) from GitHub Releases, adding lock-screen
+  GPS recording (foreground service), offline chart packs, and native Google Drive
+  sign-in. See [Offline and PWA](Offline-and-PWA#mobile-app-android-apk).
+
 ## AI assistant (BYOK chat)
 
 - **New [AI Assistant](AI-Assistant)** — a 💬 chat panel that answers questions

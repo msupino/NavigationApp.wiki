@@ -14,10 +14,11 @@ The toolbar (top-left, draggable) is grouped into collapsible sections:
 | --- | --- |
 | **Build** (✏️) | Add waypoint, add note, search, reverse, **undo**, clear, fit, **reset all marker positions**, **reset all waypoint names** |
 | **View** (👁) | Base layer, Show Nav-WP / Show Airfields / Show VOR stations + VOR ref / Show/Add Freq Changes, **Show cumulative time**, **Show drift lines**, **Show mandatory reports**, **Force snap**, **magnifier**, legend, Show return path, Show leg dist, Highlight diff |
-| **Charts** (📋) | **Route templates**, flight plan table (+ CSV export), frequency-defaults table, altitude-pairs table, airport approach charts viewer, **SIGWX charts**, **wind/temp charts**, **NOTAM list** |
-| **Export** (📤) | Export / import JSON / GPX / PLN, ✈️ Google Earth, 🔗 share link |
-| **Extra layers** (🗂) | Show SIGMET, **Show NOTAMs** (areas/lines/badges, decoded text, timeline), Show wind effect + Fetch wind, **Show wind field** (live), **Show wind/temp** (PWX, FL030–FL180), **Show SIGWX** — see [Extra layers](Extra-Layers) |
+| **Charts** (📋) | **Route templates**, flight plan table (+ CSV export), frequency-defaults table, altitude-pairs table, airport approach charts viewer, **SIGWX charts**, **wind/temp charts**, **NOTAM list**, **📋 LSA bubbles** (Low Alt), **⬇ Download offline maps** (chart layers) |
+| **Export** (📤) | Export / import JSON / GPX / PLN, ✈️ Google Earth, 🔗 share link, **Saved routes** (+ **Google Drive sync**) |
+| **Extra layers** (🗂) | Show SIGMET, **Show NOTAMs** (areas/lines/badges, decoded text, timeline), Show wind effect + Fetch wind, **Show wind field** (live), **Show wind/temp** (PWX, FL030–FL180), **Show SIGWX**, **Show LSA bubbles** (Low Alt) — see [Extra layers](Extra-Layers) |
 | **Simulator** (✈) | Footer ✈ icon → panel: live aircraft from SimConnect bridge, heading-rotated icon, **Connect / Follow / Center** — see [Simulator Connect](Simulator-Connect) |
+| **GPS** (footer) | ⏺ **Record GPS track** / ⏹ Stop & save, 📍 **Show my location** — see [GPS track recording](GPS-Track-Recording) |
 | **Display** (👁) | **Light mode (default)**, waypoint name visibility, label transparency, map opacity, waypoint size, leg arrow size, **leg line width**, **drift line width** |
 | **Print** (🖨) | A3 / A4 page frame + ▭/▯ orientation toggle + Save PNG |
 
@@ -207,6 +208,54 @@ NavAid ships a fully translated Hebrew UI (RTL) and English UI. Switch via the l
 
 ![NavAid Hebrew UI](img/02-overview-he.jpg)
 
+## GPS track recording
+
+NavAid can record the path you actually fly from the device GPS. In the toolbar
+**footer**:
+
+- **⏺ Record GPS track** starts recording (label becomes **⏹ Stop & save**); a
+  live readout shows points, elapsed time, ground speed and altitude. Stopping
+  saves the flown line as a **track overlay** (a coloured polyline, kept separate
+  from the waypoint route) in Saved routes, exportable as **GPX**.
+- **📍 Show my location** shows your live own-ship on the map without recording.
+
+Showing a recorded track (Saved routes → **Show**, or right after a recording
+stops) now shows **one track at a time**, **fits the map** to it, and **glows it
+amber for 10 seconds**. On Android the recording holds a screen wake-lock and, in
+the APK, a foreground service so it keeps running with the phone locked. Full
+detail in [GPS track recording](GPS-Track-Recording).
+
+## LSA bubbles
+
+On the **Low Alt** base layer, **Show LSA bubbles** (Extra layers section)
+overlays LSA airspace areas as filled rings — green (in force every day) or
+tan/black-outlined (weekend only), with names shown when zoomed in. The **📋 LSA
+bubbles** list button (Charts section) lists them; click one to zoom to it. See
+[Extra layers](Extra-Layers#lsa-bubbles-low-alt-layer).
+
+## Offline map packs
+
+Beyond the passive tile cache, **⬇ Download offline maps** (Charts section, chart
+layers only) pre-downloads the current chart layer so the map works with **no
+internet at all**, with a progress readout and a **🗑 Delete offline maps**
+counterpart. See [Offline and PWA](Offline-and-PWA#offline-map-packs-pre-download-the-chart).
+
+## Google Drive sync
+
+The Saved routes dialog has a **Sync with Google Drive** button (shown when a
+Drive client ID is configured). It backs up your saved-route library to **your
+own** Google Drive, using only the private per-app **`drive.appdata`** area — a
+hidden folder that NavAid can read and write but which **cannot see any of your
+other Drive files**. It's a two-way merge (newest version of each route wins, and
+deletes propagate), so several devices can share one library.
+
+- **In the web app** it uses a Google Identity Services sign-in popup.
+- **In the Android APK** it uses the platform's **native Google Sign-In** (the
+  browser popup is blocked inside a WebView).
+
+Everything stays client-side — there is no NavAid server, and `localStorage`
+remains the source of truth; Drive is an opt-in mirror.
+
 ## PWA / Offline
 
-NavAid registers a service worker and a Web App Manifest, so you can install it to your phone or desktop and use it without an internet connection (the app shell + the last-loaded chart tiles are cached). See [Offline and PWA](Offline-and-PWA).
+NavAid registers a service worker and a Web App Manifest, so you can install it to your phone or desktop and use it without an internet connection (the app shell + the last-loaded chart tiles are cached). It also ships as a self-updating **Android APK** (Capacitor shell loading the live site) from GitHub Releases, which adds lock-screen GPS recording, offline map packs, and native Google Drive sign-in. See [Offline and PWA](Offline-and-PWA).
