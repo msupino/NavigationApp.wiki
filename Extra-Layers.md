@@ -121,6 +121,40 @@ hidden. The toggle defaults **on** and its state is remembered.
 
 The bubble data comes from `data/lsa-areas.json`.
 
+## Circuit overlays
+
+Toggle **Show circuit overlays** to lay each airfield's official circuit /
+VFR plate on the map, georeferenced in place, so you can see the published
+traffic pattern against the live chart and your route. An **opacity** slider
+(default **60 %**, with a ↻ reset) fades the plates against the base map; the
+toggle and opacity are both remembered.
+
+- **Coverage** — Israeli GA airfields with a georeferenced circuit plate:
+  LLHZ, LLHA, LLIB, LLBS, LLAR, LLBO, LLEY, LLMZ, LLFK, LLKS, LLKZ, LLMG, LLRS.
+  Airfields whose only plate is a text sheet (not a map) are omitted.
+- **Georeferencing** — each plate is cropped to its map neat-line and pinned so
+  its runway sits on the real runway (anchored to the OSM runway / the plate
+  graticule), i.e. it registers with the CVFR base map.
+
+The plate images live in `docs/circuit-img/`; the bounds are the
+`circuit_overlay` field on each airfield in `data/airfields.json`.
+
+## Training-area overlays
+
+Toggle **Show training areas** to overlay each airfield's training-area
+(אזורי אימון) plate — the numbered training zones, entry/exit routes and
+holding areas around the field. Independent of the circuit toggle, with its own
+**opacity** slider (default **60 %**, ↻ reset); both remembered.
+
+- **Coverage** — airfields with a training-area plate: LLHA, LLHZ, LLIB, LLBS,
+  LLMG, LLRS.
+- **Georeferencing** — bounds are derived from the plate's labelled
+  meridians/parallels (the same true-coordinate grid the CVFR base uses), so the
+  zones register with the base map.
+
+Images live in `docs/training-img/`; bounds are the `training_overlay` field in
+`data/airfields.json`.
+
 ## Notes
 
 - IMS / NOAA / autorouter / Eurocontrol data is advisory and may lag; always

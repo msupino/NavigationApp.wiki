@@ -4,6 +4,20 @@
 
 The authoritative changelog lives in [`CHANGELOG.md`](https://github.com/msupino/NavigationApp/blob/main/CHANGELOG.md) in the repo. Highlights since the HTML5 rewrite:
 
+## 2026-07-13 — Circuit & training-area overlays
+
+- **Circuit overlays** — a **Show circuit overlays** toggle in *Extra layers*
+  lays each airfield's georeferenced circuit / VFR plate on the map, with an
+  opacity slider (default 60 %). 13 Israeli GA airfields (LLHZ, LLHA, LLIB,
+  LLBS, LLAR, LLBO, LLEY, LLMZ, LLFK, LLKS, LLKZ, LLMG, LLRS). Each plate is
+  pinned so its runway sits on the real runway.
+- **Training-area overlays** — a separate **Show training areas** toggle overlays
+  the training-zone (אזורי אימון) plates with its own opacity slider. 6 airfields
+  (LLHA, LLHZ, LLIB, LLBS, LLMG, LLRS), bounds taken from each plate's graticule
+  so they register with the CVFR base map.
+- Data: new `circuit_overlay` / `training_overlay` fields in `airfields.json`;
+  images in `docs/circuit-img/` and `docs/training-img/`.
+
 ## 2026-07-08 — GPS tracks, offline map packs, Drive sync, LSA bubbles, Android APK
 
 - **GPS track recording** (`docs/app/gps.js`): footer **⏺ Record GPS track** /
