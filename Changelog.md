@@ -4,6 +4,17 @@
 
 The authoritative changelog lives in [`CHANGELOG.md`](https://github.com/msupino/NavigationApp/blob/main/CHANGELOG.md) in the repo. Highlights since the HTML5 rewrite:
 
+## 2026-07-14 — CVFR, comm-failure & helicopter overlays + grouped menu
+
+- **CVFR routes** overlay (7 fields), **Comm-failure entry** overlay (LLHA,
+  LLHZ) and **Helicopter routes** overlay (4 fields) join *Extra layers*, each a
+  georeferenced IAA plate with its own opacity slider (default 60 %).
+- Data: new `cvfr_overlay` / `commfail_overlay` / `heli_overlay` fields in
+  `airfields.json`; images in `docs/cvfr-img/`, `docs/commfail-img/`,
+  `docs/heli-img/`.
+- **Grouped menu** — Extra layers is now organised into titled, bordered frames:
+  *NOTAMs & wind*, *Weather charts*, *Airspace* and *Airfield plates*.
+
 ## 2026-07-13 — Circuit & training-area overlays
 
 - **Circuit overlays** — a **Show circuit overlays** toggle in *Extra layers*

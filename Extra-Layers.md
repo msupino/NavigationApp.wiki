@@ -155,6 +155,55 @@ holding areas around the field. Independent of the circuit toggle, with its own
 Images live in `docs/training-img/`; bounds are the `training_overlay` field in
 `data/airfields.json`.
 
+## CVFR routes
+
+Toggle **Show CVFR routes** to overlay each airfield's official CVFR
+entry/exit route plate (נתיבי כניסה ויציאה CVFR) — the published low-level
+transit routes into and out of the field. Own **opacity** slider (default
+**60 %**, ↻ reset); both remembered.
+
+- **Coverage** — LLAR, LLEY, LLFK, LLKS, LLMG, LLMZ, LLHZ. LLAR's plate is
+  printed rotated ~90°, so it is de-rotated before georeferencing.
+- **Georeferencing** — cropped to the neat-line, bounds derived from the plate's
+  labelled graticule and verified so the runway sits on the field marker.
+
+Images live in `docs/cvfr-img/`; bounds are the `cvfr_overlay` field in
+`data/airfields.json`.
+
+## Comm-failure entry
+
+Toggle **Show comm-failure entry** to overlay the radio comm-failure joining
+chart (הצטרפות בתקלת קשר מנתיבי CVFR) — the routes to fly to rejoin the field
+after a radio failure. Own **opacity** slider (default **60 %**, ↻ reset).
+
+- **Coverage** — LLHA (dedicated comm-failure plate) and LLHZ (its own
+  loss-of-comm chart). Fields whose comm-failure procedure is text only (no map)
+  are omitted.
+
+Images live in `docs/commfail-img/`; bounds are the `commfail_overlay` field in
+`data/airfields.json`.
+
+## Helicopter routes
+
+Toggle **Show helicopter routes** to overlay each field's helicopter
+entry/exit route plate (נתיבי כניסה ויציאה מסוקים). Own **opacity** slider
+(default **60 %**, ↻ reset).
+
+- **Coverage** — LLBS, LLHA, LLHZ, LLIB. (LLMG's only "helicopter" sheet is its
+  training-areas chart, already covered by the training overlay.)
+
+Images live in `docs/heli-img/`; bounds are the `heli_overlay` field in
+`data/airfields.json`.
+
+## Layer groups
+
+The Extra-layers menu is organised into titled, bordered frames, each grouping
+related toggles: **NOTAMs & wind** (NOTAMs, per-leg wind effect, wind field),
+**Weather charts** (wind/temp PWX, significant weather SIGWX), **Airspace**
+(LSA bubbles) and **Airfield plates** (the five georeferenced IAA-plate overlays
+above). Frames whose layers are unavailable on the current base map collapse
+out of the menu.
+
 ## Notes
 
 - IMS / NOAA / autorouter / Eurocontrol data is advisory and may lag; always
