@@ -4,6 +4,19 @@
 
 The authoritative changelog lives in [`CHANGELOG.md`](https://github.com/msupino/NavigationApp/blob/main/CHANGELOG.md) in the repo. Highlights since the HTML5 rewrite:
 
+## 2026-07-15 — Overlay georeferencing pass + in-app align editor
+
+- **Align overlays** — a hidden `?align=1` tool adds an **Align overlays**
+  toggle to *Extra layers → Airfield plates*: select a shown plate and drag to
+  pan / scale / rotate it against the base map, then **Copy coords** to bake the
+  fix. Overrides persist in `localStorage["navaid.overlayBoundsOverrides"]`.
+- **Rotated overlays** — plates can now be stored as three corners
+  (`tl`/`tr`/`bl`) and rendered with `L.imageOverlay.rotated`; the LLHZ and LLBO
+  circuit plates ship rotated.
+- **Re-georeferenced plates** — circuit / CVFR / training overlays regenerated
+  from their source AIP graticules (incl. byop *Annex* charts), full-page with
+  the chart header, so scale and lat/long register precisely.
+
 ## 2026-07-14 — CVFR, comm-failure & helicopter overlays + grouped menu
 
 - **CVFR routes** overlay (7 fields), **Comm-failure entry** overlay (LLHA,

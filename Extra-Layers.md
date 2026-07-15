@@ -195,6 +195,29 @@ entry/exit route plate (נתיבי כניסה ויציאה מסוקים). Own **
 Images live in `docs/heli-img/`; bounds are the `heli_overlay` field in
 `data/airfields.json`.
 
+## Aligning overlays (`?align=1`)
+
+The airfield-plate overlays (circuit / training / CVFR / helicopter /
+comm-failure) can be nudged, scaled and rotated by eye against the base map — a
+hidden developer / power-user tool, off by default (like the
+[Tuning Panel](Tuning-Panel)). Enable it with `?align=1` in the URL (e.g.
+`https://navaid.supino.org/?align=1`); an **Align overlays** toggle then
+appears in the **Airfield plates** group.
+
+1. Turn on the overlay layer you want to fix (e.g. *Show circuit overlays*).
+2. Tick **Align overlays**, then click the overlay on the map to select it.
+3. Drag to align: **centre** = move, **corner squares** = scale,
+   **top dot** = rotate.
+4. The floating panel shows the live corners; every drag **auto-saves** to
+   `localStorage["navaid.overlayBoundsOverrides"]` (survives reload).
+5. **Copy coords** exports the adjusted geometry as JSON to bake into
+   `airfields.json`; **Reset this** / **Reset all** discard overrides.
+
+An override wins over the `airfields.json` bounds for that plate until reset.
+Overlays can be axis-aligned (`sw`/`ne`) or rotated (three corners
+`tl`/`tr`/`bl`, rendered via `L.imageOverlay.rotated`) — e.g. the LLHZ and LLBO
+circuit plates are stored rotated.
+
 ## Layer groups
 
 The Extra-layers menu is organised into titled, bordered frames, each grouping
