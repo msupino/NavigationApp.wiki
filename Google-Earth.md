@@ -6,7 +6,7 @@
 
 NavAid exports your route as a Google Earth `.kml` tour — a `gx:Tour` containing one `<Camera>` waypoint per leg. Open the file in **Google Earth Pro** and Earth flies the camera along your route at the per-leg altitudes from your flight plan, while the route line and waypoint markers stay clamped to the ground for context.
 
-The toolbar button (in the **Route** section) is labelled:
+The toolbar button (in the **Export/import** menu) is labelled:
 
 - English: **✈️ Open route in Google Earth**
 - Hebrew: **✈️ פתח מסלול ב-Google Earth**
@@ -22,7 +22,7 @@ The toolbar button (in the **Route** section) is labelled:
 
 1. Build a route in NavAid (see [Quick Start](Quick-Start)).
 2. Open the **📋 Flight Plan** and set per-leg **Speed** and **Altitude** for each leg. The flythrough uses both — altitude for the camera height, speed (with leg distance) for how long Earth dwells on each leg.
-3. In the toolbar **Route** section, click **✈️ Open route in Google Earth** and confirm the prompt.
+3. In the **Export/import** menu, click **✈️ Open route in Google Earth** and confirm the prompt.
 4. NavAid downloads a timestamped file, e.g. `navaid-flythrough-2026-05-23.kml`.
 5. Open the file in **Google Earth Pro Desktop** (free download: <https://google.com/earth/versions>) — double-click the `.kml` or use *File → Open*. Earth zooms to the route start.
 6. In the **Places** panel on the left, find the imported `NavAid flythrough` document and expand it. Select the **Fly the route** tour, then press the **Play ▶** button at the bottom of the Places panel (the one with the clock icon). Earth flies the camera along the route.

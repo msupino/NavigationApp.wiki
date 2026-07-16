@@ -4,7 +4,7 @@
 
 The Flight Plan modal turns the map route into an editable per-leg table with distance, heading, time and fuel.
 
-Open it with the **📋 Flight Plan** button in the Charts section of the toolbar.
+Open it with the **📋 Flight Plan** button in the **Charts** menu.
 
 ![Flight Plan modal](img/03-flight-plan.jpg)
 
@@ -47,7 +47,7 @@ When a global VOR reference or a per-leg VOR override is selected, the table sho
 
 ## Return route
 
-Tick **Show return route** in the View section to add a second table for the reverse leg, with its own per-leg outbound altitude / speed and totals.
+Tick **Show return path** in the **Edit** menu to add a second table for the reverse leg, with its own per-leg outbound altitude / speed and totals.
 
 The return table also shows Radial/DME when a VOR is active, calculated to the start point of each return leg.
 
@@ -78,4 +78,4 @@ The return table also shows Radial/DME when a VOR is active, calculated to the s
 
 - Use the leg inspector for one-off edits, the Plan modal for bulk speed / altitude changes.
 - The Fuel column flags routes that exceed your tank when paired with the `Highlight diff` toggle.
-- For long routes that span altitude changes, use **Highlight diff** in the toolbar so you can spot climb / descent legs at a glance on the map while you edit the plan.
+- For long routes that span altitude changes, use **Highlight diff** in the **View/Set** menu so you can spot climb / descent legs at a glance on the map while you edit the plan.

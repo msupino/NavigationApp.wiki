@@ -12,8 +12,8 @@ The toolbar (top-left, draggable) is grouped into collapsible sections:
 
 | Section | Purpose |
 | --- | --- |
-| **Build** (✏️) | Add waypoint, add note, search, reverse, **undo**, clear, fit, **reset all marker positions**, **reset all waypoint names** |
-| **View** (👁) | Base layer, Show Nav-WP / Show Airfields / Show VOR stations + VOR ref / Show/Add Freq Changes, **Show cumulative time**, **Show drift lines**, **Show mandatory reports**, **Force snap**, **magnifier**, legend, Show return path, Show leg dist, Highlight diff |
+| **Build** (✏️) | Add waypoint, add note, search, reverse, **Show return path**, **undo**, clear, fit, **reset all marker positions**, **reset all waypoint names** |
+| **View** (👁) | Base layer, Show Nav-WP / Show Airfields / Show VOR stations + VOR ref / Show/Add Freq Changes, **Show cumulative time**, **Show drift lines**, **Show mandatory reports**, **Force snap**, **magnifier**, legend, Show leg dist, Highlight diff |
 | **Charts** (📋) | **Route templates**, flight plan table (+ CSV export), frequency-defaults table, altitude-pairs table, airport approach charts viewer, **SIGWX charts**, **wind/temp charts**, **NOTAM list**, **📋 LSA bubbles** (Low Alt), **⬇ Download offline maps** (chart layers) |
 | **Export** (📤) | Export / import JSON / GPX / PLN, ✈️ Google Earth, 🔗 share link, **Saved routes** (+ **Google Drive sync**) |
 | **Extra layers** (🗂) | Show SIGMET, **Show NOTAMs** (areas/lines/badges, decoded text, timeline), Show wind effect + Fetch wind, **Show wind field** (live), **Show wind/temp** (PWX, FL030–FL180), **Show SIGWX**, **Show LSA bubbles** (Low Alt) — see [Extra layers](Extra-Layers) |
@@ -65,8 +65,8 @@ The selected layer is remembered across reloads. See [Map Layers](Map-Layers) fo
 - The **Legend** sits as a floating Leaflet control (bottom-left) showing airfield triangles, waypoint circles, and freq-change red rings.
 - Labels appear at higher zoom; below that you see only the dot or triangle.
 - A placed waypoint hides any nav-waypoint or airfield marker sharing its position (proximity-based, so it still works after rename).
-- The **search** opens as a floating overlay (top-center) — press **Ctrl-F / Cmd-F** anywhere, or click the **🔍 Find** button in the Build section. Matches nav-waypoint Hebrew / English names and airfield ICAO / English / Hebrew labels; the 12-result budget is split 6/6 between airfields and nav-WPs. Enter jumps to the first match; Escape closes.
-- Snap-on-drop and snap-on-drag use both datasets; airfields take priority when both are nearby. **Force snap** toggle (Build section) makes every click snap to the absolute nearest known point regardless of distance.
+- The **search** opens as a floating overlay (top-center) — press **Ctrl-F / Cmd-F** anywhere, or click the **🔍 Find** button in the **Edit** menu. Matches nav-waypoint Hebrew / English names and airfield ICAO / English / Hebrew labels; the 12-result budget is split 6/6 between airfields and nav-WPs. Enter jumps to the first match; Escape closes.
+- Snap-on-drop and snap-on-drag use both datasets; airfields take priority when both are nearby. **Force snap** toggle (View/Set menu) makes every click snap to the absolute nearest known point regardless of distance.
 
 ![Floating search overlay](img/04-search.jpg)
 
@@ -95,7 +95,7 @@ See [Frequency Changes](Frequency-Changes) for the full behavior.
 
 ### Charts toolbar button
 
-The **🗺️ Charts** button in the Route section opens a standalone modal listing every airfield that has published charts. Each airfield is a collapsible section; expand it to see chips grouped by category. No waypoint needs to be selected.
+The **🗺️ Charts** button in the **Charts** menu opens a standalone modal listing every airfield that has published charts. Each airfield is a collapsible section; expand it to see chips grouped by category. No waypoint needs to be selected.
 
 ### Inspector charts panel
 
@@ -173,7 +173,7 @@ When a terrain grid is loaded (`data/terrain.json`), a **leg** inspector shows a
 
 ### Satellite preview / expand
 
-A waypoint inspector shows a small satellite thumbnail. Clicking it (or **Expand**) opens a real Leaflet map centred on the point: **drag to pan**, a black-on-white **zoom control** bottom-right (matching the main map), a **layer dropdown** (the same base layers as the View section), and a **recentre** button (⌖) that snaps back to the waypoint. The four flight-maps.com charts are only selectable up to their tile range; past that zoom they're disabled and the view falls back to Satellite. See [Map Layers](Map-Layers) and [Inspector](Inspector-he).
+A waypoint inspector shows a small satellite thumbnail. Clicking it (or **Expand**) opens a real Leaflet map centred on the point: **drag to pan**, a black-on-white **zoom control** bottom-right (matching the main map), a **layer dropdown** (the same base layers as the View/Set menu), and a **recentre** button (⌖) that snaps back to the waypoint. The four flight-maps.com charts are only selectable up to their tile range; past that zoom they're disabled and the view falls back to Satellite. See [Map Layers](Map-Layers) and [Inspector](Inspector-he).
 
 ## Flight plan
 

@@ -5,7 +5,7 @@
 NavAid is a website. There is nothing to install (PWA install is optional — see [Offline and PWA](Offline-and-PWA)).
 
 1. Open https://navaid.supino.org/.
-2. Click **✏️ Add Waypoint** in the toolbar.
+2. Open the **✏️ Edit** menu and click **Add waypoint**.
 3. Click anywhere on the map. A numbered circle appears — that's a waypoint.
 4. Click again somewhere else. A second waypoint appears, automatically connected by a leg.
 5. Keep clicking to extend the route.
@@ -18,7 +18,7 @@ Your route is auto-saved in the browser. Reload the page and it's still there.
 ## First flight plan
 
 1. Build a route as above.
-2. Click **📋 Flight plan** in the toolbar (or "תכנית טיסה" in Hebrew).
+2. Open the **📋 Charts** menu and click **Flight plan** (or "תכנית טיסה" in Hebrew).
 3. Edit the **Speed** and **Altitude** cells. Heading, distance, and time recompute live.
 4. Click **Print** to send the plan to your printer / save it as PDF.
 
@@ -26,7 +26,7 @@ Your route is auto-saved in the browser. Reload the page and it's still there.
 
 ## First PNG export
 
-1. Click **A4** (or **A3**). Pick **Landscape** or **Portrait** in the dialog.
+1. Open the **🖨 Print** menu and click **A4** (or **A3**). Pick **Landscape** or **Portrait** in the dialog.
 2. A dashed page-frame rectangle appears on the map. Drag it to position your route inside.
 3. Click **⬇ Save PNG**. The chart + your route is rendered at the highest practical native zoom and saved as a PNG.
 
