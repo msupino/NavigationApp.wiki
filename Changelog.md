@@ -4,6 +4,17 @@
 
 The authoritative changelog lives in [`CHANGELOG.md`](https://github.com/msupino/NavigationApp/blob/main/CHANGELOG.md) in the repo. Highlights since the HTML5 rewrite:
 
+## 2026-07-16 — Airfield-plate picker + clearer labels
+
+- **Show plates for** picker in *Extra layers → Airfield plates*: limit the
+  plate overlays to **All airfields** (default), **Auto (route start + end)**
+  (the first & last airfield on your route, updated live), or a **single
+  field** — so neighbouring fields' plates don't overlap. Remembered in
+  `navaid.plateAirfield`.
+- **Clearer plate labels** — *Show CVFR entry/exit routes*, *Show circuit
+  patterns*, *Show helicopter entry/exit routes*, *Show comm-failure joining*.
+- Long plate labels now wrap on the narrow mobile toolbar.
+
 ## 2026-07-15 — Overlay georeferencing pass + in-app align editor
 
 - **Align overlays** — a hidden `?align=1` tool adds an **Align overlays**

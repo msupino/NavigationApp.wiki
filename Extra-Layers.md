@@ -121,9 +121,25 @@ hidden. The toggle defaults **on** and its state is remembered.
 
 The bubble data comes from `data/lsa-areas.json`.
 
+## Choosing which airfields show ("Show plates for")
+
+The five airfield-plate overlays below (circuit / training / CVFR / helicopter /
+comm-failure) share one **Plate opacity** slider and a **Show plates for**
+picker at the top of the *Airfield plates* group. Because two nearby fields'
+full-page plates can overlap (e.g. LLKS and LLIB), the picker limits which
+airfields' plates are drawn:
+
+- **All airfields** (default) — every field's plate for each enabled overlay.
+- **Auto (route start + end)** — only the plates for the first and last airfield
+  on your current route; updates live as you edit the route.
+- **A single airfield** — show only that field's plates.
+
+The choice applies across all five overlays and is remembered
+(`navaid.plateAirfield`).
+
 ## Circuit overlays
 
-Toggle **Show circuit overlays** to lay each airfield's official circuit /
+Toggle **Show circuit patterns** to lay each airfield's official circuit /
 VFR plate on the map, georeferenced in place, so you can see the published
 traffic pattern against the live chart and your route. An **opacity** slider
 (default **60 %**, with a ↻ reset) fades the plates against the base map; the
@@ -157,7 +173,7 @@ Images live in `docs/training-img/`; bounds are the `training_overlay` field in
 
 ## CVFR routes
 
-Toggle **Show CVFR routes** to overlay each airfield's official CVFR
+Toggle **Show CVFR entry/exit routes** to overlay each airfield's official CVFR
 entry/exit route plate (נתיבי כניסה ויציאה CVFR) — the published low-level
 transit routes into and out of the field. Own **opacity** slider (default
 **60 %**, ↻ reset); both remembered.
@@ -172,7 +188,7 @@ Images live in `docs/cvfr-img/`; bounds are the `cvfr_overlay` field in
 
 ## Comm-failure entry
 
-Toggle **Show comm-failure entry** to overlay the radio comm-failure joining
+Toggle **Show comm-failure joining** to overlay the radio comm-failure joining
 chart (הצטרפות בתקלת קשר מנתיבי CVFR) — the routes to fly to rejoin the field
 after a radio failure. Own **opacity** slider (default **60 %**, ↻ reset).
 
@@ -185,7 +201,7 @@ Images live in `docs/commfail-img/`; bounds are the `commfail_overlay` field in
 
 ## Helicopter routes
 
-Toggle **Show helicopter routes** to overlay each field's helicopter
+Toggle **Show helicopter entry/exit routes** to overlay each field's helicopter
 entry/exit route plate (נתיבי כניסה ויציאה מסוקים). Own **opacity** slider
 (default **60 %**, ↻ reset).
 
@@ -204,7 +220,7 @@ hidden developer / power-user tool, off by default (like the
 `https://navaid.supino.org/?align=1`); an **Align overlays** toggle then
 appears in the **Airfield plates** group.
 
-1. Turn on the overlay layer you want to fix (e.g. *Show circuit overlays*).
+1. Turn on the overlay layer you want to fix (e.g. *Show circuit patterns*).
 2. Tick **Align overlays**, then click the overlay on the map to select it.
 3. Drag to align: **centre** = move, **corner squares** = scale,
    **top dot** = rotate.

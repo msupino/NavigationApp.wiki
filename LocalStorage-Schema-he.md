@@ -36,6 +36,7 @@ NavAid שומר הכול תחת קידומת המפתח `navaid.*`. אין אח�
 | `navaid.fpPos` | JSON `{ x, y }` | — | מיקום מודאל תוכנית הטיסה על המסך (נגרר דרך שורת הכותרת). |
 | `navaid.commFreqOverrides` | JSON `{ [callSignId]: freq }` | — | דריסות תדר מקומיות לכל אות-קריאה, נקבעות דרך החוצץ או **📡 Freq table**. המפתחות הם מזהי אות-קריאה באותיות גדולות; הערכים הם מחרוזות MHz מאומתות. מוסר כליל כשהדריסה האחרונה מנוקה. |
 | `navaid.overlayBoundsOverrides` | JSON `{ [png]: {sw,ne} \| {tl,tr,bl} }` | — | דריסות גאומטריה לכל תרשים שדה מעורך היישור `?align=1`. ממופתח לפי שם קובץ ה-PNG של השכבה; מיושר-צירים (`sw`/`ne`) או מסובב (`tl`/`tr`/`bl`). גובר על גבולות ה-`airfields.json` עד לאיפוס; מוסר כשהדריסה האחרונה מנוקה. |
+| `navaid.plateAirfield` | מחרוזת (ICAO / `auto` / `""`) | `""` | בורר "הצג תרשימים עבור" (*שכבות נוספות → תרשימי שדה*): `""` = כל השדות, `auto` = השדה הראשון והאחרון במסלול, או קוד ICAO בודד. חל על כל חמש שכבות התרשימים. |
 | `navaid.ai.provider` | string | `"gemini"` | ספק ה-LLM הפעיל של [עוזר ה-AI](AI-Assistant-he) (`gemini` / `anthropic` / `openrouter` / `deepseek`). |
 | `navaid.ai.key.<provider>` | string | — | מפתח ה-API של המשתמש לכל ספק (BYOK). נשלח רק לאותו ספק; לעולם לא לשרת NavAid. |
 | `navaid.ai.model.<provider>` | string | לפי ספק | מזהה מודל לכל ספק (ברירות מחדל `gemini-2.5-flash` / `claude-sonnet-5` / `openai/gpt-4o-mini` / `deepseek-chat`). |

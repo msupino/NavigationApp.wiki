@@ -35,6 +35,7 @@ NavAid persists everything under the `navaid.*` key prefix. There is no other st
 | `navaid.fpPos` | JSON `{ x, y }` | n/a | Flight-Plan modal screen position (draggable via the title bar). |
 | `navaid.commFreqOverrides` | JSON `{ [callSignId]: freq }` | n/a | Local frequency overrides per call sign, set via the inspector or the **📡 Freq table**. Keys are upper-cased call-sign IDs; values are validated MHz strings. Removed entirely when the last override is cleared. |
 | `navaid.overlayBoundsOverrides` | JSON `{ [png]: {sw,ne} \| {tl,tr,bl} }` | n/a | Per-plate overlay geometry overrides from the `?align=1` [align editor](Extra-Layers#aligning-overlays-align1). Keyed by overlay PNG filename; axis-aligned (`sw`/`ne`) or rotated (`tl`/`tr`/`bl`). Wins over the `airfields.json` bounds until reset; removed when the last override is cleared. |
+| `navaid.plateAirfield` | string (ICAO / `auto` / `""`) | `""` | "Show plates for" picker (*Extra layers → Airfield plates*): `""` = all airfields, `auto` = the route's first & last airfield, or a single ICAO. Applies to all five plate overlays. |
 | `navaid.ai.provider` | string | `"gemini"` | Active [AI Assistant](AI-Assistant) LLM provider (`gemini` / `anthropic` / `openrouter` / `deepseek`). |
 | `navaid.ai.key.<provider>` | string | n/a | The user's own API key per provider (BYOK). Sent only to that provider; never to a NavAid server. |
 | `navaid.ai.model.<provider>` | string | per provider | Model id per provider (defaults `gemini-2.5-flash` / `claude-sonnet-5` / `openai/gpt-4o-mini` / `deepseek-chat`). |
