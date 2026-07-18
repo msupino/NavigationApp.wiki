@@ -13,10 +13,28 @@ NavAid produces four things you might want to save or print:
 
 ### Setting the frame
 
-1. Click **A4** (or **A3**) in the **Print** section of the toolbar.
+1. Click **A4**, **A3** or **A4×2** in the **Print** section of the toolbar.
 2. Orientation comes from the inline **▭/▯** toggle next to A3 / A4 — click it to flip between landscape and portrait. Default is **landscape** and the choice persists across reloads.
 3. A dashed page-frame rectangle appears on the map. **Drag** it to position your route inside it.
-4. Tap **A4** / **A3** again to clear the frame.
+4. Tap the same size button again to clear the frame.
+
+### A4×2 — an A3 map from two A4 pages
+
+Long routes (e.g. Herzliya → Rosh Pina) fit A3 at 1:250 000 but not a single
+A4 — and an A3 printer isn't always available. **A4×2** draws the **A3-size
+frame**, and **⬇ Save PNG** slices the rendered A3 into **two A4 pages at the
+same scale** (A3 is exactly two A4s):
+
+- **▭ Landscape** frame → two upright **portrait** A4 pages, side-by-side
+  (LEFT / RIGHT). Print with default settings.
+- **▯ Portrait** frame → two **landscape** A4 pages, stacked (TOP / BOTTOM).
+  Pick *Landscape* in the print dialog.
+- The files are **WYSIWYG** — each is exactly its half of the on-screen frame.
+  Each page carries a **PAGE n OF 2** label and a dashed cut/tape guide on the
+  shared edge; DPI metadata is set so both print true-size.
+- Files: `navigation-A4x2-p1of2-<timestamp>.png` and `…p2of2…`.
+- Print both, trim/overlap at the dashed edge, tape → a true A3 chart at
+  1:250 000.
 
 ### Saving
 

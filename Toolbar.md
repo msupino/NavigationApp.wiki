@@ -130,7 +130,7 @@ Opened from the small plane icon in the toolbar footer — a vertical panel:
 
 | Control | What it does |
 |---|---|
-| **A3 / A4** | Toggles a printable page frame on the map. Click the same size again to remove the frame. |
+| **A3 / A4 / A4×2** | Toggles a printable page frame on the map (A4×2 = the A3 frame, saved as two A4 pages to tape together — see [Print and Export](Print-and-Export#a42--an-a3-map-from-two-a4-pages)). Click the same size again to remove the frame. |
 | **▭ / ▯** | Toggles landscape / portrait. Persisted to `navaid.pageOrient`. |
 | **⬇ Save PNG** | Opens the export-PNG modal: pick which overlays to print and the base layer. Live preview while the modal is open; cancel restores the original state. |
 

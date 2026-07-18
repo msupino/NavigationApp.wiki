@@ -4,6 +4,14 @@
 
 The authoritative changelog lives in [`CHANGELOG.md`](https://github.com/msupino/NavigationApp/blob/main/CHANGELOG.md) in the repo. Highlights since the HTML5 rewrite:
 
+## 2026-07-18 — A4×2: an A3 chart from two A4 pages
+
+- **A4×2** page size joins A3/A4 in *Print*: it draws the A3-size frame and
+  **Save PNG** slices it into **two A4 pages at the same 1:250 000 scale**
+  (WYSIWYG halves, PAGE n OF 2 labels, dashed tape guide, true-size DPI).
+  Print both and tape — an A3 chart without an A3 printer. Landscape frame →
+  two portrait pages; portrait frame → two landscape pages.
+
 ## 2026-07-16 — Airfield-plate picker + clearer labels
 
 - **Show plates for** picker in *Extra layers → Airfield plates*: limit the
