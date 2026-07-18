@@ -2,6 +2,17 @@
 
 # Changelog
 
+<!-- auto-changelog: last=2026-07-18T12:23:51Z -->
+
+## 2026-07-18 — merged this period _(auto-generated)_
+
+**Features**
+- A4×2 page size — the A3 frame exported as two A4 tiles ([#1252](https://github.com/msupino/NavigationApp/pull/1252))
+
+**CI**
+- nightly wiki-screenshots refresh (02:30 UTC) ([#1253](https://github.com/msupino/NavigationApp/pull/1253))
+- nightly wiki-changelog automation from merged PRs ([#1257](https://github.com/msupino/NavigationApp/pull/1257))
+
 The authoritative changelog lives in [`CHANGELOG.md`](https://github.com/msupino/NavigationApp/blob/main/CHANGELOG.md) in the repo. Highlights since the HTML5 rewrite:
 
 ## 2026-07-18 — A4×2: an A3 chart from two A4 pages
