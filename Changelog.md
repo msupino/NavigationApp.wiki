@@ -2,7 +2,12 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-07-18T12:23:51Z -->
+<!-- auto-changelog: last=2026-07-19T05:12:24Z -->
+
+## 2026-07-19 — merged this period _(auto-generated)_
+
+- show the A4×2 cut line on the page frame ([#1256](https://github.com/msupino/NavigationApp/pull/1256))
+- re-stroke the coastline the white-knockout erases ([#1260](https://github.com/msupino/NavigationApp/pull/1260))
 
 ## 2026-07-18 — merged this period _(auto-generated)_
 
