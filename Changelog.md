@@ -2,7 +2,25 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-07-19T05:12:24Z -->
+<!-- auto-changelog: last=2026-07-20T05:31:48Z -->
+
+## 2026-07-20 — merged this period _(auto-generated)_
+
+**Features**
+- list the reference VOR(s) with their frequency ([#1265](https://github.com/msupino/NavigationApp/pull/1265))
+
+**Fixes**
+- address all 8 code-review findings ([#1262](https://github.com/msupino/NavigationApp/pull/1262))
+- don't open the inspector when a pan starts on a selectable marker ([#1268](https://github.com/msupino/NavigationApp/pull/1268))
+
+**Data**
+- 8 Haifa/Megiddo/Rosh Pina CVFR routes ([#1267](https://github.com/msupino/NavigationApp/pull/1267))
+
+**CI**
+- make the dev-to-main auto-PR idempotent under concurrent runs ([#1264](https://github.com/msupino/NavigationApp/pull/1264))
+
+**Other**
+- CI flake audit (no-op) ([#1270](https://github.com/msupino/NavigationApp/pull/1270))
 
 ## 2026-07-19 — merged this period _(auto-generated)_
 
