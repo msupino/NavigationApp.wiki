@@ -32,7 +32,6 @@ docs/ של אותו ענף PR             ->  /branch/BRANCH_NAME/  (תצוגה 
 | --- | --- |
 | `main` | ייצור. מוגן: נדרש PR, מנהל יכול לעקוף (`enforce_admins: false`). דחיפות כפויות חסומות. מחיקת ענף חסומה. |
 | `dev` | Staging. ענף העבודה כברירת מחדל לסוכני AI ולבני אדם. |
-| `original-plotter` | ייחוס קפוא של Unity 2019. אל תבצעו commit של שינויי web כאן. |
 | `export-leg-attributes` | ענף טיוטת PR ישן. השאירו אותו. |
 | `feature/*` | ענפי תכונה מ-`dev` — נפרסים אוטומטית כתצוגת PR כשה-PR פתוח. |
 

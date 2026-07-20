@@ -35,7 +35,6 @@
 - **CSS**: משתני CSS, לא רטינה.
 - **אין build step**: שמירה על plain HTML/CSS/JS.
 - **Cache-bust**: כל `?v=` ב- `index.html` חייבים להיות שווים (CI בודק).
-- **אין קובצי Unity**: הקבצים חיים ב- `original-plotter` branch.
 
 ## תרגום
 
