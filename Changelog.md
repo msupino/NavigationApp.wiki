@@ -266,10 +266,6 @@ The authoritative changelog lives in [`CHANGELOG.md`](https://github.com/msupino
 - **PR #3** - NavAid rebrand, Pages workflow (`main` -> `/`, `dev` -> `/staging/`); "Show Navigation Waypoints" overlay.
 - **PR #2** - Initial HTML5 deploy pipeline and staging/production split.
 
-## Pre-rewrite
-
-- **PR #1** - Original Unity 2019 plotter - closed unmerged, lives on `original-plotter` branch.
-
 ---
 
 See [`CHANGELOG.md`](https://github.com/msupino/NavigationApp/blob/main/CHANGELOG.md) for the full record.
