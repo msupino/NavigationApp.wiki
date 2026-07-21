@@ -2,7 +2,19 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-07-20T05:31:48Z -->
+<!-- auto-changelog: last=2026-07-21T04:59:50Z -->
+
+## 2026-07-21 — merged this period _(auto-generated)_
+
+**Features**
+- make every toolbar checkbox default gist/tune-controllable ([#1272](https://github.com/msupino/NavigationApp/pull/1272))
+
+**Fixes**
+- stacked-Escape close + reset buttons for zoom/size sliders ([#1274](https://github.com/msupino/NavigationApp/pull/1274))
+- scale note boxes with map zoom like the leg/nav kites ([#1276](https://github.com/msupino/NavigationApp/pull/1276))
+
+**Other**
+- remove leftover Unity 2019 / plotter references ([#1279](https://github.com/msupino/NavigationApp/pull/1279))
 
 ## 2026-07-20 — merged this period _(auto-generated)_
 
