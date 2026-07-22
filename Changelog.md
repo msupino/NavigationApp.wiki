@@ -2,7 +2,15 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-07-21T04:59:50Z -->
+<!-- auto-changelog: last=2026-07-22T04:59:38Z -->
+
+## 2026-07-22 — merged this period _(auto-generated)_
+
+**Features**
+- name exported files for the route endpoints ([#1281](https://github.com/msupino/NavigationApp/pull/1281))
+
+**Docs**
+- dated, prefix-grouped section like the wiki changelog ([#1283](https://github.com/msupino/NavigationApp/pull/1283))
 
 ## 2026-07-21 — merged this period _(auto-generated)_
 
