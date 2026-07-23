@@ -2,7 +2,12 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-07-22T04:59:38Z -->
+<!-- auto-changelog: last=2026-07-23T05:16:55Z -->
+
+## 2026-07-23 — merged this period _(auto-generated)_
+
+- waypoint-label opacity slider (50%) + gist-only kite/note opacity (50%) ([#1285](https://github.com/msupino/NavigationApp/pull/1285))
+- heading predictor line with 2/5/10 NM range marks ([#1289](https://github.com/msupino/NavigationApp/pull/1289))
 
 ## 2026-07-22 — merged this period _(auto-generated)_
 
