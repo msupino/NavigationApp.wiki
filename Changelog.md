@@ -2,7 +2,15 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-07-23T05:16:55Z -->
+<!-- auto-changelog: last=2026-07-24T05:11:43Z -->
+
+## 2026-07-24 — merged this period _(auto-generated)_
+
+**Features**
+- fixed physical print sizes — waypoint 7mm, note 21×14mm, kite 18.5+10×21mm ([#1287](https://github.com/msupino/NavigationApp/pull/1287))
+
+**Tests**
+- de-flake the 5 real-mouse comm-change-note tests ([#1292](https://github.com/msupino/NavigationApp/pull/1292))
 
 ## 2026-07-23 — merged this period _(auto-generated)_
 
