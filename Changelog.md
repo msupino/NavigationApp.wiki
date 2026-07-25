@@ -2,7 +2,26 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-07-24T05:11:43Z -->
+<!-- auto-changelog: last=2026-07-25T04:57:19Z -->
+
+## 2026-07-25 — merged this period _(auto-generated)_
+
+**Features**
+- CAAI nav-map polish — right-side minute ticks + identification-point ovals ([#1297](https://github.com/msupino/NavigationApp/pull/1297))
+- float the print menu at the inspector location (mobile → modal) ([#1302](https://github.com/msupino/NavigationApp/pull/1302))
+- optional settings sync across devices ([#1307](https://github.com/msupino/NavigationApp/pull/1307))
+
+**Fixes**
+- keep identification-point ovals put when the route is reversed ([#1299](https://github.com/msupino/NavigationApp/pull/1299))
+- freq-change callout defaults opposite the nav kites (not static 270°) ([#1300](https://github.com/msupino/NavigationApp/pull/1300))
+- speed/alt-change kite halo shows only the outer band ([#1304](https://github.com/msupino/NavigationApp/pull/1304))
+- clamp an open section dropdown into the viewport (RTL wrapped Print menu) ([#1308](https://github.com/msupino/NavigationApp/pull/1308))
+- A3 / A4 / A4×2 on one row (orientation below) ([#1311](https://github.com/msupino/NavigationApp/pull/1311))
+- HTZUK→Country Club 1200 one-way (reverse blocked) + no nav kite on blocked legs ([#1313](https://github.com/msupino/NavigationApp/pull/1313))
+- kite hit-test covers the full rotated footprint (not just the centre) ([#1316](https://github.com/msupino/NavigationApp/pull/1316))
+
+**Tests**
+- drop static value-mirror tests, keep schema + consistency ([#1315](https://github.com/msupino/NavigationApp/pull/1315))
 
 ## 2026-07-24 — merged this period _(auto-generated)_
 
