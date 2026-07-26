@@ -2,7 +2,19 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-07-25T04:57:19Z -->
+<!-- auto-changelog: last=2026-07-26T05:22:33Z -->
+
+## 2026-07-26 — merged this period _(auto-generated)_
+
+**Fixes**
+- opening any chart-menu item closes the Charts submenu (uniform) ([#1321](https://github.com/msupino/NavigationApp/pull/1321))
+- remove unused legLen locals (#90/#91) ([#1322](https://github.com/msupino/NavigationApp/pull/1322))
+- patch brace-expansion DoS (>=5.0.7) in mobile lockfile ([#1323](https://github.com/msupino/NavigationApp/pull/1323))
+- patch tar DoS (>=7.5.21) in the mobile lockfile ([#1325](https://github.com/msupino/NavigationApp/pull/1325))
+- address 6 code-review findings (settings sync, hit-test, heading, dead tune keys) ([#1327](https://github.com/msupino/NavigationApp/pull/1327))
+
+**Other**
+- Hebrew keywords + og:locale he_IL alternate ([#1319](https://github.com/msupino/NavigationApp/pull/1319))
 
 ## 2026-07-25 — merged this period _(auto-generated)_
 
