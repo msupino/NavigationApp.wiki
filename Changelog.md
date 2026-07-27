@@ -2,7 +2,22 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-07-26T05:22:33Z -->
+<!-- auto-changelog: last=2026-07-27T05:40:22Z -->
+
+## 2026-07-27 — merged this period _(auto-generated)_
+
+**Fixes**
+- all 15 code-review findings (sync convergence, hit regions, export panel) ([#1329](https://github.com/msupino/NavigationApp/pull/1329))
+- review round 5 + green the three long-standing test failures ([#1331](https://github.com/msupino/NavigationApp/pull/1331))
+- use published AIP antenna positions for the VOR stations ([#1332](https://github.com/msupino/NavigationApp/pull/1332))
+- make the core actions discoverable and reachable on a phone ([#1336](https://github.com/msupino/NavigationApp/pull/1336))
+- extending a route keeps the speed already being flown ([#1340](https://github.com/msupino/NavigationApp/pull/1340))
+- round-2 UI audit — one ETE, a readable landing view, and no panel fights ([#1342](https://github.com/msupino/NavigationApp/pull/1342))
+- one flight-plan entry, one ETE, and totals that stay put ([#1344](https://github.com/msupino/NavigationApp/pull/1344))
+
+**Other**
+- move the remaining hardcoded presentation values into the gist registry ([#1334](https://github.com/msupino/NavigationApp/pull/1334))
+- separate the flight-plan column titles from the CSV export contract ([#1337](https://github.com/msupino/NavigationApp/pull/1337))
 
 ## 2026-07-26 — merged this period _(auto-generated)_
 
