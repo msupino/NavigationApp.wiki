@@ -2,7 +2,17 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-07-27T05:40:22Z -->
+<!-- auto-changelog: last=2026-07-28T04:55:15Z -->
+
+## 2026-07-28 — merged this period _(auto-generated)_
+
+**Features**
+- V/S shapes the drawn climb, speed alone drives the clock ([#1348](https://github.com/msupino/NavigationApp/pull/1348))
+
+**Fixes**
+- one route readout on mobile, and no dead band in the menu card ([#1346](https://github.com/msupino/NavigationApp/pull/1346))
+- show the empty-route hint once per browser ([#1350](https://github.com/msupino/NavigationApp/pull/1350))
+- round-3 audit — cap label growth, keep the legend clear, warn before clipping a print ([#1352](https://github.com/msupino/NavigationApp/pull/1352))
 
 ## 2026-07-27 — merged this period _(auto-generated)_
 
