@@ -2,7 +2,24 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-07-28T04:55:15Z -->
+<!-- auto-changelog: last=2026-07-29T05:00:18Z -->
+
+## 2026-07-29 — merged this period _(auto-generated)_
+
+**Features**
+- leg-arrow + waypoint opacity, colour and size, grouped ([#1363](https://github.com/msupino/NavigationApp/pull/1363))
+- choose which chart the nav waypoints come from ([#1366](https://github.com/msupino/NavigationApp/pull/1366))
+
+**Fixes**
+- dialogs take focus and hand it back; 44px targets; simulator keeps its aria-modal promise ([#1354](https://github.com/msupino/NavigationApp/pull/1354))
+- the clipping warning covers the labels, not just the waypoints ([#1357](https://github.com/msupino/NavigationApp/pull/1357))
+- the VOR swatch is the symbol the map actually draws ([#1361](https://github.com/msupino/NavigationApp/pull/1361))
+- saved colours and opacity survive the gist load ([#1365](https://github.com/msupino/NavigationApp/pull/1365))
+
+**Other**
+- Merge pull request #1358 from msupino/dev
+
+promote: print-clipping warning covers labels and names what is clipped (dev -> main) ([#1359](https://github.com/msupino/NavigationApp/pull/1359))
 
 ## 2026-07-28 — merged this period _(auto-generated)_
 
