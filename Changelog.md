@@ -2,7 +2,12 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-07-29T05:00:18Z -->
+<!-- auto-changelog: last=2026-07-30T04:48:39Z -->
+
+## 2026-07-30 — merged this period _(auto-generated)_
+
+- stop advertising pages that are not pages ([#1369](https://github.com/msupino/NavigationApp/pull/1369))
+- waypoint selection, plus a Google Earth tour speed picker ([#1372](https://github.com/msupino/NavigationApp/pull/1372))
 
 ## 2026-07-29 — merged this period _(auto-generated)_
 
