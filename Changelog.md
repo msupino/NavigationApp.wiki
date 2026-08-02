@@ -2,7 +2,15 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-07-30T04:48:39Z -->
+<!-- auto-changelog: last=2026-08-02T05:18:06Z -->
+
+## 2026-08-02 — merged this period _(auto-generated)_
+
+**Features**
+- dock the search on desktop, and store positions per language ([#1374](https://github.com/msupino/NavigationApp/pull/1374))
+
+**Fixes**
+- blank legs inherit the route altitude, else fly 800 ft AGL instead of sea level ([#1376](https://github.com/msupino/NavigationApp/pull/1376))
 
 ## 2026-07-30 — merged this period _(auto-generated)_
 
