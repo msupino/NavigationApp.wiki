@@ -80,16 +80,16 @@ Press submit with one outstanding and it says so and marks the box.
 ## Worked example
 
 ```
-(FPL-4XCWH-VG
+(FPL-4XHLH-VG
 -C172/L-S/C
 -LLHZ1740
 -N0090VFR APOLN ARENA
 -LLES0020
--DOF/260803 RMK/PIC MARCO SUPINO LICENSE 13137 CELL 0544983653
+-DOF/260803 RMK/PIC ISRAEL ISRAELI LICENSE 1234 CELL 0541234567
 -E/0500 P/002)
 ```
 
-The shape follows the AIP's own sample (א'-11 נספח א') exactly, including `N0090VFR` with no separator and the closing paren tight against `P/nnn`. The mail **subject** (`FPL 4XCWH LLHZ-LLES 260803`) is NavAid's own convention — the AIP does not prescribe one.
+The shape follows the AIP's own sample (א'-11 נספח א') exactly, including `N0090VFR` with no separator and the closing paren tight against `P/nnn`. The mail **subject** (`FPL 4XHLH LLHZ-LLES 260803`) is NavAid's own convention — the AIP does not prescribe one.
 
 ## See also
 
