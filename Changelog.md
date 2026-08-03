@@ -2,7 +2,22 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-08-02T05:18:06Z -->
+<!-- auto-changelog: last=2026-08-03T05:32:33Z -->
+
+## 2026-08-03 — merged this period _(auto-generated)_
+
+**Features**
+- JSON export for recorded GPS tracks ([#1378](https://github.com/msupino/NavigationApp/pull/1378))
+- put default leg speed under View/Set, below the layer picker ([#1381](https://github.com/msupino/NavigationApp/pull/1381))
+- remember the NOTAM overlay per chart (CVFR / LSA / heli) ([#1386](https://github.com/msupino/NavigationApp/pull/1386))
+
+**Fixes**
+- guard empty exports, import a library from either entry point, define nine English-only strings ([#1380](https://github.com/msupino/NavigationApp/pull/1380))
+- code-review follow-ups — restore saved panel positions, make the track export honest ([#1384](https://github.com/msupino/NavigationApp/pull/1384))
+- first-run pass — phone menu opener, clipped altitude, bottom-band pile-up, assumed altitudes, search tip ([#1383](https://github.com/msupino/NavigationApp/pull/1383))
+
+**Tests**
+- pin leg ETE to a known 30 NM length, and lock V/S out of leg time ([#1388](https://github.com/msupino/NavigationApp/pull/1388))
 
 ## 2026-08-02 — merged this period _(auto-generated)_
 
