@@ -79,3 +79,7 @@ The return table also shows Radial/DME when a VOR is active, calculated to the s
 - Use the leg inspector for one-off edits, the Plan modal for bulk speed / altitude changes.
 - The Fuel column flags routes that exceed your tank when paired with the `Highlight diff` toggle.
 - For long routes that span altitude changes, use **Highlight diff** in the **View/Set** menu so you can spot climb / descent legs at a glance on the map while you edit the plan.
+
+## Filing it
+
+To file this plan with AIS, press **✈ Submit flight plan** in the panel — see [Submit a flight plan](Submit-Flight-Plan).
