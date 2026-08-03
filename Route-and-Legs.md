@@ -1,0 +1,51 @@
+🇮🇱 [עברית](Route-and-Legs-he)
+
+# Route and legs
+
+## Structure
+
+A route is **waypoints** plus the **legs** between them. There is always exactly one fewer leg than waypoints — adding, inserting or deleting a waypoint re-syncs the legs automatically.
+
+## Building
+
+- **First click on an empty map** starts the route and arms add-mode, but only while the "click a point on the map to start a route" hint is up. Once you have learned the app, a plain click inspects instead of dropping a point.
+- **Add mode** (Edit menu, or **A**) keeps adding on each click. The mode chip shows what is happening and stops it.
+- **Search** — type space-separated codes (`LLHZ BAZRA DEROR`) and press Enter to build a whole route at once.
+- **Templates** — Charts → Templates for a ready-made route.
+- **Split a leg** — drag its midpoint, and the new waypoint inherits the leg's speed.
+
+Extending a route continues at the speed already being flown, rather than resetting to the default.
+
+## What NavAid computes per leg
+
+| Value | How |
+| --- | --- |
+| **Distance** | Great-circle, in nautical miles |
+| **True course** | Degrees from true north |
+| **Magnetic course** | True course plus `magneticVariationDeg` (default `-5`, i.e. 5°E) |
+| **ETE** | **distance ÷ speed** — nothing else |
+| **Fuel** | ETE × gallons-per-hour (see [Fuel](Fuel-Calculator)) |
+
+**Vertical speed never changes leg time.** Entering a climb rate shapes the profile picture only; climb time is carried as a separate allowance rather than smeared into a leg, so the map kites, the plan, the totals and the nav log cannot disagree. The forecast wind does not change it either — planning time is TAS-based.
+
+A leg with **no altitude** is flown level for timing, and drawn dashed on the profile with a "no altitude set" caption so an assumed height never reads as a flown one.
+
+## Editing
+
+**In the inspector** — select a leg for speed, inbound/outbound altitude, and (with terrain + Show MSA) its safe altitude. See [Inspector](Inspector).
+
+**In the Flight Plan** — the table is editable per leg: From/To names, speed, altitude. Available columns are `From, To, Hdg, Dist, Speed, Alt, Time, Fuel, Cumulative time, Cumulative fuel, Radial, DME, Freq`; the **Columns** menu chooses which are shown, and a phone shows a narrower default set.
+
+> There is **no per-leg free-text note**. To annotate a leg, add a note to the map or an identification point anchored to the leg (see [Waypoints and Notes](Waypoints-and-Notes)).
+
+## On the map
+
+- A line between the waypoints, with an arrow for direction.
+- **Leg kite** — heading / time / altitude, per leg.
+- **Cumulative kite** — running time.
+- **Minute ticks** along the leg, from the planned speed.
+- **Drift lines**, **distance badges** and the **return path** are toggles in View/Set.
+
+## See also
+
+- [Waypoints and Notes](Waypoints-and-Notes) · [Flight Plan](Flight-Plan) · [Inspector](Inspector) · [The Map](The-Map)

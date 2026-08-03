@@ -1,0 +1,39 @@
+🇮🇱 [עברית](Bearing-Dial-he)
+
+# Bearing dial (map rotation)
+
+The bearing dial rotates the map, so you can fly track-up instead of north-up.
+
+## Where it is
+
+Bottom-right of the map, above the zoom buttons. The red/white needle shows the current map bearing; the number field beside it shows the same value in degrees.
+
+## Using it
+
+| Action | Result |
+| --- | --- |
+| **Drag the dial** | Rotate continuously to any bearing |
+| **Click the dial** | Step 90° per click: 0° → 90° → 180° → 270° → 0° |
+| **Type in the heading field** | Jump straight to that bearing |
+| **Two-finger twist** | Rotate on a touch screen — off by default, enable with the `touchRotateGesture` tuning key |
+
+A drag has to travel past a small threshold (`rotDragPx`, 8 px by default) before it counts as a rotation, so a slightly imprecise tap still reads as a click.
+
+## Why rotate
+
+- **Track up** — turn your course to point up the screen, the way a moving-map GPS shows it.
+- **North up** — the default (0°).
+- **Anything between** — align the map with a coastline or a road you are following.
+
+## What rotation affects
+
+- The map, the route overlay, and every marker rotate together.
+- **PNG and print export match the screen**, bearing included — tiles are fetched north-up and re-composited with the rotation applied, so what you print is what you saw.
+- The **wind field** overlay hides itself while the map is rotated and shows a north-up note; it returns at 0°.
+- The bearing persists across reloads (`navaid.bearing`).
+
+## See also
+
+- [The Map](The-Map) — panning, zoom, and the readouts around it
+- [Print and Export](Print-and-Export) — how rotation is carried into the output
+- [Keyboard and Touch](Keyboard-and-Touch)

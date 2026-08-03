@@ -1,7 +1,7 @@
 <div dir="rtl">
 
 
-🇬🇧 [English](Home)
+🇬🇧 [English](Charts-Modal)
 
 # חלון דפיות מבוא"ם
 
