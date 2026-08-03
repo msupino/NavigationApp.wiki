@@ -106,6 +106,92 @@ All access goes through small helpers in `core.js` / `ui.js` that catch and igno
 
 `inLabel` / `outLabel` are marker offsets used by the renderer. `vorRef` on a leg is optional; when present, it overrides the global `navaid.vorRef` for that leg's Flight Plan Radial/DME cells. Frequency-change callouts are stored as notes so export/import and localStorage preserve the user's chosen call sign, frequency, and callout tail position. Current route JSON validation is strict for known fields while allowing extras for forward compatibility.
 
+## Keys by group
+
+This section is kept honest by `tests/settings-sync-allowlist.spec.js`, which fails when the app writes a `navaid.*` setting that is neither synced nor listed as device-local. Suffixed families use `&lt;…&gt;`: `.en` / `.he` for per-language positions, `.cvfr` / `.lsa` / `.heli` for per-chart preferences.
+
+
+### Display toggles (`"0"` / `"1"`)
+
+| Key | Purpose |
+| --- | --- |
+| `navaid.showCumTime` | Show cumulative time labels. |
+| `navaid.showDrift` | Show drift lines. |
+| `navaid.showMsa` | Show MSA rings. |
+| `navaid.showReporting` | Show mandatory reporting points. |
+| `navaid.showWind` | Show the wind-effect readout. |
+| `navaid.showNotam.&lt;chart&gt;` | Show the NOTAM overlay — **per chart** (`.cvfr` / `.lsa` / `.heli`), plus `.last` for the value an untouched chart inherits. |
+| `navaid.showLsaBubbles` | Show LSA bubbles (Low Alt layer). |
+| `navaid.showCvfr` | Show the CVFR overlay. |
+| `navaid.showHeli` | Show the helicopter overlay. |
+| `navaid.showCircuit` | Show circuit overlays. |
+| `navaid.showTraining` | Show training-area overlays. |
+| `navaid.showCommfail` | Show comm-failure overlays. |
+| `navaid.limitLegKites` | Keep leg kites inside their leg. |
+| `navaid.forceSnap` | Snap new waypoints to the nearest known point. |
+
+
+### Sizes, widths and opacities (number)
+
+| Key | Purpose |
+| --- | --- |
+| `navaid.legLineWidth2` | Route line width. **`2` suffix on purpose** — the key was bumped when the slider range changed, so the old `navaid.legLineWidth` is dead. |
+| `navaid.driftLineWidth` | Drift line width. |
+| `navaid.legArrowAlpha` | Leg-arrow (kite) opacity. |
+| `navaid.cvfrOpacity` | CVFR overlay opacity. |
+| `navaid.heliOpacity` | Helicopter overlay opacity. |
+| `navaid.circuitOpacity` | Circuit overlay opacity. |
+| `navaid.trainingOpacity` | Training-area overlay opacity. |
+| `navaid.commfailOpacity` | Comm-failure overlay opacity. |
+| `navaid.plateOpacity` | Plate overlay opacity. |
+| `navaid.windFieldOpacity` | Wind-field overlay opacity. |
+| `navaid.windFieldAlt` | Wind-field altitude (ft). |
+
+
+### Aircraft, plan and export
+
+| Key | Purpose |
+| --- | --- |
+| `navaid.defaultSpeed` | Default leg speed (kt) from **View/Set → Default speed**; drives `defaultLegSpeedKt` and outranks the remote config. |
+| `navaid.profileVS` | Vertical speed (ft/min) used to draw the profile ramp. Never affects leg time. |
+| `navaid.geTourSpeed` | Google Earth tour playback multiplier (`0.5` / `1` / `2` / `4`). Absent means 1x. |
+| `navaid.fpColumns` | JSON — which Flight Plan columns are hidden. |
+| `navaid.pageSize` | Print page size (`A4` / `A4x2` / …). |
+| `navaid.vorFreqOverrides` | JSON — user corrections to VOR frequencies. |
+| `navaid.airfieldFreqOverrides` | JSON — user corrections to airfield frequencies. |
+
+
+### Data source and view
+
+| Key | Purpose |
+| --- | --- |
+| `navaid.navDataPrefix` | Explicit **Nav waypoints from** choice (`cvfr` / `lsa` / `heli`); overrides the base layer. |
+| `navaid.view` | JSON — last map centre and zoom. |
+| `navaid.routes` | JSON array — the saved-route library (routes and recorded GPS tracks). |
+| `navaid.tracks.shown` | JSON — which saved GPS tracks are drawn. |
+
+
+### One-time hints and device-local UI state
+
+| Key | Purpose |
+| --- | --- |
+| `navaid.hintEmptyRoute` | `"1"` once the empty-route hint has been shown. |
+| `navaid.searchTipDone` | `"1"` once the search tip has been retired (after the first search). |
+| `navaid.searchShown` | `"0"` when the docked desktop search panel has been dismissed. |
+| `navaid.legendPillW` | Measured width of the route-summary pill, so the legend can reserve space. |
+| `navaid.localTiles` | `"1"` when offline tiles are in use. |
+
+
+### Simulator and dev tools
+
+| Key | Purpose |
+| --- | --- |
+| `navaid.simOn` | `"1"` when the simulator link is enabled. |
+| `navaid.simUrl` | Simulator endpoint URL. |
+| `navaid.simFollow` | `"1"` when the map follows the simulated aircraft. |
+| `navaid.editor.points` | JSON — scratch data for the `?edit=1` overlay editor. |
+| `navaid.editor.polys` | JSON — scratch polygons for the same editor. |
+
 ## Reset / migration
 
 To wipe everything NavAid owns:

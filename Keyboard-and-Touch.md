@@ -32,7 +32,7 @@ Touch parity matches mouse for selection, dragging, pan, zoom, and toolbar contr
 
 | Key | Action |
 | --- | --- |
-| **Ctrl-F / Cmd-F** | Open the floating nav-WP search overlay. Hijacks the browser's native find-in-page — the map has no text to find anyway. |
+| **Ctrl-F / Cmd-F** | Reveal the nav-WP search and put the caret in it. Hijacks the browser's native find-in-page — the map has no text to find anyway. On a desktop the search is a **permanent panel** under the menu bar (left in English, right in Hebrew) that you can drag anywhere; Ctrl-F never dismisses it, since pressing it while already in the box means "search". Dismiss with the ✕, or Escape twice — the first Escape clears the query, and only a press with nothing left to clear puts the panel away. The choice is remembered (`navaid.searchShown`). On a phone there is no room for a standing panel, so it stays the centred overlay Ctrl-F / the 🔍 button summons. |
 | **?** | Open the in-app **keyboard-shortcuts cheat-sheet** (also reachable via the **Shortcuts** button in the toolbar footer). |
 | **Ctrl-Z / Cmd-Z** | Undo the last edit, move, or delete. |
 | **M** | Toggle the magnifying-glass loupe (zoomed view at the cursor). |

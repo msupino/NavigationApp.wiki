@@ -107,6 +107,22 @@ NavAid שומר הכול תחת קידומת המפתח `navaid.*`. אין אח�
 
 `inLabel` / `outLabel` הם הסחות סמן שהמרנדרר משתמש בהן. `vorRef` ברגל הוא אופציונלי; כשהוא קיים, הוא דורס את `navaid.vorRef` הגלובלי עבור תאי ה-Radial/DME של אותה רגל בתוכנית הטיסה. קריאות שינוי-תדר נשמרות כהערות כך שייצוא/ייבוא ו-localStorage משמרים את אות-הקריאה, התדר ומיקום זנב הקריאה שהמשתמש בחר. אימות ה-JSON של המסלול הנוכחי קפדני לשדות מוכרים תוך התרת תוספות לתאימות עתידית.
 
+## מפתחות לפי קבוצות
+
+הרשימה נשמרת עדכנית על ידי `tests/settings-sync-allowlist.spec.js`, שנכשל כשהאפליקציה
+כותבת מפתח `navaid.*` שאינו מסונכרן ואינו מסומן כמקומי-למכשיר. משפחות עם סיומת מסומנות
+ב-`&lt;…&gt;`: `.en` / `.he` למיקומי פאנלים לפי שפה, ו-`.cvfr` / `.lsa` / `.heli` להעדפות
+לפי מפה.
+
+| קבוצה | מפתחות |
+| --- | --- |
+| מתגי תצוגה (`"0"`/`"1"`) | `navaid.showCumTime`, `navaid.showDrift`, `navaid.showMsa`, `navaid.showReporting`, `navaid.showWind`, `navaid.showNotam.&lt;chart&gt;` (+`.last`), `navaid.showLsaBubbles`, `navaid.showCvfr`, `navaid.showHeli`, `navaid.showCircuit`, `navaid.showTraining`, `navaid.showCommfail`, `navaid.limitLegKites`, `navaid.forceSnap` |
+| גדלים, עוביים ושקיפויות | `navaid.legLineWidth2` (הסיומת `2` בכוונה — המפתח הוחלף כשטווח המחוון שונה), `navaid.driftLineWidth`, `navaid.legArrowAlpha`, `navaid.cvfrOpacity`, `navaid.heliOpacity`, `navaid.circuitOpacity`, `navaid.trainingOpacity`, `navaid.commfailOpacity`, `navaid.plateOpacity`, `navaid.windFieldOpacity`, `navaid.windFieldAlt` |
+| מטוס, תכנית וייצוא | `navaid.defaultSpeed` (מהירות ברירת מחדל מ-מראה/הגדרה), `navaid.profileVS`, `navaid.geTourSpeed`, `navaid.fpColumns`, `navaid.pageSize`, `navaid.vorFreqOverrides`, `navaid.airfieldFreqOverrides` |
+| מקור נתונים ותצוגה | `navaid.navDataPrefix`, `navaid.view`, `navaid.routes`, `navaid.tracks.shown` |
+| רמזים חד-פעמיים ומצב מקומי | `navaid.hintEmptyRoute`, `navaid.searchTipDone`, `navaid.searchShown`, `navaid.legendPillW`, `navaid.localTiles` |
+| סימולטור וכלי פיתוח | `navaid.simOn`, `navaid.simUrl`, `navaid.simFollow`, `navaid.editor.points`, `navaid.editor.polys` |
+
 ## איפוס / מיגרציה
 
 למחיקת כל מה ש-NavAid מחזיק:

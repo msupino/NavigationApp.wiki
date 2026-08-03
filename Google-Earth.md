@@ -27,6 +27,22 @@ The toolbar button (in the **Export/import** menu) is labelled:
 5. Open the file in **Google Earth Pro Desktop** (free download: <https://google.com/earth/versions>) — double-click the `.kml` or use *File → Open*. Earth zooms to the route start.
 6. In the **Places** panel on the left, find the imported `NavAid flythrough` document and expand it. Select the **Fly the route** tour, then press the **Play ▶** button at the bottom of the Places panel (the one with the clock icon). Earth flies the camera along the route.
 
+## Tour speed
+
+The **Open in** dialog carries a **Tour speed** selector: `0.5x` / `1x (normal)` / `2x` / `4x`.
+
+Google Earth has no playback-speed control for a `gx:Tour` — the pace comes entirely from the `<gx:duration>` values the file carries — so the choice is made at export time and remembered per device (`navaid.geTourSpeed`). `1x` produces a byte-identical file to before: roughly 4 seconds of tour per minute of flight, clamped to 4–45 s per leg. The multiplier scales *every* duration uniformly — legs, turns and the opening fly-to — so each leg keeps its proportional share of the tour.
+
+The pace itself is tunable (see [Tuning Panel](Tuning-Panel)): `kmlTourSecPerFlightMin`, `kmlTourLegMinSec`, `kmlTourLegMaxSec`, `kmlTourMinSegSec`.
+
+> **Note:** Google Earth **Web** cannot play tours at all — Google lists tours among the KML features unsupported there. The selector only affects Earth Pro.
+
+## A leg with no altitude
+
+If a leg has no altitude entered, the export does not invent an arbitrary number. It takes one from the route: the next leg ahead that has an altitude, else the last one behind it. That is the common case — the departure leg out of a field is usually left blank while the cruise legs are filled in, and climbing to the cruise height is what the aircraft does anyway.
+
+Only when **no** leg on the route has an altitude does the tour fall back to 800 ft above the ground (`kmlUnsetLegAglFt`): above the departure field's elevation when the leg starts on one, otherwise `relativeToGround` so the camera cannot end up underground. Earlier versions wrote an absolute 0 m here, which put the camera at sea level.
+
 ## What's in the KML
 
 NavAid writes a single `.kml` document containing:

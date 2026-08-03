@@ -42,6 +42,7 @@ panel.
 | Control | What it does |
 |---|---|
 | **Layer** | Base map: CVFR / Navigation / Low Alt / Helicopters / Satellite / OpenStreetMap. Persists to `navaid.layer`. See [Map Layers](Map-Layers). |
+| **Default speed (kt)** | Seed speed for a leg with no earlier leg to copy from — set it once for your aircraft. Drives the `defaultLegSpeedKt` tuning key and outranks the remote config, so it survives a reload. Accepts 20–400; anything else snaps back to the value in force. Persists to `navaid.defaultSpeed`. |
 | **Show Waypoint Names** | Toggles waypoint name labels (off = empty circle). The `⟳` button rotates the labels around the waypoint. |
 | **Show / Pin Navigation Waypoints** | Overlays the 172 published Israeli VFR reporting points. |
 | **Show / Pin Airfields** | Overlays the 27 published Israeli airfields. |

@@ -51,6 +51,15 @@ Toggle **Show NOTAMs** to overlay active NOTAMs for the Israel FIR (LLLL).
   the `notam-data` branch. Planning aid only — confirm against an official
   briefing.
 
+### Which NOTAMs each chart shows
+
+The feed is FIR-wide (one `LLLL` source, ~120 NOTAMs) with no per-chart field, but two things are now chart-aware:
+
+- **Ultralight NOTAMs go to the Low Alt chart.** NOTAMs whose text names an ultralight bubble (`ULTRALIGHT BUBBLE CLSD HAHULA (BHULA)`, powered paragliding, microlight, hang gliding) are shown on **Low Alt** only — they are that chart's business and clutter a CVFR plan. Everything else appears on every chart.
+- **Helicopter NOTAMs are deliberately *not* separated.** Most `HEL` mentions in this feed are general closures that merely name it ("AD CLSD TO ALL FLT INCLUDING HEL"), so filtering on them would hide FIR-wide NOTAMs from CVFR — worse than showing a heli route closure everywhere.
+
+**Show NOTAMs is remembered per chart** (`navaid.showNotam.<cvfr|lsa|heli>`): CVFR cross-country can keep the airspace NOTAMs up while an LSA or helicopter chart is flown without them. A chart you have never set **inherits** whatever you chose last, so nothing disappears the first time you switch; the charts diverge only once you actually toggle one. On Satellite / OSM / Navigation the choice follows whatever **Nav waypoints from** is showing.
+
 ## Wind effect
 
 Toggle **Show wind effect** to draw per-leg wind arrows, the route-wide wind
