@@ -35,21 +35,54 @@ Aircraft and pilot details persist on the device (and sync through Google Drive 
 - **Fuel endurance** — in hours (default 5).
 - **Persons on board** — as "pilot + n".
 - **Pilot in command, licence number, mobile** — in **Latin letters**. The message is an ASCII telex; Hebrew would arrive as mojibake.
+- **Your email** — required. The approval comes back by mail, and if you are filing from a machine whose mail account is not yours, it would otherwise reach that machine's owner. Your address is copied (CC) on the message, so the thread reaches you either way.
 
-Under **Advanced**: wake category, equipment and transponder codes (`L`, `S`, `C` suit most light aircraft), the flight type, and the filing address.
+Under **Advanced**: wake category, equipment and transponder codes (`L`, `S`, `C` suit most light aircraft) — each with a tooltip explaining the letters — and the filing address.
+
+## Which plan you file
+
+The **flight type** is the first field in the dialog, and your route decides what is available:
+
+| Your route | What you can file |
+| --- | --- |
+| Every point is a published airfield or reporting point | **ICAO message** to AIS. The cross-country option is greyed out — a flight along the published routes is not a מרחב flight (א׳-11 §2.ח). |
+| Any point is off the published network (a strip, a field, a coordinate) | **Cross-country form**. The ICAO option is greyed out: that message says the flight follows the published infrastructure, and it does not. |
+
+Choosing the cross-country form takes you straight to it — there is no ICAO message step, and no filing acknowledgements, because nothing is filed by mail from there.
 
 ## Where it is filed
 
 The address comes from the AIP, pre-filled — not a suggestion:
 
-| Flight type | Address (AIP א'-11 §3.ב) |
+| Flight type | Address (AIP א׳-11 §3.ב) |
 | --- | --- |
 | Along published routes (טיסה בנתיבים) | `ais@iaa.gov.il` — or by telephone |
 | Cross-country (טיסת מרחב) | `fpl@iaa.gov.il`, email only |
 
 You can type a different address; it is remembered. The published address itself is deliberately not stored as your preference, so if the AIP changes, NavAid follows it.
 
-**Cross-country plans cannot be submitted from NavAid.** The AIP wants those on its own tabular form (נספח ב': registration, IAS, fuel time, every route point with WGS-84 coordinates, signatures), which NavAid does not produce. Choose that flight type and the message is still shown to copy as a reference, but the submit button is withheld rather than mailing the wrong thing to the FPL desk.
+**A cross-country plan is not an ICAO message at all** — the AIP takes it on its own tabular form (נספח ב׳). NavAid fills that form for you: see [the cross-country form](#the-cross-country-form) below. Nothing is ever mailed to the FPL desk as a text message.
+
+## The cross-country form
+
+For a flight off the published routes, NavAid draws the authority's own form (**א׳-11 נספח ב׳**) as a facsimile — the same rows, the same column order, the header and footer as printed. It stays in Hebrew whatever language the app is in: it is that document, not a translation of it.
+
+Every box is editable, and these are filled in for you:
+
+| On the form | From |
+| --- | --- |
+| Registration, aircraft type, pilot name, licence, mobile, persons, fuel time | your saved profile |
+| Date and estimated departure | carried over from the dialog |
+| Final landing time | your departure time plus the route's total |
+| כללי טיסה | `VFR` |
+| מהירות בקשר IAS | the **Default speed** under View/Set |
+| פירוט הנתיבים — one row per point | the route: WGS-84 position, planned altitude, estimated time |
+
+The route rows are the part that is tedious to copy by hand. Left blank for you to complete: company, purpose of flight, alternate field, the רת"א declarations, attached approvals and coordinations.
+
+**Signatures** — draw the pilot's and the briefer's signature with a finger or a mouse, so the form can be signed before you save it rather than printed, signed and scanned.
+
+**Print / Save as PDF** opens your browser's print dialog. Choose *Save as PDF* as the destination to get a file to attach to the mail, or a printer if you would rather sign on paper. (A web page cannot write a PDF by itself, which is why it goes through the print dialog.)
 
 ## Timing rules it checks
 
@@ -89,7 +122,7 @@ Press submit with one outstanding and it says so and marks the box.
 -E/0500 P/002)
 ```
 
-The shape follows the AIP's own sample (א'-11 נספח א') exactly, including `N0090VFR` with no separator and the closing paren tight against `P/nnn`. The mail **subject** (`FPL 4XHLH LLHZ-LLES 260803`) is NavAid's own convention — the AIP does not prescribe one.
+The shape follows the AIP's own sample (א׳-11 נספח א׳) exactly, including `N0090VFR` with no separator and the closing paren tight against `P/nnn`. The mail **subject** (`FPL 4XHLH LLHZ-LLES 260803`) is NavAid's own convention — the AIP does not prescribe one.
 
 ## See also
 
