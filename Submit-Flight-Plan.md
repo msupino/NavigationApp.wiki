@@ -35,7 +35,7 @@ Aircraft and pilot details persist on the device (and sync through Google Drive 
 - **Fuel endurance** — in hours (default 5).
 - **Persons on board** — as "pilot + n".
 - **Pilot in command, licence number, mobile** — in **Latin letters**. The message is an ASCII telex; Hebrew would arrive as mojibake.
-- **Your email** — required. The approval comes back by mail, and if you are filing from a machine whose mail account is not yours, it would otherwise reach that machine's owner. Your address is copied (CC) on the message, so the thread reaches you either way.
+- **Your email** — required, for **both** plan types. The approval comes back by mail, and if you are filing from a machine whose mail account is not yours it would otherwise reach that machine's owner. Your address is copied (CC) on the message — on the ICAO plan, and on the mail the cross-country form opens to the FPL desk.
 
 Under **Advanced**: wake category, equipment and transponder codes (`L`, `S`, `C` suit most light aircraft) — each with a tooltip explaining the letters — and the filing address.
 
@@ -65,11 +65,13 @@ You can type a different address; it is remembered. The published address itself
 
 ## The cross-country form
 
-For a flight off the published routes, NavAid draws the authority's own form (**א׳-11 נספח ב׳**) as a facsimile — the same rows, the same column order, the header and footer as printed. It stays in Hebrew whatever language the app is in: it is that document, not a translation of it.
+For a flight off the published routes, NavAid draws the authority's own form (**א׳-11 נספח ב׳**) as a facsimile — the same rows, the same column order, the header and footer as printed. It stays in Hebrew whatever language the app is in: it is that document, not a translation of it. On a narrow screen the tables scroll sideways rather than squeezing their columns, so no value is ever cut off.
 
-**It is largely the same information as the ICAO plan**, so you do not enter anything twice: the aircraft and pilot details come from the same saved profile, and a correction you make on the form (a licence number, a changed type) writes back to it — the other dialog opens with the correction already in place.
+**It is largely the same information as the ICAO plan, so you never type anything twice.** Everything is entered in the submit dialog — for either plan — and the form is the printable result of it. The cross-country extras (company, purpose of flight, alternate field) appear in the dialog when you pick that flight type.
 
-Every box is editable, and these are filled in for you:
+On the sheet, values that came from the dialog are shown **greyed and read-only**, with a tooltip pointing back to where they are changed; the boxes the form owns are outlined and editable. A line at the top says which is which. Nothing that is locked is ever blank — if the dialog had nothing to give, the box is yours to fill.
+
+Filled in for you:
 
 | On the form | From |
 | --- | --- |
@@ -80,9 +82,15 @@ Every box is editable, and these are filled in for you:
 | מהירות בקשר IAS | the **Default speed** under View/Set |
 | פירוט הנתיבים — one row per point | the route: WGS-84 position, planned altitude, estimated time |
 
-The route rows are the part that is tedious to copy by hand. Left blank for you to complete: company, purpose of flight, alternate field, the רת"א declarations, attached approvals and coordinations.
+The route rows are the part that is tedious to copy by hand.
+
+**Editable on the sheet**: the route detail cells, the destination and landing time (they come from the route, and you may want to adjust them), the רת"א declarations, `כללי טיסה`, `אישורים מצורפים`, `תיאומים`, the mobile for queries, the notes box AIS fills in, and the signatures. **Clear form** wipes what you typed there and the signatures, after a confirm — it leaves the dialog's values, the `VFR` rules line and the generated route table alone.
+
+The same details are required for both plans, checked by the same code before the form is drawn: a blank licence refuses a cross-country plan exactly as it refuses an ICAO message, and the message names the fields that are missing.
 
 **Signatures** — draw the pilot's and the briefer's signature with a finger or a mouse, so the form can be signed before you save it rather than printed, signed and scanned.
+
+**✉ Mail to the FPL desk** opens your mail app addressed to the desk with you copied in, for you to attach the PDF you saved — a web page cannot attach a file itself, and `mailto:` has no way to carry an attachment at all.
 
 **Print / Save as PDF** opens your browser's print dialog. Choose *Save as PDF* as the destination to get a file to attach to the mail, or a printer if you would rather sign on paper. (A web page cannot write a PDF by itself, which is why it goes through the print dialog.)
 
