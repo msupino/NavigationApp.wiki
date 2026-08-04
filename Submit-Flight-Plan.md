@@ -89,7 +89,7 @@ Filled in for you:
 
 The route rows are the part that is tedious to copy by hand.
 
-**Editable on the sheet**: the route detail cells, the destination and landing time (they come from the route, and you may want to adjust them), the רת"א declarations, `כללי טיסה`, `אישורים מצורפים`, `תיאומים`, the mobile for queries, the notes box AIS fills in, and the signatures. **Clear form** wipes what you typed there and the signatures, after a confirm — it leaves the dialog's values, the `VFR` rules line and the generated route table alone.
+**Editable on the sheet**: the route detail cells, the destination and landing time (they come from the route, and you may want to adjust them), the רת"א declarations, `כללי טיסה`, `אישורים מצורפים`, `תיאומים`, the notes box AIS fills in, and the signatures. The **mobile for queries** is *not* editable here: it is the number the dialog already required, so it is locked like the rest of the profile and Clear form leaves it alone. **Clear form** wipes what you typed there and the signatures, after a confirm — it leaves the dialog's values, the `VFR` rules line and the generated route table alone.
 
 The same details are required for both plans, checked by the same code before the form is drawn: a blank licence refuses a cross-country plan exactly as it refuses an ICAO message, and the message names the fields that are missing.
 
