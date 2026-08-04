@@ -59,7 +59,12 @@ The address comes from the AIP, pre-filled — not a suggestion:
 | Along published routes (טיסה בנתיבים) | `ais@iaa.gov.il` — or by telephone |
 | Cross-country (טיסת מרחב) | `fpl@iaa.gov.il`, email only |
 
-You can type a different address; it is remembered. The published address itself is deliberately not stored as your preference, so if the AIP changes, NavAid follows it.
+You can type a different address under **Advanced**; it is remembered on that device. The published address itself is deliberately not stored as your preference, so if the AIP changes, NavAid follows it.
+
+Two things guard that override, because it decides where the plan goes:
+
+- **It is named on screen before your mail app opens** — *Not the published AIS address — this plan will be sent to:* followed by the address. Your mail client also shows `To:` before you send, but by then you have left NavAid.
+- **It never leaves the device.** Unlike the rest of the profile, the filing address is not carried to your other devices by Drive sync — a recipient does not belong in a synced settings blob, where one override would quietly become every device's default. Type it again on each device you file from. Your own address (copied on every plan) *is* synced, since a wrong one costs you your copy but cannot misdirect the plan.
 
 **A cross-country plan is not an ICAO message at all** — the AIP takes it on its own tabular form (נספח ב׳). NavAid fills that form for you: see [the cross-country form](#the-cross-country-form) below. Nothing is ever mailed to the FPL desk as a text message.
 
@@ -107,14 +112,31 @@ Warnings, never blocks — you may be phoning it in, or filing for tomorrow:
 
 A plan is normally filed field to field. If an end of your route is not a known airfield, NavAid warns you and files it as `ZZZZ` with the point named in field 18 (`DEP/` or `DEST/`) — ICAO's own answer — but says plainly that **it will probably be declined**.
 
+`ZZZZ` is the ICAO convention (Doc 4444), not something the Israeli AIP writes down: א׳-11 and both its appendices use real codes throughout, and none of them mentions `ZZZZ`. So treat that path as a best effort rather than a documented one.
+
+## An airfield in the middle is refused
+
+An airfield **between** your endpoints is not a warning — it is a refusal. One plan describes one flight, field to field: a single departure time, a single destination, a single total time. Landing at a field on the way is a second flight, and by the rules a plan may not route over an airfield either, so no single plan can describe that route.
+
+> This route lands at Ein Shemer on the way, so it is two flight plans, not one — file the first leg to Ein Shemer, then a second plan onward.
+
+The field is named (by name, not code — and all of them if there are several) so you know where to split. Nothing is built, so there is no review step and no submit button. Reporting points in the middle are the ordinary case and are untouched.
+
 ## Before it can be sent
 
-Two boxes must be ticked, the same two the official filing page asks for:
+The boxes the official filing page asks for must be ticked. Two always:
 
 - I checked this plan against the AIP and the published NOTAMs
 - I checked the weather forecast
 
-Press submit with one outstanding and it says so and marks the box.
+A **third appears when you are landing at a known airfield**, naming it — the filing page carries the same one (*תאמתי עם מפעיל מנחת מצדה*):
+
+- *I coordinated the landing with the operator of \<field\>*
+- at a field publishing a clearance or ATIS frequency (`LLBG`, `LLER`, `LLHA`, `LLHZ`, `LLIB`, `LLPL`) the wording follows §2.ח instead: *I coordinated the landing with \<field\> tower, and will keep continuous radio contact*
+
+That frequency is a *proxy* for a controlled field, not a declaration of one — the wording asks you to call the tower and never claims NavAid knows the airspace class. It is your declaration either way; the app verifies nothing. The **departure** field gets no box: you are standing on it.
+
+Press submit with any outstanding and it says *Confirm the checks above before submitting the plan.* and marks them.
 
 ## If nothing opens
 
