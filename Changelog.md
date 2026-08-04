@@ -2,7 +2,29 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-08-03T05:32:33Z -->
+<!-- auto-changelog: last=2026-08-04T04:54:41Z -->
+
+## 2026-08-04 — merged this period _(auto-generated)_
+
+**Features**
+- default speed carries the legs nobody typed a speed on ([#1399](https://github.com/msupino/NavigationApp/pull/1399))
+- build and submit the ICAO flight plan for the drawn route ([#1405](https://github.com/msupino/NavigationApp/pull/1405))
+
+**Fixes**
+- second-review follow-ups — silent import failures, assistant NOTAM scope, profile joins ([#1390](https://github.com/msupino/NavigationApp/pull/1390))
+- one answer for the altitude of a leg with none entered (GPX wrote sea level) ([#1393](https://github.com/msupino/NavigationApp/pull/1393))
+- repair the Drive settings allowlist, and guard it against drift ([#1392](https://github.com/msupino/NavigationApp/pull/1392))
+- round-7 review — three touch targets, and RTL disclosure carets ([#1394](https://github.com/msupino/NavigationApp/pull/1394))
+- enforce the tool tier the tools already declared ([#1398](https://github.com/msupino/NavigationApp/pull/1398))
+- sync the colour pickers, close the guard hole, version the narrowed sliders ([#1397](https://github.com/msupino/NavigationApp/pull/1397))
+- track the leg-speed pin per direction, and carry on every path ([#1403](https://github.com/msupino/NavigationApp/pull/1403))
+
+**Tests**
+- cover the other writers of the default leg speed ([#1404](https://github.com/msupino/NavigationApp/pull/1404))
+
+**CI**
+- scope the pages lock to the publish job so required checks always report ([#1395](https://github.com/msupino/NavigationApp/pull/1395))
+- hand the auto-merge watch to a fresh run instead of failing ([#1401](https://github.com/msupino/NavigationApp/pull/1401))
 
 ## 2026-08-03 — merged this period _(auto-generated)_
 
