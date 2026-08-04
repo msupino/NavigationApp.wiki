@@ -21,7 +21,9 @@
 
 ## מקורות אריחים ו-CORS
 
-- אריחי **flight-maps.com** אינם שולחים כותרת `Access-Control-Allow-Origin`. NavAid מושך אותם דרך פרוקסי ה-CORS [images.weserv.nl](https://images.weserv.nl) כאשר הקנבס זקוק להם (ייצוא PNG). התצוגה החיה משתמשת בבקשות `<img>` רגילות.
+- התצוגה החיה משתמשת ב־`flight-maps.com`. ייצוא PNG והורדות לא־מקוונות משתמשים
+  במראה התומכת CORS ב־`https://navaid-tiles.supino.org`; הפרוקסי הישן
+  `images.weserv.nl` אינו חלק מהמסלול הנוכחי.
 - **OSM** ו-**Esri** תומכים ב-CORS ישירות; ייצוא PNG מושך אותם מהמקור.
 
 ## זום מקורי ואיכות ייצוא PNG

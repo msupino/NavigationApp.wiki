@@ -38,7 +38,7 @@
 - [Architecture](Architecture) - module layout, draw order, state shape
 - [Directory Structure](Directory-Structure) - current `docs/` folders and where new files belong
 - [LocalStorage Schema](LocalStorage-Schema) - every `navaid.*` key
-- [Nav-waypoints dataset](Nav-Waypoints-Dataset) - `nav-waypoints.json` source, format, update flow
+- [Navigation-waypoint datasets](Nav-Waypoints-Dataset) - prefixed sources, formats, and update flow
 - [Airfields dataset](Airfields-Dataset) - `airfields.json`, BYOP plate filenames, provenance
 - [Service Worker](Service-Worker) - caching strategy, version pruning
 - [Deployment](Deployment) - GitHub Pages workflow, main vs dev
@@ -62,7 +62,8 @@
 - **Offline map packs** — pre-download a chart layer so the map works with no internet at all.
 - **Google Drive sync** — optional backup of saved routes to your own private Drive app-data area.
 - **Offline-capable PWA** - installable on iOS, Android, desktop; also a self-updating Android APK.
-- **No login, no tracking** beyond Google Analytics page-views, no server side.
+- **No analytics runtime**; optional Drive, AI, filing, and live-data features
+  communicate only when invoked.
 
 ## Visual tour
 

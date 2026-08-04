@@ -56,13 +56,17 @@ NavAid writes a single `.kml` document containing:
   - `<gx:duration>` — the leg's distance ÷ speed (hours) `× 60 × 4` to get seconds, clamped to **4 – 45 s**, then split across that leg's sample points; each segment is floored at **0.6 s**.
   - **Grounded endpoints** — when the first or last waypoint sits on a known airfield, that camera's altitude snaps to the field elevation (`elev_ft` from `airfields.json`, converted to metres) so the tour starts and ends near the runway rather than at cruise height. Intermediate cameras use the leg's `inboundAltitude`.
   - **Inbound headings + turn blending** — each camera looks down the leg it is flying (the inbound bearing). Approaching a waypoint the heading is smoothly interpolated over a short turn buffer (≈15 % of the inbound leg, capped at 0.5 nm) toward the next leg's bearing, and headings are kept continuous (no 360°→0° snap) so the camera never whips around at a turn.
-  - `<Camera>` with `<longitude>`, `<latitude>`, `<altitude>` (in **metres**), `<heading>`, `<tilt>` fixed at **70°**, `<roll>` 0, and finally `<altitudeMode>absolute</altitudeMode>` (MSL — order matters; if `altitudeMode` isn't last, Google Earth ignores it and the eye ends up miles up).
+  - `<Camera>` with longitude/latitude/altitude (metres), heading, tilt and
+    roll. Legs with planned altitude use `absolute` (MSL); the all-blank-route
+    fallback may use `relativeToGround` as described above.
 
 The MIME type on the download is `application/vnd.google-earth.kml+xml`.
 
 ## Tips & caveats
 
-- **Altitudes are MSL**, not AGL — they are exactly the per-leg altitudes from your flight plan, just converted from feet to metres. If your flight plan is empty, NavAid falls back to **2000 ft MSL** per leg.
+- Planned per-leg altitudes are MSL and converted from feet to metres. If every
+  leg altitude is blank, NavAid uses the 800 ft AGL/field-elevation fallback
+  described above; there is no 2000 ft MSL fallback.
 - **The route line itself is on the ground** — only the camera moves at altitude. This keeps the visual reference (where the line meets the terrain) honest while the camera shows what you'd see from the cockpit.
 - **Google Earth Web** has limited and inconsistent tour playback. For a smooth flythrough, use **Google Earth Pro Desktop** (free).
 - The **camera tilt is a fixed 70°** (a slightly tilted-forward view, balanced between forward visibility and terrain context). You can adjust it interactively in Google Earth (mouse-drag the orientation widget or use *Shift + arrow keys*).

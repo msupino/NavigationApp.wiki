@@ -102,7 +102,9 @@ Per-leg `flightSpeed` (kt) and `inboundAltitude` / `outboundAltitude` (ft MSL) l
 ## 4. Google Earth KML
 
 - **✈️ Open route in Google Earth** writes a `.kml` containing a `gx:Tour`.
-- The camera flies at the per-leg altitudes from your flight plan (MSL - `altitudeMode=absolute`).
+- The camera uses planned per-leg altitudes as MSL (`absolute`). If all leg
+  altitudes are blank, it uses the 800 ft AGL/field-elevation fallback and may
+  use `relativeToGround`.
 - The route line and waypoints are clamped to the ground.
 - Camera tilt is fixed at **70°**.
 - Open the saved file in Google Earth Pro (desktop) for the tour; mobile clients accept the file but don't always play `gx:Tour`.

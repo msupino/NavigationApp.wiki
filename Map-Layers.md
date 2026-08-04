@@ -1,4 +1,4 @@
-🇮🇱 [עברית](Home-he)
+🇮🇱 [עברית](Map-Layers-he)
 
 # Map Layers
 
@@ -19,7 +19,9 @@ Your selection is saved in `localStorage` under `navaid.layer`. Older saved valu
 
 ## Tile sources and CORS
 
-- **flight-maps.com** tiles do not send `Access-Control-Allow-Origin` headers. NavAid pulls them through the [images.weserv.nl](https://images.weserv.nl) CORS proxy when the canvas needs them (PNG export). Live display uses standard `<img>` requests.
+- Live chart display uses `flight-maps.com`. PNG export and offline downloads
+  use the CORS-enabled mirror at `https://navaid-tiles.supino.org`; the retired
+  `images.weserv.nl` proxy is not part of the current path.
 - **OSM** and **Esri** support CORS directly; PNG export fetches them from origin.
 
 ## Native zoom and PNG export quality
@@ -28,7 +30,7 @@ PNG export renders each layer at its **maximum practical native tile zoom** (z13
 
 ## Expanded satellite view
 
-From a waypoint inspector you can open an **expanded satellite view** — a real Leaflet map centred on the point, with pan, a zoom control (the same black-on-white bottom-right control as the main map), a layer dropdown, and a recentre (⌖) button. The four flight-maps.com charts are only selectable up to their tile range; past that zoom they're disabled and the view falls back to Satellite. See [Inspector](Inspector-he).
+From a waypoint inspector you can open an **expanded satellite view** — a real Leaflet map centred on the point, with pan, a zoom control (the same black-on-white bottom-right control as the main map), a layer dropdown, and a recentre (⌖) button. The four flight-maps.com charts are only selectable up to their tile range; past that zoom they're disabled and the view falls back to Satellite. See [Inspector](Inspector).
 
 ## Attribution
 

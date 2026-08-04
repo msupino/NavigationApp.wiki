@@ -1,71 +1,32 @@
-🇮🇱 [עברית](Home-he)
+🇮🇱 [עברית](Nav-Waypoints-Dataset-he)
 
-# Nav-waypoints dataset
+# Navigation-waypoint datasets
 
-## Overview
+NavAid loads a layer-specific reporting-point file selected by
+`navDataPrefix`:
 
-`docs/data/nav-waypoints.json` is the file that powers the **Show Navigation Waypoints** overlay, nav-waypoint matches in the toolbar search box, and the snap-on-drop / snap-on-drag behavior on the map. It contains the 256 published Israeli VFR reporting points with their Hebrew and English names and WGS84 coordinates. The file is loaded once on first activation of the overlay or search, then cached by the service worker for offline use.
+- `docs/data/cvfr-nav-waypoints.json`
+- `docs/data/lsa-nav-waypoints.json`
+- `docs/data/heli-nav-waypoints.json`
 
-## Source
+The CVFR file currently contains **172** points under `waypoints`. Its records
+use `{name, en, he, lat, lng, report}`; `report` distinguishes mandatory and
+on-request reporting points. LSA and helicopter files use their current
+top-level `points` schemas.
 
-The reporting points come from the official Israel **AIP / VFR chart published by CAAI** (the Civil Aviation Authority of Israel) — specifically the CVFR chart waypoint reference table (page 113, 2025 edition). NavAid extracts the reporting-point subset, normalises field names, and bundles it as a single JSON file at `docs/data/nav-waypoints.json`.
+The CVFR source of truth is the published IAA CVFR chart waypoint reference
+table (page 113, 2025 edition). Airfield ARPs are intentionally excluded and
+live in `docs/data/airfields.json` with richer metadata.
 
-## File location
-
-`docs/data/nav-waypoints.json` — bundled with the deployed app, fetched lazily by the browser the first time the overlay or search is activated. URL pattern: `nav-waypoints.json?v=N` (this dataset fetch URL invalidates the service-worker cache when the dataset changes; it is separate from the `docs/index.html` cache-bust placeholders that Deploy rewrites automatically).
-
-## Format
-
-A single top-level object with a `waypoints` array. Each entry is:
-
-```json
-{
-  "name": "AAKKO",
-  "he": "עכו",
-  "lat": 32.91861111111111,
-  "lng": 35.09638888888889
-}
-```
-
-Field semantics:
-
-- `name` — published 5-letter ICAO-style identifier (English, ALL CAPS).
-- `he` — Hebrew label as printed on Israeli charts (UTF-8).
-- `lat`, `lng` — decimal degrees, **WGS84**.
-
-There are exactly 256 entries, verifiable from the repo root via:
+Verify the current count from the repository root:
 
 ```bash
-node -e 'console.log(JSON.parse(require("fs").readFileSync("docs/data/nav-waypoints.json","utf8")).waypoints.length)'
+node -e 'console.log(JSON.parse(require("fs").readFileSync("docs/data/cvfr-nav-waypoints.json","utf8")).waypoints.length)'
 ```
 
-The file is unsorted — search and overlay code use linear scans (cheap at this size).
+When refreshing data, preserve the current wrapper/schema, compare code and
+coordinate changes manually, and run the waypoint/dataset Playwright suites.
+Open an issue and submit the change through a feature-branch PR to `dev`.
 
-## How NavAid uses it
-
-1. **Overlay** - when **Show Navigation Waypoints** is on (default), every entry is drawn as a small dot on the map. The 5-letter `name` (or `he` in the Hebrew UI) appears at higher zoom levels.
-2. **Snap** — drop or drag a waypoint within ~18 px of an entry and NavAid snaps to its `lat` / `lng` and adopts the `name`.
-3. **Search** — the toolbar search box matches both `name` and `he`. Results render as `primary / alt` (locale-aware).
-4. **Hide-on-overlap** — a placed waypoint at (approximately) the same coordinates as a nav waypoint hides the latter's dot. The check is proximity-based, so a renamed placed waypoint still hides the dot.
-
-## Updating the dataset
-
-When the AIP changes or new reporting points are added by CAAI:
-
-1. Pull the latest CVFR chart / waypoint table from the official AIP — https://www.gov.il/en/Departments/Guides/aip-israel.
-2. Re-extract the reporting-point set and convert it to the format above. Keep `name` ALL-CAPS and `he` UTF-8.
-3. Replace `docs/data/nav-waypoints.json` in a PR.
-4. **Bump the dataset URL version** - increment `nav-waypoints.json?v=N` in the app defaults / locale strings so existing PWA installs re-fetch.
-5. Bump `CACHE = 'navaid-vN'` in `docs/sw.js` only if the service-worker logic itself changes.
-
-Keep the entry count and the format consistent — a clean diff makes review easy.
-
-## License & attribution
-
-- The **AIP** data is © CAAI / Israeli MoT and is published for personal pilot use. ICAO publishes equivalent metadata on its public reporting-point database. NavAid bundles a derivative subset with attribution.
-
-## See also
-
-- [Architecture](Architecture)
-- [Map Layers](Map-Layers)
-- [Settings and Persistence](Settings-and-Persistence)
+Deploy rewrites `data/*.json?v=` cache markers to the commit SHA; do not bump
+an individual dataset URL manually.

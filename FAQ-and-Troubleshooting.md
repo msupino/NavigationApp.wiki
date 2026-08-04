@@ -14,7 +14,9 @@ Yes for map display (you can pan anywhere; OSM / Esri cover the world). The **Na
 
 ### Is my route uploaded somewhere?
 
-No. Everything lives in your browser's `localStorage`. Google Analytics tracks page views, no PII.
+Most editing state lives in browser storage. Optional Drive sync, AI requests,
+flight-plan filing, and live aviation/weather requests send only the data needed
+for the invoked feature. No third-party analytics runtime is loaded.
 
 ### Can I use it offline?
 

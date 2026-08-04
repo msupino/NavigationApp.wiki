@@ -1,100 +1,26 @@
 🇮🇱 [עברית](Service-Worker-he)
 
-# Service Worker
+# Service worker
 
-NavAid's service worker (`docs/sw.js`) makes the app installable, fast on repeat visits, and usable offline.
+`docs/sw.js` owns two deliberately separate caches:
 
-## Cache name
+- `CACHE` (`navaid-<build>`) — app shell, same-origin assets, and pinned CDN
+  runtime libraries.
+- `TILE_CACHE` (`navaid-tiles-v1`) — chart packs populated explicitly by
+  `docs/app/offline-tiles.js`.
 
-```js
-const CACHE = 'navaid-v5';
-```
+During activation, obsolete app caches are deleted but `TILE_CACHE` is always
+preserved. Do not replace this with “delete every cache except CACHE”; that
+would erase large user-downloaded chart packs on each app update.
 
-Increment the suffix when you change the SW logic itself. Versioned **asset** URLs are handled separately (see below) — they don't require a cache bump.
+HTML navigations are network-first and cache only successful responses, with
+an app-shell fallback offline. Versioned assets are cache-first; a successful
+miss is stored and older query-version siblings are pruned.
 
-## Strategies
+Chart-tile requests use the service worker only after `tilePackReady` confirms
+that the dedicated pack cache exists. Hits come from the pack; misses go to the
+network and are not passively cached. A `tile-pack-changed` message refreshes
+the flag and cached handle after download/delete.
 
-### HTML navigations — network-first
-
-```js
-if (e.request.mode === 'navigate') {
-  e.respondWith(
-    fetch(e.request)
-      .then(resp => { caches.open(CACHE).then(c => c.put(e.request, resp.clone())); return resp; })
-      .catch(() => caches.match(e.request)));
-  return;
-}
-```
-
-So a newly deployed page is picked up immediately. Falls back to the cache when offline.
-
-
-### Versioned assets — cache-first with sibling pruning
-
-```js
-e.respondWith(
-  caches.open(CACHE).then(async cache => {
-    const hit = await cache.match(e.request);
-    if (hit) return hit;
-    const resp = await fetch(e.request);
-    if (resp && resp.ok) {
-      cache.put(e.request, resp.clone());
-      if (url.search.includes('v=')) {
-        const keys = await cache.keys();
-        for (const k of keys) {
-          const ku = new URL(k.url);
-          if (ku.pathname === url.pathname && k.url !== e.request.url) {
-            cache.delete(k);
-          }
-        }
-      }
-    }
-    return resp;
-  }));
-```
-
-Cache-first for speed. On a cache miss for a `?v=`-bumped URL, sibling entries for the same path are deleted so stale versions don't accumulate forever.
-
-### Non-cacheable / map tiles
-
-```js
-function cacheable(url) {
-  return url.origin === self.location.origin || url.host === 'unpkg.com';
-}
-```
-
-Map tiles and other cross-origin requests pass through to the network. The browser tile cache handles them.
-
-## Activation / cleanup
-
-```js
-self.addEventListener('activate', e => {
-  e.waitUntil(
-    caches.keys()
-      .then(ks => Promise.all(ks.filter(k => k !== CACHE).map(k => caches.delete(k))))
-      .then(() => self.clients.claim()));
-});
-```
-
-So bumping `CACHE = 'navaid-vN'` cleans up the previous cache fully.
-
-## Updating in production
-
-You usually do not need to bump `CACHE`. Source `docs/index.html` keeps consistent `?v=` placeholders and Deploy rewrites them to the branch short SHA; the next visit fetches the new copy, caches it, and prunes the older sibling. Dataset fetch URLs such as `nav-waypoints.json?v=N` and `airfields.json?v=N` are separate and are bumped when those datasets change.
-
-Bump `CACHE` only when:
-
-- The SW logic itself changes (so you want the previous SW caches forgotten entirely).
-- You changed something not addressed by `?v=`, e.g. a tile URL pattern.
-
-## Known issues
-
-- See the open issues tagged `bug` / `medium` for the full list.
-
-## Debugging
-
-Chrome DevTools → **Application** → **Service Workers** / **Cache Storage**:
-
-- **Unregister** to force a clean state.
-- **Clear storage** to wipe everything including `localStorage`.
-- **Update on reload** while developing.
+Deploy rewrites the app-cache name and `?v=` markers to the short SHA. The tile
+cache name remains stable so offline packs survive deploys.

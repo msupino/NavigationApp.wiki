@@ -1,54 +1,44 @@
 <div dir="rtl">
 
-
 🇬🇧 [English](Contributing)
 
 # תרומה לפרויקט
 
-תודה על התעניינותכם בתרומה ל-NavAid! זהו פרויקט קוד פתוח שמבוסס על JavaScript פשוט (ללא build steps, ללא bundler, ללא transpiler).
+NavAid הוא יישום HTML/CSS/JavaScript ללא build step. התרומות צריכות להיות
+ממוקדות, דו־לשוניות ומכוסות בבדיקות.
 
-## הגדרת סביבת עבודה
+## כללים
 
-1. **פתחו** את התיקיה ב- VS Code או עורך אחר.
-2. **ערכו** קבצים ב- `docs/` — HTML, CSS, JavaScript.
-3. **בדקו** את השינויים: `node --check docs/app/core.js` (ודאו שאין שגיאות תחביר).
-4. **פתחו** `docs/index.html` בדפדפן.
+- אין להוסיף תלויות runtime ללא אישור מפורש. הרשימה העדכנית נמצאת ב־`docs/index.html`.
+- ברירות המחדל באנגלית נמצאות ב־`docs/app/core.js`; הדריסות בעברית נמצאות
+  ב־`docs/i18n/he/strings.js`. הקובץ האנגלי ב־`docs/i18n/en/strings.js` ריק בכוונה.
+- שמירת מצב מותרת רק במפתחות `navaid.*`; יש לעדכן את רישום הסנכרון/המכשיר
+  ב־`tests/settings-sync-allowlist.spec.js` ואת התיעוד.
+- כל ערכי `?v=` ב־`docs/index.html` חייבים להיות זהים. תהליך הפריסה מחליף אותם ב־SHA.
 
-## תהליך העבודה
+## תהליך עבודה מחייב
 
-1. **צרו branch** מ- `main`:
-   ```bash
-   git checkout main
-   git checkout -b תכונה-שלי
-   ```
-2. **בצעו שינויים** — ערכו, בדקו, וודאו.
-3. **דחפו** ופתחו Pull Request ל- `main`:
-   ```bash
-   git push origin תכונה-שלי
-   ```
-4. בכל PR נפתחת תצוגה מקדימה אוטומטית ב- `https://navaid.supino.org/pr/NNN/`.
+כל שינוי מתחיל ב־Issue, ממשיך בענף תכונה שנוצר מ־`dev` מעודכן, ונכנס דרך Pull
+Request אל `dev`. אין לבצע commit או push ישירות ל־`main` או ל־`dev`.
 
-## תקני קוד
+```bash
+git fetch origin --prune
+git switch dev
+git pull --ff-only origin dev
+git switch -c feature/<topic>
+# עריכה ובדיקות
+git push -u origin feature/<topic>
+gh pr create --base dev --head feature/<topic> \
+  --title "<title>" --body "Fixes #<issue>"
+```
 
-- **JavaScript**: ES6, ללא imports חיצוניים, משתנים גלובליים ב- `window`.
-- **HTML**: `data-i18n` לתרגום, שמירה על מבנה סרגל הכלים.
-- **CSS**: משתני CSS, לא רטינה.
-- **אין build step**: שמירה על plain HTML/CSS/JS.
-- **Cache-bust**: כל `?v=` ב- `index.html` חייבים להיות שווים (CI בודק).
+קוד של PR נבנה ונבדק כ־artifact מקומי ב־Actions בלבד; הוא אינו מפורסם תחת
+ה־origin של אתר הייצור. לאחר המיזוג ל־`dev` השינוי מופיע ב־staging. קידום
+`dev` ל־`main` הוא תהליך שחרור נפרד של המתחזקים.
 
-## תרגום
+הריצו `node --check` לכל JavaScript ששונה והוסיפו בדיקת `tests/*.spec.js`
+לכל שינוי התנהגות.
 
-לתוספת תרגום חדש:
-1. הוסיפו מפתח ל-`docs/app/core.js` (ברירת המחדל האנגלית) ואם רוצים תרגום — דריסה ב-`docs/i18n/he/strings.js`.
-2. הוסיפו `data-i18n="מפתח"` לאלמנט ב- HTML.
-3. פתחו PR.
-
-## רעיון לשיפור / דיווח על באגים
-
-יש רעיון לשיפור או רוצים לדווח על באג?  
-פתחו Issue ב- [GitHub Issues](https://github.com/msupino/NavigationApp/issues) וכללו:
-- דפדפן + OS
-- צעדים לשחזור
-- תוצאה צפויה מול תוצאה בפועל
+[פתיחת Issue](https://github.com/msupino/NavigationApp/issues)
 
 </div>

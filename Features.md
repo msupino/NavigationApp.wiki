@@ -1,4 +1,4 @@
-🇮🇱 [עברית](Home-he)
+🇮🇱 [עברית](Features-he)
 
 # Features
 
@@ -85,7 +85,9 @@ The VOR station overlay is only for showing markers. Radial/DME readouts continu
 
 ## Frequency changes
 
-Frequency changes use `docs/comm-change.json`: a call-sign catalog plus a per-waypoint list of allowed call signs. When **Show/Add Freq Changes** is enabled, NavAid only adds lightning callouts to route waypoints that are snapped to, or still within about 18 px of, a known comm-change point. The waypoint inspector shows inline editing for the callout (call sign dropdown, frequency input, reset-callout-location) instead of a read-only badge. Deleted callouts survive reload via route-level suppression tracking.
+Frequency changes use the active `docs/data/<prefix>-comm-change.json`: a
+call-sign catalog plus a per-waypoint list of allowed call signs. Deleted
+callouts survive reload through route-level suppression tracking.
 
 The frequency input is validated to the 118 – 136.975 MHz band, and the **📡 Freq table** button in the Charts section opens a searchable editor for *local* frequency defaults: override any call sign's frequency (persisted in `localStorage`, applied everywhere it is used), reset a single row, or **Restore originals** to clear all overrides.
 
@@ -199,7 +201,7 @@ Live in the **📤 Export** section:
 - **⬆ Import** — load a route from **JSON / GPX / PLN**. Strict schema check rejects malformed input with a field-path error; file size is capped at 2 MB before parsing. `.pln` is parsed from each `ATCWaypoint`'s DMS `WorldPosition`.
 - **🔗 Share** — copies a self-contained URL of the current route to the clipboard. Polyline-encoded coords + base64url names, fits up to 64 waypoints. Recipient pastes the link, NavAid opens with the same route. Toast confirmation (no popup).
 - **✈️ Open route in Google Earth** — KML tour (`gx:Tour`) flying the route at the per-leg altitudes from your flight plan; the route line and waypoints are clamped to the ground. See [Google Earth](Google-Earth).
-- **⬇ Save PNG** (Print section) — A3 / A4 framed map + route as a high-resolution PNG. Orientation picked via the inline ▭/▯ toggle next to A3/A4 (default portrait, persisted). Map opacity is honored, airfields/nav-waypoints are included when enabled, map interaction is locked during export, and flight-maps.com 404 tiles outside chart coverage are skipped silently. Tiles from flight-maps.com are pulled through `images.weserv.nl` so the export canvas stays CORS-clean; OSM and Esri tiles support CORS directly.
+- **⬇ Save PNG** (Print section) — A3 / A4 framed map + route as a high-resolution PNG. Orientation picked via the inline ▭/▯ toggle next to A3/A4 (default portrait, persisted). Map opacity is honored, airfields/nav-waypoints are included when enabled, map interaction is locked during export, and chart tiles outside coverage are skipped silently. Chart export tiles come from the CORS-enabled `navaid-tiles.supino.org` mirror; OSM and Esri support CORS directly.
 - The View-section legend is interface chrome and is not included in exported PNG files.
 
 ## Bilingual UI

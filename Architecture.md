@@ -1,4 +1,4 @@
-🇮🇱 [עברית](Home-he)
+🇮🇱 [עברית](Architecture-he)
 
 # Architecture
 
