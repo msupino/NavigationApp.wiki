@@ -28,7 +28,7 @@ The **total time is filed rounded up to the next 5 minutes** — nobody files `0
 
 ## What you fill in once
 
-Aircraft and pilot details persist on the device (and sync through Google Drive if you use it), so this is a once-per-device chore:
+Aircraft and pilot details persist on the device (and sync through Google Drive if you use it), so this is a once-per-device chore. The same details serve **both** plan types — the ICAO message and the cross-country form:
 
 - **Call sign** — three letters is enough; `4X-` is printed beside the field, not typed.
 - **Aircraft type** — ICAO designator (`C172`, `PA28`, `ULAC`…). Common ones are offered.
@@ -67,11 +67,13 @@ You can type a different address; it is remembered. The published address itself
 
 For a flight off the published routes, NavAid draws the authority's own form (**א׳-11 נספח ב׳**) as a facsimile — the same rows, the same column order, the header and footer as printed. It stays in Hebrew whatever language the app is in: it is that document, not a translation of it.
 
+**It is largely the same information as the ICAO plan**, so you do not enter anything twice: the aircraft and pilot details come from the same saved profile, and a correction you make on the form (a licence number, a changed type) writes back to it — the other dialog opens with the correction already in place.
+
 Every box is editable, and these are filled in for you:
 
 | On the form | From |
 | --- | --- |
-| Registration, aircraft type, pilot name, licence, mobile, persons, fuel time | your saved profile |
+| Registration, aircraft type, pilot name, licence, mobile, persons, fuel time | your saved profile — **shared with the ICAO plan** |
 | Date and estimated departure | carried over from the dialog |
 | Final landing time | your departure time plus the route's total |
 | כללי טיסה | `VFR` |
