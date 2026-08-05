@@ -2,7 +2,29 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-08-04T04:54:41Z -->
+<!-- auto-changelog: last=2026-08-05T04:55:46Z -->
+
+## 2026-08-05 — merged this period _(auto-generated)_
+
+**Features**
+- cross-country plan form, route-driven flight type, required pilot email ([#1407](https://github.com/msupino/NavigationApp/pull/1407))
+- landing-site acknowledgement, field-to-field rule, filing address off the sync blob ([#1415](https://github.com/msupino/NavigationApp/pull/1415))
+
+**Fixes**
+- review findings — recipient checks, the two-plans message, and the light-theme lock ([#1417](https://github.com/msupino/NavigationApp/pull/1417))
+- a first-time setting is a local edit again, and the pads fit a 320px screen ([#1419](https://github.com/msupino/NavigationApp/pull/1419))
+- let the remote settle the ambiguous key, and stop the pad stretching signatures ([#1420](https://github.com/msupino/NavigationApp/pull/1420))
+- adopt a legacy baseline once instead of asking the remote about it ([#1421](https://github.com/msupino/NavigationApp/pull/1421))
+- a route can close back onto its own departure field ([#1424](https://github.com/msupino/NavigationApp/pull/1424))
+- harden workflows, data feeds, and documentation ([#1423](https://github.com/msupino/NavigationApp/pull/1423))
+
+**CI**
+- grant actions:write so the post-merge dispatch actually fires ([#1410](https://github.com/msupino/NavigationApp/pull/1410))
+- stop squashing merges between long-lived branches ([#1427](https://github.com/msupino/NavigationApp/pull/1427))
+- make the aviation feed rules testable, and fix a crash they hid ([#1428](https://github.com/msupino/NavigationApp/pull/1428))
+
+**Other**
+- record main's squashed promo as merged into dev ([#1426](https://github.com/msupino/NavigationApp/pull/1426))
 
 ## 2026-08-04 — merged this period _(auto-generated)_
 
