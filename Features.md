@@ -153,7 +153,7 @@ The **🧭 Templates** button in the Charts section opens a list of ready-made r
 - **Leg arrow size** slider — size of each leg's info marker (heading / altitude / time).
 - **Leg line width** slider — route line thickness.
 - **Drift line width** slider — thickness of the 10° drift reference lines (when **Show drift lines** is on).
-- **Mag var** — magnetic variation in the **value-added-to-true** convention. Israel ≈ −5°. The hint text shows the conventional `(5°E)` form.
+- **Magnetic variation is not a control.** It is fixed at −5 in the **value-added-to-true** convention (the conventional `5°E`) for the whole coverage area; the toolbar input was removed (#306) and a stale `navaid.magVar` in storage does not override it.
 - **Hidden tuning panel** — add `?tune=1` to preview every drawing constant. See [Tuning Panel](Tuning-Panel).
 
 ## Map rotation

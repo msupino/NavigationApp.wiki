@@ -60,7 +60,7 @@ The return table also shows Radial/DME when a VOR is active, calculated to the s
 
 ## Drag and persistence
 
-- Drag the modal by its title bar. Position persists to `navaid.fpPos`.
+- Drag the modal by its title bar. Position persists per language, to `navaid.fpPos.en` or `navaid.fpPos.he` — the RTL layout mirrors the LTR one, so a spot dragged in one language would be wrong in the other. The bare `navaid.fpPos` is only read once, to adopt a position stored before the split.
 - The modal stays open across a language switch (`sessionStorage['navaid.fpOpen']`).
 - Adding / removing a waypoint while the modal is open rebuilds the table in place — no need to reopen.
 
@@ -77,7 +77,7 @@ The return table also shows Radial/DME when a VOR is active, calculated to the s
 ## Tips
 
 - Use the leg inspector for one-off edits, the Plan modal for bulk speed / altitude changes.
-- The Fuel column flags routes that exceed your tank when paired with the `Highlight diff` toggle.
+- The Fuel column totals the burn; it does **not** check it against anything. NavAid has no tank-capacity or reserve field and will never warn you that a route exceeds your endurance — compare the total against your own aircraft's usable fuel and your reserve minimum yourself. See [Fuel Calculator](Fuel-Calculator).
 - For long routes that span altitude changes, use **Highlight diff** in the **View/Set** menu so you can spot climb / descent legs at a glance on the map while you edit the plan.
 
 ## Filing it
