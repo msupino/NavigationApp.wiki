@@ -2,7 +2,27 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-08-05T04:55:46Z -->
+<!-- auto-changelog: last=2026-08-06T04:56:19Z -->
+
+## 2026-08-06 — merged this period _(auto-generated)_
+
+**Features**
+- press a waypoint in add mode to route through it, and drag a loop's shared point ([#1437](https://github.com/msupino/NavigationApp/pull/1437))
+- hide a leg's nav kite from the leg inspector ([#1446](https://github.com/msupino/NavigationApp/pull/1446))
+
+**Fixes**
+- flight-critical findings from the first full-codebase review ([#1430](https://github.com/msupino/NavigationApp/pull/1430))
+- no MSA from partial terrain, and never draw a frozen GPS fix as live ([#1431](https://github.com/msupino/NavigationApp/pull/1431))
+- unfreeze the SIGWX feed — the job list lost its last chart ([#1434](https://github.com/msupino/NavigationApp/pull/1434))
+- weather charts labelled with the right day, and a boot that survives blocked storage ([#1435](https://github.com/msupino/NavigationApp/pull/1435))
+- stop losing the per-leg reference VOR and the dragged cumulative-time kites ([#1439](https://github.com/msupino/NavigationApp/pull/1439))
+- AbortSignal.timeout fallback for the simulator poll, and correct two guide claims ([#1441](https://github.com/msupino/NavigationApp/pull/1441))
+- stop response order deciding the weather chart, and stop a level change blanking it ([#1440](https://github.com/msupino/NavigationApp/pull/1440))
+- give toolbar selects room for their arrow, and shrink the closed mobile menu ([#1447](https://github.com/msupino/NavigationApp/pull/1447))
+- call the leg marker a navigation arrow, not a kite ([#1450](https://github.com/msupino/NavigationApp/pull/1450))
+
+**Other**
+- untrack the node_modules symlink, and stop it recurring ([#1433](https://github.com/msupino/NavigationApp/pull/1433))
 
 ## 2026-08-05 — merged this period _(auto-generated)_
 
