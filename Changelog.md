@@ -2,7 +2,27 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-08-06T04:56:19Z -->
+<!-- auto-changelog: last=2026-08-07T04:19:01Z -->
+
+## 2026-08-07 — merged this period _(auto-generated)_
+
+**Features**
+- make every map-fit padding and zoom adjustable ([#1460](https://github.com/msupino/NavigationApp/pull/1460))
+
+**Fixes**
+- keep the leg's VOR and hidden kite through Reverse, and stop invisible ink driving page fit ([#1451](https://github.com/msupino/NavigationApp/pull/1451))
+- stop the closed menu covering the Zulu clock, and size it to its controls ([#1455](https://github.com/msupino/NavigationApp/pull/1455))
+- restore PR preview deployments, and the rest of the a7d386f review findings ([#1453](https://github.com/msupino/NavigationApp/pull/1453))
+- confirm each assistant route change, and stop consent lasting the session ([#1443](https://github.com/msupino/NavigationApp/pull/1443))
+- stop a branch name executing in the Pages build, and stop previews wiping the offline cache ([#1456](https://github.com/msupino/NavigationApp/pull/1456))
+- stop Pages deploys queueing each other to death ([#1461](https://github.com/msupino/NavigationApp/pull/1461))
+- freeze the source cache-bust at a placeholder instead of bumping it per PR ([#1462](https://github.com/msupino/NavigationApp/pull/1462))
+- cut the preview payload ~93% so Pages can finish deploying ([#1466](https://github.com/msupino/NavigationApp/pull/1466))
+- the VOR coverage ring goes when the reference does, from every path ([#1463](https://github.com/msupino/NavigationApp/pull/1463))
+- an optional library must not black out the app, and particles must not speed up with bearing ([#1467](https://github.com/msupino/NavigationApp/pull/1467))
+
+**Other**
+- ignore a node_modules symlink, not just the directory ([#1458](https://github.com/msupino/NavigationApp/pull/1458))
 
 ## 2026-08-06 — merged this period _(auto-generated)_
 
