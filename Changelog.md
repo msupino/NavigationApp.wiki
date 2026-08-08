@@ -2,7 +2,16 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-08-07T04:19:01Z -->
+<!-- auto-changelog: last=2026-08-08T03:16:36Z -->
+
+## 2026-08-08 — merged this period _(auto-generated)_
+
+**Features**
+- hide a single leg's drift lines from the leg inspector ([#1474](https://github.com/msupino/NavigationApp/pull/1474))
+
+**Fixes**
+- four defects from the 9899de7 review, and the tests that let them hide ([#1470](https://github.com/msupino/NavigationApp/pull/1470))
+- unfreeze the weather feed, and three defects from the 83b93d3 review ([#1475](https://github.com/msupino/NavigationApp/pull/1475))
 
 ## 2026-08-07 — merged this period _(auto-generated)_
 
