@@ -2,7 +2,12 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-08-08T03:16:36Z -->
+<!-- auto-changelog: last=2026-08-09T03:24:02Z -->
+
+## 2026-08-09 — merged this period _(auto-generated)_
+
+- file an out-and-back as one plan, name every reporting point, and ten missing CVFR links ([#1478](https://github.com/msupino/NavigationApp/pull/1478))
+- ring the point a search flew to ([#1481](https://github.com/msupino/NavigationApp/pull/1481))
 
 ## 2026-08-08 — merged this period _(auto-generated)_
 
