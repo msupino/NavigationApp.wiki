@@ -2,7 +2,33 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-08-09T03:24:02Z -->
+<!-- auto-changelog: last=2026-08-10T03:43:21Z -->
+
+## 2026-08-10 — merged this period _(auto-generated)_
+
+**Features**
+- one route graph for CVFR, heli and LSA ([#1479](https://github.com/msupino/NavigationApp/pull/1479))
+- LSA bubbles — published polygons, selectable, searchable ([#1484](https://github.com/msupino/NavigationApp/pull/1484))
+- LSA points from the second capture — codes, GORAL, TAALL/MACHR, six airstrips ([#1485](https://github.com/msupino/NavigationApp/pull/1485))
+- base layers can be pulled or restored through the gist ([#1488](https://github.com/msupino/NavigationApp/pull/1488))
+- the panel shows each control's registry key ([#1492](https://github.com/msupino/NavigationApp/pull/1492))
+- corridor availability, auto-route, live NOTAM closures ([#1499](https://github.com/msupino/NavigationApp/pull/1499))
+- the route clock starts at the CTR boundary ([#1501](https://github.com/msupino/NavigationApp/pull/1501))
+
+**Fixes**
+- out-and-back plans ask for the landing coordination again ([#1487](https://github.com/msupino/NavigationApp/pull/1487))
+- a leg can show its drift cone when the global toggle is off ([#1489](https://github.com/msupino/NavigationApp/pull/1489))
+- bubble altitude bands say רגל on the Hebrew UI ([#1491](https://github.com/msupino/NavigationApp/pull/1491))
+- bubbles carry the legend's class — the secondary source's hours are gone ([#1494](https://github.com/msupino/NavigationApp/pull/1494))
+- a layer switch closes a bubble or nav-waypoint inspector ([#1496](https://github.com/msupino/NavigationApp/pull/1496))
+- old saved routes join and expand again; subject carries departure time ([#1498](https://github.com/msupino/NavigationApp/pull/1498))
+
+**Tests**
+- retire the equivalence proof; the graph defends itself ([#1486](https://github.com/msupino/NavigationApp/pull/1486))
+
+**Other**
+- drop two requires the graph migration left dead ([#1493](https://github.com/msupino/NavigationApp/pull/1493))
+- Merge main into dev (before the promo) ([#1503](https://github.com/msupino/NavigationApp/pull/1503))
 
 ## 2026-08-09 — merged this period _(auto-generated)_
 
