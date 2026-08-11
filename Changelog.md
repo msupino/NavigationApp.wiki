@@ -2,7 +2,27 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-08-10T03:43:21Z -->
+<!-- auto-changelog: last=2026-08-11T03:26:19Z -->
+
+## 2026-08-11 — merged this period _(auto-generated)_
+
+**Features**
+- map presence for bubble-closure NOTAMs + freetext list search ([#1507](https://github.com/msupino/NavigationApp/pull/1507))
+
+**Fixes**
+- sixteen findings from the origin/main review + KNTRY arrival boundary ([#1504](https://github.com/msupino/NavigationApp/pull/1504))
+- four round-2 review findings (CTR memo invalidation + tune panel) ([#1506](https://github.com/msupino/NavigationApp/pull/1506))
+- round-3 sweep — editor round-trip data loss, GPS teardown, SW tile race ([#1510](https://github.com/msupino/NavigationApp/pull/1510))
+- round-4 findings — MAY near RWY/FREQ numbers, iOS GPS teardown ([#1512](https://github.com/msupino/NavigationApp/pull/1512))
+- round-5 findings — MAY regex regression, GPS registration gaps ([#1514](https://github.com/msupino/NavigationApp/pull/1514))
+- 10 code-review findings across gps/core/draw/ui ([#1515](https://github.com/msupino/NavigationApp/pull/1515))
+- two corridor edges miscaptured as unconditionally closed ([#1517](https://github.com/msupino/NavigationApp/pull/1517))
+- round-6 review findings — MAY dates, NOTAM search cache, bubble framing ([#1521](https://github.com/msupino/NavigationApp/pull/1521))
+- refuse unroutable/unfilable segments, and drop a fabricated CVFR time gate ([#1524](https://github.com/msupino/NavigationApp/pull/1524))
+
+**Other**
+- Merge main into dev (pre-promo sync) ([#1509](https://github.com/msupino/NavigationApp/pull/1509))
+- drop the dead turnConsent latch (eslint warning) ([#1511](https://github.com/msupino/NavigationApp/pull/1511))
 
 ## 2026-08-10 — merged this period _(auto-generated)_
 
