@@ -9,7 +9,7 @@ NavAid keeps a few surfaces out of the normal UI. Some are **URL-gated** — the
 | URL | Opens | Notes |
 | --- | --- | --- |
 | `?tune=1` | [Tuning Panel](Tuning-Panel) — every drawing constant as a live slider | Also `?tune`, `?dev=tune`, `#tune`. See its own page. |
-| `?editor=1` | Map-data editor — digitize points and polygons by hand, export JSON to paste back | Exact form only: `?editor=1`. |
+| `?editor=1` | Map-data editor — digitize points and polygons by hand, export JSON | Exact form only: `?editor=1`. Point mode exports a route-graph `nodes` fragment to **merge**, not paste over. |
 | `?align=1` | Overlay-align mode — reveals the "Align overlays" checkbox in **Extra layers** for nudging chart plates into position | Exact form only: `?align=1`. |
 | `?graphlegs=1` | Route-graph review overlay — every published leg of the active layer, with the direction it may be flown | Exact form only: `?graphlegs=1`. |
 
@@ -24,7 +24,16 @@ A small floating panel with two modes:
 - **Point** — click the map to drop draggable point markers (waypoints).
 - **Polygon** — click to add vertices; double-click or **Finish** closes the ring (LSA bubbles, airspace areas).
 
-It exports JSON for pasting back into a dataset. Deliberately self-contained — its own Leaflet layer and localStorage, no coupling to the route model — so it cannot corrupt a real route. Points and polygons are tagged with the active base layer and are only shown and exported for that layer.
+**Point mode exports a route-graph `nodes` fragment**, keyed by name — the shape of
+`<prefix>-route-graph.json`, which is where reporting points live. It carries through every
+field the editor does not edit (`code`, `kind`, `layers`, `commChange`, `callSigns`,
+`active`, `noSegmentsReason`), and **`Load known` reads the raw graph** so nothing is lost
+on the round trip. Unnamed points appear under `UNNAMED_n` placeholders rather than being
+dropped, so captured coordinates survive until you name them.
+
+**Edges are not exported** — the tool cannot draw them. Merge the fragment into the file's
+`nodes` map; do not paste it over the whole graph. Polygon mode still exports an array (LSA
+bubbles), unchanged. Deliberately self-contained — its own Leaflet layer and localStorage, no coupling to the route model — so it cannot corrupt a real route. Points and polygons are tagged with the active base layer and are only shown and exported for that layer.
 
 ### Route-graph review (`?graphlegs=1`)
 

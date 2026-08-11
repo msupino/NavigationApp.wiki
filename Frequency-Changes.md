@@ -40,6 +40,26 @@ The frequency field is a validated numeric MHz input: it accepts 118.000 – 136
 
 In Hebrew, call-sign choices use the Hebrew label from the catalog when available.
 
+## A frequency NOTAM on an airfield
+
+The airfield inspector shows a marker under Clearance/ATIS when an **active NOTAM for that
+field mentions a frequency**:
+
+```
+Clearance   121.70  ↻
+ATIS        None
+⚠ Frequency NOTAM: C1574/26      ← opens that NOTAM
+```
+
+**It names the NOTAM, never a frequency.** The rows above keep showing what the AIP
+publishes; nothing is read out of the NOTAM text and no value is substituted. Clicking it
+opens only that field's frequency NOTAMs.
+
+That split is deliberate. A NOTAM frequency is true *today*, not in general — writing one
+into the dataset beside the published value would freeze a temporary claim into a file that
+means "published truth". And a mis-parse would put a pilot on the wrong frequency, which is
+worse than reading two lines of NOTAM text. So the app points; you read and decide.
+
 ## Frequency defaults table
 
 The **📡 Freq table** button in the toolbar **Charts** section opens a standalone editor for your *local* frequency defaults — handy when a station's published frequency differs from the shipped catalog.

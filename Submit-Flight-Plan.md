@@ -122,6 +122,30 @@ An airfield **between** your endpoints is not a warning — it is a refusal. One
 
 The field is named (by name, not code — and all of them if there are several) so you know where to split. Nothing is built, so there is no review step and no submit button. Reporting points in the middle are the ordinary case and are untouched.
 
+## What the mail contains
+
+Above the ICAO block the body opens with a plain-language summary the desk can read:
+
+```
+Flight plan on the low-level transit routes
+
+Departure from Herzliya at 11:05 local time
+
+Route: Shefayim - Apollonia - Arena - ...
+
+Landing at Herzliya at 11:35
+
+(FPL-4XDAZ-VG
+...
+```
+
+The preamble follows the **UI language** — a Hebrew session writes it in Hebrew. The
+`(FPL-…)` block is **never translated**: its contents are ICAO codes, and a localized
+field 15 would not be a flight plan.
+
+Landing time is departure plus the filed EET. Where either is missing the line is dropped
+rather than a time being invented.
+
 ## A leg that needs a clearance is refused
 
 Two kinds of published segment cannot appear in a filed plan:
