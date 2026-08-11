@@ -85,7 +85,7 @@ The VOR station overlay is only for showing markers. Radial/DME readouts continu
 
 ## Frequency changes
 
-Frequency changes use the active `docs/data/<prefix>-comm-change.json`: a
+Frequency changes use the active `docs/data/<prefix>-route-graph.json`: a
 call-sign catalog plus a per-waypoint list of allowed call signs. Deleted
 callouts survive reload through route-level suppression tracking.
 

@@ -52,8 +52,11 @@ The **📡 Freq table** button in the toolbar **Charts** section opens a standal
 
 ## Data source
 
-The CVFR data lives in `docs/data/cvfr-comm-change.json`; LSA and helicopter
-layers use their matching prefixed files. It contains:
+The CVFR data lives in `docs/data/cvfr-route-graph.json`; LSA and helicopter
+layers use their matching prefixed graphs. Comm-change points used to sit in a
+separate `*-comm-change.json`; they are carried on the graph's nodes now
+(`commChange` plus `callSigns`) and projected back into the old shape at run
+time, so what the app consumes is unchanged. The graph contains:
 
 - A call-sign catalog with primary / secondary frequencies.
 - A per-waypoint list of allowed call signs.
