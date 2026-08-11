@@ -23,8 +23,11 @@ include `core`, `terrain`, `draw`, `interact`, `io`, altitude helpers,
 `gdrive`, `gps`, `editor`, `assistant`, `offline-tiles`, and `ui`. Run
 `node --check` on every changed JavaScript file.
 
-Layer-specific datasets use `cvfr-`, `lsa-`, or `heli-` prefixes, including
-`*-nav-waypoints.json`, `*-leg-altitude.json`, and `*-comm-change.json`.
+Layer-specific datasets use `cvfr-`, `lsa-`, or `heli-` prefixes. The reporting
+points, leg altitudes and comm-change points now come from one file per layer,
+`*-route-graph.json`; the separate `*-nav-waypoints.json`, `*-leg-altitude.json`
+and `*-comm-change.json` files were retired and are projected from the graph at
+run time by `docs/app/route-graph-shapes.js`.
 Shared data includes `airfields.json`, `route-templates.json`, `vor.json`,
 terrain, weather, and NOTAM fallbacks. Deploy rewrites their `?v=` markers.
 

@@ -36,6 +36,7 @@ Constants are grouped into collapsible sections. Each control edits one constant
 - **NOTAMs** — area colour / fill alpha / line width, closed-route line width, diverted-route colour.
 - **Weather (IMS)** — PWX overlay opacity, lat/lng offset & scale, rotation, dark-mode footer backdrop.
 - **SIGWX overlay** — map-panel opacity, lat/lng offset & scale, rotation, white-knockout (lightness + saturation), and the table-panel offset / scale / opacity.
+- **Graph legs review** — colours for the `?graphlegs=1` overlay (army airway, ATC-approval, hint-closed, one-way, ordinary), plus line width, arrowhead size and the zoom at which altitude labels appear.
 - **Colors and fonts** — color pickers and font sizes for the various overlay elements.
 
 Each row offers a **number input** plus a **range slider** (or a color picker / text field / dropdown for non-numeric constants) and a **↻** button to reset that single value to its source default.

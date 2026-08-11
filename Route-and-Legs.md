@@ -16,6 +16,24 @@ A route is **waypoints** plus the **legs** between them. There is always exactly
 
 Extending a route continues at the speed already being flown, rather than resetting to the default.
 
+### Following the published corridors
+
+On the CVFR layer, adding a reporting point can extend the route **along the published corridor** from the previous point instead of drawing a straight line. The corridor's points are spliced in as ordinary waypoints — delete one and only that point goes, exactly like any other.
+
+Toggled from the toolbar and persisted. It is inert off the CVFR layer, and between two points the graph does not know: a tap in open country still draws a direct line.
+
+**Two kinds of segment are never chosen for you:**
+
+| | |
+| --- | --- |
+| **Army airways** | not available to a civil flight at all |
+| **ATC-approval corridors** | opened only by a real-time clearance |
+
+Neither will be spliced in, even when it is the shortest way round — and neither can appear in a filed plan (see [Submit a flight plan](Submit-Flight-Plan)). They are not hidden: both stay on the map with their altitudes, and a point you place **yourself** is always kept, because corridor-filling only ever *adds* between the points you drew. Flying one is yours to arrange on frequency; it is only the app's own choice that is constrained.
+
+Corridors the data marks as closed or time-gated are avoided when an open alternative exists, and used with a warning when none does — a hint never makes a published route unfileable.
+
+
 ## What NavAid computes per leg
 
 | Value | How |

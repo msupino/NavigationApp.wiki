@@ -24,8 +24,10 @@ tests/         # בדיקות Playwright ובדיקות סטטיות
 `offline-tiles` ו־`ui`. יש להריץ `node --check` לכל JavaScript ששונה.
 
 מאגרי שכבה משתמשים בקידומות `cvfr-`, `lsa-` או `heli-`: קובצי
-`*-nav-waypoints.json`, `*-leg-altitude.json` ו־`*-comm-change.json`. נתונים
-משותפים כוללים שדות, תבניות מסלול, VOR, terrain ו־fallbacks של מזג אוויר/NOTAM.
+מאגרים לפי שכבה נושאים את הקידומות `cvfr-`, `lsa-` או `heli-`. נקודות הדיווח, גבהי
+הקטעים ונקודות חילופי התדר מגיעים כעת מקובץ אחד לכל שכבה, `*-route-graph.json`;
+הקבצים הנפרדים `*-nav-waypoints.json`, `*-leg-altitude.json` ו־`*-comm-change.json`
+הוצאו משימוש ונגזרים מהגרף בזמן ריצה על ידי `docs/app/route-graph-shapes.js`.
 
 ברירת המחדל האנגלית ב־`docs/app/core.js`; הקובץ `docs/i18n/en/strings.js` ריק
 בכוונה ו־`docs/i18n/he/strings.js` מכיל דריסות בעברית.
