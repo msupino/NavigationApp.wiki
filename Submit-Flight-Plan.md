@@ -122,6 +122,23 @@ An airfield **between** your endpoints is not a warning — it is a refusal. One
 
 The field is named (by name, not code — and all of them if there are several) so you know where to split. Nothing is built, so there is no review step and no submit button. Reporting points in the middle are the ordinary case and are untouched.
 
+## A leg that needs a clearance is refused
+
+Two kinds of published segment cannot appear in a filed plan:
+
+- **Army airways** — not available to a civil flight at all.
+- **ATC-approval corridors** — opened only by a real-time clearance from control. A plan naming one is not accepted.
+
+Neither is a warning, for the same reason the mid-route airfield is not: the plan would come back rejected, so there is nothing to acknowledge and carry on with.
+
+> This route is flown down ENGDI–MZDOT, which control opens only in real time — a plan naming it is not accepted. Route around it, or keep the leg and request it in the air instead of filing it.
+
+**Nothing is hidden.** These legs stay on the map with their altitudes, and a point you place yourself is always kept — filling in the reporting points on the way only ever *adds* between the points you drew. Choosing to fly such a leg is yours to arrange with control; it is only the plan that cannot name it.
+
+What changes is that the app will never pick one **for** you: neither auto-route on the map nor the reporting points filled in at filing time will route onto one, even when it is the shortest way. You may still fly it — ask on frequency.
+
+Only a *direct* segment between two consecutive points counts. Two points with no published segment between them are the ordinary "no published chain" case, and two points joined by a longer way round are flown that way.
+
 ## Before it can be sent
 
 The boxes the official filing page asks for must be ticked. Two always:

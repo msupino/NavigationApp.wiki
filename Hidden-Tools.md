@@ -11,6 +11,7 @@ NavAid keeps a few surfaces out of the normal UI. Some are **URL-gated** — the
 | `?tune=1` | [Tuning Panel](Tuning-Panel) — every drawing constant as a live slider | Also `?tune`, `?dev=tune`, `#tune`. See its own page. |
 | `?editor=1` | Map-data editor — digitize points and polygons by hand, export JSON to paste back | Exact form only: `?editor=1`. |
 | `?align=1` | Overlay-align mode — reveals the "Align overlays" checkbox in **Extra layers** for nudging chart plates into position | Exact form only: `?align=1`. |
+| `?graphlegs=1` | Route-graph review overlay — every published leg of the active layer, with the direction it may be flown | Exact form only: `?graphlegs=1`. |
 
 Example: `https://navaid.supino.org/?editor=1`
 
@@ -24,6 +25,39 @@ A small floating panel with two modes:
 - **Polygon** — click to add vertices; double-click or **Finish** closes the ring (LSA bubbles, airspace areas).
 
 It exports JSON for pasting back into a dataset. Deliberately self-contained — its own Leaflet layer and localStorage, no coupling to the route model — so it cannot corrupt a real route. Points and polygons are tagged with the active base layer and are only shown and exported for that layer.
+
+### Route-graph review (`?graphlegs=1`)
+
+Draws **every published segment** of the active layer's graph over the chart, as the
+data stores it — so a stored direction can be checked against the chart underneath.
+A review tool, not a feature.
+
+| Mark | Meaning |
+| --- | --- |
+| `───▶` | one-way; drawn in the direction routing may actually travel |
+| `◀──▶` | two-way |
+| colour | army airway · ATC-approval · hint-closed (dashed) · one-way · ordinary |
+| number | the altitude of that direction, or `—` |
+
+One line per segment, never two overlapping. Each arrowhead and its altitude sit
+together at the end that direction **starts** from — the same place the published
+CVFR chart prints the figure, so the two can be read side by side without re-mapping.
+
+A two-way leg carries two altitudes and they routinely differ (4000 one way, 3500 the
+other), so both are shown, each beside its own arrow.
+
+`—` means the graph has no altitude for that direction. Usually a `status: unknown`
+placeholder awaiting a chart read — the schema's own wording is *"an editable
+placeholder, not a claim that the corridor is closed."* It is shown rather than hidden:
+surfacing gaps is the point.
+
+It reads the same fields routing reads, so what is drawn is what `fplGraphChain` will
+do. That is how `blocked` was found written to the wrong entry on 7 of the 21 CVFR
+one-way legs — they routed in the direction that carried no altitude, and so drew no
+leg kite.
+
+Colours and sizes are knobs in the [Tuning Panel](Tuning-Panel) under
+**Graph legs review**, since the right contrast depends on the chart underneath.
 
 ### Overlay align (`?align=1`)
 
