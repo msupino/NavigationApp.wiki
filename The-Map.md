@@ -18,6 +18,10 @@ The map is the whole app: you build, edit and read the route directly on the cha
 
 Multi-touch is guarded: a two-finger gesture will not be mistaken for a tap.
 
+**In add mode, kites are never grabbed.** A tap always places a waypoint, even when it lands on a leg kite or a cumulative-time kite — the same exemption VOR, airfield and nav-waypoint markers already have there. Kite labels are chart decoration, and a kite's default position is not bounded by its own leg, so one can sit over a point you are about to add. Leave add mode to drag a kite.
+
+A kite that is not drawn is never hit-testable either. That includes a leg flown inside the departure field's CTR: it is flown on the field's own procedure rather than the route's stopwatch, so it draws no cumulative kite and hides its leg kite by default — with no flag set on the leg.
+
 ## Base layers
 
 CVFR (default), Navigation, Low Alt, Helicopters, Satellite and OpenStreetMap — see [Map Layers](Map-Layers) for sources, native zoom and export quality. The aviation charts cover Israel; Satellite and OSM are worldwide.

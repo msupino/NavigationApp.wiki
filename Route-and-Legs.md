@@ -60,7 +60,7 @@ A leg with **no altitude** is flown level for timing, and drawn dashed on the pr
 
 - A line between the waypoints, with an arrow for direction.
 - **Leg kite** — heading / time / altitude, per leg.
-- **Cumulative kite** — running time.
+- **Cumulative kite** — running time. Its tip points at the waypoint it counts to, and its default offset clears that waypoint's circle. A leg inside the departure field's CTR draws no cumulative kite: it is flown on the field's procedure, not the route's stopwatch.
 - **Minute ticks** along the leg, from the planned speed.
 - **Drift lines**, **distance badges** and the **return path** are toggles in View/Set.
 
