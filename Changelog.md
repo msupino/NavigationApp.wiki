@@ -2,7 +2,23 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-08-11T03:26:19Z -->
+<!-- auto-changelog: last=2026-08-12T03:55:30Z -->
+
+## 2026-08-12 — merged this period _(auto-generated)_
+
+**Features**
+- ?graphlegs=1 — draw every published leg with its stored direction ([#1528](https://github.com/msupino/NavigationApp/pull/1528))
+- plain-language preamble above the ICAO block in a filed mail ([#1533](https://github.com/msupino/NavigationApp/pull/1533))
+- frequency-NOTAM pointer in the inspector, and AIP frequency corrections ([#1535](https://github.com/msupino/NavigationApp/pull/1535))
+- Speed (kt) override for field 15, plus a confirm gate when it disagrees with the route ([#1539](https://github.com/msupino/NavigationApp/pull/1539))
+- device notifications for in-flight alerts (leg approach + altitude off plan) ([#1545](https://github.com/msupino/NavigationApp/pull/1545))
+
+**Fixes**
+- `blocked` sat on the wrong entry of 7 one-way legs (no kite, wrong direction) ([#1527](https://github.com/msupino/NavigationApp/pull/1527))
+- drop closedHint from CVFR — four for four wrong, nothing corroborates it ([#1531](https://github.com/msupino/NavigationApp/pull/1531))
+- point mode exports route-graph nodes, not the retired flat array ([#1532](https://github.com/msupino/NavigationApp/pull/1532))
+- four findings from /code-review on main (editor + io.js) ([#1538](https://github.com/msupino/NavigationApp/pull/1538))
+- comm-change call sign is a direction property, not a before-dependent one — plus same-freq suppression ([#1542](https://github.com/msupino/NavigationApp/pull/1542))
 
 ## 2026-08-11 — merged this period _(auto-generated)_
 
