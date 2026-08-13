@@ -75,6 +75,63 @@ the standard geolocation watch, which the browser pauses when the tab is hidden
 or the screen locks. The wake-lock is re-acquired automatically when you return
 to the page.
 
+## In-flight alerts
+
+While a track is recording, or **Show my location** is on, or a simulator is
+connected, NavAid watches your position against the plan and raises alerts. They
+arrive as ordinary device notifications, so a paired watch mirrors them through
+Garmin Connect's Smart Notifications — no watch app to install.
+
+| Alert | When |
+| --- | --- |
+| **Next leg** | About two minutes out from the next waypoint (half that on a short leg). Names the point and the leg **after** it — altitude, heading and time — so it doubles as prep for the turn. |
+| **TOP** | Overhead the waypoint, the moment of the CVFR "TOP" radio call. If that waypoint changes frequency, the alert carries the station and frequency too. |
+| **Altitude** | Once you leave the current leg's planned altitude by more than 100 ft. Fires once per excursion, again only after you return inside tolerance. |
+| **Off course** | Track-angle error past 10°, on its own two-minute timer. Before the leg's midpoint it gives the classic double-the-error intercept; past it, the correction direct to the waypoint. Stays quiet for 30 s after a TOP, while the turn onto the new leg settles. |
+| **Off route** | You are outside every leg (see below) for 15 s. Names the nearest waypoint still ahead and the course to it. |
+
+All of them come from the **plan**, not from live GPS speed: flying faster or
+slower than planned still gets the alert relative to what you filed.
+
+### Which leg you are on
+
+A leg is the overlap of a 90° cone from each of its ends — a diamond, pinched to
+a point at each waypoint and widest halfway along. Your position is matched
+against those cones on every fix, so rejoining a route mid-way, flying it
+backwards or skipping a leg all track correctly, and the current leg is kept
+while it still contains you rather than flipping between two that overlap near a
+shared waypoint.
+
+Outside every cone, NavAid says so rather than guessing: the other four alerts go
+quiet — an altitude "deviation" from a leg you are not flying is noise — and the
+**off route** alert gives you a way back. It names the nearest waypoint still
+*ahead* on the route, never one you have already overflown, preferring one within
+45° of where the nose is pointing and otherwise telling you which way to turn. It
+repeats only when that course has genuinely moved.
+
+### Speaking them out loud
+
+**View/Set → 🔊 Speak alerts** reads the alerts aloud. Off by default — it talks
+in the cockpit, so it is opt-in.
+
+In the [Android app](Offline-and-PWA#mobile-app-android-apk) this uses the device's
+own text-to-speech, which keeps working with the phone locked and the app in the
+background. In a plain browser it falls back to the browser's speech, which is
+**fine for testing but stops when the tab goes to the background** — so treat
+browser voice as a way to try the feature, not as something to fly with.
+
+It speaks the interface language, falling back to English wording if the device
+has no voice installed for it — a missing voice never means a missed alert.
+Headings and frequencies are read digit by digit ("zero zero four", "one one
+eight decimal four"), because a heading misheard as a number is a heading flown
+wrong.
+
+### The live readout
+
+Beside the GPS buttons, the footer shows ground speed, altitude and magnetic
+heading from the current fix — `90 kt · 800 ft · 045°` — the same three whether
+the position comes from the device GPS or a connected simulator.
+
 ## Exporting a track
 
 Each saved track has a **GPX** button in the Saved routes list that downloads it
