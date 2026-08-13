@@ -2,7 +2,19 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-08-12T03:55:30Z -->
+<!-- auto-changelog: last=2026-08-13T04:00:22Z -->
+
+## 2026-08-13 — merged this period _(auto-generated)_
+
+**Features**
+- restore defaults for the flight plan's Advanced fields ([#1553](https://github.com/msupino/NavigationApp/pull/1553))
+
+**Fixes**
+- a hint's after-target reaches to the next comm-change point, not a fixed hop count ([#1544](https://github.com/msupino/NavigationApp/pull/1544))
+- inspector VOR ref select clipped its '— none —' placeholder ([#1548](https://github.com/msupino/NavigationApp/pull/1548))
+- inspector VOR ref select still clipped under a squeezed row ([#1550](https://github.com/msupino/NavigationApp/pull/1550))
+- kites can silently block adding a waypoint ([#1551](https://github.com/msupino/NavigationApp/pull/1551))
+- the GPS readout read right to left in the Hebrew UI ([#1555](https://github.com/msupino/NavigationApp/pull/1555))
 
 ## 2026-08-12 — merged this period _(auto-generated)_
 
