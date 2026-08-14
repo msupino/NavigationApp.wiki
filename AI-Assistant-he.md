@@ -25,6 +25,7 @@
 | **Anthropic (Claude)** | `claude-sonnet-5` | עובד ישירות מהדפדפן. [קבלת מפתח](https://console.anthropic.com/settings/keys) |
 | **OpenRouter** | `openai/gpt-4o-mini` | מפתח אחד, מודלים רבים; עובד ישירות מהדפדפן. [קבלת מפתח](https://openrouter.ai/keys) |
 | **DeepSeek** | `deepseek-chat` | עשוי לחסום קריאות ישירות מהדפדפן (CORS) — במקרה כזה הגדירו **כתובת בסיס** תואמת OpenAI (פרוקסי) בהגדרות. [קבלת מפתח](https://platform.deepseek.com/api_keys) |
+| **NVIDIA NIM** | `meta/llama-3.3-70b-instruct` | כל מודל ב-build.nvidia.com, דרך נקודת קצה תואמת OpenAI — הקלידו את המזהה שלו בשדה המודל. חייב להיות מודל ש**קורא לכלים**, אחרת העוזר יוכל רק לשוחח. זהו API צד-שרת, ולכן צפו לאותה הסתייגות CORS/פרוקסי כמו ב-DeepSeek. [קבלת מפתח](https://build.nvidia.com/settings/api-keys) |
 
 המפתח והמודל של כל ספק נשמרים בנפרד, כך שאפשר להחליף בלי להזין אותם מחדש.
 המפתחות נשמרים רק ב-`localStorage` של הדפדפן ונשלחים רק לספק שבחרתם.
