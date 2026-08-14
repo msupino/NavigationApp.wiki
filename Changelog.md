@@ -2,7 +2,25 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-08-13T04:00:22Z -->
+<!-- auto-changelog: last=2026-08-14T03:55:36Z -->
+
+## 2026-08-14 — merged this period _(auto-generated)_
+
+**Features**
+- speak the in-flight alerts (native TTS, browser fallback for testing) ([#1558](https://github.com/msupino/NavigationApp/pull/1558))
+- in-flight alerts — voice, cone-based leg tracking, comm-change readout, heading in the readout ([#1565](https://github.com/msupino/NavigationApp/pull/1565))
+- choose which direction's leg kites to draw ([#1567](https://github.com/msupino/NavigationApp/pull/1567))
+- exported filenames carry the turning point too ([#1569](https://github.com/msupino/NavigationApp/pull/1569))
+- switch the return path off from the tuning gist ([#1570](https://github.com/msupino/NavigationApp/pull/1570))
+
+**Fixes**
+- the simulator footer button did not render in the APK ([#1557](https://github.com/msupino/NavigationApp/pull/1557))
+- sync main into dev with a real merge, not a squash ([#1560](https://github.com/msupino/NavigationApp/pull/1560))
+- update the dev-sync guard test to match the merge-based workflow ([#1562](https://github.com/msupino/NavigationApp/pull/1562))
+- no reverse warning when there is no route to reverse ([#1572](https://github.com/msupino/NavigationApp/pull/1572))
+
+**Other**
+- i18n: the leg-direction picker is 'Route direction' ([#1574](https://github.com/msupino/NavigationApp/pull/1574))
 
 ## 2026-08-13 — merged this period _(auto-generated)_
 
