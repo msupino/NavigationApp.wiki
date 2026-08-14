@@ -132,6 +132,15 @@ Beside the GPS buttons, the footer shows ground speed, altitude and magnetic
 heading from the current fix — `90 kt · 800 ft · 045°` — the same three whether
 the position comes from the device GPS or a connected simulator.
 
+### The heading line
+
+The own-ship draws a line out along its current track, marked at **2, 5 and
+10 nm** and — once there is a groundspeed to derive them from — at **2 and
+5 min**. The magnetic heading sits at the far end, padded to three digits like
+every other heading in the app. The distance marks are always there; the time
+marks appear only while you are moving. Same line for a real fix and for a
+simulator feed.
+
 ## Exporting a track
 
 Each saved track has a **GPX** button in the Saved routes list that downloads it

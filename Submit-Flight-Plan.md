@@ -37,7 +37,7 @@ Aircraft and pilot details persist on the device (and sync through Google Drive 
 - **Pilot in command, licence number, mobile** — in **Latin letters**. The message is an ASCII telex; Hebrew would arrive as mojibake.
 - **Your email** — required, for **both** plan types. The approval comes back by mail, and if you are filing from a machine whose mail account is not yours it would otherwise reach that machine's owner. Your address is copied (CC) on the message — on the ICAO plan, and on the mail the cross-country form opens to the FPL desk.
 
-Under **Advanced**: wake category, equipment and transponder codes (`L`, `S`, `C` suit most light aircraft) — each with a tooltip explaining the letters — and the filing address.
+Under **Advanced**: wake category, equipment and transponder codes (`L`, `S`, `C` suit most light aircraft) — each with a tooltip explaining the letters — and the filing address. All four remember what you last filed, and each carries its own **↻** to restore that one field without disturbing the other three — the three codes to their shipped defaults, the address to whatever the chosen flight type publishes.
 
 ## Which plan you file
 

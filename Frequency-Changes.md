@@ -26,6 +26,13 @@ When a route waypoint is snapped to, or within about 18 px of, a known comm-chan
 
 These callouts are saved inside `navaid.route` as note entries tagged with `cc`, plus editable `freqName` and `freq` fields.
 
+### When no callout is seeded
+
+A callout marks a radio call you actually make, so two cases stay silent:
+
+- **The frequency is already in effect** from an earlier point on the route — however many waypoints back that was. Crossing another point served by the same station calls for nothing on the radio. A callout you hand-edited counts as what is in effect, exactly as it reads on screen; suppressing one by hand hides the note, not the frequency, so later points still compare against it.
+- **The [turning point](Route-and-Legs#turning-point)** — you leave on the frequency you arrived on. Add one by hand if you do have a call to make there.
+
 ## Inspector
 
 Select a frequency callout to edit it in the inspector.
