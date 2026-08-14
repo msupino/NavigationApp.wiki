@@ -12,7 +12,7 @@ The toolbar (top-left, draggable) is grouped into collapsible sections:
 
 | Section | Purpose |
 | --- | --- |
-| **Build** (✏️) | Add waypoint, add note, search, reverse, **Show return path**, **undo**, clear, fit, **reset all marker positions**, **reset all waypoint names** |
+| **Build** (✏️) | Add waypoint, add note, search, reverse, ~~**Show return path**~~ (off by default), **undo**, clear, fit, **reset all marker positions**, **reset all waypoint names** |
 | **View** (👁) | Base layer, Show Nav-WP / Show Airfields / Show VOR stations + VOR ref / Show/Add Freq Changes, **Show cumulative time**, **Show drift lines**, **Show mandatory reports**, **Force snap**, **magnifier**, legend, Show leg dist, Highlight diff |
 | **Charts** (📋) | **Route templates**, flight plan table (+ CSV export), frequency-defaults table, altitude-pairs table, airport approach charts viewer, **SIGWX charts**, **wind/temp charts**, **NOTAM list**, **📋 LSA bubbles** (Low Alt), **⬇ Download offline maps** (chart layers) |
 | **Export** (📤) | Export / import JSON / GPX / PLN, ✈️ Google Earth, 🔗 share link, **Saved routes** (+ **Google Drive sync**) |
@@ -126,7 +126,7 @@ The PDFs are served from GitHub Pages CDN (`docs/byop/`) and rendered in the bro
 
 The **View** section has toggle switches that apply to every leg:
 
-- **Show return path** — also draws the outbound (reverse-direction) tick / arrow.
+- **Show return path** — also draws the outbound (reverse-direction) tick / arrow. **Off by default** — the feature ships disabled; set `featureShowReturn` in the tuning gist to restore it. In its place, **🧭 Route direction** picks which direction's kites to draw once the route has a turning point.
 - **Show leg dist** — yellow distance badge in the middle of each leg.
 - **Highlight diff** — purple halo on legs whose **altitude OR speed** differs from the adjacent leg, marking climb / descent / acceleration points.
 - **Show cumulative time** — a running total-flight-time kite after each leg.
@@ -183,7 +183,7 @@ The **📋 Flight plan** button opens a per-leg table modal. Columns:
 
 | # | From | To | Hdg | Dist (NM) | Speed (kt) | Alt (ft) | Time | Fuel | Cum. time | Cum. fuel | Radial | DME |
 
-Speed and altitude are editable inputs; time and totals update live. The modal can be **dragged** by its title bar, scrolls when tall, and uses a corner **✕** to close. With **Show return path** on, a second sub-table appears below the forward route with reciprocal headings and the inverse altitude pair.
+Speed and altitude are editable inputs; time and totals update live. The modal can be **dragged** by its title bar, scrolls when tall, and uses a corner **✕** to close. With **Show return path** on (off by default), a second sub-table appears below the forward route with reciprocal headings and the inverse altitude pair.
 
 A **CSV** button on the modal downloads the same table as a spreadsheet file (UTF-8 with BOM so Hebrew opens correctly in Excel). See [Print and Export](Print-and-Export#csv-export).
 

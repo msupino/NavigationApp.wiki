@@ -19,7 +19,7 @@ Both persist per device under `navaid.aircraft` (`{ gph, taxiGal }`) and sync ac
 
 - **Per leg** — `leg time × gph`, shown in the Flight Plan's **Fuel** column.
 - **Route total** — the sum of the legs, plus the taxi allowance when the route departs an airfield. This is the `gal` figure in the map's route summary and the plan's total row.
-- **Return route** — when **Show return** is on, the return direction gets its own taxi allowance if it ends at an airfield.
+- **Return route** — when **Show return** is on (off by default, see [Toolbar](Toolbar)), the return direction gets its own taxi allowance if it ends at an airfield.
 
 Leg time is distance ÷ speed, so fuel follows the same rule: **vertical speed never changes it** (see [Route and Legs](Route-and-Legs)). Entering a climb rate changes the profile picture, not the burn.
 

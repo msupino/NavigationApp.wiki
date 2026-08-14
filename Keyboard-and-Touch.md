@@ -42,7 +42,7 @@ Touch parity matches mouse for selection, dragging, pan, zoom, and toolbar contr
 | **N** | Toggle add-note mode. |
 | **C** | Clear the map (all waypoints and notes). |
 | **R** | Reverse route direction. |
-| **B** | Toggle show return path (both directions). |
+| **B** | Toggle show return path (both directions). **Off by default** — the feature ships disabled, so this key does nothing and is not listed in the in-app cheat-sheet until `featureShowReturn` is turned on. |
 | **Esc** | Close the search overlay / modal; clear current selection / inspector; leave **Add** modes. |
 | **D** | Delete the selected waypoint or note (never deletes a frequency-change callout alone). |
 | **X** | Delete the frequency-change callout on the selected waypoint. |

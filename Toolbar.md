@@ -11,7 +11,7 @@ Sections collapse to a single header row when closed; opening one closes the oth
 | Order | Section | Contents |
 |---|---|---|
 | 1 | **Edit** (✏️) | Add waypoint, Add note, Find, Reverse route, Undo, Clear map, Fit to screen, Reset all marker positions, Reset all waypoint names, Clear local store |
-| 2 | **View/Set** (👁) | Base layer + overlay toggles (nav-WP, airfields, VOR + VOR ref, waypoint names, cumulative time, drift lines, freq changes, return path, mid-leg distance, highlight diff, keep kites inside leg, MSA, mandatory reports, snap to nearest), magnifier |
+| 2 | **View/Set** (👁) | Base layer + overlay toggles (nav-WP, airfields, VOR + VOR ref, waypoint names, cumulative time, drift lines, freq changes, route direction, mid-leg distance, highlight diff, keep kites inside leg, MSA, mandatory reports, snap to nearest), magnifier |
 | 3 | **Display** (👁) | Light mode (default) + sliders: label opacity, map opacity, waypoint size, leg arrow size, leg line width, drift line width |
 | 4 | **Charts** (📋) | Templates, Flight plan, Freq table, Alt pairs, Airport charts, 🌐 SIGWX charts, 🌬 Wind/temp charts, 📋 NOTAM list, 📋 LSA bubbles (Low Alt only), ⬇ Download / 🗑 Delete offline maps (chart layers only) |
 | 5 | **Export/import** (📤) | Export (JSON / GPX / PLN / FDR), Import (JSON / GPX / PLN), Saved routes (+ Sync with Google Drive), Share link, Open in Google Earth |
@@ -29,7 +29,7 @@ panel.
 | **✏️ Add waypoint** (A) | Click the map to drop a waypoint (snaps to a published nav-WP or airfield if the overlay is on). Click the button again to leave Add mode. |
 | **📝 Add note** (N) | Click the map to drop a free-text note (rectangle or oval shape, color picker in the inspector). Click again to leave Note mode. |
 | **🔍 Find** (Ctrl-F) | Opens the floating search overlay. Type any airfield ICAO, nav-WP code, or partial name (English or Hebrew). Multi-token query (e.g. `LLHZ BAZRA DEROR SHARO HADRA`) + Enter builds a full route. |
-| **⇄ Reverse route** (R) | Flips the waypoint order; swaps inbound / outbound altitudes per leg and rotates name labels 180°. |
+| **⇄ Reverse route** (R) | Flips the waypoint order; swaps inbound / outbound altitudes per leg and rotates name labels 180°. Warns that a reversed route **might not match allowed routes** — the published network is directed, so corridors can be one-way. With no route drawn it says so instead. Unavailable once a [turning point](Route-and-Legs#turning-point) is marked: the route already flies out and back. |
 | **↶ Undo** (Ctrl-Z) | Steps back the last edit, move, or delete. |
 | **🗑 Clear map** (C) | Removes every waypoint and note after confirmation. |
 | **⌖ Fit to screen** (F) | Zooms the map so all waypoints are visible (capped so two close waypoints don't snap to a tight view). |
@@ -52,7 +52,8 @@ panel.
 | **Show drift lines** | 10° drift reference lines at each leg end (thickness from the Drift line width slider). |
 | **Show/Add Freq Changes** | Shows red rings on known ATC-change reporting points and creates / restores lightning callouts for matching route waypoints. Default: on. |
 | **Snap to nearest point** (Force snap) | Every click snaps to the nearest airfield or nav-waypoint regardless of distance (otherwise an 18 px radius). |
-| **Show return path** | Adds the reverse leg's data (outbound altitude / speed) under each forward leg. |
+| **🧭 Route direction** | Which direction's leg kites to draw: both, outbound only, or return only. Filters the kites and their cumulative arrows — the route line, distance badges and drift lines always stay. Disabled until the route has a [turning point](Route-and-Legs#turning-point), since there is nothing to divide. |
+| ~~Show return path~~ | **Off by default and hidden.** It mirrored a one-way route to picture the way home; with a turning point the route already contains its return, so the mirror was redundant. The code is intact — set `featureShowReturn` in the tuning gist (or the `?tune=1` panel) to bring back the control, its **B** shortcut and the drawing. |
 | **Show leg distance** | A small distance badge in the middle of each leg. |
 | **Highlight altitude / speed diff** | Highlights legs whose altitude or speed differs from the adjacent leg. |
 | **Show mandatory reports** | Badges route waypoints that are mandatory (חובה) reporting points. |

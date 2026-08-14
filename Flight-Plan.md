@@ -47,7 +47,7 @@ When a global VOR reference or a per-leg VOR override is selected, the table sho
 
 ## Return route
 
-Tick **Show return path** in the **Edit** menu to add a second table for the reverse leg, with its own per-leg outbound altitude / speed and totals.
+Tick **Show return path** in the **Edit** menu to add a second table for the reverse leg, with its own per-leg outbound altitude / speed and totals. **Off by default** — the feature ships disabled; set `featureShowReturn` in the tuning gist to restore it.
 
 The return table also shows Radial/DME when a VOR is active, calculated to the start point of each return leg.
 

@@ -97,7 +97,7 @@ See [VOR and Radial/DME](VOR-and-Radial-DME).
 
 | Toggle | What it does |
 | --- | --- |
-| **Show return path** | Adds an outbound-direction tick / arrow on each leg. |
+| ~~Show return path~~ | Adds an outbound-direction tick / arrow on each leg. Off by default — enable `featureShowReturn` in the tuning gist. |
 | **Show leg dist** | Yellow badge with the leg distance at the midpoint. |
 | **Highlight alt/speed diff** | Purple halo on legs whose altitude **or** speed differs from the adjacent leg. |
 

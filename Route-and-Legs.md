@@ -62,7 +62,45 @@ A leg with **no altitude** is flown level for timing, and drawn dashed on the pr
 - **Leg kite** — heading / time / altitude, per leg.
 - **Cumulative kite** — running time. Its tip points at the waypoint it counts to, and its default offset clears that waypoint's circle. A leg inside the departure field's CTR draws no cumulative kite: it is flown on the field's procedure, not the route's stopwatch.
 - **Minute ticks** along the leg, from the planned speed.
-- **Drift lines**, **distance badges** and the **return path** are toggles in View/Set.
+- **Drift lines** and **distance badges** are toggles in View/Set.
+
+## Turning point
+
+On an out-and-back sortie both directions draw their own kites, and near the far
+end they land on top of each other — readable on screen where you can zoom,
+unusable on a printed map. **🧭 Route direction** (View/Set) draws one direction
+at a time: both, outbound only, or return only. Only the kites and their
+cumulative arrows are filtered; the route line, distance badges and drift lines
+always stay, so the printed track is whole.
+
+To do that the app has to know where the route turns for home.
+
+- **It works it out** when a leg flies back down a track already flown — the
+  first such leg *is* the turn, and everything from there on is the return.
+- **You mark it** when nothing retraces. A loop repeats no leg, so the geometry
+  has nothing to say: select the far waypoint and use **↻ Mark as turning
+  point** in its inspector. One per route; marking another moves it, and
+  pressing the marked one again clears it.
+
+With no turning point the picker is disabled and reads *Outbound only* — the
+whole route is outbound, and nothing is hidden.
+
+A turning point also changes three other things:
+
+- **No automatic frequency change is seeded there.** The far point is often a
+  real comm-change point, but you leave on the frequency you arrived on, so the
+  callout would be a radio call you never make. Add one by hand if you do have
+  a call to make.
+- **The cumulative clock restarts** at the turn on the map. After the turn what
+  matters is how long until you are back. The filed plan keeps running totals —
+  a filing desk wants the whole sortie.
+- **Reverse route and show-return-path are switched off.** The route already
+  contains its return, so reversing renumbers the same sortie and mirroring it
+  draws an imaginary second one.
+
+It also names things: a loop saved as `LLHZ → LLHZ` tells you nothing, so the
+turn goes into the suggested route name and into every exported filename —
+`LLHZ-via-Tel-Yona`.
 
 ## See also
 

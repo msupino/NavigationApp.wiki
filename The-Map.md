@@ -36,7 +36,7 @@ Toggled in **View/Set**: nav waypoints, airfields, VOR stations, waypoint names,
 
 - **Solid line** between waypoints, with direction arrows.
 - **Waypoint discs** in pale yellow (`waypointFillColor`), the selected one highlighted in amber (`selectedColor`).
-- **Dashed line** for the return path, when shown.
+- **Dashed line** for the return path, when shown (off by default, see [Toolbar](Toolbar)).
 - **Kites** for heading/time/altitude and cumulative time.
 
 Colours, sizes and opacities are adjustable — the **Display** menu for the common ones, the [Tuning Panel](Tuning-Panel) for the rest.
