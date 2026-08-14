@@ -26,7 +26,7 @@ Pick a provider in the settings (⚙), paste your key, optionally set a model:
 | **Anthropic (Claude)** | `claude-sonnet-5` | Works directly from the browser. [Get a key](https://console.anthropic.com/settings/keys) |
 | **OpenRouter** | `openai/gpt-4o-mini` | One key, many models; works directly from the browser. [Get a key](https://openrouter.ai/keys) |
 | **DeepSeek** | `deepseek-chat` | May block direct browser calls (CORS) — if so, set an OpenAI-compatible **Base URL** (a proxy) in settings. [Get a key](https://platform.deepseek.com/api_keys) |
-| **NVIDIA NIM** | `meta/llama-3.3-70b-instruct` | Any model on build.nvidia.com, over an OpenAI-compatible endpoint — type its id into the model field. It must be one that **calls tools**, or the assistant can only chat. Server-side API, so expect the same CORS/proxy caveat as DeepSeek. [Get a key](https://build.nvidia.com/settings/api-keys) |
+| **NVIDIA NIM** | `meta/llama-3.3-70b-instruct` | Any model on build.nvidia.com, over an OpenAI-compatible endpoint — type its id into the model field. It must be one that **calls tools**, or the assistant can only chat. Server-side API: it sends no CORS headers at all, so a browser cannot call it directly — an OpenAI-compatible **Base URL** (a proxy) is required, not optional. [Get a key](https://build.nvidia.com/settings/api-keys) |
 
 Each provider's key and model are stored separately, so you can switch without
 re-entering them. Keys live only in your browser's `localStorage` and are sent
