@@ -2,7 +2,31 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-08-14T03:55:36Z -->
+<!-- auto-changelog: last=2026-08-15T02:44:11Z -->
+
+## 2026-08-15 — merged this period _(auto-generated)_
+
+**Features**
+- OrcaRouter as an assistant provider ([#1579](https://github.com/msupino/NavigationApp/pull/1579))
+
+**Fixes**
+- the gist could not turn spoken alerts on by default ([#1575](https://github.com/msupino/NavigationApp/pull/1575))
+- the primed map wears the add cursor, and the intro can be switched off ([#1584](https://github.com/msupino/NavigationApp/pull/1584))
+
+**CI**
+- shard both e2e suites across four runners ([#1582](https://github.com/msupino/NavigationApp/pull/1582))
+
+**Other**
+- Fix print/export route framing and direction ([#1587](https://github.com/msupino/NavigationApp/pull/1587))
+- Keep Print fit actions visible and center the page frame ([#1590](https://github.com/msupino/NavigationApp/pull/1590))
+- Fix protected dev promotion automation ([#1594](https://github.com/msupino/NavigationApp/pull/1594))
+- Sync main into dev (fe379d7) ([#1596](https://github.com/msupino/NavigationApp/pull/1596))
+- Sync main into dev (9b4901b) ([#1601](https://github.com/msupino/NavigationApp/pull/1601))
+- Improve Print layout, fit tuning, and loop labels ([#1598](https://github.com/msupino/NavigationApp/pull/1598))
+- Preserve waypoint revisit at a turning point ([#1606](https://github.com/msupino/NavigationApp/pull/1606))
+- Sync main into dev (914172e) ([#1607](https://github.com/msupino/NavigationApp/pull/1607))
+- Fix CodeQL unused profile variables ([#1611](https://github.com/msupino/NavigationApp/pull/1611))
+- Sync main into dev (199ab02) ([#1612](https://github.com/msupino/NavigationApp/pull/1612))
 
 ## 2026-08-14 — merged this period _(auto-generated)_
 
