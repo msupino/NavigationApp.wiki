@@ -2,7 +2,24 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-08-15T02:44:11Z -->
+<!-- auto-changelog: last=2026-08-16T02:52:29Z -->
+
+## 2026-08-16 — merged this period _(auto-generated)_
+
+- Show live flight readout on desktop ([#1615](https://github.com/msupino/NavigationApp/pull/1615))
+- Prevent repeated TOP alerts in waypoint circles ([#1619](https://github.com/msupino/NavigationApp/pull/1619))
+- Report the off-course heading to fly ([#1621](https://github.com/msupino/NavigationApp/pull/1621))
+- Sync main into dev (3e45a5d) ([#1618](https://github.com/msupino/NavigationApp/pull/1618))
+- Clarify and validate simulator bridge URLs ([#1624](https://github.com/msupino/NavigationApp/pull/1624))
+- Exclude Android-only plugin from iOS ([#1627](https://github.com/msupino/NavigationApp/pull/1627))
+- Sync main into dev (5ce015e) ([#1625](https://github.com/msupino/NavigationApp/pull/1625))
+- Sync main into dev (e2d60e3) ([#1629](https://github.com/msupino/NavigationApp/pull/1629))
+- Allow iOS app to poll local HTTP simulator bridges ([#1632](https://github.com/msupino/NavigationApp/pull/1632))
+- Sync main into dev (515432f) ([#1633](https://github.com/msupino/NavigationApp/pull/1633))
+- Fix native simulator connectivity and in-flight alerts ([#1636](https://github.com/msupino/NavigationApp/pull/1636))
+- Sync main into dev (dc6bb66) ([#1639](https://github.com/msupino/NavigationApp/pull/1639))
+- Show unavailable dated weather overlays ([#1642](https://github.com/msupino/NavigationApp/pull/1642))
+- Sync main into dev (19adcf7) ([#1643](https://github.com/msupino/NavigationApp/pull/1643))
 
 ## 2026-08-15 — merged this period _(auto-generated)_
 
