@@ -2,7 +2,32 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-08-16T02:52:29Z -->
+<!-- auto-changelog: last=2026-08-17T02:52:27Z -->
+
+## 2026-08-17 — merged this period _(auto-generated)_
+
+**Features**
+- the live speed/altitude/heading line is bigger, and tunable ([#1676](https://github.com/msupino/NavigationApp/pull/1676))
+
+**Fixes**
+- three defects found in a full review of main ([#1669](https://github.com/msupino/NavigationApp/pull/1669))
+
+**Tests**
+- stop the suite fetching live map tiles (#1668) ([#1670](https://github.com/msupino/NavigationApp/pull/1670))
+
+**Other**
+- Merge named route point chooser entries ([#1646](https://github.com/msupino/NavigationApp/pull/1646))
+- Sync main into dev (5c1612a) ([#1647](https://github.com/msupino/NavigationApp/pull/1647))
+- Automate direct dev promotion ([#1650](https://github.com/msupino/NavigationApp/pull/1650))
+- Keep Print dialog labels stable on repeated activation ([#1653](https://github.com/msupino/NavigationApp/pull/1653))
+- Align dev automatically during production promotion ([#1654](https://github.com/msupino/NavigationApp/pull/1654))
+- Avoid duplicate production promotion checks ([#1656](https://github.com/msupino/NavigationApp/pull/1656))
+- Add route waypoint hotspot toggle ([#1658](https://github.com/msupino/NavigationApp/pull/1658))
+- Derive waypoint hotspots from CVFR graph ([#1662](https://github.com/msupino/NavigationApp/pull/1662))
+- Exclude one-way legs from waypoint hotspots ([#1664](https://github.com/msupino/NavigationApp/pull/1664))
+- Always print selected VOR frequency ([#1666](https://github.com/msupino/NavigationApp/pull/1666))
+- in-flight map behaviour: inspector stays shut, a gesture holds the view ([#1673](https://github.com/msupino/NavigationApp/pull/1673))
+- in-flight map controls: follow switch, centre crosshair, readout clearance ([#1678](https://github.com/msupino/NavigationApp/pull/1678))
 
 ## 2026-08-16 — merged this period _(auto-generated)_
 
