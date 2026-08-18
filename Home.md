@@ -22,7 +22,7 @@
 - [User Guide](User-Guide) - every button, every dialog, what each setting does
 - [Frequency Changes](Frequency-Changes) - ATC-change rings, lightning callouts, call-sign dropdowns
 - [VOR and Radial/DME](VOR-and-Radial-DME) - station overlay, reference selector, map/inspector/flight-plan readouts
-- [Map Layers](Map-Layers) - CVFR / Navigation / Low Alt / Helicopters / Satellite / OSM
+- [Map Layers](Map-Layers) - CVFR / Navigation / Low Alt / Satellite / OSM
 - [Flight Plan](Flight-Plan) - using the Plan modal, editable speeds and altitudes
 - [Print and Export](Print-and-Export) - A3/A4 frames, PNG, JSON, Google Earth
 - [Google Earth](Google-Earth) - KML tour with per-leg altitudes, how to fly the route
