@@ -36,12 +36,16 @@ A kite that is not drawn is never hit-testable either. That includes a leg flown
 
 ## The control column (bottom right)
 
-Stacked above the zoom buttons, each one a square the size of the rotation dial:
+Stacked above the zoom buttons, each one a square the size of the rotation dial.
+
+**The first two appear only while ⏺ Record GPS track or 📍 Show my location is on** — they steer
+your own-ship, and without one on the map there is nothing for them to steer. (A connected
+simulator drives the own-ship symbol but does not raise them; turn on Show my location for that.)
 
 | Control | What it does |
 | --- | --- |
-| **⬆️ / ✈️ Orientation** | **North up** (⬆️) or **heading up** (✈️); ↺ while the map is turned by hand. Heading up turns the chart so your track points at the top of the screen; north up is the shipped default. Rotating the map by hand from heading up drops back to a manual rotation — the toggle says so rather than fighting you for the bearing. Remembered on the device (`navaid.headingUp`). |
-| **🔒 / 🔓 Follow lock** | Whether the map keeps your own-ship centred. Appears **only while a fix is driving the map** — with nothing to follow it would be a switch for nothing. On by default; remembered per device (`navaid.gpsFollow`). |
+| **⬆️ / ✈️ Orientation** *(while recording / showing location)* | **North up** (⬆️) or **heading up** (✈️); ↺ while the map is turned by hand. Heading up turns the chart so your track points at the top of the screen; north up is the shipped default. Rotating the map by hand from heading up drops back to a manual rotation — the toggle says so rather than fighting you for the bearing. Remembered on the device (`navaid.headingUp`). |
+| **🔒 / 🔓 Follow lock** *(while recording / showing location)* | Whether the map keeps your own-ship centred. On by default; remembered per device (`navaid.gpsFollow`). |
 | **💬 Assistant** | The [AI assistant](AI-Assistant) launcher — hidden by default, see that page. |
 | **↻ Bearing dial** | Rotate the map by hand — see [Bearing dial](Bearing-Dial). |
 
