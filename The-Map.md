@@ -38,9 +38,9 @@ A kite that is not drawn is never hit-testable either. That includes a leg flown
 
 Stacked above the zoom buttons, each one a square the size of the rotation dial.
 
-**The first two appear only while ⏺ Record GPS track or 📍 Show my location is on** — they steer
+**The first two appear only while ⏺ Record or 📍 Location is on** — they steer
 your own-ship, and without one on the map there is nothing for them to steer. (A connected
-simulator drives the own-ship symbol but does not raise them; turn on Show my location for that.)
+simulator drives the own-ship symbol but does not raise them; turn on Location for that.)
 
 | Control | What it does |
 | --- | --- |

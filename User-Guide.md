@@ -153,11 +153,11 @@ A small hint to the right of the input shows the equivalent in the conventional 
 
 The toolbar footer has two GPS buttons:
 
-- **⏺ Record GPS track** — records your flown path from the device GPS. The label
-  becomes **⏹ Stop & save**; a readout beside it shows points, elapsed time,
+- **⏺ Record** — records your flown path from the device GPS. The label
+  becomes **⏹ Stop**; a readout beside it shows points, elapsed time,
   ground speed, and altitude. Stopping saves the flown line as a **track overlay**
   (a coloured line, not a waypoint route) in Saved routes.
-- **📍 Show my location** — shows your live position on the map without recording;
+- **📍 Location** — shows your live position on the map without recording;
   the label becomes **Hide my location**.
 
 Showing a recorded track (from Saved routes, or right after recording stops)
