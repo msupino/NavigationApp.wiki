@@ -26,7 +26,8 @@ Both buttons are disabled when the browser has no Geolocation support.
 ## Recording a track
 
 1. Tap **⏺ Record GPS track**. NavAid draws a live breadcrumb as you move and
-   keeps your own-ship centred (it follows you).
+   keeps your own-ship centred (it follows you — the **follow lock** in the
+   [control column](The-Map#the-control-column-bottom-right) turns that off and on).
 2. Fixes are filtered as they arrive: readings worse than ~100 m accuracy are
    dropped, and sub-10 m jitter steps are ignored.
 3. Tap **⏹ Stop & save**. The track is simplified (redundant points removed
@@ -86,12 +87,23 @@ Garmin Connect's Smart Notifications — no watch app to install.
 | --- | --- |
 | **Next leg** | About two minutes out from the next waypoint (half that on a short leg). Names the point and the leg **after** it — altitude, heading and time — so it doubles as prep for the turn. |
 | **TOP** | Overhead the waypoint, the moment of the CVFR "TOP" radio call. If that waypoint changes frequency, the alert carries the station and frequency too. |
-| **Altitude** | Once you leave the current leg's planned altitude by more than 100 ft. Fires once per excursion, again only after you return inside tolerance. |
+| **Altitude** | Once you leave the current leg's planned altitude by more than 100 ft (`altToleranceFt`). Fires once per excursion, again only after you return inside tolerance — and **at most twice on any one leg** (`altMaxAlertsPerLeg`), so a leg flown slightly off plan reports the fact instead of nagging the whole way. |
 | **Off course** | Track-angle error past 10°, on its own two-minute timer. Before the leg's midpoint it gives the classic double-the-error intercept; past it, the correction direct to the waypoint. Stays quiet for 30 s after a TOP, while the turn onto the new leg settles. |
 | **Off route** | You are outside every leg (see below) for 15 s. Names the nearest waypoint still ahead and the course to it. |
 
 All of them come from the **plan**, not from live GPS speed: flying faster or
 slower than planned still gets the alert relative to what you filed.
+
+Every threshold above is tunable — tolerance, lead time, capture radius, track-error angle and the
+timers behind them — along with the fix-quality filters (worst usable accuracy, the jitter step that
+counts as movement, and how old a fix may be). See [Tuning Panel](Tuning-Panel#navigation).
+
+### They do not pile up on the lock screen
+
+Alerts are moments, not messages: "next leg" matters for the minute before the turn and is noise
+afterwards. Each one withdraws itself after **15 seconds** (`alertNotifyTtlSec`), so an hour's flight
+does not leave an hour of stale notifications to clear off the phone. Set it to 0 to keep them until
+dismissed.
 
 ### Which leg you are on
 
@@ -130,7 +142,32 @@ wrong.
 
 Beside the GPS buttons, the footer shows ground speed, altitude and magnetic
 heading from the current fix — `90 kt · 800 ft · 045°` — the same three whether
-the position comes from the device GPS or a connected simulator.
+the position comes from the device GPS or a connected simulator. Its text size is
+tunable (`gpsReadoutFontPx`) for a kneeboard at arm's length.
+
+### Heading when you are not moving
+
+A GPS gives you a *course*, derived from movement, so it says nothing useful while you sit on the
+apron — and nothing at all below a walking pace. Under **3 kt** (`compassMaxKt`) NavAid falls back to
+the **device compass**, so the readout and the heading-up map still point where the nose points.
+
+It only accepts an *absolute* heading — a compass reading referenced to true north, not a relative
+one that drifts — so a device without a magnetometer simply keeps the GPS course. On iOS the browser
+asks permission for motion sensors the first time, from a tap. The fallback can be switched off
+entirely (`compassFallback`).
+
+### Which way the map faces
+
+The orientation control in the [bottom-right column](The-Map#the-control-column-bottom-right)
+switches between **north up** and **heading up**. Heading up rotates the chart so your track is
+always at the top; small heading changes are ignored (`headingUpMinDeltaDeg`) so the map does not
+twitch on every fix.
+
+### The route cannot be edited while it drives
+
+While a track is recording, your location is shown, or a simulator is connected, the route layout is
+**locked**: waypoints, kites, notes and comm callouts do not move. The plan the alerts measure
+against is not something to nudge in flight. See [Inspector](Inspector#while-a-fix-is-driving-the-map).
 
 ### The heading line
 

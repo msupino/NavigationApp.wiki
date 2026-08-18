@@ -16,11 +16,38 @@ The map is the whole app: you build, edit and read the route directly on the cha
 | **Drag a label or kite** | Reposition it; **↻ Reset marker position** in the inspector undoes it |
 | **Bearing dial** | Rotate the map — see [Bearing dial](Bearing-Dial) |
 
-Multi-touch is guarded: a two-finger gesture will not be mistaken for a tap.
+Multi-touch is guarded: a two-finger gesture will not be mistaken for a tap. On a touch screen a
+press only becomes a drag past a few pixels of travel, so a fingertip that never lands quite still
+still reads as a tap and leaves the waypoint where it is.
+
+**Nothing opens the inspector until you let go.** A press cannot be told from a drag until the
+release, so pressing a waypoint, note, kite or leg line selects it and draws — and the panel waits.
+Let go without moving and it opens; drag, and a closed panel stays closed. A panel that was already
+open before you grabbed something stays open and refreshes onto the new selection. Every draggable
+follows this rule, on mouse and on touch alike.
+
+**A crosshair marks the centre** on touch devices — phones and tablets, where there is no mouse
+pointer for the coordinate readout to follow. The readout then reports the crosshair. Its size,
+thickness, colour and opacity are tunable (`crosshair*`).
 
 **In add mode, kites are never grabbed.** A tap always places a waypoint, even when it lands on a leg kite or a cumulative-time kite — the same exemption VOR, airfield and nav-waypoint markers already have there. Kite labels are chart decoration, and a kite's default position is not bounded by its own leg, so one can sit over a point you are about to add. Leave add mode to drag a kite.
 
 A kite that is not drawn is never hit-testable either. That includes a leg flown inside the departure field's CTR: it is flown on the field's own procedure rather than the route's stopwatch, so it draws no cumulative kite and hides its leg kite by default — with no flag set on the leg.
+
+## The control column (bottom right)
+
+Stacked above the zoom buttons, each one a square the size of the rotation dial:
+
+| Control | What it does |
+| --- | --- |
+| **⬆️ / ✈️ Orientation** | **North up** (⬆️) or **heading up** (✈️); ↺ while the map is turned by hand. Heading up turns the chart so your track points at the top of the screen; north up is the shipped default. Rotating the map by hand from heading up drops back to a manual rotation — the toggle says so rather than fighting you for the bearing. Remembered on the device (`navaid.headingUp`). |
+| **🔒 / 🔓 Follow lock** | Whether the map keeps your own-ship centred. Appears **only while a fix is driving the map** — with nothing to follow it would be a switch for nothing. On by default; remembered per device (`navaid.gpsFollow`). |
+| **💬 Assistant** | The [AI assistant](AI-Assistant) launcher — hidden by default, see that page. |
+| **↻ Bearing dial** | Rotate the map by hand — see [Bearing dial](Bearing-Dial). |
+
+Panning or zooming by hand while following suspends it for a few seconds (`followResumeMs`) so a
+fix does not snatch the view back mid-look, then following resumes on its own. Tapping a control in
+this column is not a pan and does not suspend anything.
 
 ## Base layers
 
@@ -45,7 +72,7 @@ Colours, sizes and opacities are adjustable — the **Display** menu for the com
 
 - **Route summary** — legs, distance, ETE and fuel, in the legend card.
 - **Legend** — what the symbols mean; drag it anywhere.
-- **Coordinate readout** and **zoom readout**, bottom right.
+- **Coordinate readout** and **zoom readout**, bottom right — clear of the zoom buttons on a phone.
 - **Zulu clock**, top right.
 - **Search panel** — a permanent panel on a desktop (left in English, right in Hebrew), a summoned overlay on a phone.
 

@@ -94,6 +94,18 @@ The repo also keeps human-readable summaries:
 - [`known-frequencies.md`](https://github.com/msupino/NavigationApp/blob/dev/known-frequencies.md)
 - [`known-freq-points.md`](https://github.com/msupino/NavigationApp/blob/dev/known-freq-points.md)
 
+## Where the callout sits, and when it hides
+
+The callout's label sits away from its waypoint at a fixed angle from the leg's track —
+**-230°** by default (`commCalloutAngleDeg`, positive is left of track). That is behind and to the
+left, clear of both kites: the old 90°-left position was exactly the quarter the cumulative-time
+kite occupies, so the two covered each other. Drag a callout and it stays where you put it; the
+angle only decides where an untouched one starts.
+
+While the **waypoint** it points at is being dragged, the callout is hidden — its arrow otherwise
+sweeps a heavy line across the very ground the point is being dragged towards. Dragging the label
+itself keeps it drawn, because that is the thing being aimed. It returns the moment the drag ends.
+
 ## Tuning
 
-Open the app with `?tune=1` to preview visual constants without saving them. The frequency-callout constants include the red ring size, lightning line width, lightning bend positions, lightning rotation, arrow/tail gap, text sizes, text gap, and halo settings.
+Open the app with `?tune=1` to preview visual constants without saving them. The frequency-callout constants include the red ring size, lightning line width, lightning bend positions, lightning rotation, arrow/tail gap, text sizes, text gap, halo settings, and the callout angle above.

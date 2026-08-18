@@ -7,9 +7,15 @@ using **your own** LLM API key (BYOK). It runs entirely in the browser — NavAi
 stays a static site with no backend — so your key and conversation never touch a
 NavAid server.
 
-Open it with the **💬** launcher in the bottom-right control column (above the
-zoom buttons). The panel can be **dragged** by its header and **resized** from
-its corner; the position and size are remembered.
+**The launcher is hidden by default.** Most flights never ask the map a question, and a chat
+button on a kneeboard is one more thing to hit by accident. Turn it on with the
+**Feature: AI assistant button** switch in the [tuning panel](Tuning-Panel) (`featureAssistant`),
+or ship it on for your own install through the settings gist. With it on, the **💬** launcher sits
+in the bottom-right control column, above the zoom buttons. The panel can be **dragged** by its
+header and **resized** from its corner; the position and size are remembered.
+
+Switching it off removes the launcher and the panel there and then — no reload — and takes its row
+out of the control column so nothing below it shifts.
 
 > Planning aid only — not an operational briefing. The assistant answers from
 > the app's live data and never invents a NOTAM, weather value, or frequency;

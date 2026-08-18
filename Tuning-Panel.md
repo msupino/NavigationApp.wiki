@@ -26,13 +26,22 @@ Constants are grouped into collapsible sections. Each control edits one constant
 - **Route lines** — route line width, selected route line width.
 - **Drift lines** — drift angle, length factor, dash on/gap, stroke width.
 - **Leg kite** — height, cell width, triangle length, border / divider / halo width, heading & cell text sizes, heading anchor.
-- **Cumulative-time kite** — height, cell width, triangle length, border, text size.
+- **Cumulative-time kite** — height, cell width, triangle length, border, text size, and its
+  **angle from the nav kite** (`cumKiteAngleDeg`, default 180°): measured round the waypoint from
+  the nav kite's side towards the direction of flight, so 0 stacks the two together, 90 puts the
+  cumulative kite ahead along the leg and 180 opposite. The distance is the same at every angle, so
+  the kite clears the waypoint disc whichever way it is pointed, and the return route's kite mirrors
+  it.
 - **Minute markers** — label font, even/odd tick length & width, label offset.
 - **Distance badge** — radius, border width, text size.
 - **Waypoints** — base radius, text size, text-pad factor, min-zoom scale, selected radius add, stroke width.
 - **Airfields** — triangle radius / width / base factors, stroke width, label font / offset / halo.
 - **Nav-waypoints** — dot radius, stroke width, label font / offset / halo.
-- **Comm-change (freq-change)** — ring radius / width, arrow tail lat/lng offsets, arrow start gap / width / miter / halo / alpha, selected alpha.
+- **Comm-change (freq-change)** — ring radius / width, arrow tail lat/lng offsets, the callout's
+  **angle from the track** (`commCalloutAngleDeg`, default -230°, positive is left), arrow start gap
+  / width / miter / halo / alpha, selected alpha.
+- **Navigation** — magnetic variation, MSA buffer, altimetry correction and geoid undulation, the
+  follow-resume delay, the live readout's font size, and the in-flight set below.
 - **NOTAMs** — area colour / fill alpha / line width, closed-route line width, diverted-route colour.
 - **Weather (IMS)** — PWX overlay opacity, lat/lng offset & scale, rotation, dark-mode footer backdrop.
 - **SIGWX overlay** — map-panel opacity, lat/lng offset & scale, rotation, white-knockout (lightness + saturation), and the table-panel offset / scale / opacity.
@@ -40,6 +49,30 @@ Constants are grouped into collapsible sections. Each control edits one constant
 - **Colors and fonts** — color pickers and font sizes for the various overlay elements.
 
 Each row offers a **number input** plus a **range slider** (or a color picker / text field / dropdown for non-numeric constants) and a **↻** button to reset that single value to its source default.
+
+## In-flight constants
+
+The **Navigation** group carries what the [alerts](GPS-Track-Recording#in-flight-alerts) and the
+own-ship are judged by. Each is read at the moment it is used, so a value pushed through the settings
+gist takes effect without a reload:
+
+| Key | Default | What it decides |
+| --- | --- | --- |
+| `altToleranceFt` | 100 | How far off the planned altitude counts as an excursion. |
+| `altMaxAlertsPerLeg` | 2 | How many altitude alerts one leg may raise. |
+| `legEtaLeadSec` | 120 | How early the next-leg call comes. |
+| `legCaptureNm` | 0.3 | How close to a waypoint counts as overhead (the TOP call). |
+| `driftTrackErrorDeg` | 10 | Track-angle error that raises an off-course call. |
+| `driftCheckSec` | 120 | How often that check may speak. |
+| `coneUnknownSec` | 15 | How long outside every leg before "off route". |
+| `gpsMaxAccuracyM` | 100 | Worst fix accuracy still used. |
+| `gpsMinMoveM` | 10 | Movement below this is jitter, not travel. |
+| `gpsStaleSec` | 20 | How old a fix may be before it is disregarded. |
+| `compassMaxKt` | 3 | Ground speed below which the device compass supplies the heading. |
+| `alertNotifyTtlSec` | 15 | How long an alert notification lives before it withdraws itself (0 = until dismissed). |
+| `headingUpMinDeltaDeg` | 3 | Heading change too small to turn a heading-up map. |
+| `compassFallback` | on | Whether the compass may stand in for the GPS course at all. |
+| `crosshair*` | — | Size, thickness, colour, halo and opacity of the touch-screen centre crosshair. |
 
 ## Panel actions
 
