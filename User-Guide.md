@@ -158,7 +158,7 @@ The toolbar footer has two GPS buttons:
   ground speed, and altitude. Stopping saves the flown line as a **track overlay**
   (a coloured line, not a waypoint route) in Saved routes.
 - **📍 Location** — shows your live position on the map without recording;
-  the label becomes **Hide my location**.
+  the label becomes **Hide**.
 
 Showing a recorded track (from Saved routes, or right after recording stops)
 shows **one at a time**, fits the map to it, and highlights it amber for 10
