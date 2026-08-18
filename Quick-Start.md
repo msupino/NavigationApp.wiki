@@ -2,7 +2,13 @@
 
 # Quick Start
 
-NavAid is a website. There is nothing to install (PWA install is optional — see [Offline and PWA](Offline-and-PWA)).
+NavAid is a website: open the link and start planning — nothing has to be installed. Two optional
+installs exist, and both are covered in [Offline and PWA](Offline-and-PWA):
+
+- **Install as an app (PWA)** — for offline use, on any platform.
+- **The [Android APK](Offline-and-PWA#mobile-app-android-apk)** — the one to fly with. It is what
+  keeps the GPS and the in-flight alerts running with the phone locked and the screen off; a plain
+  browser tab is paused by the system when you put the phone down.
 
 1. Open https://navaid.supino.org/.
 2. Open the **✏️ Edit** menu and click **Add waypoint**.
