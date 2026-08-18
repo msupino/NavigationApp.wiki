@@ -80,8 +80,9 @@ to the page.
 
 While a track is recording, or **Show my location** is on, or a simulator is
 connected, NavAid watches your position against the plan and raises alerts. They
-arrive as ordinary device notifications, so a paired watch mirrors them through
-Garmin Connect's Smart Notifications — no watch app to install.
+arrive as ordinary device notifications, so anything already mirroring your phone shows them —
+a paired smartwatch or fitness band (for example Garmin's Smart Notifications, or an Apple Watch),
+a car head unit, or the phone's own lock screen. There is no NavAid watch app, and none is needed.
 
 | Alert | When |
 | --- | --- |
