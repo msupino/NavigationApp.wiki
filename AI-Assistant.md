@@ -2,15 +2,23 @@
 
 # AI Assistant
 
+> **Switched off on the live site.** The shipped default is `featureAssistant: false` and the
+> deployed configuration does not turn it back on, so there is no 💬 launcher at
+> https://navaid.supino.org/ — nothing on this page is reachable until you enable it yourself
+> (below). It is a working feature that is not on, not a plan.
+
 A chat assistant that answers questions and plans routes in plain language,
 using **your own** LLM API key (BYOK). It runs entirely in the browser — NavAid
 stays a static site with no backend — so your key and conversation never touch a
 NavAid server.
 
-**The launcher is hidden by default.** Most flights never ask the map a question, and a chat
-button on a kneeboard is one more thing to hit by accident. Turn it on with the
-**Feature: AI assistant button** switch in the [tuning panel](Tuning-Panel) (`featureAssistant`),
-or ship it on for your own install through the settings gist. With it on, the **💬** launcher sits
+**Turning it on.** Open the app with `?tune=1`, find **Feature: AI assistant button** in the
+[tuning panel](Tuning-Panel) and switch it on; running your own copy, set `featureAssistant: true`
+in the settings gist so it stays on. Tuning-panel changes are page-local, so a reload without
+`?tune=1` puts the launcher away again.
+
+It is off by default because most flights never ask the map a question, and a chat button on a
+kneeboard is one more thing to hit by accident. With it on, the **💬** launcher sits
 in the bottom-right control column, above the zoom buttons. The panel can be **dragged** by its
 header and **resized** from its corner; the position and size are remembered.
 

@@ -46,7 +46,7 @@ simulator drives the own-ship symbol but does not raise them; turn on Show my lo
 | --- | --- |
 | **⬆️ / ✈️ Orientation** *(while recording / showing location)* | **North up** (⬆️) or **heading up** (✈️); ↺ while the map is turned by hand. Heading up turns the chart so your track points at the top of the screen; north up is the shipped default. Rotating the map by hand from heading up drops back to a manual rotation — the toggle says so rather than fighting you for the bearing. Remembered on the device (`navaid.headingUp`). |
 | **🔒 / 🔓 Follow lock** *(while recording / showing location)* | Whether the map keeps your own-ship centred. On by default; remembered per device (`navaid.gpsFollow`). |
-| **💬 Assistant** | The [AI assistant](AI-Assistant) launcher — hidden by default, see that page. |
+| **💬 Assistant** | The [AI assistant](AI-Assistant) launcher — **off on the live site**, see that page. |
 | **↻ Bearing dial** | Rotate the map by hand — see [Bearing dial](Bearing-Dial). |
 
 Panning or zooming by hand while following suspends it for a few seconds (`followResumeMs`) so a

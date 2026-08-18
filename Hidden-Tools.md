@@ -79,7 +79,7 @@ These are always present; they just have no text label.
 | Surface | Where |
 | --- | --- |
 | **Simulator** ([Simulator Connect](Simulator-Connect)) | ✈ icon at the far right of the menu bar — SimConnect bridge for MSFS / Little NavMap |
-| **AI assistant** ([AI Assistant](AI-Assistant)) | Round chat bubble, bottom-right of the map |
+| **AI assistant** ([AI Assistant](AI-Assistant)) | Round chat bubble, bottom-right of the map — **off on the live site**; enable `featureAssistant` to see it |
 | **GPS recording** ([GPS Track Recording](GPS-Track-Recording)) | ⏺ footer icon — Stop saves the flown track to your routes |
 | **Live location** | 📍 footer icon — own-ship on the map, no recording |
 | **Magnifier settings** | Appears only while the magnifying glass (**M**) is on — drag its header to move |
