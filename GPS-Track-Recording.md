@@ -14,8 +14,8 @@ Simulator ✈ icon), so they're reachable no matter which section is open.
 
 | Button | What it does |
 |---|---|
-| **⏺ Record GPS track** | Starts recording your flown path from the device GPS. While recording the label changes to **⏹ Stop & save**. |
-| **📍 Show my location** | Shows your live own-ship on the map **without** recording. While active the label changes to **Hide my location**. |
+| **⏺ Record** | Starts recording your flown path from the device GPS. While recording the label changes to **⏹ Stop**. |
+| **📍 Location** | Shows your live own-ship on the map **without** recording. While active the label changes to **Hide**. |
 
 A small live **readout** next to the buttons shows, while recording: number of
 points, elapsed time (`MM:SS`), and — when the fix provides them — ground speed
@@ -25,12 +25,12 @@ Both buttons are disabled when the browser has no Geolocation support.
 
 ## Recording a track
 
-1. Tap **⏺ Record GPS track**. NavAid draws a live breadcrumb as you move and
+1. Tap **⏺ Record**. NavAid draws a live breadcrumb as you move and
    keeps your own-ship centred (it follows you — the **follow lock** in the
    [control column](The-Map#the-control-column-bottom-right) turns that off and on).
 2. Fixes are filtered as they arrive: readings worse than ~100 m accuracy are
    dropped, and sub-10 m jitter steps are ignored.
-3. Tap **⏹ Stop & save**. The track is simplified (redundant points removed
+3. Tap **⏹ Stop**. The track is simplified (redundant points removed
    while keeping the flown line's shape) and saved to your
    [Saved routes](Toolbar#exportimport) library as a timestamped entry named
    `Record - YYYY-MM-DD HH:MM`.
@@ -54,11 +54,11 @@ right after a recording stops — NavAid now:
 Tapping **Show** again on a track that's already shown re-zooms and re-glows it.
 Use **Hide** to remove it. The shown track survives a reload.
 
-## Show my location (live, no recording)
+## Location (live, no recording)
 
-**📍 Show my location** just puts your live position on the map as an own-ship
+**📍 Location** just puts your live position on the map as an own-ship
 marker — nothing is recorded and nothing is saved. The map recenters on your
-first fix and, while following, keeps you in view. Tap **Hide my location** to
+first fix and, while following, keeps you in view. Tap **Hide** to
 turn it off. (If a recording is running, the recording drives the own-ship.)
 
 ## On Android (the APK)
@@ -78,7 +78,7 @@ to the page.
 
 ## In-flight alerts
 
-While a track is recording, or **Show my location** is on, or a simulator is
+While a track is recording, or **Location** is on, or a simulator is
 connected, NavAid watches your position against the plan and raises alerts. They
 arrive as ordinary device notifications, so anything already mirroring your phone shows them —
 a paired smartwatch or fitness band (for example Garmin's Smart Notifications, or an Apple Watch),

@@ -18,7 +18,7 @@ The toolbar (top-left, draggable) is grouped into collapsible sections:
 | **Export** (📤) | Export / import JSON / GPX / PLN, ✈️ Google Earth, 🔗 share link, **Saved routes** (+ **Google Drive sync**) |
 | **Extra layers** (🗂) | Show SIGMET, **Show NOTAMs** (areas/lines/badges, decoded text, timeline), Show wind effect + Fetch wind, **Show wind field** (live), **Show wind/temp** (PWX, FL030–FL180), **Show SIGWX**, **Show LSA bubbles** (Low Alt) — see [Extra layers](Extra-Layers) |
 | **Simulator** (✈) | Footer ✈ icon → panel: live aircraft from SimConnect bridge, heading-rotated icon, **Connect / Follow / Center** — see [Simulator Connect](Simulator-Connect) |
-| **GPS** (footer) | ⏺ **Record GPS track** / ⏹ Stop & save, 📍 **Show my location** — see [GPS track recording](GPS-Track-Recording) |
+| **GPS** (footer) | ⏺ **Record** / ⏹ Stop, 📍 **Location** — see [GPS track recording](GPS-Track-Recording) |
 | **Display** (👁) | **Light mode (default)**, waypoint name visibility, label transparency, map opacity, waypoint size, leg arrow size, **leg line width**, **drift line width** |
 | **Print** (🖨) | A3 / A4 page frame + ▭/▯ orientation toggle + Save PNG |
 
@@ -215,11 +215,11 @@ NavAid ships a fully translated Hebrew UI (RTL) and English UI. Switch via the l
 NavAid can record the path you actually fly from the device GPS. In the toolbar
 **footer**:
 
-- **⏺ Record GPS track** starts recording (label becomes **⏹ Stop & save**); a
+- **⏺ Record** starts recording (label becomes **⏹ Stop**); a
   live readout shows points, elapsed time, ground speed and altitude. Stopping
   saves the flown line as a **track overlay** (a coloured polyline, kept separate
   from the waypoint route) in Saved routes, exportable as **GPX**.
-- **📍 Show my location** shows your live own-ship on the map without recording.
+- **📍 Location** shows your live own-ship on the map without recording.
 
 Showing a recorded track (Saved routes → **Show**, or right after a recording
 stops) now shows **one track at a time**, **fits the map** to it, and **glows it
