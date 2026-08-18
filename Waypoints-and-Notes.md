@@ -12,6 +12,22 @@
 
 **Drawing** — a pale-yellow disc (`waypointFillColor`), amber when selected (`selectedColor`), with the name alongside if **Show waypoint names** is on.
 
+### Hotspots
+
+A waypoint sitting on a **junction** — a published point where more than two routes meet — is
+drawn with a red ring and a warmer fill (`waypointHotspot*` in the [Tuning Panel](Tuning-Panel)).
+Traffic converges at those points from several directions at once, which is worth seeing while
+you plan rather than while you fly.
+
+Which points count is derived from the route graph, not hand-maintained: a waypoint-kind node
+with **more than two distinct two-way neighbours** (one-way and blocked segments do not count
+towards it). A dataset entry may carry its own `hotspot: true` / `hotspot: false`, and that
+always wins — including `false`, so a point that measures as a junction but does not behave
+like one can be turned off.
+
+To see them all at once rather than one route at a time, open the map with
+[`?hotspots=1`](Hidden-Tools#all-hotspots-hotspots1).
+
 ## The point databases
 
 Waypoints can snap to, and be searched from, three datasets — whichever the current chart uses:

@@ -25,6 +25,13 @@ coordinates and both names survive if a later edition promotes them.
 `active` is **absent-means-true**, deliberately: a missing or mistyped flag can
 only ever *show* a locality label, never *hide* a published reporting point.
 
+A node may also carry `hotspot`, forcing a point on or off the junction list. Without it the
+app derives the answer from the graph: a waypoint-kind node with **more than two distinct
+two-way neighbours** is a junction (one-way and blocked segments do not count). An explicit
+value always wins, `false` included — a point that measures as a junction but does not behave
+like one can be turned off without touching its segments. `?hotspots=1` rings the whole set on
+the map; see [Hidden tools](Hidden-Tools#all-hotspots-hotspots1).
+
 A node may also carry `noSegmentsReason` — a published point that legitimately
 has no segment in this graph, such as one on a military route. Those look
 identical to a locality label in the data, so the reason is required: without

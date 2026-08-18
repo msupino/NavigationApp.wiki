@@ -12,6 +12,7 @@ NavAid keeps a few surfaces out of the normal UI. Some are **URL-gated** — the
 | `?editor=1` | Map-data editor — digitize points and polygons by hand, export JSON | Exact form only: `?editor=1`. Point mode exports a route-graph `nodes` fragment to **merge**, not paste over. |
 | `?align=1` | Overlay-align mode — reveals the "Align overlays" checkbox in **Extra layers** for nudging chart plates into position | Exact form only: `?align=1`. |
 | `?graphlegs=1` | Route-graph review overlay — every published leg of the active layer, with the direction it may be flown | Exact form only: `?graphlegs=1`. |
+| `?hotspots=1` | Rings every junction waypoint on the chart, not only the ones a route passes | Exact form only: `?hotspots=1`. |
 
 Example: `https://navaid.supino.org/?editor=1`
 
@@ -34,6 +35,25 @@ dropped, so captured coordinates survive until you name them.
 **Edges are not exported** — the tool cannot draw them. Merge the fragment into the file's
 `nodes` map; do not paste it over the whole graph. Polygon mode still exports an array (LSA
 bubbles), unchanged. Deliberately self-contained — its own Leaflet layer and localStorage, no coupling to the route model — so it cannot corrupt a real route. Points and polygons are tagged with the active base layer and are only shown and exported for that layer.
+
+### All hotspots (`?hotspots=1`)
+
+Rings **every** waypoint the app treats as a junction, across the whole chart.
+
+On a route a hotspot already rings itself, but that only ever shows the handful your route
+happens to pass. Whether a point *is* a hotspot is a property of the graph — more than two
+distinct two-way neighbours — so checking it used to mean building a route through each
+candidate.
+
+- It draws whether or not the **nav waypoints** layer is on: the layer being off is not a
+  reason to hide the thing being reviewed. With the layer off the overlay fills the dot and
+  labels it, so a ring is not an empty circle on the chart.
+- It reads the same rule the map reads, so a dataset entry's own `hotspot: false` still wins.
+  What you see is what the app believes, not a second opinion.
+- Colours and widths are the ordinary hotspot knobs in the [Tuning Panel](Tuning-Panel) under
+  **Route waypoints**.
+
+See [Waypoints and notes](Waypoints-and-Notes#hotspots) for what a hotspot means in flight.
 
 ### Route-graph review (`?graphlegs=1`)
 
