@@ -30,6 +30,20 @@ uses the production service worker for offline support, adds background GPS,
 and can use native Google sign-in for Drive. Native shell/plugin changes still
 require a new APK.
 
+## iPhone and iPad
+
+**There is no iOS package.** The repository does carry a Capacitor iOS project and CI builds it, but
+nothing is published — no App Store listing and no TestFlight build — because a distributed iOS app
+needs a paid developer account and a signing identity.
+
+On an iPhone or iPad, use the site in Safari and **Add to Home Screen** (the PWA above). That gives
+you the offline shell and the map packs. What it cannot give you is the background GPS the Android
+APK has: iOS stops a web app from tracking position with the screen off, so in-flight alerts need
+the app in the foreground.
+
+If you want an iOS build, say so — [open an issue](https://github.com/msupino/NavigationApp/issues/new/choose)
+or write to <marco@supino.org>. It is a question of demand, not of work already refused.
+
 ## Privacy and external data flows
 
 Editing is local by default, but NavAid is not an absolute local-only system:
