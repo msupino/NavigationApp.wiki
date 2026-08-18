@@ -22,8 +22,7 @@ Your selection is saved in `localStorage` under `navaid.layer`. Older saved valu
 ## Tile sources and CORS
 
 - Live chart display uses `flight-maps.com`. PNG export and offline downloads
-  use the CORS-enabled mirror at `https://navaid-tiles.supino.org`; the retired
-  `images.weserv.nl` proxy is not part of the current path.
+  use the CORS-enabled mirror at `https://navaid-tiles.supino.org`.
 - **OSM** and **Esri** support CORS directly; PNG export fetches them from origin.
 
 ## Native zoom and PNG export quality

@@ -4,8 +4,7 @@
 
 # מאגרי נקודות ניווט
 
-נקודות הדיווח **נגזרות מגרף המסלולים של השכבה** — קובצי
-`*-nav-waypoints.json` הנפרדים אינם קיימים עוד. `navDataPrefix` בוחר את הגרף:
+נקודות הדיווח **נגזרות מגרף המסלולים של השכבה**. `navDataPrefix` בוחר את הגרף:
 
 - `docs/data/cvfr-route-graph.json`
 - `docs/data/lsa-route-graph.json`

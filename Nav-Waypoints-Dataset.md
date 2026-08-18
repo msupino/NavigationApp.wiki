@@ -2,8 +2,7 @@
 
 # Navigation-waypoint datasets
 
-Reporting points are **projected from the layer's route graph** — the
-per-layer `*-nav-waypoints.json` files no longer exist. `navDataPrefix`
+Reporting points are **projected from the layer's route graph**. `navDataPrefix`
 selects the graph:
 
 - `docs/data/cvfr-route-graph.json`

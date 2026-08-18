@@ -18,9 +18,8 @@ Sections collapse to a single header row when closed; opening one closes the oth
 | 6 | **Extra layers** (🗂) | Show SIGMET, Show NOTAMs (+ timeline), Show wind effect + Fetch wind, Show wind field, Show wind/temp (PWX), Show SIGWX, Show LSA bubbles (Low Alt only) — see [Extra layers](Extra-Layers) |
 | 7 | **Print** (🖨) | A3 / A4 page frame, Landscape / Portrait toggle, Save PNG |
 
-The **Simulator** is no longer a section — it's a small ✈ icon in the toolbar
-footer (next to Terms / Privacy) that opens the [Simulator](Simulator-Connect)
-panel.
+The **Simulator** is a small ✈ icon in the toolbar footer (next to Terms /
+Privacy) that opens the [Simulator](Simulator-Connect) panel.
 
 ## Edit
 

@@ -24,8 +24,7 @@
 ## מקורות אריחים ו-CORS
 
 - התצוגה החיה משתמשת ב־`flight-maps.com`. ייצוא PNG והורדות לא־מקוונות משתמשים
-  במראה התומכת CORS ב־`https://navaid-tiles.supino.org`; הפרוקסי הישן
-  `images.weserv.nl` אינו חלק מהמסלול הנוכחי.
+  במראה התומכת CORS ב־`https://navaid-tiles.supino.org`.
 - **OSM** ו-**Esri** תומכים ב-CORS ישירות; ייצוא PNG מושך אותם מהמקור.
 
 ## זום מקורי ואיכות ייצוא PNG

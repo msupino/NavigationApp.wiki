@@ -80,10 +80,9 @@ The **📡 Freq table** button in the toolbar **Charts** section opens a standal
 ## Data source
 
 The CVFR data lives in `docs/data/cvfr-route-graph.json`; LSA and helicopter
-layers use their matching prefixed graphs. Comm-change points used to sit in a
-separate `*-comm-change.json`; they are carried on the graph's nodes now
-(`commChange` plus `callSigns`) and projected back into the old shape at run
-time, so what the app consumes is unchanged. The graph contains:
+layers use their matching prefixed graphs. Comm-change points are carried on the
+graph's nodes (`commChange` plus `callSigns`) and projected into the shape the app
+consumes at run time. The graph contains:
 
 - A call-sign catalog with primary / secondary frequencies.
 - A per-waypoint list of allowed call signs.
@@ -97,10 +96,9 @@ The repo also keeps human-readable summaries:
 ## Where the callout sits, and when it hides
 
 The callout's label sits away from its waypoint at a fixed angle from the leg's track —
-**-230°** by default (`commCalloutAngleDeg`, positive is left of track). That is behind and to the
-left, clear of both kites: the old 90°-left position was exactly the quarter the cumulative-time
-kite occupies, so the two covered each other. Drag a callout and it stays where you put it; the
-angle only decides where an untouched one starts.
+**-230°** by default (`commCalloutAngleDeg`, positive is left of track): behind and to the left,
+clear of the quarter the cumulative-time kite occupies and of the nav kite ahead. Drag a callout and
+it stays where you put it; the angle only decides where an untouched one starts.
 
 While the **waypoint** it points at is being dragged, the callout is hidden — its arrow otherwise
 sweeps a heavy line across the very ground the point is being dragged towards. Dragging the label
