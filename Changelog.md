@@ -2,7 +2,30 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-08-17T02:52:27Z -->
+<!-- auto-changelog: last=2026-08-18T02:47:23Z -->
+
+## 2026-08-18 — merged this period _(auto-generated)_
+
+**Features**
+- the phone compass supplies the heading when the GPS has no course ([#1682](https://github.com/msupino/NavigationApp/pull/1682))
+- the footer plane icon shows the simulator is connected ([#1686](https://github.com/msupino/NavigationApp/pull/1686))
+- the inspector steps out of the way while a finger drags on the map ([#1694](https://github.com/msupino/NavigationApp/pull/1694))
+- the frequency arrow gets out of the way while its end is dragged ([#1696](https://github.com/msupino/NavigationApp/pull/1696))
+
+**Fixes**
+- tapping a map control suspended following; a gyro-only orientation read as a compass ([#1684](https://github.com/msupino/NavigationApp/pull/1684))
+- Clear map dims the Route direction picker and resets it ([#1697](https://github.com/msupino/NavigationApp/pull/1697))
+- every draggable piece of the route is locked while tracking ([#1698](https://github.com/msupino/NavigationApp/pull/1698))
+- a dragged cumulative kite stops at the waypoint's edge ([#1700](https://github.com/msupino/NavigationApp/pull/1700))
+
+**Tests**
+- a tablet gets the crosshair through the pointer clause, not the width one ([#1692](https://github.com/msupino/NavigationApp/pull/1692))
+
+**CI**
+- the promotion PR no longer starts a duplicate suite it cannot approve ([#1688](https://github.com/msupino/NavigationApp/pull/1688))
+
+**Other**
+- no 'load a route' nudge; phone compass when the GPS has no course; test hygiene ([#1680](https://github.com/msupino/NavigationApp/pull/1680))
 
 ## 2026-08-17 — merged this period _(auto-generated)_
 
