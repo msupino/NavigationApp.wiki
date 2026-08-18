@@ -41,7 +41,7 @@ panel.
 
 | Control | What it does |
 |---|---|
-| **Layer** | Base map: CVFR / Navigation / Low Alt / Helicopters / Satellite / OpenStreetMap. Persists to `navaid.layer`. See [Map Layers](Map-Layers). |
+| **Layer** | Base map: CVFR / Navigation / Low Alt / Satellite / OpenStreetMap (Helicopters exists but is switched off on the live site — see [Map Layers](Map-Layers)). Persists to `navaid.layer`. See [Map Layers](Map-Layers). |
 | **Default speed (kt)** | Seed speed for a leg with no earlier leg to copy from — set it once for your aircraft. Drives the `defaultLegSpeedKt` tuning key and outranks the remote config, so it survives a reload. Accepts 20–400; anything else snaps back to the value in force. Persists to `navaid.defaultSpeed`. |
 | **Show Waypoint Names** | Toggles waypoint name labels (off = empty circle). The `⟳` button rotates the labels around the waypoint. |
 | **Show / Pin Navigation Waypoints** | Overlays the 172 published Israeli VFR reporting points. |
@@ -90,7 +90,7 @@ panel.
 | **🌬 Wind/temp charts** | In-app viewer for the IMS PWX wind/temp chart by flight level + valid time. |
 | **📋 NOTAM list** | Full active-NOTAM text list (decoded, with a Raw toggle). Appears once NOTAM data loads. |
 | **📋 LSA bubbles** | Lists the LSA airspace bubbles; click one to zoom to it. Only shown on the **Low Alt** layer while **Show LSA bubbles** is on. See [Extra layers](Extra-Layers#lsa-bubbles-low-alt-layer). |
-| **⬇ Download offline maps** | Pre-downloads the current chart layer's tiles (zoom 7–13) so the map works with no internet; tap again to cancel; shows progress + a stored-tile count. **🗑 Delete offline maps** removes the pack. Chart layers only (CVFR / Navigation / Low Alt / Helicopters). See [Offline and PWA](Offline-and-PWA#offline-map-packs-pre-download-the-chart). |
+| **⬇ Download offline maps** | Pre-downloads the current chart layer's tiles (zoom 7–13) so the map works with no internet; tap again to cancel; shows progress + a stored-tile count. **🗑 Delete offline maps** removes the pack. Chart layers only (CVFR / Navigation / Low Alt, and Helicopters where it is enabled). See [Offline and PWA](Offline-and-PWA#offline-map-packs-pre-download-the-chart). |
 
 ## Export/import
 

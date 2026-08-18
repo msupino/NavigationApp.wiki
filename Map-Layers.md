@@ -9,9 +9,11 @@ NavAid ships six base-map layers. Pick one with the **Layer** dropdown in the to
 | **CVFR** | flight-maps.com | Default. Israeli combined VFR chart with airspace, NAVAIDs, terrain. |
 | **Navigation** | flight-maps.com | Nav-focused chart series. |
 | **Low Alt** | flight-maps.com | Low-altitude chart for ultralights. |
-| **Helicopters** | flight-maps.com | Helicopter-relevant chart. |
+| **Helicopters** | flight-maps.com | Helicopter-relevant chart. **Not offered on the live site** — see below. |
 | **Satellite** | Esri World Imagery | Satellite imagery, no labels. |
 | **OpenStreetMap** | openstreetmap.org | OSM road / city base. |
+
+> **Helicopters is not offered on the live site.** The layer is built and works, but it is switched off in the deployed configuration (`layerEnabledHelicopters`), so it does not appear in the Layer list. Anyone running their own copy can turn it back on from the tuning gist. The helicopter *route* overlays are a separate thing and still available — see [Extra Layers](Extra-Layers#helicopter-routes).
 
 ## Persistence
 

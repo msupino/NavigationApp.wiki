@@ -60,9 +60,10 @@ Switch base layers with the **Layer** dropdown. Choices:
 - CVFR (default)
 - Navigation
 - Low Alt
-- Helicopters
 - Satellite (Esri)
 - OpenStreetMap
+
+Helicopters is built but switched off on the live site — see [Map Layers](Map-Layers).
 
 The chosen layer is persisted; previous keys (`Nav`, `Heli`, `OSM`) are migrated automatically. See [Map Layers](Map-Layers).
 

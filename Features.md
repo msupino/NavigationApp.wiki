@@ -50,7 +50,7 @@ Below the sections you'll see live totals — **Waypoints**, **Legs**, **Distanc
 ## Map layers
 
 - **CVFR** (default) — Israeli combined VFR chart from flight-maps.com.
-- **Navigation**, **Low Alt**, **Helicopters** — additional flight-maps.com chart series.
+- **Navigation**, **Low Alt** — additional flight-maps.com chart series. (**Helicopters** is built but not offered on the live site; see [Map Layers](Map-Layers).)
 - **Satellite (Esri)** — World Imagery.
 - **OpenStreetMap**.
 

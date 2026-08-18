@@ -55,7 +55,7 @@ this column is not a pan and does not suspend anything.
 
 ## Base layers
 
-CVFR (default), Navigation, Low Alt, Helicopters, Satellite and OpenStreetMap — see [Map Layers](Map-Layers) for sources, native zoom and export quality. The aviation charts cover Israel; Satellite and OSM are worldwide.
+CVFR (default), Navigation, Low Alt, Satellite and OpenStreetMap — plus Helicopters, which the live site does not currently offer ([why](Map-Layers)) — see [Map Layers](Map-Layers) for sources, native zoom and export quality. The aviation charts cover Israel; Satellite and OSM are worldwide.
 
 Switching the base chart also swaps the **data** behind the overlays (nav waypoints, frequency changes, leg altitudes) to that chart's set. On Satellite / OSM / Navigation you can choose which set to use with **Nav waypoints from**.
 

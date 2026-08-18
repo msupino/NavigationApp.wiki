@@ -212,7 +212,9 @@ Images live in `docs/commfail-img/`; bounds are the `commfail_overlay` field in
 
 Toggle **Show helicopter entry/exit routes** to overlay each field's helicopter
 entry/exit route plate (נתיבי כניסה ויציאה מסוקים). Own **opacity** slider
-(default **60 %**, ↻ reset).
+(default **60 %**, ↻ reset). It ships **off** (`defaultShowHeli`) — switch it on when you
+need it. This is separate from the Helicopters *base chart*, which the live site does not
+offer at all (see [Map Layers](Map-Layers)).
 
 - **Coverage** — LLBS, LLHA, LLHZ, LLIB. (LLMG's only "helicopter" sheet is its
   training-areas chart, already covered by the training overlay.)
