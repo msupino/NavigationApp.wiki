@@ -148,5 +148,5 @@ The footer also holds the **GPS** controls and the Simulator ✈ icon:
 
 | Control | What it does |
 |---|---|
-| **⏺ Record GPS track** | Records your flown path from the device GPS; the label becomes **⏹ Stop & save**, which stores it as a track overlay in Saved routes. A live readout shows points · elapsed · ground speed · altitude. Showing a track now shows only one at a time, fits the map to it, and glows it amber for 10 s. See [GPS track recording](GPS-Track-Recording). |
-| **📍 Show my location** | Shows your live own-ship on the map without recording; the label becomes **Hide my location**. |
+| **⏺ Record** | Records your flown path from the device GPS; the label becomes **⏹ Stop**, which stores it as a track overlay in Saved routes. A live readout shows points · elapsed · ground speed · altitude. Showing a track now shows only one at a time, fits the map to it, and glows it amber for 10 s. See [GPS track recording](GPS-Track-Recording). |
+| **📍 Location** | Shows your live own-ship on the map without recording; the label becomes **Hide**. |
