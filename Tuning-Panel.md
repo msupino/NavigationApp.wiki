@@ -34,7 +34,7 @@ Constants are grouped into collapsible sections. Each control edits one constant
   it.
 - **Minute markers** — label font, even/odd tick length & width, label offset.
 - **Distance badge** — radius, border width, text size.
-- **Waypoints** — base radius, text size, text-pad factor, min-zoom scale, selected radius add, stroke width.
+- **Waypoints** — base radius, text size, text-pad factor, min-zoom scale, selected radius add, stroke width, and the [hotspot](Waypoints-and-Notes#hotspots) ring colour / width / gap and fill (used by `?hotspots=1` too).
 - **Airfields** — triangle radius / width / base factors, stroke width, label font / offset / halo.
 - **Nav-waypoints** — dot radius, stroke width, label font / offset / halo.
 - **Comm-change (freq-change)** — ring radius / width, arrow tail lat/lng offsets, the callout's
