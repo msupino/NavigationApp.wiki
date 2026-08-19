@@ -2,7 +2,26 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-08-18T02:47:23Z -->
+<!-- auto-changelog: last=2026-08-19T02:49:32Z -->
+
+## 2026-08-19 — merged this period _(auto-generated)_
+
+**Features**
+- north up / heading up, a button above the follow lock ([#1703](https://github.com/msupino/NavigationApp/pull/1703))
+- featureAssistant hides the assistant button and panel ([#1705](https://github.com/msupino/NavigationApp/pull/1705))
+- in-flight notifications withdraw themselves after 15 seconds ([#1706](https://github.com/msupino/NavigationApp/pull/1706))
+- tunable kite/callout placement, 11 in-flight knobs, freq-callout drag fix ([#1708](https://github.com/msupino/NavigationApp/pull/1708))
+- ?hotspots=1 — ring every junction waypoint on the chart ([#1723](https://github.com/msupino/NavigationApp/pull/1723))
+
+**Fixes**
+- at most two altitude calls per leg ([#1702](https://github.com/msupino/NavigationApp/pull/1702))
+- the cumulative kite's hit box follows its tuned angle ([#1710](https://github.com/msupino/NavigationApp/pull/1710))
+- kite presses open the leg panel on release, drags never open it ([#1712](https://github.com/msupino/NavigationApp/pull/1712))
+- CSV formula injection, invented stationary course, dropped parked fixes, touch panel parity ([#1714](https://github.com/msupino/NavigationApp/pull/1714))
+- closed card keeps its controls on one row and its labels whole ([#1716](https://github.com/msupino/NavigationApp/pull/1716))
+- shorter GPS labels so the closed row survives a large system font ([#1718](https://github.com/msupino/NavigationApp/pull/1718))
+- live-site-only chart tiles, and a warm-started gist (no first-paint jump) ([#1720](https://github.com/msupino/NavigationApp/pull/1720))
+- licence field takes digits; ship the deployed config as the defaults ([#1726](https://github.com/msupino/NavigationApp/pull/1726))
 
 ## 2026-08-18 — merged this period _(auto-generated)_
 
