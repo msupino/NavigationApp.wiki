@@ -97,7 +97,7 @@ slower than planned still gets the alert relative to what you filed.
 
 Every threshold above is tunable — tolerance, lead time, capture radius, track-error angle and the
 timers behind them — along with the fix-quality filters (worst usable accuracy, the jitter step that
-counts as movement, and how old a fix may be). See [Tuning Panel](Tuning-Panel#navigation).
+counts as movement, and how old a fix may be). See [Tuning Panel](Tuning-Panel#in-flight-constants).
 
 ### They do not pile up on the lock screen
 

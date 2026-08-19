@@ -32,3 +32,10 @@ live weather/aviation requests also occur. Separately, startup automatically
 fetches a small tuning-config JSON from a GitHub Gist unless `?nogist` or
 `?gist=0` is used; that request carries no route/profile payload. It is not
 correct to describe the app as always local-only.
+
+The shipped defaults now carry the deployed configuration, so that fetch corrects
+nothing on an ordinary load — it exists so a value can be changed without a
+release. The last config seen is cached in `navaid.gistCache` and applied
+**before the first paint**, which is what stopped colours and sizes visibly
+jumping a moment after every load; the fetch still wins when it lands, and
+`?nogist` ignores the cache as well as the request.

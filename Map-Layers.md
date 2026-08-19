@@ -21,8 +21,14 @@ Your selection is saved in `localStorage` under `navaid.layer`. Older saved valu
 
 ## Tile sources and CORS
 
-- Live chart display uses `flight-maps.com`. PNG export and offline downloads
-  use the CORS-enabled mirror at `https://navaid-tiles.supino.org`.
+- **Only the live site draws from `flight-maps.com`.** The charts are hosted there
+  as a courtesy, so every other deployment of this same code — a PR preview under
+  `/pr/<n>/`, `/staging/`, a fork, a developer's laptop — draws the identical charts
+  from our own mirror at `https://navaid-tiles.supino.org` instead. The check is the
+  hostname plus the path, and anything it cannot identify falls back to the mirror.
+- PNG export and offline downloads always use that mirror: it serves
+  `Access-Control-Allow-Origin: *`, which the canvas export needs. Off the live site
+  the displayed tiles are the mirror's too, so export can read them directly.
 - **OSM** and **Esri** support CORS directly; PNG export fetches them from origin.
 
 ## Native zoom and PNG export quality

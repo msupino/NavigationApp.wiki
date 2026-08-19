@@ -17,13 +17,20 @@ human-readable map; the complete enforceable registry is
 - `navaid.fpl.<field>`, `navaid.aircraft`, `navaid.profileVS` — flight-plan and
   aircraft profile values. `aisEmail` is device-local because it controls the
   filing destination; the user's `replyTo` may sync.
-- `navaid.ai.*` — provider/model/key/base URL. Keys and endpoints are
-  device-local and never included in Drive settings sync.
+- `navaid.ai.*` — provider/model/key/base URL. The **base URL is device-local**
+  (it decides where your prompts are sent). The provider, model **and API keys are
+  in the settings-sync allowlist**, so turning on "Sync settings too" uploads your
+  provider keys to Drive along with the rest — see [AI Assistant](AI-Assistant#privacy).
 - `navaid.*Pos`, `navaid.sec.*`, collapse/hint/search state — device-local UI
   geometry and one-time presentation state. Language-specific widgets use
   families such as `navaid.clockPos.<lang>`.
 - `navaid.settingsSyncedAt`, `navaid.settingsSnapshot`,
   `navaid.settingsSnapKeys`, `navaid.syncSettings` — settings-sync bookkeeping.
+- `navaid.gistCache` — the last remote config seen on this device, applied at boot
+  so the first frame is already configured (see [Tuning Panel](Tuning-Panel)).
+  Device-local: it is a copy of a remote file, refetched on every load.
+- `navaid.headingUp`, `navaid.gpsFollow` — the in-flight map controls
+  (heading-up orientation, follow lock). Per device, like the rest of the map state.
 - `navaid.selected`, `navaid.fpOpen`, `navaid.openChartModal` — session-only
   restoration keys.
 

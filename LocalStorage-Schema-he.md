@@ -15,7 +15,13 @@
   `navaid.imsPwx`, `navaid.sigwxOv`, `navaid.wxTime` ומפתחות שדה הרוח — תצוגה ושכבות.
 - `navaid.fpl.<field>`, `navaid.aircraft`, `navaid.profileVS` — פרופיל ותכנית טיסה.
   `aisEmail` נשאר במכשיר כי הוא קובע את יעד ההגשה; `replyTo` יכול להסתנכרן.
-- `navaid.ai.*` — ספק/מודל/מפתח/כתובת; מפתחות ויעדים אינם מסונכרנים ל־Drive.
+- `navaid.ai.*` — ספק/מודל/מפתח/כתובת. **כתובת הבסיס** נשארת במכשיר (היא קובעת לאן
+  נשלחים הנתונים), אבל הספק, המודל **והמפתחות נמצאים ברשימת סנכרון ההגדרות** — הפעלת
+  "סנכרן גם הגדרות" מעלה את מפתחות ה-API שלכם ל-Drive. ראו [עוזר AI](AI-Assistant-he).
+- `navaid.gistCache` — התצורה המרוחקת האחרונה שנראתה במכשיר, מוחלת באתחול כדי שהפריים
+  הראשון כבר יהיה מוגדר. מקומית למכשיר: זהו עותק של קובץ מרוחק שנטען מחדש בכל טעינה.
+- `navaid.headingUp`, `navaid.gpsFollow` — כפתורי הטיסה במפה (מגמה למעלה, נעילת מעקב),
+  לכל מכשיר בנפרד.
 - `navaid.*Pos`, `navaid.sec.*`, collapse/hint/search — גאומטריה ומצב UI מקומי.
 - `navaid.settingsSyncedAt`, `navaid.settingsSnapshot`,
   `navaid.settingsSnapKeys`, `navaid.syncSettings` — ניהול סנכרון.

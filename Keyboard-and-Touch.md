@@ -8,7 +8,7 @@ NavAid is primarily a **map** app — most interaction is mouse / touch on the c
 
 | Action | Result |
 | --- | --- |
-| Click waypoint / note / leg label | Select; open inspector. |
+| Click waypoint / note / kite / leg line | Selects on the press; the inspector opens **on the release**, and only if the pointer never moved. See [Inspector](Inspector#opening-and-closing). |
 | Double-click route leg | Split the leg at the clicked map coordinate and select the inserted `WP #` waypoint. |
 | Drag waypoint / note | Move it. Drag a waypoint near a published navigation waypoint or airfield to snap it. |
 | Drag map (no element under cursor) | Pan. |
@@ -24,7 +24,9 @@ NavAid is primarily a **map** app — most interaction is mouse / touch on the c
 
 Touch parity matches mouse for selection, dragging, pan, zoom, and toolbar controls. Leg splitting is currently a mouse double-click gesture only. Specifics:
 
-- Tap-and-hold thresholds are tuned for stylus / finger use; the rotate dial uses an 8 px movement threshold so a sloppy tap still cycles.
+- A press only becomes a drag past a few pixels of travel (`touchDragPx`), so a fingertip that never lands quite still still reads as a tap and leaves the waypoint where it is. The rotate dial has its own 8 px threshold (`rotDragPx`) so a sloppy tap still cycles.
+- A drag never opens the inspector, and a panel open when the drag starts is hidden for the duration and comes back on release — on a phone it covers the half of the map the point is being dragged towards.
+- While a fix is driving the map (recording, **Location**, or a connected simulator) the route layout is locked: waypoints, kites, notes and comm callouts do not move.
 - The toolbar scrolls smoothly on iOS (`-webkit-overflow-scrolling: touch`) and stops at its edges (`overscroll-behavior: contain`) so you don't accidentally scroll the page underneath.
 - The toolbar uses `100dvh` so iOS Safari's collapsing address-bar doesn't eat the bottom of the menu.
 
