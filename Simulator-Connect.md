@@ -65,7 +65,12 @@ All simulator settings survive a page refresh:
 | Connected state | `navaid.simOn` |
 | Follow aircraft | `navaid.simFollow` |
 
-When **Connected** was on before the page was refreshed, NavAid automatically reconnects on the next load (open the footer ✈ panel to see the status).
+When **Connected** was on before the page was refreshed, NavAid automatically reconnects on the next load.
+
+You do not have to open the panel to see that: the footer **✈** icon itself carries the
+connected state, latched and coloured the same way the ⏺ and 📍 buttons carry theirs, so one
+glance at the bar reads all three sources alike. Its tooltip and accessible name say
+**Simulator connected** while data is arriving.
 
 ## Troubleshooting
 
