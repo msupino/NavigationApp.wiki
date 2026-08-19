@@ -18,7 +18,9 @@ NavAid הוא HTML / CSS / JavaScript פשוט מעל Leaflet. **ללא שלב �
 i18n/<lang>/strings.js
   └── מגדיר window.S = { … } ל-i18n
 app/core.js
-  └── מרחב השמות window.NavAid, map = L.map(...), פונקציות עזר
+  └── מרחב השמות window.NavAid, map = L.map(...), רישום הכוונון, פונקציות עזר
+app/route-graph-shapes.js
+  └── גוזר נקודות ניווט / גבהי קטעים / נקודות חילופי תדר מגרף השכבה
 app/terrain.js
   └── רשת שטח + עזרי גובה בטוח מינימלי (MSA)
 app/draw.js
@@ -31,8 +33,16 @@ app/alt-pair-directions.js
   └── עזרי כיוון לזוגות גובה
 app/gdrive.js
   └── ספריית מסלולים אופציונלית ב-Google Drive
+app/gps.js
+  └── מיקום חי, הקלטת מסלול, התראות טיסה, נפילה למצפן
 app/ui.js
-  └── חיווט סרגל הכלים, בורר השכבות, חוגת הסיבוב, אתחול
+  └── חיווט סרגל הכלים, בורר השכבות, חוגת הסיבוב, כפתורי המפה, אתחול
+app/editor.js
+  └── עורך נתוני המפה של ‎?editor=1
+app/assistant.js
+  └── חלונית העוזר החכם (כבויה אלא אם featureAssistant דלוק)
+app/offline-tiles.js
+  └── חבילות מפה להורדה לשימוש לא־מקוון
 ```
 
 כל מודול מצרף את הממשק הציבורי שלו ל-`window.NavAid` או נשען על פונקציה גלובלית ממודול קודם. אין מערכת מודולים.

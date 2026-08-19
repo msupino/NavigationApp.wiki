@@ -15,11 +15,17 @@ NavAid is a static GitHub Pages application assembled by
 `docs/CNAME` configures the `navaid.supino.org` custom domain. The trusted
 Pages artifact maps `main/docs/` to `/` and `dev/docs/` to `/staging/`.
 
-Pull requests do **not** receive a public executable preview. For a PR, the
-workflow adds that head under `/pr/NNN/` only inside the run-scoped artifact,
-serves it from `127.0.0.1` for Playwright, and skips the Pages deploy job. This
-keeps unreviewed JavaScript away from production `localStorage`, service
-workers, and caches.
+A pull request **is** published, at `https://navaid.supino.org/pr/NNN/`, and the
+workflow comments the link on the PR. It is rebuilt on every push and is not
+indexed.
+
+Read that URL as "this branch, running on the production origin". The preview gets
+its own storage namespace and no service worker, but a path prefix is not an origin
+boundary: same-origin code can still reach the live app's saved routes, settings and
+BYOK/Drive credentials. Open a preview the way you would run that branch locally —
+i.e. having looked at what it does. Chart tiles are the one thing it does not share:
+a preview draws them from our own mirror, never from `flight-maps.com` (see
+[Map Layers](Map-Layers#tile-sources-and-cors)).
 
 ## Branch workflow
 

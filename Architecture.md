@@ -16,7 +16,9 @@ See [Directory Structure](Directory-Structure) for the current `docs/` tree. In 
 i18n/<lang>/strings.js
   └── sets window.S = { … } for i18n
 app/core.js
-  └── window.NavAid namespace, map = L.map(...), helpers
+  └── window.NavAid namespace, map = L.map(...), tuning registry, helpers
+app/route-graph-shapes.js
+  └── projects nav waypoints / leg altitudes / comm-change points out of the layer graph
 app/terrain.js
   └── terrain grid + MSA (minimum safe altitude) helpers
 app/draw.js
@@ -29,8 +31,16 @@ app/alt-pair-directions.js
   └── altitude-pair direction helpers
 app/gdrive.js
   └── optional Google Drive route library
+app/gps.js
+  └── live position, track recording, in-flight alerts, compass fallback
 app/ui.js
-  └── toolbar wiring, layer picker, rotate dial, bootstrap
+  └── toolbar wiring, layer picker, rotate dial, map controls, bootstrap
+app/editor.js
+  └── the ?editor=1 map-data editor
+app/assistant.js
+  └── the AI assistant panel (off unless featureAssistant is on)
+app/offline-tiles.js
+  └── downloadable offline chart packs
 ```
 
 Each module attaches its public surface to `window.NavAid` or relies on a globally-defined function from a previous module. There is no module system.

@@ -222,10 +222,16 @@ NavAid can record the path you actually fly from the device GPS. In the toolbar
 - **📍 Location** shows your live own-ship on the map without recording.
 
 Showing a recorded track (Saved routes → **Show**, or right after a recording
-stops) now shows **one track at a time**, **fits the map** to it, and **glows it
+stops) shows **one track at a time**, **fits the map** to it, and **glows it
 amber for 10 seconds**. On Android the recording holds a screen wake-lock and, in
-the APK, a foreground service so it keeps running with the phone locked. Full
-detail in [GPS track recording](GPS-Track-Recording).
+the APK, a foreground service so it keeps running with the phone locked.
+
+While either is on, the map grows two controls of its own — **orientation**
+(north-up / heading-up) and a **follow lock** — the route layout is locked against
+accidental drags, and NavAid raises [in-flight alerts](GPS-Track-Recording#in-flight-alerts)
+for the next leg, the overhead call, altitude, drift and going off route. Below
+taxi speed the heading comes from the device compass, since a GPS course means
+nothing standing still. Full detail in [GPS track recording](GPS-Track-Recording).
 
 ## LSA bubbles
 
