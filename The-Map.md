@@ -61,7 +61,7 @@ Switching the base chart also swaps the **data** behind the overlays (nav waypoi
 
 ## Overlays
 
-Toggled in **View/Set**: nav waypoints, airfields, VOR stations, waypoint names, cumulative time, drift lines, frequency changes, leg distance, highlight speed/altitude changes, keep kites inside the leg, MSA, mandatory reporting points, snap-to-nearest. Weather and NOTAMs live in **Extra layers**.
+Toggled in **View/Set**: nav waypoints, airfields, VOR stations, waypoint names, cumulative time, drift lines, frequency changes, leg distance, highlight speed/altitude changes, keep kites inside the leg, mandatory reporting points, snap-to-nearest. Weather, NOTAMs and [Terrain vs altitude](Extra-Layers#terrain-vs-altitude) live in **Extra layers**.
 
 ## How the route is drawn
 

@@ -34,7 +34,7 @@ With no route on the map, clicking a chart point (nav waypoint, airfield, VOR) *
 | **Speed (kt)** | Per-leg planned speed. Drives ETE and fuel |
 | **Heading** | Computed magnetic course, read-only |
 | **Inbound / Outbound altitude (ft)** | Planned altitudes. Blank is allowed and means "not set" |
-| **Safe altitude (ft)** | Only with **Show MSA** on and terrain data loaded: `ceil((highest terrain along the leg + msaBufferFt) / 100) × 100`, shown red if the planned altitude is below it |
+| **Safe altitude (ft)** | Only with **Terrain vs altitude** on (Extra layers) and terrain data loaded: `ceil((highest terrain along the leg + msaBufferFt) / 100) × 100`, shown red if the planned altitude is below it. The map shading beside it uses the VFR clearance instead — see [Terrain vs altitude](Extra-Layers#terrain-vs-altitude) |
 | **↻ Reset marker position** | Returns the leg's labels to their default offsets |
 | **＋ Add identification point** | Anchors a reporting-point oval to this leg |
 

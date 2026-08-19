@@ -171,7 +171,9 @@ Clicking a waypoint, leg label, or note opens the inspector on the right edge of
 
 ### Minimum safe altitude (MSA)
 
-When a terrain grid is loaded (`data/terrain.json`), a **leg** inspector shows an **MSA (ft)** row = `ceil((max terrain along the leg + 1000 ft) / 100) × 100`. It turns **red** when either planned altitude (inbound / outbound) is below it. The grid ships as the Israel area at ~2 km cells, built from SRTM via `scripts/build_terrain.py`; if no grid is present, no MSA is shown (never a false "safe"). **Planning aid only — not terrain avoidance.**
+**Terrain vs altitude** (Extra layers) shades only the ground that reaches the altitude you are planning to fly — red at or above it, amber within the VFR clearance below it, nothing anywhere else — and marks the legs and waypoints the plan does not clear. See [Terrain vs altitude](Extra-Layers#terrain-vs-altitude).
+
+The same grid gives each **leg** inspector an **MSA (ft)** row = `ceil((max terrain along the leg + msaBufferFt) / 100) × 100`, red when a planned altitude is below it, and draws the ground silhouette under the flight-plan profile. The grid ships as the Israel area (200 × 85 cells, ~1 km each) built from SRTM via `scripts/build_terrain.py`; with no grid, nothing is shown at all — never a false "safe". **Planning aid only — not terrain avoidance.**
 
 ### Satellite preview / expand
 

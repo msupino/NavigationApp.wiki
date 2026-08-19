@@ -110,6 +110,64 @@ prog-chart on the map by valid time (also auto-set to nearest now).
 The original full chart opens from **Charts → 🌐 SIGWX charts** (image viewer by
 valid time).
 
+## Terrain vs altitude
+
+**Extra layers → Terrain + the leg MSA row.** The one question a chart cannot answer: *does the
+ground reach the altitude I am planning to fly?*
+
+It shades **only** the ground that threatens the plan:
+
+| Shading | Meaning |
+| --- | --- |
+| **Red** | Ground at or above the planned altitude |
+| **Amber** | Ground within the clearance below it — the margin is thin |
+| nothing | Everything else. A route planned well clear paints nothing at all |
+
+The altitude it measures against is the **selected leg's**, or if nothing is selected, the
+**lowest planned altitude on the route** — the leg that decides whether the plan is flyable.
+
+### The clearance is the VFR minimum, not MSA
+
+`terrainWarnClearanceFt` ships at **500 ft**, the rule outside congested areas. Over built-up
+ground the rule is **1000 ft above the highest obstacle within 2000 ft horizontally**; set the
+knob to 1000 to see that stricter picture.
+
+It deliberately does **not** use the MSA buffer. MSA is terrain + 1000 ft on every leg
+regardless — a planning figure, not a limit — and warning on it marks routes that are flown
+every day: the LLHZ→LLHA coast run at 1000 ft passes over ~200 ft of ground. A warning that
+fires on the ordinary case is the one nobody reads on the day it matters.
+
+The grid's own resolution helps: each cell carries the **maximum** elevation over roughly a
+kilometre, so sampling along a leg approximates *the highest thing within about 2000 ft of
+track* rather than the elevation of one point beneath it.
+
+### Legs and waypoints the plan does not clear
+
+A leg whose planned altitude fails the clearance gets a **casing under the route line**, and the
+waypoints at each end get a **ring** — those are the points you read when deciding what to file.
+Red where the ground is above the plan, amber where the margin is thin; a waypoint on both takes
+the worse. It is drawn beneath everything, so the line, its kites and its labels are untouched.
+
+Legs with no altitude typed are not marked: there is nothing to contradict.
+
+### What it judges, and what it cannot see
+
+It judges **the line you draw**. A direct leg sketched where the published corridor bends around
+terrain is flagged — correctly, but that is the sketch, not the route. (A straight BOREN→LLHA
+line crosses the Carmel at 1578 ft; the published arrival, BOREN→HOTRM→DAROM→GALIM→LLHA, never
+exceeds ~900 ft and is silent at a normal altitude.)
+
+There is **no obstacle data**: masts, antennas and cables are not in the grid, and a ridge
+narrower than a cell can hide in the average. Outside the covered box nothing is drawn at all.
+
+> **Planning aid only — not a terrain-awareness system.** Verify against the current chart.
+
+### In the flight plan
+
+The [flight-plan](Flight-Plan) profile strip draws the same grid as a ground silhouette under
+the altitude line, with a dashed safe-altitude line at terrain + MSA buffer, so a leg planned
+into rising ground is visible rather than arithmetic.
+
 ## LSA bubbles (Low Alt layer)
 
 Toggle **Show LSA bubbles** to overlay LSA airspace areas — "bubbles" — as
