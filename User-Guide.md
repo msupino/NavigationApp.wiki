@@ -138,9 +138,11 @@ The viewer fetches the PDF from GitHub's LFS CDN via `fetch()` (CORS is enabled)
 
 ## Magnetic variation
 
-Field is a number with the **value-added-to-true** sign convention. For Israel use **−5** (i.e. magnetic = true − 5).
-
-A small hint to the right of the input shows the equivalent in the conventional `(5°E)` form. Range is clamped to ±30°.
+**Not a control.** It is fixed at **−5** in the *value-added-to-true* convention (the
+conventional `5°E`) for the whole coverage area, so magnetic = true − 5. The toolbar input
+was removed, and a stale `navaid.magVar` left in storage does not override it. The value
+lives in the tuning registry (`magneticVariationDeg`) if a deployment ever needs to move
+it.
 
 ## Page frames and PNG export
 
@@ -196,5 +198,5 @@ Below the toolbar sections you'll see live totals - **Waypoints**, **Legs**, **D
 - **Long-press a waypoint** on touch devices selects it without adding a new one (when in Add mode, briefly leave the mode by pressing Esc).
 - **Esc** clears the current selection / inspector.
 - **Map rotation dial** — drag for any bearing; tap to cycle 0° / 90° / 180° / 270°.
-- The toolbar hamburger remembers separate state per language? No — collapse state is shared across languages.
+- The toolbar collapse state is shared across languages; only *positions* of draggable panels are remembered per language.
 - The flight plan modal uses `change` (not `input`) for editable cells, so you can type freely; commit on blur or Tab.
