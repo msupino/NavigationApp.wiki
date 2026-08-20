@@ -2,7 +2,19 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-08-19T02:49:32Z -->
+<!-- auto-changelog: last=2026-08-20T02:48:47Z -->
+
+## 2026-08-20 — merged this period _(auto-generated)_
+
+**Features**
+- reverse turns the chart 180°; fix a freq callout left behind by its waypoint ([#1728](https://github.com/msupino/NavigationApp/pull/1728))
+- shade ground that threatens the planned altitude, mark below-MSA legs ([#1730](https://github.com/msupino/NavigationApp/pull/1730))
+- ATIS reminder + marker, voice-alerts map button, QNH cadence tunable ([#1731](https://github.com/msupino/NavigationApp/pull/1731))
+
+**Fixes**
+- LTR labels in Hebrew, two-colour heading marks, sim panel stops duplicating map controls ([#1734](https://github.com/msupino/NavigationApp/pull/1734))
+- the chart code stays before the name on a Hebrew map ([#1736](https://github.com/msupino/NavigationApp/pull/1736))
+- the follow lock is always on the map ([#1738](https://github.com/msupino/NavigationApp/pull/1738))
 
 ## 2026-08-19 — merged this period _(auto-generated)_
 
