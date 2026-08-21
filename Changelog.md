@@ -2,7 +2,26 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-08-20T02:48:47Z -->
+<!-- auto-changelog: last=2026-08-21T02:54:27Z -->
+
+## 2026-08-21 — merged this period _(auto-generated)_
+
+**Features**
+- the screen stays awake for Location, not only for a recording ([#1740](https://github.com/msupino/NavigationApp/pull/1740))
+- one gist-set default behind the overlay opacity slider ([#1743](https://github.com/msupino/NavigationApp/pull/1743))
+- the charts menu shows each plate's own designation, refreshed daily ([#1745](https://github.com/msupino/NavigationApp/pull/1745))
+- a time-frame toggle, so a NOTAM that starts soon is readable ([#1756](https://github.com/msupino/NavigationApp/pull/1756))
+
+**Fixes**
+- Rosh Pina's plates are laid down turned, not square ([#1747](https://github.com/msupino/NavigationApp/pull/1747))
+- the cumulative-time kite is painted above the frequency callout ([#1748](https://github.com/msupino/NavigationApp/pull/1748))
+- ten more plates laid down the way they were drawn ([#1752](https://github.com/msupino/NavigationApp/pull/1752))
+- the primed map admits it is a mode, and Escape leaves it ([#1754](https://github.com/msupino/NavigationApp/pull/1754))
+- two menu rows were painting past their own edges ([#1758](https://github.com/msupino/NavigationApp/pull/1758))
+
+**Other**
+- Rosh Pina plates refreshed to the 1/26 AIP amendment ([#1742](https://github.com/msupino/NavigationApp/pull/1742))
+- refresh plate designations from the CAA index ([#1750](https://github.com/msupino/NavigationApp/pull/1750))
 
 ## 2026-08-20 — merged this period _(auto-generated)_
 
