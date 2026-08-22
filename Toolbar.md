@@ -43,7 +43,7 @@ Privacy) that opens the [Simulator](Simulator-Connect) panel.
 | **Layer** | Base map: CVFR / Navigation / Low Alt / Satellite / OpenStreetMap (Helicopters exists but is switched off on the live site — see [Map Layers](Map-Layers)). Persists to `navaid.layer`. See [Map Layers](Map-Layers). |
 | **Default speed (kt)** | Seed speed for a leg with no earlier leg to copy from — set it once for your aircraft. Drives the `defaultLegSpeedKt` tuning key and outranks the remote config, so it survives a reload. Accepts 20–400; anything else snaps back to the value in force. Persists to `navaid.defaultSpeed`. |
 | **Show Waypoint Names** | Toggles waypoint name labels (off = empty circle). The `⟳` button rotates the labels around the waypoint. |
-| **Show / Pin Navigation Waypoints** | Overlays the 172 published Israeli VFR reporting points. |
+| **Show / Pin Navigation Waypoints** | Overlays the 170 active Israeli VFR reporting points. |
 | **Show / Pin Airfields** | Overlays the 27 published Israeli airfields. |
 | **Show VOR stations** | Overlays Israeli VOR/DME stations. Marker visibility is independent from radial/DME calculations. |
 | **VOR ref** | Selects the VOR used for map, inspector and Flight Plan radial/DME readouts. Stays visible even when VOR markers are hidden. |

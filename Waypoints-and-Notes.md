@@ -34,7 +34,7 @@ Waypoints can snap to, and be searched from, three datasets — whichever the cu
 
 | Source | Contents |
 | --- | --- |
-| **Nav waypoints** | Official VFR reporting points (172 on the CVFR set), each with Hebrew and English names |
+| **Nav waypoints** | Active official VFR reporting points (170 on CVFR), each with Hebrew and English names |
 | **Airfields** | Israeli airfields by ICAO code (`LLBG`, `LLHZ`, …), with elevation, clearance frequency, runways and plates |
 | **VOR stations** | Ident, frequency and position, for radial/DME |
 

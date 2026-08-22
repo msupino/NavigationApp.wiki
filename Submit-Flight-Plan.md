@@ -28,7 +28,7 @@ The **total time is filed rounded up to the next 5 minutes** — nobody files `0
 
 ## What you fill in once
 
-Aircraft and pilot details persist on the device (and sync through Google Drive if you use it), so this is a once-per-device chore. The same details serve **both** plan types — the ICAO message and the cross-country form:
+Aircraft and pilot details persist on the device. They sync through Google Drive only when you separately enable **Sync settings too**, so this is usually a one-time setup. The same details serve **both** plan types — the ICAO message and the cross-country form:
 
 - **Call sign** — three letters is enough; `4X-` is printed beside the field, not typed.
 - **Aircraft type** — ICAO designator (`C172`, `PA28`, `ULAC`…). Common ones are offered.

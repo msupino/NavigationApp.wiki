@@ -17,10 +17,10 @@ human-readable map; the complete enforceable registry is
 - `navaid.fpl.<field>`, `navaid.aircraft`, `navaid.profileVS` — flight-plan and
   aircraft profile values. `aisEmail` is device-local because it controls the
   filing destination; the user's `replyTo` may sync.
-- `navaid.ai.*` — provider/model/key/base URL. The **base URL is device-local**
-  (it decides where your prompts are sent). The provider, model **and API keys are
-  in the settings-sync allowlist**, so turning on "Sync settings too" uploads your
-  provider keys to Drive along with the rest — see [AI Assistant](AI-Assistant#privacy).
+- `navaid.ai.*` — provider/model/key/base URL. Provider and model choices may
+  sync when **Sync settings too** is enabled. API keys and the **base URL** stay
+  device-local. A successful settings sync removes any API-key copy left in
+  Drive by an older version — see [AI Assistant](AI-Assistant#privacy).
 - `navaid.*Pos`, `navaid.sec.*`, collapse/hint/search state — device-local UI
   geometry and one-time presentation state. Language-specific widgets use
   families such as `navaid.clockPos.<lang>`.

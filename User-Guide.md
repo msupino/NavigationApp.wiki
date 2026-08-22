@@ -69,7 +69,7 @@ The chosen layer is persisted; previous keys (`Nav`, `Heli`, `OSM`) are migrated
 
 ## Navigation waypoints and airfields
 
-- Toggle **Show Navigation Waypoints** - overlay all 172 published Israeli VFR reporting points.
+- Toggle **Show Navigation Waypoints** - overlay all 170 active Israeli VFR reporting points.
 - Toggle **Show Airfields** - overlay 27 published Israeli airfields as blue triangles.
 - Toggle **Show VOR stations** - overlay Israeli VOR/DME stations. The nearby **VOR ref** selector drives radial/DME readouts even when the station markers are hidden.
 - Toggle **Show/Add Freq Changes** - overlay red ATC-change rings and create/restore editable lightning callouts for route waypoints that match known comm-change points. This toggle defaults on.

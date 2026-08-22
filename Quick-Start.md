@@ -45,7 +45,7 @@ The PNG is print-ready at 1:250 000 on the chosen paper size.
 
 - Add **notes** (📝 Add Note) for anything the chart does not carry: a "climb 4500 ft" callout, the
   field's ATIS, or a VOR's ident and frequency to set up before you get there.
-- Toggle **Show Navigation Waypoints** to see the 172 published Israeli VFR reporting points.
+- Toggle **Show Navigation Waypoints** to see the 170 active Israeli VFR reporting points.
 - Toggle **Show Airfields** to see 27 published Israeli airfields.
 - Use the **search** box to jump to a reporting point or airfield by name (Hebrew or English) or ICAO code.
 - Select a waypoint whose name matches an airfield ICAO (e.g. `LLBG`) to view its **approach plates, SIDs, STARs, and airport charts** in the inspector.

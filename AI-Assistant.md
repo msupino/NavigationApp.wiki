@@ -74,10 +74,8 @@ Actions are tiered: read tools run freely, route edits apply immediately but are
 
 - Your API key is sent only to the provider you chose — no NavAid backend is
   involved, and there is no server-side logging of your chats.
-- **With one exception you should know about:** the per-provider keys are in the
-  settings-sync allowlist, so switching on **Sync settings too** in the Drive
-  section uploads them to your Drive app-data folder with the rest of your
-  settings. Leave that switch off if you would rather the keys stayed on this
-  device. (The provider **Base URL** is never synced: it decides where your
-  prompts are sent.)
+- API keys and the provider **Base URL** stay on this device. Enabling **Sync
+  settings too** syncs provider and model choices, but not credentials. The
+  next successful settings sync also removes an API-key copy left in Drive by
+  an older version.
 - See [LocalStorage Schema](LocalStorage-Schema) for the `navaid.ai.*` keys.
