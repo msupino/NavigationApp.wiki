@@ -23,8 +23,7 @@ tests/         # בדיקות Playwright ובדיקות סטטיות
 ‏`draw`, ‏`interact`, ‏`io`, עזרי גובה, ‏`gdrive`, ‏`gps`, ‏`ui`, ‏`editor`, ‏`assistant`,
 ולבסוף ‏`offline-tiles`. יש להריץ `node --check` לכל JavaScript ששונה.
 
-מאגרי שכבה משתמשים בקידומות `cvfr-`, `lsa-` או `heli-`: קובצי
-מאגרים לפי שכבה נושאים את הקידומות `cvfr-`, `lsa-` או `heli-`. נקודות הדיווח, גבהי
+מאגרי שכבה משתמשים בקידומות `cvfr-`, `lsa-` או `heli-`. נקודות הדיווח, גבהי
 הקטעים ונקודות חילופי התדר מגיעים מקובץ אחד לכל שכבה, `*-route-graph.json`, ו־
 `docs/app/route-graph-shapes.js` גוזר ממנו את שלושת המבנים בזמן ריצה.
 

@@ -31,7 +31,9 @@ Adding a new translated string requires:
 
 1. A new entry in `docs/app/core.js` (the English default) and, if translated, an override in `docs/i18n/he/strings.js`.
 2. A `data-i18n="newKey"` on the element.
-3. No manual `docs/index.html` cache-bust bump is needed for app-script changes; Deploy rewrites the shared `?v=` placeholder to the branch short SHA. Dataset URL versions such as `airfields.json?v=N` are still bumped when the dataset changes.
+3. Do not bump cache values merely for deployment invalidation. `docs/index.html`
+   keeps literal `?v=src`; app/i18n data URLs retain their existing source
+   values. Deploy rewrites both forms to the branch short SHA.
 
 ## RTL handling
 
