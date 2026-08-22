@@ -15,7 +15,8 @@
 ו־`{points: [...]}` ל־LSA ולמסוקים. המבנה עדיין
 `{name, en, he, lat, lng, report}`, כאשר `report` מציין דיווח חובה או לפי דרישה.
 
-בגרף CVFR יש **172** צמתים, ומתוכם **170** נגזרים כנקודות דיווח. שניים מוחרגים
+בגרף CVFR יש **195 צמתים בסך הכול**: 173 צמתים מסוג נקודת ציון ו־22 צמתי קצה מינימליים של שדות תעופה.
+מבין נקודות הציון, **172** הן חברות בשכבת CVFR ו־**170** נגזרות כנקודות דיווח פעילות. שניים מוחרגים
 באמצעות `active: false` — `ZRANA` (רעננה מרכז) ו־`RANNO` (רעננה צפון) הם שמות
 יישובים שבנייה מחדש מתצלום המפה זיהתה בטעות כנקודות דיווח חובה: הם נושאים עיגול
 יישוב רגיל ולא משולש נקודת דיווח, ואין להם קטע מסלול לאף כיוון. הם נשמרים ולא
@@ -34,12 +35,13 @@
 מעבר ניקיון מתבקש של "הסר צמתים שאיש אינו מנתב דרכם" היה מוחק נקודות דיווח אמיתיות.
 
 מקור האמת של CVFR הוא טבלת נקודות הציון במפת CVFR שפרסמה רת״א (עמוד 113,
-מהדורת 2025). נקודות ARP של שדות נשמרות בנפרד ב־`docs/data/airfields.json`.
+מהדורת 2025). הגרף שומר 22 צמתי שדות מינימליים כדי לשמור על חיבורי הקטעים. נתוני ARP, מסלולים,
+הדפיות ותדרים מלאים נשמרים ב־`docs/data/airfields.json` ואינם נכללים בהיטל נקודות הציון.
 
 ```bash
 node -e 'const g=JSON.parse(require("fs").readFileSync("docs/data/cvfr-route-graph.json","utf8"));
-const n=Object.values(g.nodes).filter(x=>x.layers.includes("cvfr"));
-console.log("nodes", n.length, "| active", n.filter(x=>x.active!==false).length)'
+const n=Object.values(g.nodes), c=n.filter(x=>x.kind==="waypoint"&&x.layers.includes("cvfr"));
+console.log("total",n.length,"| CVFR members",c.length,"| active",c.filter(x=>x.active!==false).length,"| airfields",n.filter(x=>x.kind==="airfield").length)'
 ```
 
 עדכון נתונים נעשה דרך Issue ו־PR מענף תכונה אל `dev`, תוך שמירת המבנה, בדיקת

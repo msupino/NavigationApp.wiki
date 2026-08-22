@@ -15,8 +15,10 @@ shape from `nodes`, so consumers still see `{waypoints: [...]}` for CVFR and
 `{name, en, he, lat, lng, report}`; `report` distinguishes mandatory and
 on-request reporting points.
 
-The CVFR graph holds **172** nodes, of which **170** project as reporting
-points. Two are excluded by `active: false` — `ZRANA` (רעננה מרכז) and `RANNO`
+The CVFR graph holds **195 total nodes**: 173 waypoint-kind nodes and 22 minimal
+airfield endpoint nodes. Of the waypoint nodes, **172** are CVFR-layer members
+and **170** project as active reporting points. Two are excluded by
+`active: false` — `ZRANA` (רעננה מרכז) and `RANNO`
 (רעננה צפון) are locality labels the chart-image rebuild misread as mandatory
 points: they carry the plain locality circle, not the reporting-point triangle,
 and no route segment either way. They are kept rather than deleted so the
@@ -39,15 +41,16 @@ it, an obvious "remove the nodes nothing routes through" pass would delete real
 reporting points.
 
 The CVFR source of truth is the published IAA CVFR chart waypoint reference
-table (page 113, 2025 edition). Airfield ARPs are intentionally excluded and
-live in `docs/data/airfields.json` with richer metadata.
+table (page 113, 2025 edition). The graph retains 22 minimal airfield nodes so
+route edges remain connected. Rich ARP, runway, plate, and frequency metadata
+lives in `docs/data/airfields.json` and is excluded from the waypoint projection.
 
 Verify the current count from the repository root:
 
 ```bash
 node -e 'const g=JSON.parse(require("fs").readFileSync("docs/data/cvfr-route-graph.json","utf8"));
-const n=Object.values(g.nodes).filter(x=>x.layers.includes("cvfr"));
-console.log("nodes", n.length, "| active", n.filter(x=>x.active!==false).length)'
+const n=Object.values(g.nodes), c=n.filter(x=>x.kind==="waypoint"&&x.layers.includes("cvfr"));
+console.log("total",n.length,"| CVFR members",c.length,"| active",c.filter(x=>x.active!==false).length,"| airfields",n.filter(x=>x.kind==="airfield").length)'
 ```
 
 Both counts are pinned in `tests/route-graph.spec.js` (`layerNodes` and
