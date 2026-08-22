@@ -19,9 +19,9 @@ mobile/shell/  # stub קטן; אפליקציית Capacitor פותחת את הא�
 tests/         # בדיקות Playwright ובדיקות סטטיות
 ```
 
-סדר הסקריפטים מוגדר ב־`docs/index.html` וכולל כיום `core`, `terrain`, `draw`,
-`interact`, `io`, עזרי גובה, `gdrive`, `gps`, `editor`, `assistant`,
-`offline-tiles` ו־`ui`. יש להריץ `node --check` לכל JavaScript ששונה.
+סדר הסקריפטים מוגדר ב־`docs/index.html`: ‏`core`, ‏`route-graph-shapes`, ‏`terrain`,
+‏`draw`, ‏`interact`, ‏`io`, עזרי גובה, ‏`gdrive`, ‏`gps`, ‏`ui`, ‏`editor`, ‏`assistant`,
+ולבסוף ‏`offline-tiles`. יש להריץ `node --check` לכל JavaScript ששונה.
 
 מאגרי שכבה משתמשים בקידומות `cvfr-`, `lsa-` או `heli-`: קובצי
 מאגרים לפי שכבה נושאים את הקידומות `cvfr-`, `lsa-` או `heli-`. נקודות הדיווח, גבהי

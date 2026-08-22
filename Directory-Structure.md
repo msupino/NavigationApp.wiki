@@ -18,9 +18,9 @@ mobile/
 tests/         # Playwright and static regression suites
 ```
 
-The runtime script order is defined by `docs/index.html`; current modules
-include `core`, `terrain`, `draw`, `interact`, `io`, altitude helpers,
-`gdrive`, `gps`, `editor`, `assistant`, `offline-tiles`, and `ui`. Run
+The runtime script order is defined by `docs/index.html`: `core`,
+`route-graph-shapes`, `terrain`, `draw`, `interact`, `io`, altitude helpers,
+`gdrive`, `gps`, `ui`, `editor`, `assistant`, then `offline-tiles`. Run
 `node --check` on every changed JavaScript file.
 
 Layer-specific datasets use `cvfr-`, `lsa-`, or `heli-` prefixes. Reporting

@@ -41,7 +41,10 @@ Adding a new translated string requires:
 
 ## Dataset names
 
-All 172 navigation waypoints carry `name`, English `en`, and Hebrew `he` fields. The map label uses the locale's language; the search box matches both languages and renders `primary / alt`.
+The CVFR graph has 172 layer members; the 170 active reporting points carry
+`name`, English `en`, and Hebrew `he` fields and appear in the overlay. The map
+label uses the locale's language; search matches both languages and renders
+`primary / alt`.
 
 Airfields carry ICAO `name`, Hebrew `he`, and English `en` fields. Search matches all three, and the marker label shows ICAO plus the localized name.
 
