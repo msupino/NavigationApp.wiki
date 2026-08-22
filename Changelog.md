@@ -2,7 +2,31 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-08-21T02:54:27Z -->
+<!-- auto-changelog: last=2026-08-22T02:45:37Z -->
+
+## 2026-08-22 — merged this period _(auto-generated)_
+
+**Features**
+- say when an Extra-layers chart is still loading ([#1764](https://github.com/msupino/NavigationApp/pull/1764))
+- the first load says it is loading ([#1766](https://github.com/msupino/NavigationApp/pull/1766))
+- Back closes what is open, and asks before it closes the app ([#1768](https://github.com/msupino/NavigationApp/pull/1768))
+
+**Fixes**
+- pinching over a waypoint no longer opens its inspector ([#1761](https://github.com/msupino/NavigationApp/pull/1761))
+- the written pages are named, not shown as "airport Chart" ([#1762](https://github.com/msupino/NavigationApp/pull/1762))
+- the daily refresh cannot take a designation away ([#1769](https://github.com/msupino/NavigationApp/pull/1769))
+
+**Other**
+- Fly an aircraft round the NavAid mark on the loading screen ([#1771](https://github.com/msupino/NavigationApp/pull/1771))
+- Say 'not following', not 'map stays put' ([#1773](https://github.com/msupino/NavigationApp/pull/1773))
+- Fly the loading-screen circuit in three dimensions ([#1774](https://github.com/msupino/NavigationApp/pull/1774))
+- Give the in-flight controls marks a pilot recognises ([#1778](https://github.com/msupino/NavigationApp/pull/1778))
+- Draw NavAid's mark as a leg flown, not a plane alone ([#1776](https://github.com/msupino/NavigationApp/pull/1776))
+- Draw Beer Sheva's CVFR routes on the map ([#1781](https://github.com/msupino/NavigationApp/pull/1781))
+- Keep the charts window's head still, and its width fixed ([#1780](https://github.com/msupino/NavigationApp/pull/1780))
+- Let the promotion workflow update the branch it promotes ([#1783](https://github.com/msupino/NavigationApp/pull/1783))
+- Draw the last three fields' CVFR routes ([#1784](https://github.com/msupino/NavigationApp/pull/1784))
+- Fix LLRS CVFR overlay georeference ([#1787](https://github.com/msupino/NavigationApp/pull/1787))
 
 ## 2026-08-21 — merged this period _(auto-generated)_
 
