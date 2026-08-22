@@ -69,7 +69,7 @@ Each `draw()` call:
 1. Resize the canvas to match map size.
 2. Clear.
 3. Project all positions via `map.latLngToContainerPoint(...)` to current pixel coords.
-4. Paint **in this order** (back to front):
+4. Paint the **core route elements in this simplified order** (back to front):
    - Navigation waypoints (if toggle on).
    - Airfields (if toggle on).
    - Legs (line, arrow, mid-leg distance badge, return arrow if toggle on, halo if highlight-diff).
@@ -78,17 +78,25 @@ Each `draw()` call:
    - Page frame (dashed rectangle if A3/A4 active).
 5. Persist state if not exporting.
 
+This list is intentionally abridged. `draw()` in `docs/app/draw.js` is the
+authority for terrain, areas, rings, VOR/NOTAM overlays, kites, tracks,
+own-ship, information, the plan card, and their complete paint order.
+
 `draw()` is wrapped by `scheduleDraw()` which collapses multiple calls into a single `requestAnimationFrame`, avoiding redraw churn during pan/zoom/rotate.
 
 ## Hit testing
 
-`interact.js` mirrors the paint order **in reverse** so the topmost element wins. Click coordinates are converted to map container pixels; each element type has a `hit*` function. The order is currently:
+`interact.js` generally mirrors paint priority **in reverse** so the topmost
+element wins. Click coordinates are converted to map container pixels; each
+element type has a `hit*` function. The simplified core route order is:
 
 ```
 hitNote -> hitWaypoint -> hitLegLabel -> hitLeg -> hitPageFrame
 ```
 
 This matches the paint order so overlapping notes remain selectable above waypoints.
+`interact.js` is the authority for the additional comm callout, overlay marker,
+NOTAM/bubble, cumulative-kite, and selected-item priority paths.
 
 ## Map rotation
 

@@ -4,10 +4,10 @@
 
 NavAid is installable as a PWA on iOS, Android, and desktop. After an online
 load, its service worker can serve the cached app shell and fetched datasets.
-The active navigation dataset is layer-specific (`cvfr-`, `lsa-` or
-`heli-route-graph.json`, which the app projects into reporting points, leg
-altitudes and comm-change points); airfields and other fetched app assets are
-cached as they are used.
+The active navigation dataset is layer-specific (`cvfr-route-graph.json`,
+`lsa-route-graph.json`, or `heli-route-graph.json`). The app projects it into
+reporting points, leg altitudes, and comm-change points. Airfields and other
+fetched app assets are cached as they are used.
 
 ## Offline map packs (pre-download the chart)
 
