@@ -2,7 +2,20 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-08-22T02:45:37Z -->
+<!-- auto-changelog: last=2026-08-23T02:54:18Z -->
+
+## 2026-08-23 — merged this period _(auto-generated)_
+
+- Show a localized message on the boot screen ([#1791](https://github.com/msupino/NavigationApp/pull/1791))
+- Fix non-preview main review findings ([#1794](https://github.com/msupino/NavigationApp/pull/1794))
+- return-route-turning-point: Fix return-route hotspot and inspector state ([#1797](https://github.com/msupino/NavigationApp/pull/1797))
+- turn-freq-change: Remove frequency changes at turning points ([#1800](https://github.com/msupino/NavigationApp/pull/1800))
+- turn-freq-change: Reconcile restored route callouts ([#1804](https://github.com/msupino/NavigationApp/pull/1804))
+- mobile-legend: Keep the legend fully visible on phones ([#1802](https://github.com/msupino/NavigationApp/pull/1802))
+- Hide references from the unselected direction ([#1807](https://github.com/msupino/NavigationApp/pull/1807))
+- Delete merged topic branches ([#1810](https://github.com/msupino/NavigationApp/pull/1810))
+- Add global visibility toggle ([#1814](https://github.com/msupino/NavigationApp/pull/1814))
+- heli-nav-source: Make helicopter waypoints follow the helicopter layer ([#1817](https://github.com/msupino/NavigationApp/pull/1817))
 
 ## 2026-08-22 — merged this period _(auto-generated)_
 
