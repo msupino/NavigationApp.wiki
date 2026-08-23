@@ -13,6 +13,12 @@ Either:
 
 The list is grouped by airfield (`LLBG — Tel Aviv / Ben Gurion`, `LLHZ — Herzliya`, …); the caret expands one airfield's plates.
 
+The window keeps **one width** across both of its screens — the list of fields and
+one field's plates — so a control does not move out from under the thumb reaching
+for it. Inside a field, the **way back and the category chips stay on screen**
+however far the plate list scrolls: they are one block stuck to the top, which
+matters at Ben Gurion's 44 plates.
+
 ## What's inside
 
 Plates are grouped by category:

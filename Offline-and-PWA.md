@@ -22,6 +22,27 @@ The app shell uses a separate versioned cache. HTML navigation is
 network-first with an offline shell fallback; versioned assets are cache-first
 and prune older siblings. See [Service Worker](Service-Worker).
 
+## The loading screen
+
+Before the stylesheet or any script has arrived, `index.html` already draws NavAid's
+mark — a departure fix, the leg climbing away from it, and the aircraft flying it —
+with a second, smaller aircraft flying a circuit around it. The circuit is a real
+circle in a plane tilted away from the camera, so the browser foreshortens it, scales
+the aircraft with distance, and hides it behind the mark on the far side of the turn.
+
+- It is **held for at least 2 s** (`bootLogoMinMs`). On a warm cache the map paints a
+  few hundred ms after the page, and the mark used to flash by half-drawn. It is a
+  floor, not a wait: a slow map still clears the moment it arrives, and a 6 s
+  belt-and-braces timeout clears it whatever happens.
+- Once the map is up behind it the screen **stops taking pointer events**, so the
+  first tap of a quick start reaches the app instead of the marker.
+- `prefers-reduced-motion: reduce` keeps the mark and the circuit and stops the lap.
+
+The same mark is generated into every icon the app is installed from —
+favicon, both PWA icons (inside the maskable safe circle), the Android launcher
+square / round / adaptive foreground at five densities, and the splash screens —
+by `scripts/make-icons.mjs`, from one description, so they cannot drift apart.
+
 ## Mobile app (Android APK)
 
 The Android APK is a Capacitor shell whose `server.url` is the production

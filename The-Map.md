@@ -44,8 +44,8 @@ simulator drives the own-ship symbol but does not raise them; turn on Location f
 
 | Control | What it does |
 | --- | --- |
-| **⬆️ / ✈️ Orientation** *(while recording / showing location)* | **North up** (⬆️) or **heading up** (✈️); ↺ while the map is turned by hand. Heading up turns the chart so your track points at the top of the screen; north up is the shipped default. Rotating the map by hand from heading up drops back to a manual rotation — the toggle says so rather than fighting you for the bearing. Remembered on the device (`navaid.headingUp`). |
-| **🔒 / 🔓 Follow lock** *(while recording / showing location)* | Whether the map keeps your own-ship centred. On by default; remembered per device (`navaid.gpsFollow`). |
+| **Orientation compass** *(while recording / showing location)* | A needle pointing at something real on the screen: your **track** while the chart is north-up, **north** itself while the chart is turned to your track. The track is written under it (`075°`) whenever a fix is driving the map, and the needle is redrawn on every fix. Tapping switches north up ↔ heading up; a third state (amber) says the map is turned by hand, and tapping straightens it. Remembered on the device (`navaid.headingUp`). |
+| **Follow switch** *(while recording / showing location)* | The VOR symbol the chart itself draws for a station — a ring, four ticks and a filled centre — because that is what the switch does: hold the map on one point. **Red and lit** while it is following, grey while the map is yours to move. Turning it off says *Not following — pan freely*, not "map stays put", which read as though the map were frozen. On by default; remembered per device (`navaid.gpsFollow`). |
 | **💬 Assistant** | The [AI assistant](AI-Assistant) launcher — **off on the live site**, see that page. |
 | **↻ Bearing dial** | Rotate the map by hand — see [Bearing dial](Bearing-Dial). |
 

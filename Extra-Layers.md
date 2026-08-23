@@ -245,10 +245,20 @@ entry/exit route plate (נתיבי כניסה ויציאה CVFR) — the publish
 transit routes into and out of the field. Own **opacity** slider (default
 **60 %**, ↻ reset); both remembered.
 
-- **Coverage** — LLAR, LLEY, LLFK, LLKS, LLMG, LLMZ, LLHZ. LLAR's plate is
-  printed rotated ~90°, so it is de-rotated before georeferencing.
-- **Georeferencing** — cropped to the neat-line, bounds derived from the plate's
-  labelled graticule and verified so the runway sits on the field marker.
+- **Coverage** — every field that publishes a route plate: LLAR, LLBO, LLBS,
+  LLEY, LLFK, LLHA, LLHZ, LLIB, LLKS, LLMG, LLMZ, LLRS. The LLAR and LLRS plates
+  are printed rotated ~90°, so their overlays carry three corners (`tl`/`tr`/`bl`)
+  instead of a north-up box.
+- **Georeferencing** — cropped to the neat line, bounds fitted to the plate's own
+  labelled graticule, snapped to the minute ticks in the gutter between the double
+  neat line (only one of the two label rows is centred on them). Two checks before
+  a plate ships: the degrees-per-pixel ratio must equal cos(latitude) — true only
+  if the projection was read correctly — and the airfield must land where the plate
+  draws it.
+- **Tool** — `scripts/georef-plate.py` does the fit and the crop:
+  `python3 scripts/georef-plate.py "docs/byop/<plate>.pdf" <ICAO> --write`. Plates
+  whose labels are drawn as outlines (LLBO) carry no readable text; measure their
+  label centres off the render and pass `--lon`/`--lat`.
 
 Images live in `docs/cvfr-img/`; bounds are the `cvfr_overlay` field in
 `data/airfields.json`.

@@ -18,6 +18,16 @@ NavAid produces four things you might want to save or print:
 3. A dashed page-frame rectangle appears on the map. **Drag** it to position your route inside it.
 4. Tap the same size button again to clear the frame.
 
+Or skip steps 1-3: with a route drawn, **Fit page to route** in the print panel
+picks the smallest sheet that holds the route and centres it. It no longer waits
+for a size to be chosen by hand — choosing the size is what it does. It stays
+disabled only when there is no route, or when no sheet is big enough (the panel
+says which).
+
+**🗑 Clear map** takes the frame with the route: the sheet was chosen to hold
+*that* route, so the next flight does not begin inside paper picked for a
+different one.
+
 ### A4×2 — an A3 map from two A4 pages
 
 Long routes (e.g. Herzliya → Rosh Pina) fit A3 at 1:250 000 but not a single
@@ -64,12 +74,13 @@ The Flight Plan modal also has a **CSV** button that downloads the same table as
 - Written as UTF-8 with a leading byte-order mark (BOM) so Hebrew column headers and waypoint names open correctly in Excel.
 - CRLF line endings and standard CSV quoting for cells containing commas, quotes, or newlines.
 
-## 3. Route files (JSON / GPX / PLN)
+## 3. Route files (JSON / GPX / PLN / FMS / FDR)
 
 - **⬇ Export** is a **format dropdown** — pick one and the file downloads, then the dropdown resets to its placeholder:
   - **JSON** — `route-<timestamp>.json` with the entire route + notes (NavAid native).
   - **GPX** — `route-<timestamp>.gpx` with one `<rtept>` per waypoint and per-leg altitude as `<ele>` (metres).
   - **PLN** — `route-<timestamp>.pln`, an MSFS / FSX flight plan (AceXML). One `<ATCWaypoint>` per waypoint (`Airport` type at known airfields, `User` elsewhere), a DMS `<WorldPosition>`, and departure / destination metadata. `AppVersionMajor` is **12** so Microsoft Flight Simulator 2024 accepts the file.
+  - **FMS** — `route-<timestamp>.fms`, an X-Plane 12 flight plan (v11/1100 text format) with the current AIRAC cycle. Recognised airfields keep their ICAO identifiers; reporting points are written as coordinate waypoints, because they may not exist in X-Plane's own navigation database.
   - **FDR** — `route-<timestamp>.fdr`, an X-Plane flight-data-recorder replay track.
 - **⬆ Import** — load **JSON, GPX, or PLN** (dispatched by file extension):
   - **JSON** — strict validation: all documented fields are required and correctly typed, `legs.length` must equal `waypoints.length - 1`, extras allowed.

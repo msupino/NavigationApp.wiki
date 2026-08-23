@@ -82,6 +82,12 @@ To do that the app has to know where the route turns for home.
   point** in its inspector. One per route; marking another moves it, and
   pressing the marked one again clears it.
 
+**The action is offered only on a route that comes home** — one whose first and
+last waypoints are the same airfield. A route that lands somewhere else has no
+return to separate from its outbound, so the button is dimmed and says so.
+Clearing an existing mark stays available, so a route edited into a one-way trip
+is not left holding one nothing can use.
+
 With no turning point the picker is disabled and reads *Outbound only* — the
 whole route is outbound, and nothing is hidden.
 

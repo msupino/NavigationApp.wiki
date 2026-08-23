@@ -30,7 +30,7 @@ Privacy) that opens the [Simulator](Simulator-Connect) panel.
 | **🔍 Find** (Ctrl-F) | Opens the floating search overlay. Type any airfield ICAO, nav-WP code, or partial name (English or Hebrew). Multi-token query (e.g. `LLHZ BAZRA DEROR SHARO HADRA`) + Enter builds a full route. |
 | **⇄ Reverse route** (R) | Flips the waypoint order; swaps inbound / outbound altitudes per leg and rotates name labels 180°. Warns that a reversed route **might not match allowed routes** — the published network is directed, so corridors can be one-way. With no route drawn it says so instead. Unavailable once a [turning point](Route-and-Legs#turning-point) is marked: the route already flies out and back. |
 | **↶ Undo** (Ctrl-Z) | Steps back the last edit, move, or delete. |
-| **🗑 Clear map** (C) | Removes every waypoint and note after confirmation. |
+| **🗑 Clear map** (C) | Removes every waypoint and note after confirmation, and clears the print page frame with them. |
 | **⌖ Fit to screen** (F) | Zooms the map so all waypoints are visible (capped so two close waypoints don't snap to a tight view). |
 | **↺ Reset all marker positions** | Returns every leg's info-marker offset (heading / altitude / time kite) to its default spot. |
 | **↺ Reset all waypoint names** | Sets each name to its nearest reference point, or clears it when off-grid. |

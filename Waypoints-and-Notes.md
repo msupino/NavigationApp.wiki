@@ -25,6 +25,14 @@ towards it). A dataset entry may carry its own `hotspot: true` / `hotspot: false
 always wins — including `false`, so a point that measures as a junction but does not behave
 like one can be turned off.
 
+**Show hotspots** in the toolbar's route-info group turns the highlighting off and on
+without touching any waypoint's own setting (`navaid.showHotspots`, on by default).
+An explicit `hotspot: true` / `false` on a point is an override and survives it.
+
+On a route with a turning point, a hotspot that belongs only to the hidden half is
+hidden with it: the selected leg direction is the source of truth for whether that
+point is on show.
+
 To see them all at once rather than one route at a time, open the map with
 [`?hotspots=1`](Hidden-Tools#all-hotspots-hotspots1).
 
