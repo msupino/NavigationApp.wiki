@@ -246,9 +246,9 @@ transit routes into and out of the field. Own **opacity** slider (default
 **60 %**, ↻ reset); both remembered.
 
 - **Coverage** — every field that publishes a route plate: LLAR, LLBO, LLBS,
-  LLEY, LLFK, LLHA, LLHZ, LLIB, LLKS, LLMG, LLMZ, LLRS. The LLAR and LLRS plates
-  are printed rotated ~90°, so their overlays carry three corners (`tl`/`tr`/`bl`)
-  instead of a north-up box.
+  LLEY, LLFK, LLHA, LLHZ, LLIB, LLKS, LLMG, LLMZ, LLRS. Four of those plates are
+  not printed north-up — LLFK, LLIB, LLMG and LLRS — so their overlays carry three
+  corners (`tl`/`tr`/`bl`) instead of a north-up box (`sw`/`ne`).
 - **Georeferencing** — cropped to the neat line, bounds fitted to the plate's own
   labelled graticule, snapped to the minute ticks in the gutter between the double
   neat line (only one of the two label rows is centred on them). Two checks before
