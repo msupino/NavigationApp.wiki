@@ -36,10 +36,13 @@ The bridge exposes a JSON endpoint on `http://localhost:2020` by default.
 2. Click **Connect to simulator** — NavAid starts polling every second.
 3. The status indicator shows **✅ Connected** when data arrives, **⚠ No data** if the bridge is unreachable.
 
-The panel is a vertical menu of three buttons — **Connect to simulator**,
-**Follow aircraft**, **Center on aircraft** — plus the Bridge URL field and the
-status line. Connect and Follow show a green active state; Center flashes on
-click (green when it recenters, amber when there's no live position yet).
+The panel is the **Connect to simulator** button, the Bridge URL field and the
+status line. Connect shows a green active state.
+
+Following and centring are **not** in this panel: they are the map's own
+[follow switch and orientation compass](The-Map#map-controls), the same two
+controls a real fix uses. The panel used to carry its own copies, and requiring
+both meant the map's switch could do nothing while the panel's flag was off.
 
 ### 3 — Fly
 
@@ -52,8 +55,7 @@ A **heading line** runs ahead of the icon, marked at 2 / 5 / 10 nm and at 2 / 5 
 | Control | Description |
 |---------|-------------|
 | **Bridge URL** | URL of the SimConnect HTTP endpoint. Default `http://localhost:2020`. Change this if your bridge runs on a different machine or port. |
-| **Follow aircraft** | When active, the map re-centres every second to keep your aircraft in the middle of the screen. Zoom level is preserved. |
-| **Center on aircraft** | One-shot recenter on the live aircraft (distinct from continuous Follow). |
+| **Follow** | The map's own follow switch, which works off a simulator position exactly as it does off a GPS fix — including the pan/zoom grace before it resumes. |
 
 ## Persistence
 
@@ -63,7 +65,7 @@ All simulator settings survive a page refresh:
 |---------|------------|
 | Bridge URL | `navaid.simUrl` |
 | Connected state | `navaid.simOn` |
-| Follow aircraft | `navaid.simFollow` |
+| Following | `navaid.gpsFollow` — the map's switch, shared with GPS |
 
 When **Connected** was on before the page was refreshed, NavAid automatically reconnects on the next load.
 

@@ -4,6 +4,8 @@
 
 The panel that opens when you select something on the map. What it shows depends on **what** you selected — a waypoint, a leg, a note, or an overlay item.
 
+![The inspector on a selected waypoint, showing its name, position and actions](img/06-inspector.jpg)
+
 ## Opening and closing
 
 - **Click a waypoint, leg, note, VOR or NOTAM** — the inspector opens on that item, **on the release**.

@@ -4,6 +4,8 @@
 
 The toolbar sits at the top-left of the map. Drag it by the **⋯** handle, collapse it with the hamburger toggle, switch language with the 🌐 selector. Each control persists its state to `localStorage` (see [LocalStorage Schema](LocalStorage-Schema)).
 
+![The toolbar collapsed to its hamburger on a phone](img/07-toolbar-collapsed.jpg)
+
 ## Section layout
 
 Sections collapse to a single header row when closed; opening one closes the others (accordion). Each section's open / closed state survives a reload under `navaid.sec.<name>`.
