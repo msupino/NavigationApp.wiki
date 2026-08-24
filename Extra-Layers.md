@@ -309,6 +309,38 @@ Moved: the CAA's ENR 6.1 sheet is a **chart**, not an overlay drawn on one, so i
 [Map Layers](Map-Layers#ats-routes-enr-61). To read it over another chart, pick it there and
 set **Base map** in Display to what you want underneath.
 
+## Instrument charts (SID / approach / STAR)
+
+Its own frame, below the airfield plates. **Show IFR chart** draws one instrument sheet and
+**Which chart** says which — LLBG alone publishes twenty that can be placed, so a single
+toggle would stack twenty pictures of the same few miles.
+
+- **Coverage** — 23 sheets: LLBG (ILS 08/12/30, LOC 12/21, six RNPs, seven SIDs, STAR 12-1,
+  VAC 30-2), LLIB (SID 15/33, VOR approach) and LLHZ's נספח ח׳ departure to the ATS routes.
+- **One at a time**, and it cancels the VFR plates as they cancel each other: an approach
+  plate and a CVFR entry sheet are two pictures of the same ground.
+- **"Show plates for" does not reach it.** That control narrows layers which draw a sheet per
+  field; this one draws the sheet you named, at the field you named it for.
+- **Picking a sheet takes the map to it** — unless a fix is driving the map.
+- **The positions the sheet prints in full become chart points** while it is showing: tap one
+  for the inspector, or put it in a route. Twenty of them across thirteen sheets — a VOR, an
+  IAF, the field. A fix the sheet names *without* a position is not invented.
+
+Not every instrument sheet can be drawn. Every LLER SID, IAC and STAR, four LLBG STARs and
+Haifa's STAR are schematics with no graticule: nothing to place them by, and a plausible
+guess on an approach chart is worse than none. They stay in [Charts](Charts-Modal).
+
+Images live in `docs/ifr-img/`; bounds, designation and points are the `ifr_overlays` field in
+`data/airfields.json`, built by `scripts/build-ifr-overlays.py` and
+`scripts/extract-plate-points.py`.
+
+## Show on map, from a chart
+
+Any plate the map can draw carries **🗺 Show on map** in its viewer, beside Open and
+Download. It switches the right layer on, points **Show plates for** at that field and goes
+there; for an instrument sheet it selects that sheet rather than leaving you to find it in
+the list. A text page or a parking chart has nothing to draw, so it has no button.
+
 ## Aligning overlays (`?align=1`)
 
 The airfield-plate overlays (circuit / training / CVFR / helicopter /
