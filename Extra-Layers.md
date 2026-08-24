@@ -290,6 +290,45 @@ offer at all (see [Map Layers](Map-Layers)).
 Images live in `docs/heli-img/`; bounds are the `heli_overlay` field in
 `data/airfields.json`.
 
+## ATS departure routes
+
+Toggle **Show ATS departure routes** to overlay the field plate for leaving towards the ATS
+routes (LLHZ נספח ח׳, יציאה לנתיבי ATS).
+
+- **Coverage** — LLHZ only. It is the only airfield chart in the whole AIP that draws this;
+  everything else the AIP files under ATS is enroute material, not a field plate.
+
+Images live in `docs/atsdep-img/`; bounds are the `atsdep_overlay` field in
+`data/airfields.json`. Like the other plates it is **mutually exclusive** with them — turning
+it on turns the showing plate off.
+
+## ATS routes chart (enroute)
+
+Toggle **ATS routes chart**, under its own **Enroute charts** frame, to lay the CAA's
+**ENR 6.1** sheet on the map: the ATS routes, their levels, designators and the communication
+facilities panel. Amendment **2/25**, effective **02 OCT 25**.
+
+It is the only *national* sheet among the overlays, and it behaves differently from the
+plates in two ways that follow from that:
+
+- **It is not in the plates' mutual exclusion.** It is the enroute picture a plate is read
+  against, so it stays on while you switch plates underneath it.
+- **It is reprojected, not placed as printed.** The CAA sheet is drawn on a conformal conic
+  projection: measured on the paper, a degree of longitude takes 92.7 pt at the top edge and
+  96.6 pt at the bottom, tracking cos(latitude). Web Mercator does the opposite. Laid down as
+  printed it reads about **4 km out at the corners**, so `scripts/warp-ats-chart.py` rebuilds
+  it in Web Mercator from the sheet's own graticule — meridians are straight lines meeting at
+  the cone's apex, parallels are circles about that apex, and a position is where the two
+  cross. Measured against the drawn graticule afterwards, it lands within about **0.25 km**.
+
+Only the box the sheet labels on all four sides is shipped, so nothing is extrapolated past
+the outermost tick. The legend panels and the N134 / L53 inset enlargements are inside that
+box on the paper, so they come along and sit over the sea and Sinai — cropping them would
+mean inventing chart.
+
+The image is `docs/ats-img/ats-routes.png`; its bounds and amendment are
+`data/ats-chart.json`. The shared **Plate opacity** slider drives it too.
+
 ## Aligning overlays (`?align=1`)
 
 The airfield-plate overlays (circuit / training / CVFR / helicopter /
@@ -318,9 +357,10 @@ circuit plates are stored rotated.
 The Extra-layers menu is organised into titled, bordered frames, each grouping
 related toggles: **NOTAMs & wind** (NOTAMs, per-leg wind effect, wind field),
 **Weather charts** (wind/temp PWX, significant weather SIGWX), **Airspace**
-(LSA bubbles) and **Airfield plates** (the five georeferenced IAA-plate overlays
-above). Frames whose layers are unavailable on the current base map collapse
-out of the menu.
+(LSA bubbles), **Airfield plates** (the six georeferenced IAA-plate overlays above) and
+**Enroute charts** (the ATS routes sheet, which is not a plate and says so by having a frame
+of its own). Frames whose layers are unavailable on the current base map collapse out of the
+menu.
 
 ## Notes
 
