@@ -17,6 +17,21 @@ Bottom-right of the map, above the zoom buttons. The red/white needle shows the 
 | **Type in the heading field** | Jump straight to that bearing |
 | **Two-finger twist** | Rotate on a touch screen — off by default, enable with the `touchRotateGesture` tuning key |
 
+## From the keyboard
+
+The dial takes focus (Tab to it) and behaves as a slider:
+
+| Key | Result |
+| --- | --- |
+| **↑ / →** | Turn 1° |
+| **↓ / ←** | Turn 1° the other way |
+| **Page Up / Page Down** | Turn 10° |
+| **Home** | North up |
+| **Space / Enter** | Step 90°, the same as a tap |
+
+Heading is a circle: one degree below north is 359°, not a floor to stop at. A key the dial
+acts on does not also reach the map, so an arrow turns the map without panning it.
+
 A drag has to travel past a small threshold (`rotDragPx`, 8 px by default) before it counts as a rotation, so a slightly imprecise tap still reads as a click.
 
 ## Why rotate

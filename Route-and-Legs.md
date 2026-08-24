@@ -59,6 +59,15 @@ A leg with **no altitude** is flown level for timing, and drawn dashed on the pr
 ## On the map
 
 - A line between the waypoints, with an arrow for direction.
+- **An out-and-back leg is drawn as two lines** — one a few pixels either side of the shared
+  track, each with its own kites, so the outbound and the return read apart instead of
+  printing on top of each other. Only the one pair is separated: a track is flown twice at
+  most (see [How often a track may be flown](#how-often-a-track-may-be-flown)), so there is
+  never a third line to place. Selecting is unchanged — press the kite, not the line. Choose
+  a single direction in **🧭 Route direction** and the pair collapses back to one line down
+  the middle, since nothing is overlapping any more. Turn the whole thing off with
+  `splitRetracedLegs`, or change the gap with `retracedLegOffsetPx` (5 px), both in the
+  tuning panel's **Route line** group.
 - **Leg kite** — heading / time / altitude, per leg.
 - **Cumulative kite** — running time. Its tip points at the waypoint it counts to, and its default offset clears that waypoint's circle. A leg inside the departure field's CTR draws no cumulative kite: it is flown on the field's procedure, not the route's stopwatch.
 - **Minute ticks** along the leg, from the planned speed.
@@ -89,7 +98,30 @@ Clearing an existing mark stays available, so a route edited into a one-way trip
 is not left holding one nothing can use.
 
 With no turning point the picker is disabled and reads *Outbound only* — the
-whole route is outbound, and nothing is hidden.
+whole route is outbound, and nothing is hidden. With no route at all it reads *Both* and is
+disabled: an empty map has no outbound half either, and leaving it set meant the next route
+started with half its legs hidden by a filter nobody chose. **Clear map** puts the stored
+choice back to *Both* for the same reason.
+
+## How often a track may be flown
+
+A track is flown **twice at most — once each way**. That is what the map can draw honestly:
+the out-and-back split places exactly one pair of lines, and a third pass would land on a
+line already there, with the same kites and the same numbers on top of it.
+
+A sortie may retrace as many legs as it likes doing this. `LLHZ SFAIM TYONA NTAIM YAVNE
+ZASHD` turning for home and coming back up the same reporting points to `HTZUK KNTRY LLHZ`
+retraces three legs on one turn, and is a perfectly ordinary route.
+
+The route builder holds you to it in the two places a route grows:
+
+- **Add-mode tap** — on the chart or on a waypoint already in the route. A tap that would fly
+  a track a third time adds nothing and says why.
+- **A typed route** — `LLHZ RIDNG LLHZ RIDNG` is rejected before it replaces what is on the
+  map, so a bad query costs nothing.
+
+Routes saved before this rule still load and draw: the limit is on building, not on what the
+app will open.
 
 A turning point also changes three other things:
 

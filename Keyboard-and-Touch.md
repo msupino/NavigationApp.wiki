@@ -52,13 +52,21 @@ Touch parity matches mouse for selection, dragging, pan, zoom, and toolbar contr
 | **Delete / Backspace** | Delete the selected item — frequency callout, waypoint, or note. |
 | **Tab** | Move focus across editable inputs in the inspector and flight plan. |
 | **Enter** | Commit an inspector / plan field; jump to the first search result. |
-| **Arrow keys** | Move focus inside the toolbar where it's a `role=button`. |
+| **Arrow keys** | Move focus inside the toolbar where it's a `role=button`. With the rotate dial focused they turn the map instead — see below. |
+
+### The rotate dial
+
+Tab to the dial and it answers the keys a slider answers: **↑ / →** and **↓ / ←** turn 1°,
+**Page Up / Page Down** turn 10°, **Home** puts north up, and **Space / Enter** steps 90° the
+way a tap does. See [Bearing dial](Bearing-Dial#from-the-keyboard).
 
 Modals (Flight Plan, charts viewer, plate viewer) close on **Esc** or via the corner **✕** button. The flight-plan modal is also draggable by its title bar.
 
 ## Accessibility notes
 
 - The inspector input boxes and toolbar `role="button"` elements have keyboard focus and titles.
+- The rotate dial is a real `role="slider"`: it reports its heading as `aria-valuenow` and is
+  operable from the keyboard, and it announces separately from the heading field beside it.
 - Screen-reader support is partial: the canvas overlay is graphical; the toolbar and inspector are HTML and announce normally.
 - Colour palette is high-contrast dark UI; map content contrast depends on the chosen base layer.
 

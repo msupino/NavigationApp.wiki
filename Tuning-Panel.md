@@ -23,7 +23,9 @@ The panel is a floating window — **drag it by its header** to reposition. Its 
 
 Constants are grouped into collapsible sections. Each control edits one constant and redraws the map immediately. Categories include:
 
-- **Route lines** — route line width, selected route line width.
+- **Route lines** — route line width, selected route line width, and the out-and-back split:
+  `splitRetracedLegs` (on) draws a leg flown both ways as two lines, `retracedLegOffsetPx`
+  (5 px) sets how far apart. See [Route and Legs](Route-and-Legs#on-the-map).
 - **Drift lines** — drift angle, length factor, dash on/gap, stroke width.
 - **Leg kite** — height, cell width, triangle length, border / divider / halo width, heading & cell text sizes, heading anchor.
 - **Cumulative-time kite** — height, cell width, triangle length, border, text size, and its
