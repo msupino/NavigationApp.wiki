@@ -2,7 +2,27 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-08-23T02:54:18Z -->
+<!-- auto-changelog: last=2026-08-24T02:55:14Z -->
+
+## 2026-08-24 — merged this period _(auto-generated)_
+
+- explicit-hotspots-visible: preserve waypoint hotspot overrides ([#1820](https://github.com/msupino/NavigationApp/pull/1820))
+- Add X-Plane FMS export and fix FDR return turns ([#1824](https://github.com/msupino/NavigationApp/pull/1824))
+- Offer the turning point only where it means something, and let Fit choose the page ([#1826](https://github.com/msupino/NavigationApp/pull/1826))
+- Say why Fit page to route is unavailable ([#1828](https://github.com/msupino/NavigationApp/pull/1828))
+- Make every tuning label say what it changes ([#1830](https://github.com/msupino/NavigationApp/pull/1830))
+- Fix what the review of the last four changes turned up ([#1832](https://github.com/msupino/NavigationApp/pull/1832))
+- Wrap the compass angles, and drop the georeferencer's dead parameters ([#1834](https://github.com/msupino/NavigationApp/pull/1834))
+- Fix the georeferencer's rotated plates and refuse fits it cannot place ([#1837](https://github.com/msupino/NavigationApp/pull/1837))
+- Stop the georeferencer's own notes arguing with the map ([#1839](https://github.com/msupino/NavigationApp/pull/1839))
+- Keep withdrawn charts out of the waypoint-source list ([#1841](https://github.com/msupino/NavigationApp/pull/1841))
+- Keep the legend where it was put, and start it collapsed on a phone ([#1843](https://github.com/msupino/NavigationApp/pull/1843))
+- Check the route library has not changed before overwriting it ([#1845](https://github.com/msupino/NavigationApp/pull/1845))
+- One escaper for every file NavAid writes ([#1848](https://github.com/msupino/NavigationApp/pull/1848))
+- Review follow-ups: validate imported tracks, one escaper ([#1850](https://github.com/msupino/NavigationApp/pull/1850))
+- Draw an out-and-back leg as two lines, not one ([#1852](https://github.com/msupino/NavigationApp/pull/1852))
+- Review-loop hardening: CI shell-injection surface, rotate-dial a11y, stale lint directive ([#1854](https://github.com/msupino/NavigationApp/pull/1854))
+- Spread the cumulative-time kites over a repeated track too ([#1857](https://github.com/msupino/NavigationApp/pull/1857))
 
 ## 2026-08-23 — merged this period _(auto-generated)_
 
