@@ -75,33 +75,60 @@ A leg with **no altitude** is flown level for timing, and drawn dashed on the pr
 
 ## Turning point
 
-On an out-and-back sortie both directions draw their own kites, and near the far
-end they land on top of each other — readable on screen where you can zoom,
-unusable on a printed map. **🧭 Route direction** (View/Set) draws one direction
-at a time: both, outbound only, or return only. Only the kites and their
-cumulative arrows are filtered; the route line, distance badges and drift lines
-always stay, so the printed track is whole.
+Where the sortie turns for home. NavAid needs to know because an out-and-back is **one
+flight** — and above all because that is how it is **filed**.
 
-To do that the app has to know where the route turns for home.
+- **It works it out** when a leg flies back down a track already flown — the first such leg
+  *is* the turn, and everything from there on is the return.
+- **You mark it** when nothing retraces. A loop repeats no leg, so the geometry has nothing
+  to say: select the far waypoint and use **↻ Mark as turning point** in its inspector. One
+  per route; marking another moves it, and pressing the marked one again clears it.
 
-- **It works it out** when a leg flies back down a track already flown — the
-  first such leg *is* the turn, and everything from there on is the return.
-- **You mark it** when nothing retraces. A loop repeats no leg, so the geometry
-  has nothing to say: select the far waypoint and use **↻ Mark as turning
-  point** in its inspector. One per route; marking another moves it, and
-  pressing the marked one again clears it.
+**The action is offered only on a route that comes home** — one whose first and last
+waypoints are the same airfield. A route that lands somewhere else has no return to separate
+from its outbound, so the button is dimmed and says so. Clearing an existing mark stays
+available, so a route edited into a one-way trip is not left holding one nothing can use.
 
-**The action is offered only on a route that comes home** — one whose first and
-last waypoints are the same airfield. A route that lands somewhere else has no
-return to separate from its outbound, so the button is dimmed and says so.
-Clearing an existing mark stays available, so a route edited into a one-way trip
-is not left holding one nothing can use.
+### Filing an out-and-back
 
-With no turning point the picker is disabled and reads *Outbound only* — the
-whole route is outbound, and nothing is hidden. With no route at all it reads *Both* and is
-disabled: an empty map has no outbound half either, and leaving it set meant the next route
-started with half its legs hidden by a filter nobody chose. **Clear map** puts the stored
-choice back to *Both* for the same reason.
+In [Submit Flight Plan](Submit-Flight-Plan) the turn is what makes the sortie one plan
+rather than two:
+
+- Where the drawn route **ends at the turn** and the way home is a separate saved route, the
+  dialog offers it under **Return route** and joins the two. The join must be a real
+  turnaround — the return has to start exactly where the outbound ended, or the plan is
+  refused rather than describing a path never flown. In the joined sequence the turn point
+  appears **once**, and the plan lands at the return route's final point.
+- **The filed plan keeps running totals** for the whole sortie — a filing desk wants the
+  round trip, not two halves. (The cumulative clock on the *map* restarts at the turn, where
+  what matters is how long until you are back.)
+- **It names the flight.** A loop saved as `LLHZ → LLHZ` tells you nothing, so the turn goes
+  into the suggested route name and into every exported filename — `LLHZ-via-Tel-Yona`. That
+  is what keeps two sorties out of the same field apart in the saved list, in the downloads
+  folder, and in the return picker itself.
+
+### On the map
+
+On an out-and-back sortie both directions draw their own kites, and near the far end they
+land on top of each other — readable on screen where you can zoom, unusable on a printed
+map. **🧭 Route direction** (View/Set) draws one direction at a time: both, outbound only, or
+return only. Only the kites and their cumulative arrows are filtered; the route line,
+distance badges and drift lines always stay, so the printed track is whole.
+
+With no turning point the picker is disabled and reads *Outbound only* — the whole route is
+outbound, and nothing is hidden. With no route at all it reads *Both* and is disabled: an
+empty map has no outbound half either, and leaving it set meant the next route started with
+half its legs hidden by a filter nobody chose. **Clear map** puts the stored choice back to
+*Both* for the same reason.
+
+A turning point also changes two other things on the map:
+
+- **No automatic frequency change is seeded there.** The far point is often a real
+  comm-change point, but you leave on the frequency you arrived on, so the callout would be a
+  radio call you never make. Add one by hand if you do have a call to make.
+- **Reverse route and show-return-path are switched off.** The route already contains its
+  return, so reversing renumbers the same sortie and mirroring it draws an imaginary second
+  one.
 
 ## How often a track may be flown
 
