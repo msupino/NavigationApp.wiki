@@ -302,32 +302,12 @@ Images live in `docs/atsdep-img/`; bounds are the `atsdep_overlay` field in
 `data/airfields.json`. Like the other plates it is **mutually exclusive** with them — turning
 it on turns the showing plate off.
 
-## ATS routes chart (enroute)
+## ATS routes chart
 
-Toggle **ATS routes chart**, under its own **Enroute charts** frame, to lay the CAA's
-**ENR 6.1** sheet on the map: the ATS routes, their levels, designators and the communication
-facilities panel. Amendment **2/25**, effective **02 OCT 25**.
-
-It is the only *national* sheet among the overlays, and it behaves differently from the
-plates in two ways that follow from that:
-
-- **It is not in the plates' mutual exclusion.** It is the enroute picture a plate is read
-  against, so it stays on while you switch plates underneath it.
-- **It is reprojected, not placed as printed.** The CAA sheet is drawn on a conformal conic
-  projection: measured on the paper, a degree of longitude takes 92.7 pt at the top edge and
-  96.6 pt at the bottom, tracking cos(latitude). Web Mercator does the opposite. Laid down as
-  printed it reads about **4 km out at the corners**, so `scripts/warp-ats-chart.py` rebuilds
-  it in Web Mercator from the sheet's own graticule — meridians are straight lines meeting at
-  the cone's apex, parallels are circles about that apex, and a position is where the two
-  cross. Measured against the drawn graticule afterwards, it lands within about **0.25 km**.
-
-Only the box the sheet labels on all four sides is shipped, so nothing is extrapolated past
-the outermost tick. The legend panels and the N134 / L53 inset enlargements are inside that
-box on the paper, so they come along and sit over the sea and Sinai — cropping them would
-mean inventing chart.
-
-The image is `docs/ats-img/ats-routes.png`; its bounds and amendment are
-`data/ats-chart.json`. The shared **Plate opacity** slider drives it too.
+Moved: the CAA's ENR 6.1 sheet is a **chart**, not an overlay drawn on one, so it lives in the
+**Layer** picker with CVFR, Low Alt and the rest — see
+[Map Layers](Map-Layers#ats-routes-enr-61). To read it over another chart, pick it there and
+set **Base map** in Display to what you want underneath.
 
 ## Aligning overlays (`?align=1`)
 
