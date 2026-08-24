@@ -78,16 +78,25 @@ A leg with **no altitude** is flown level for timing, and drawn dashed on the pr
 Where the sortie turns for home. NavAid needs to know because an out-and-back is **one
 flight** — and above all because that is how it is **filed**.
 
-- **It works it out** when a leg flies back down a track already flown — the first such leg
-  *is* the turn, and everything from there on is the return.
+- **The route proves it** when a leg flies back down a track already flown — the first such
+  leg *is* the turn, and everything from there on is the return. On `A → B → A` the route
+  turns at **B** and nowhere else, so there is nothing to choose: the inspector on B says
+  *"↻ Turning point — the route doubles back here"* and offers no button, and every other
+  waypoint on that route says where the turn is. **A proven turn cannot be moved or
+  cleared** — clearing it would leave a route that visibly doubles back with no turn at all.
 - **You mark it** when nothing retraces. A loop repeats no leg, so the geometry has nothing
-  to say: select the far waypoint and use **↻ Mark as turning point** in its inspector. One
-  per route; marking another moves it, and pressing the marked one again clears it.
+  to say: select the far waypoint and use **↻ Mark as turning point** in its inspector. The
+  line under the button then reads *"you marked this"*, so a marked point never looks like an
+  unmarked one. One per route; marking another moves it, and pressing the marked one again
+  clears it.
 
-**The action is offered only on a route that comes home** — one whose first and last
-waypoints are the same airfield. A route that lands somewhere else has no return to separate
-from its outbound, so the button is dimmed and says so. Clearing an existing mark stays
-available, so a route edited into a one-way trip is not left holding one nothing can use.
+Proof outranks a mark. A mark made while the route was a loop stops deciding anything the
+moment an edit makes the route double back — the retraced leg does.
+
+**The mark is offered only on a route that comes home** — one whose first and last waypoints
+are the same airfield. A route that lands somewhere else has no return to separate from its
+outbound, so the button is dimmed and says so. Clearing an existing mark stays available, so
+a route edited into a one-way trip is not left holding one nothing can use.
 
 ### Filing an out-and-back
 
@@ -123,9 +132,11 @@ half its legs hidden by a filter nobody chose. **Clear map** puts the stored cho
 
 A turning point also changes two other things on the map:
 
-- **No automatic frequency change is seeded there.** The far point is often a real
-  comm-change point, but you leave on the frequency you arrived on, so the callout would be a
-  radio call you never make. Add one by hand if you do have a call to make.
+- **No frequency change is called there — and none can be added.** The far point is often a
+  real comm-change point, but you leave on the frequency you arrived on, so the callout would
+  be a radio call you never make. None is seeded, **Add frequency change** is dimmed with
+  that reason on it, and the `Z` key adds nothing. Dimmed rather than removed: a control that
+  vanishes moves every button under it, including the one being pressed.
 - **Reverse route and show-return-path are switched off.** The route already contains its
   return, so reversing renumbers the same sortie and mirroring it draws an imaginary second
   one.
@@ -149,23 +160,6 @@ The route builder holds you to it in the two places a route grows:
 
 Routes saved before this rule still load and draw: the limit is on building, not on what the
 app will open.
-
-A turning point also changes three other things:
-
-- **No automatic frequency change is seeded there.** The far point is often a
-  real comm-change point, but you leave on the frequency you arrived on, so the
-  callout would be a radio call you never make. Add one by hand if you do have
-  a call to make.
-- **The cumulative clock restarts** at the turn on the map. After the turn what
-  matters is how long until you are back. The filed plan keeps running totals —
-  a filing desk wants the whole sortie.
-- **Reverse route and show-return-path are switched off.** The route already
-  contains its return, so reversing renumbers the same sortie and mirroring it
-  draws an imaginary second one.
-
-It also names things: a loop saved as `LLHZ → LLHZ` tells you nothing, so the
-turn goes into the suggested route name and into every exported filename —
-`LLHZ-via-Tel-Yona`.
 
 ## See also
 

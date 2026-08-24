@@ -31,7 +31,7 @@ These callouts are saved inside `navaid.route` as note entries tagged with `cc`,
 A callout marks a radio call you actually make, so two cases stay silent:
 
 - **The frequency is already in effect** from an earlier point on the route — however many waypoints back that was. Crossing another point served by the same station calls for nothing on the radio. A callout you hand-edited counts as what is in effect, exactly as it reads on screen; suppressing one by hand hides the note, not the frequency, so later points still compare against it.
-- **The [turning point](Route-and-Legs#turning-point)** — you leave on the frequency you arrived on. Add one by hand if you do have a call to make there.
+- **The [turning point](Route-and-Legs#turning-point)** — you leave on the frequency you arrived on, so none is seeded and none can be added there: **Add frequency change** is dimmed with that reason on it, and `Z` does nothing.
 
 ## Inspector
 
