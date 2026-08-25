@@ -44,7 +44,8 @@ With no route on the map, clicking a chart point (nav waypoint, airfield, VOR) *
 
 ## Airfield: density altitude
 
-Under **Elevation**, an airfield shows the **density altitude** — what the aeroplane thinks
+Inside the **Weather** box — above the METAR it reads from, and above the satellite
+thumbnail — an airfield shows the **density altitude** — what the aeroplane thinks
 the field elevation is once temperature and pressure are counted. On a hot afternoon at
 Haifa, Megiddo or Masada the air is thin enough that the takeoff roll stops resembling the
 number in the book, and nothing in an elevation figure says so. The value turns red once it
@@ -72,7 +73,38 @@ With neither an observation nor a forecast the row shows `—` and says *no temp
 available*, rather than quietly computing a standard day — which would read as a measurement
 and be wrong by thousands of feet.
 
+The time slider sits **above** the figures it changes, so you cannot read an altitude for
+one hour while reaching for the control that selects another.
+
 `featureDensityAltitude` in the tuning gist removes the section entirely.
+
+## Airfield: Communication
+
+Primary, Clearance and ATIS sit in their own titled frame. On a field with all three this is
+five rows of bare numbers otherwise, which reads as a list of settings rather than as the
+radios to set.
+
+## Airspace
+
+Tapping an area of [controlled or restricted airspace](Extra-Layers#controlled--restricted-airspace)
+opens a read-only panel:
+
+| Row | What it says |
+| --- | --- |
+| **Class** | *Prohibited — closed*, *Restricted — conditional*, or *Controlled — clearance required* |
+| **Vertical limits** | Lower – upper, in feet. GND and UNL where the AIP says so |
+| **Your route** | With a route loaded: *clear of it*, *crosses it, inside its limits*, *crosses it, above the top / below the base* with the gap in feet |
+| **Activity** | Training, Military, Live fire, Parachuting… |
+| **Hours** | As printed, plus **active now / not active now** where the text decides it |
+| **Activation** | *By NOTAM*, for the areas that say so |
+| **Frequencies** | TMA sectors: the controlling position and its frequency (APP/DEP control 120.500, TMA control 119.500, secondaries) |
+| **Notes** | What the remarks column says once the schedule and activity are lifted out of it |
+| **Size / From you** | Area in nm², and distance + bearing from your position (or the map centre) |
+| **NOTAMs** | Live NOTAMs naming this area, with **Show** |
+| **Source** | The AIP section and edition it was read from |
+
+Where several areas overlap, the tap offers the smallest first — a sector inside a TMA
+inside a restricted area is usually the one you meant.
 
 ## What the inspector does *not* show
 

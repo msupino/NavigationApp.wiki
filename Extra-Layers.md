@@ -341,6 +341,58 @@ Download. It switches the right layer on, points **Show plates for** at that fie
 there; for an instrument sheet it selects that sheet rather than leaving you to find it in
 the list. A text page or a parking chart has nothing to draw, so it has no button.
 
+## Controlled & restricted airspace
+
+**Extra layers → Controlled & restricted airspace** draws 46 areas from the AIP: the 15
+prohibited areas (`LLP*`) and 22 restricted areas (`LLR*`) of **ENR 5.1**, and the nine
+Ben-Gurion TMA sectors of **ENR 2.1**. Prohibited red, restricted amber, TMA blue, each
+labelled with its identifier and vertical limits from zoom 9 up.
+
+Three different things share the layer, which is why it is not called "blocked airspace":
+
+| | Means |
+|---|---|
+| `LLP12` | **Prohibited** — closed |
+| `LLR24` | **Restricted** — conditional: published hours, an activating NOTAM, or a live-fire / parachuting window |
+| `BG TMA W` | **Controlled** — Ben-Gurion's own airspace, entered with a clearance |
+
+**The outline is only half the answer.** These boundaries are lateral: a leg that crosses
+one on the map may be thousands of feet above or below it. That is why every area is
+labelled with its limits, and why the inspector compares them against your route.
+
+### Tapping an area
+
+The [Inspector](Inspector#airspace) shows what the AIP prints beside the boundary: class in
+words, vertical limits, activity (training, live fire, parachuting…), the schedule with
+**active now / not active now** where the printed hours decide it, *Activation: by NOTAM*
+with any live NOTAMs naming the area, the area's own quoted name (*"Eilat" (LLR27)*), its
+size, its distance and bearing from you, and the AIP edition it was read from. TMA sectors
+also carry their controller's frequencies — APP/DEP control 120.500, TMA control 119.500 and
+the secondaries.
+
+With a route loaded it also says where that route stands: *clear of it*, *crosses it, inside
+its limits*, or *crosses it, below the base (4000 ft)*.
+
+**Active now is only claimed where the text decides it.** `H24`, and windows like
+`Sun 04:00 (UTCW) – Thu 19:00 (UTCW)`, are read in UTC. Anything resting on sunrise, sunset
+or the holiday calendar shows nothing rather than guessing — a confident "not active" over a
+live-fire area is the one wrong answer that matters.
+
+### Where the data comes from
+
+`docs/data/airspace.json`, built by `scripts/extract-airspace.py` from the AIP PDFs kept in
+`docs/byop-enr/`. The AIP describes a boundary the way a controller reads it out — corner
+lists, *"A circle radius 6 KM centered on…"*, *"then a clockwise arc radius 47 NM centered
+on…"* — and the script turns that into closed rings.
+
+It refuses rather than guesses: LLP20 prints no coordinates at all and is left out by name,
+and a boundary that follows a national border is reported instead of invented. Re-run it
+after an AIRAC update and bump `?v=` in `loadAirspace()`.
+
+Tunables: `defaultShowAirspace`, `airspaceProhibitedColor`, `airspaceRestrictedColor`,
+`airspaceTmaColor`, `airspaceFillAlpha`, `airspaceLineWidthPx`, `airspaceLabelMinZoom`,
+`airspaceLabelFontPx`.
+
 ## Putting a layer away (✕)
 
 Every overlay the map draws — a circuit, a CVFR sheet, an instrument chart, the ATS
