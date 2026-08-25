@@ -2,7 +2,20 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-08-24T02:55:14Z -->
+<!-- auto-changelog: last=2026-08-25T02:50:26Z -->
+
+## 2026-08-25 — merged this period _(auto-generated)_
+
+- Hold a route to one return per track ([#1859](https://github.com/msupino/NavigationApp/pull/1859))
+- Pin a real sortie that retraces three legs on one turn ([#1862](https://github.com/msupino/NavigationApp/pull/1862))
+- Say in the inspector that a point IS the turning point ([#1868](https://github.com/msupino/NavigationApp/pull/1868))
+- A turn the route proves is not the pilot's to unset (and Hebrew in the panel's register) ([#1870](https://github.com/msupino/NavigationApp/pull/1870))
+- Keep the turning-point controls still: line under the button, Add-frequency dimmed not removed ([#1874](https://github.com/msupino/NavigationApp/pull/1874))
+- Add the ATS routes chart (ENR 6.1) to Extra layers ([#1876](https://github.com/msupino/NavigationApp/pull/1876))
+- Offer the ATS sheet's reporting points as a waypoint source ([#1878](https://github.com/msupino/NavigationApp/pull/1878))
+- Let any chart be the map under the chart ([#1880](https://github.com/msupino/NavigationApp/pull/1880))
+- Put the legend back where it was after expanding it ([#1883](https://github.com/msupino/NavigationApp/pull/1883))
+- Add the IFR charts as a layer, for the fields that publish one ([#1882](https://github.com/msupino/NavigationApp/pull/1882))
 
 ## 2026-08-24 — merged this period _(auto-generated)_
 
