@@ -179,6 +179,33 @@ every other heading in the app. The distance marks are always there; the time
 marks appear only while you are moving. Same line for a real fix and for a
 simulator feed.
 
+## Traffic around you (ADS-B)
+
+**View/Set → Traffic → Show live traffic** draws the other aeroplanes being heard on
+ADS-B: an arrow pointing where each one is going, with its callsign and altitude in
+hundreds of feet beside it. Tap one for the [Inspector](Inspector) — altitude, ground
+speed, track, aircraft type, squawk and position.
+
+It only draws while a real fix is driving the map. On a planning map traffic is
+decoration and asking for it costs battery, so with no fix nothing is drawn and nothing
+is even fetched. Your own aircraft is filtered out of the feed (a second aeroplane drawn
+on top of yourself reads as traffic in your lap), and an aeroplane that stops being heard
+takes its inspector panel with it rather than leaving a stale altitude on screen looking
+current.
+
+The switch is remembered per device and syncs like the other layer toggles.
+
+### Where the data comes from
+
+The public ADS-B aggregators send no CORS headers, so a browser cannot call them at all,
+and NavAid is a static site with nothing to proxy through. The layer therefore asks one
+endpoint that can — `trafficApiUrl` in the [Tuning Panel](Tuning-Panel), alongside
+`trafficRadiusNm` (how far around you to ask) and `trafficRefreshSec` (how often).
+
+**The layer ships off**, because that endpoint is not standing yet: a default of *on*
+would greet every pilot with *Live traffic unavailable* over an empty map. Turn it on in
+View/Set once a feed answers, or flip `defaultShowTraffic`.
+
 ## Exporting a track
 
 Each saved track has a **GPX** button in the Saved routes list that downloads it

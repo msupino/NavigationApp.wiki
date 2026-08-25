@@ -341,6 +341,14 @@ Download. It switches the right layer on, points **Show plates for** at that fie
 there; for an instrument sheet it selects that sheet rather than leaving you to find it in
 the list. A text page or a parking chart has nothing to draw, so it has no button.
 
+## Putting a layer away (✕)
+
+Every overlay the map draws — a circuit, a CVFR sheet, an instrument chart, the ATS
+plate — carries a small **✕** at its top-left corner. It turns that layer off from the
+chart itself, without going back to View/Set to find which of several tick-boxes put it
+there. It hides the whole family, not the one sheet: that is what "put this away" means
+when you are looking at it.
+
 ## Aligning overlays (`?align=1`)
 
 The airfield-plate overlays (circuit / training / CVFR / helicopter /
