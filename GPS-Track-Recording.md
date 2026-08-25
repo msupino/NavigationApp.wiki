@@ -182,29 +182,48 @@ simulator feed.
 ## Traffic around you (ADS-B)
 
 **View/Set → Traffic → Show live traffic** draws the other aeroplanes being heard on
-ADS-B: an arrow pointing where each one is going, with its callsign and altitude in
+ADS-B: a top-down aircraft, nose along its track, with its callsign and altitude in
 hundreds of feet beside it. Tap one for the [Inspector](Inspector) — altitude, ground
 speed, track, aircraft type, squawk and position.
 
-It only draws while a real fix is driving the map. On a planning map traffic is
-decoration and asking for it costs battery, so with no fix nothing is drawn and nothing
-is even fetched. Your own aircraft is filtered out of the feed (a second aeroplane drawn
-on top of yourself reads as traffic in your lap), and an aeroplane that stops being heard
-takes its inspector panel with it rather than leaving a stale altitude on screen looking
-current.
+It asks around your position when you have one — that is the traffic that matters — and
+otherwise around the middle of the map, so it works while planning too. Panning somewhere
+else asks about there. Your own aircraft is filtered out of the feed (a second aeroplane
+drawn on top of yourself reads as traffic in your lap), and an aeroplane that stops being
+heard takes its inspector panel with it rather than leaving a stale altitude on screen
+looking current.
 
 The switch is remembered per device and syncs like the other layer toggles.
 
-### Where the data comes from
+### APK only
 
-The public ADS-B aggregators send no CORS headers, so a browser cannot call them at all,
-and NavAid is a static site with nothing to proxy through. The layer therefore asks one
-endpoint that can — `trafficApiUrl` in the [Tuning Panel](Tuning-Panel), alongside
-`trafficRadiusNm` (how far around you to ask) and `trafficRefreshSec` (how often).
+The public ADS-B aggregators serve data to anyone and CORS headers to nobody: adsb.lol
+and adsb.fi answer a command-line request and fail in a browser, airplanes.live and
+adsb.one answer 403, OpenSky allows only its own origin, and the public CORS proxies
+either time out or rate-limit long before an 8-second poll. A static site has nothing to
+call.
 
-**The layer ships off**, because that endpoint is not standing yet: a default of *on*
-would greet every pilot with *Live traffic unavailable* over an empty map. Turn it on in
-View/Set once a feed answers, or flip `defaultShowTraffic`.
+The APK is not a browser. Capacitor's native HTTP makes the request in Java, where the
+same-origin rule does not apply, so the app calls the feed directly — no proxy, nothing
+hosted. **In a desktop or mobile browser the Traffic box is not shown at all**: a
+tick-box that could only ever say *Live traffic unavailable* is worse than no tick-box.
+
+`featureLiveTraffic` in the tuning gist decides whether the feature exists; it ships off.
+
+### Tuning
+
+| Key | What it does |
+|---|---|
+| `trafficApiUrl` | Where to ask. `{lat}` / `{lon}` / `{dist}` are filled in; a URL without them gets them as query parameters. Default: adsb.lol. |
+| `trafficRadiusNm` | How far around you to ask for (40 nm). |
+| `trafficRefreshSec` | How often (8 s). |
+| `trafficFailsBeforeWarn` | Failed requests in a row before saying so (3). |
+| `trafficIconPx` | Aircraft size (22 px). |
+| `trafficArrowColor` / `trafficLabelColor` | Aircraft and label colour. Magenta, not red: red on an aviation display means resolve it now, and this is information. |
+
+A single dropped request says nothing and leaves what is on the map alone. Only after
+several failures in a row, *and* with nothing on the map to look at, does it say *Live
+traffic unavailable* — with the reason in brackets.
 
 ## Exporting a track
 
