@@ -23,6 +23,14 @@ Sections collapse to a single header row when closed; opening one closes the oth
 The **Simulator** is a small ✈ icon in the toolbar footer (next to Terms /
 Privacy) that opens the [Simulator](Simulator-Connect) panel.
 
+### On a phone: the head stays put
+
+The ☰ is the only way in and out of the menus on a phone, and it used to scroll away with
+them — open Display, scroll to the bottom of a long section, and the control that closes it
+is above the top of the screen. The head row (grip, ☰, language) is now pinned to the top of
+the panel while the sections scroll underneath, and it is the **same row the closed card
+shows**, so opening the menu does not rearrange its own head.
+
 ## Edit
 
 | Control | What it does |

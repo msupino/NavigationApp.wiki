@@ -42,6 +42,38 @@ With no route on the map, clicking a chart point (nav waypoint, airfield, VOR) *
 
 > MSA here is a **planning aid built from an SRTM grid**, not a terrain-warning system.
 
+## Airfield: density altitude
+
+Under **Elevation**, an airfield shows the **density altitude** — what the aeroplane thinks
+the field elevation is once temperature and pressure are counted. On a hot afternoon at
+Haifa, Megiddo or Masada the air is thin enough that the takeoff roll stops resembling the
+number in the book, and nothing in an elevation figure says so. The value turns red once it
+is more than `daWarnAboveElevFt` (2000 ft) above the field.
+
+The arithmetic is the approximation the manuals and the E6-B teach — checkable in your head,
+which the exact barometric form is not:
+
+```
+PA  = elevation + 30 × (1013 − QNH)
+ISA = 15 − 1.98 × (PA / 1000)
+DA  = PA + 120 × (OAT − ISA)
+```
+
+Beneath it: the temperature and QNH used, in **both scales** (`33 °C · 1009 hPa · 29.80″`),
+and where they came from. Hour zero prefers the field's own **METAR** — measured there —
+and falls back to the hourly **forecast** (Open-Meteo) at fields that publish no observation,
+which is most of them.
+
+**The slider runs 24 hours ahead** (`daForecastHours`), because the useful question is rarely
+*what is it now* but *what time can I get out of here*. It re-reads the fetched hours rather
+than asking again, so scrubbing costs nothing.
+
+With neither an observation nor a forecast the row shows `—` and says *no temperature
+available*, rather than quietly computing a standard day — which would read as a measurement
+and be wrong by thousands of feet.
+
+`featureDensityAltitude` in the tuning gist removes the section entirely.
+
 ## What the inspector does *not* show
 
 - No free-text note field on a waypoint — notes are separate objects you add to the map (see [Waypoints and Notes](Waypoints-and-Notes)).

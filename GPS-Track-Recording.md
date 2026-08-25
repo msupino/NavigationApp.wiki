@@ -205,8 +205,9 @@ call.
 
 The APK is not a browser. Capacitor's native HTTP makes the request in Java, where the
 same-origin rule does not apply, so the app calls the feed directly — no proxy, nothing
-hosted. **In a desktop or mobile browser the Traffic box is not shown at all**: a
-tick-box that could only ever say *Live traffic unavailable* is worse than no tick-box.
+hosted. **In a browser the Traffic box is still there but dimmed**, with the reason on it:
+a control that vanishes between the phone and the desktop makes you wonder what else moved.
+Only `featureLiveTraffic` removes it.
 
 `featureLiveTraffic` in the tuning gist decides whether the feature exists; it ships off.
 
