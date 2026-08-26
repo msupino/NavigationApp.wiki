@@ -243,6 +243,36 @@ tan/black-outlined (weekend only), with names shown when zoomed in. The **📋 L
 bubbles** list button (Charts section) lists them; click one to zoom to it. See
 [Extra layers](Extra-Layers#lsa-bubbles-low-alt-layer).
 
+## Controlled & restricted airspace
+
+**Extra layers → Controlled & restricted airspace** draws 46 areas from the AIP — 15
+prohibited (`LLP*`), 22 restricted (`LLR*`), the nine Ben-Gurion TMA sectors and the four
+CTRs — each labelled with its vertical limits. Tapping one opens a panel that answers what
+the outline cannot: whether it is closed, conditional or controlled; whether it is **active
+now**; who to call and on what frequency; live NOTAMs naming it; and, with a route loaded,
+whether your route *crosses it inside its limits* or passes above or below.
+
+Off by default. See [Extra layers](Extra-Layers#controlled--restricted-airspace) and
+[Inspector](Inspector#airspace).
+
+## Density altitude
+
+The airfield panel's **Weather** box carries the density altitude beside the elevation it
+corrects, in red once it is more than 2 000 ft above the field — what the aeroplane thinks
+the field elevation is once temperature and pressure are counted. A slider runs **24 hours
+ahead** on the hourly forecast, because the question at Haifa in August is rarely *what is
+it now* but *what time can I get out of here*. Hour zero prefers the field's own METAR, and
+the panel names which source it used. Pressure is shown in both scales (1009 hPa · 29.80″).
+See [Inspector](Inspector#airfield-density-altitude).
+
+## Live traffic (APK)
+
+**View/Set → Traffic** draws the other aeroplanes heard on ADS-B: a top-down aircraft, nose
+along its track, with callsign and flight level beside it, and the full read-out on a tap.
+It exists in the Android app only — the public feeds refuse browser requests — so in a
+browser the switch is shown dimmed with the reason. See
+[GPS Track Recording](GPS-Track-Recording#traffic-around-you-ads-b).
+
 ## Offline map packs
 
 Beyond the passive tile cache, **⬇ Download offline maps** (Charts section, chart
