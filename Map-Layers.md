@@ -2,13 +2,14 @@
 
 # Map Layers
 
-NavAid ships seven base-map layers. Pick one with the **Layer** dropdown in the toolbar's
+NavAid ships eight base-map layers. Pick one with the **Layer** dropdown in the toolbar's
 **View/Set** section; the **Layer opacity** slider directly beneath it dims the one you
 picked, and **Base map** (Display) chooses what shows through underneath.
 
 | Layer | Source | Notes |
 | --- | --- | --- |
 | **CVFR** | flight-maps.com | Default. Israeli combined VFR chart with airspace, NAVAIDs, terrain. |
+| **CVFR (AIP)** | CAA AIP — **not** flight-maps.com | The same chart, cut from the CAA's own two CVFR sheets. Carries the leg distances, magnetic tracks and altitude flags the extracted set drops. |
 | **Navigation** | flight-maps.com | Nav-focused chart series. |
 | **Low Alt** | flight-maps.com | Low-altitude chart for ultralights. |
 | **Helicopters** | flight-maps.com | Helicopter-relevant chart. **Not offered on the live site** — see below. |
@@ -17,6 +18,45 @@ picked, and **Base map** (Display) chooses what shows through underneath.
 | **OpenStreetMap** | openstreetmap.org | OSM road / city base. |
 
 > **Helicopters is not offered on the live site.** The layer is built and works, but it is switched off in the deployed configuration (`layerEnabledHelicopters`), so it does not appear in the Layer list. Anyone running their own copy can turn it back on from the tuning gist. The helicopter *route* overlays are a separate thing and still available — see [Extra Layers](Extra-Layers#helicopter-routes).
+
+## CVFR (AIP)
+
+The CVFR chart, built here rather than downloaded. The CAA publishes it as two PDFs — AIP
+part II, northern and southern sheets — and those are **vector**, so what survives a render
+is what the paper prints. Side by side with the flight-maps.com CVFR tiles at the same zoom,
+this one carries the annotations a pilot actually flies by: leg distances, magnetic tracks,
+and the altitude flag on each leg.
+
+| | |
+| --- | --- |
+| Coverage | 29.43–33.36 N, 34.10–35.91 E |
+| Zooms | z8–13 (16.3 m/px at z13); Leaflet upscales 6 and 7 |
+| Size | 3,768 tiles, 155 MB |
+| Served from | `navaid-tiles.supino.org/CVFR-AIP/{z}/{x}/{y}.png` — ours, never flight-maps.com |
+| Built by | `scripts/build-cvfr-tiles.py` |
+
+**How it is placed.** The sheets are drawn on a conic projection: their meridians converge,
+Web Mercator's do not, and laid down as printed the corners land about 900 m out. So the
+script reads the sheet's own printed graticule, fits the cone its meridians meet at, and
+treats each parallel as a circle about that apex — the two ends of every parallel agree to
+about 1 pt in 120,000, which is the check that the shape is right. Same method as the ATS
+sheet below.
+
+**What is cropped.** Two cuts. The neat line, and then the panels the CAA prints *inside*
+it — title, notes, frequency table, legend, scale bars, and the north sheet's
+"הגדלת אזור המרכז" Tel Aviv enlargement (drawn at a different scale, over the sea off
+Netanya). Warped into place those would stand as walls of Hebrew text on Jordan and the
+Mediterranean. Cut panels become transparent, not white, so the map underneath shows
+through. Where the two sheets overlap (31°20'N–31°30'N) they blend rather than seam.
+
+Rebuilding after an amendment is one command:
+
+```bash
+python3 scripts/build-cvfr-tiles.py cvfr-north.pdf cvfr-south.pdf --out CVFR-AIP
+```
+
+The panel boxes are measured off the paper and live in the script's `PANELS` table; a
+re-issued sheet that moves them needs that table re-measured.
 
 ## ATS routes (ENR 6.1)
 

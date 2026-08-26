@@ -50,6 +50,7 @@ Below the sections you'll see live totals — **Waypoints**, **Legs**, **Distanc
 ## Map layers
 
 - **CVFR** (default) — Israeli combined VFR chart from flight-maps.com.
+- **CVFR (AIP)** — the same chart, cut from the CAA's own two vector CVFR sheets, so it keeps the leg distances, magnetic tracks and altitude flags the extracted set drops. Ours, on our own tile mirror.
 - **Navigation**, **Low Alt** — additional flight-maps.com chart series. (**Helicopters** is built but not offered on the live site; see [Map Layers](Map-Layers).)
 - **Satellite (Esri)** — World Imagery.
 - **OpenStreetMap**.
@@ -90,6 +91,8 @@ call-sign catalog plus a per-waypoint list of allowed call signs. Deleted
 callouts survive reload through route-level suppression tracking.
 
 The frequency input is validated to the 118 – 136.975 MHz band, and the **📡 Freq table** button in the Charts section opens a searchable editor for *local* frequency defaults: override any call sign's frequency (persisted in `localStorage`, applied everywhere it is used), reset a single row, or **Restore originals** to clear all overrides.
+
+**Frequencies a NOTAM changed** are applied automatically. When the FIR feed carries a NOTAM that states a new tower or clearance frequency in so many words, that frequency becomes the one NavAid offers — in the waypoint's comm-change, the Freq column, the map callouts and the airfield panel alike — and the control is **ringed red**, with the NOTAM id and the published value in its tooltip. Reset returns to the NOTAM frequency, not the superseded one. Nothing is stored: when the NOTAM leaves the feed the frequency goes back to the AIP's on its own. A NOTAM that merely mentions a frequency without stating a new one is never parsed and still raises the ⚠ pointer badge instead.
 
 See [Frequency Changes](Frequency-Changes) for the full behavior.
 

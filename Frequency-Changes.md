@@ -47,25 +47,67 @@ The frequency field is a validated numeric MHz input: it accepts 118.000 – 136
 
 In Hebrew, call-sign choices use the Hebrew label from the catalog when available.
 
-## A frequency NOTAM on an airfield
+## A frequency a NOTAM changed
 
-The airfield inspector shows a marker under Clearance/ATIS when an **active NOTAM for that
-field mentions a frequency**:
+When an active NOTAM **states a new frequency in so many words**, NavAid uses it. Not in a
+row beside the published one — in the field's own row, ringed red:
 
 ```
-Clearance   121.70  ↻
-ATIS        None
+Primary     125.60  ↻      ← ringed; title: NOTAM C1574/26 · AIP 122.20
+Clearance   118.55  ↻      ← ringed; title: NOTAM C1574/26 · AIP 121.70
+```
+
+Two rows for one frequency is two answers to one question, and the pilot has to work out
+which to call. One row, ringed, is the answer — marked as *not the published one*. The
+published value is not lost: it is in the row's tooltip, beside the NOTAM id.
+
+**It behaves like every other frequency in the app.** Type over it, reset it — and reset
+returns to the frequency in force, not the one the NOTAM superseded.
+
+**It can create a row that has none.** Haifa publishes no clearance frequency at all, so
+there is nothing to substitute into; A0685/26 installed one and the row simply appears, its
+tooltip reading `NOTAM A0685/26 · not published in the AIP`.
+
+**It follows the call sign, not the panel.** The airfield inspector is not where a pilot
+reads the frequency they are about to call — a waypoint's comm-change is, and it seeds
+itself from the airfield's call sign. So the change is applied at the call sign's template,
+and everything follows from one definition: the waypoint inspector, the Freq column, the map
+callouts, the airfield row, and every reset button among them. With C1574/26 in force, Bnei
+Dror and Deror offer 125.60, ringed, not 122.20.
+
+**Nothing is stored.** The value is computed each time the panel is drawn, so when the NOTAM
+leaves the feed the frequency returns to the AIP's on its own — no file to edit back, no
+stale number outliving the reason it was true. That is the difference between this and
+copying the number into `airfields.json`, which is what used to happen and went stale within
+weeks: A0680/26's 121.80 was replaced by A0685/26's 127.80 and only a person reading the
+feed would have known.
+
+### What is not read
+
+The parser is narrow on purpose, because a mis-parse puts a pilot on the wrong frequency.
+Each pattern must name **its service and its frequency in one match**:
+
+| NOTAM text | Read as |
+| --- | --- |
+| `NEW FREQ INSTL FOR CLEARANCE … 127.800MHZ` | clearance 127.80 |
+| `TWR FREQ TEMPO CHG TO 125.600MHZ` | tower 125.60 |
+| `CLEARANCE (CPT) FREQ CHG TO 118.550MHZ` | clearance 118.55 |
+| `TWR FREQ 122.10MHZ U/S` | nothing |
+| `CTC TWR ON 122.100MHZ FOR TAXI` | nothing |
+| `CLEARANCE FREQ 118.550MHZ NOT AVBL` | nothing |
+| `TWR FREQ CHG TO BE PUBLISHED AT A LATER DATE` | nothing |
+
+Anything not matched yields no value and keeps the older behaviour — a pointer badge that
+names the NOTAM and opens it, so you read and decide:
+
+```
 ⚠ Frequency NOTAM: C1574/26      ← opens that NOTAM
 ```
 
-**It names the NOTAM, never a frequency.** The rows above keep showing what the AIP
-publishes; nothing is read out of the NOTAM text and no value is substituted. Clicking it
-opens only that field's frequency NOTAMs.
+The badge is unaffected by any of this, and stays even when a frequency *was* read.
 
-That split is deliberate. A NOTAM frequency is true *today*, not in general — writing one
-into the dataset beside the published value would freeze a temporary claim into a file that
-means "published truth". And a mis-parse would put a pilot on the wrong frequency, which is
-worse than reading two lines of NOTAM text. So the app points; you read and decide.
+`featureNotamFreqRows` in the tuning gist turns the applied frequencies off; the badge
+remains.
 
 ## Frequency defaults table
 
