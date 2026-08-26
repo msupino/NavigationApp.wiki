@@ -2,7 +2,28 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-08-25T02:50:26Z -->
+<!-- auto-changelog: last=2026-08-26T02:56:51Z -->
+
+## 2026-08-26 — merged this period _(auto-generated)_
+
+- refresh plate designations from the CAA index ([#1886](https://github.com/msupino/NavigationApp/pull/1886))
+- Read the coordinate spellings the field plates actually use ([#1888](https://github.com/msupino/NavigationApp/pull/1888))
+- Draw the traffic around you on the moving map ([#1890](https://github.com/msupino/NavigationApp/pull/1890))
+- Put live traffic behind a gist switch ([#1892](https://github.com/msupino/NavigationApp/pull/1892))
+- Live traffic: no fix needed, read through the APK ([#1895](https://github.com/msupino/NavigationApp/pull/1895))
+- Stop crying outage over one dropped request ([#1897](https://github.com/msupino/NavigationApp/pull/1897))
+- Draw the traffic as aeroplanes, the way a traffic display does ([#1899](https://github.com/msupino/NavigationApp/pull/1899))
+- Dim the traffic switch in a browser, do not take it away ([#1901](https://github.com/msupino/NavigationApp/pull/1901))
+- Pin the menu button on a phone; scroll only the menus ([#1903](https://github.com/msupino/NavigationApp/pull/1903))
+- Review fixes: the lock the split ignored, repaints per pointer event, speech that would not stop ([#1906](https://github.com/msupino/NavigationApp/pull/1906))
+- Density altitude in the airfield panel, an hourly day ahead (#157) ([#1904](https://github.com/msupino/NavigationApp/pull/1904))
+- Airspace on the map, read from the AIP (#669) ([#1909](https://github.com/msupino/NavigationApp/pull/1909))
+- AIP drift check, and the control zones from AD 2.17 ([#1911](https://github.com/msupino/NavigationApp/pull/1911))
+- Say what the density-altitude slider moves ([#1912](https://github.com/msupino/NavigationApp/pull/1912))
+- Give a slider its own line on a phone ([#1914](https://github.com/msupino/NavigationApp/pull/1914))
+- Stop cutting the density-altitude clock in half ([#1915](https://github.com/msupino/NavigationApp/pull/1915))
+- Put the hotspot switch with the other safety switches ([#1916](https://github.com/msupino/NavigationApp/pull/1916))
+- Every airfield gets a density altitude, not just the coded ones ([#1918](https://github.com/msupino/NavigationApp/pull/1918))
 
 ## 2026-08-25 — merged this period _(auto-generated)_
 
