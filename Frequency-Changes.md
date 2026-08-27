@@ -113,8 +113,9 @@ remains.
 
 The **📡 Freq table** button in the toolbar **Charts** section opens a standalone editor for your *local* frequency defaults — handy when a station's published frequency differs from the shipped catalog.
 
-- One list, **grouped and sorted by ICAO**, and within a code by kind: the call sign first, then Clearance and ATIS. A row with no aerodrome of its own — area control, a VOR — sorts after every airport rather than in among them.
-- Columns are **Default**, **Source**, **Override**, which is the order the question comes up in: what the book says, where the value in force came from, the value.
+- One list, **grouped and sorted by ICAO**, and within a code by kind: the call sign first, then Clearance and ATIS. Each row is named for its field and its service — **Herzliya Tower**, **Herzliya Clearance** — with the ICAO underneath, the way the charts window names a field.
+- The table scrolls sideways on a narrow screen, and says so: a fade appears on whichever side still has more of it. A row with no aerodrome of its own — area control, a VOR — sorts after every airport rather than in among them.
+- Columns are **Override**, **Source**, **Default** — the value in force first, because that is what you read and what you edit, then where it came from, then what the book says it was.
 - A **search box** and an **aerodrome dropdown** beside it, the same control the NOTAM list has: every code that has rows, with its count, *All* first.
 - Type a new MHz value to override a call sign everywhere it is used on the map; overridden rows are highlighted and the override persists in `localStorage` under `navaid.commFreqOverrides`.
 - Each row has a **↻** reset, and **Restore originals** clears every override at once (call-sign, airfield Clearance/ATIS, and VOR).
@@ -133,7 +134,8 @@ A frequency a NOTAM states outright is the value **in force**, and the table sho
 | LLBG Clearance | 121.55 | AIP | 121.55 |
 
 - **Default never moves.** A NOTAM is a change in force today, not a new published default — so the column keeps what the AIP or the catalog says, and you can see what the change replaced. Where a NOTAM created the row (Haifa publishes no clearance at all) the column is blank rather than echoing the NOTAM back as if the AIP had said it.
-- **Source** says where the value in force came from: `AIP` for anything published — the aerodrome packs, the call-sign catalog, ENR 4.1 for the VORs — or `NOTAM`, with the id in its tooltip. Unlike the red ring, it survives a print or an export.
+- **Source** says where the value in force came from: `AIP` for anything published — the aerodrome packs, the call-sign catalog, ENR 4.1 for the VORs — or `NOTAM`, with the id in its tooltip. Unlike the red ring, it survives a print or an export. In Hebrew the AIP is **פמ״ת**.
+- **Clicking `NOTAM` opens that NOTAM**, and only that one. The Freq table stays open behind it, so closing the NOTAM puts you back where you were.
 - **Reset undoes your edit, not the NOTAM.** ↻ returns the row to the frequency in force, which is the NOTAM's while one is in force.
 - Nothing is stored: when the NOTAM leaves the feed the row returns to the published value on its own, and a row a NOTAM created stops existing.
 

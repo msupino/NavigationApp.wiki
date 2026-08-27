@@ -53,6 +53,26 @@ Panning or zooming by hand while following suspends it for a few seconds (`follo
 fix does not snatch the view back mid-look, then following resumes on its own. Tapping a control in
 this column is not a pan and does not suspend anything.
 
+### What following does to the zoom
+
+Two different moments, on purpose:
+
+- **The first fix** — the moment Location or Record finds you — and **turning follow on** both
+  re-frame the view: the zoom is clamped into a band you can fly with.
+  The band depends on where the aeroplane is — **12–15 inside a control zone**, **10–14
+  everywhere else** — because in a CTR the questions are close-in ones (which reporting point,
+  which runway, where the traffic is) and a 40-mile view answers none of them. It is a *clamp*,
+  not a setting: a zoom already inside the band is a deliberate choice about how much chart to
+  see, and is left alone. Tunable as `followZoomFloor` / `followZoomCeiling` and
+  `followZoomCtrFloor` / `followZoomCtrCeiling`.
+- **Following resuming after the grace period** does not touch the zoom at all. It re-centres
+  at whatever zoom is on screen — otherwise a pilot who zoomed in deliberately would be pulled
+  back out a second after they stopped panning, once per fix.
+
+Whether you are in a CTR is answered from the airspace geometry, not from the **airspace
+layer** being switched on: where the aeroplane is does not depend on what you have chosen to
+draw.
+
 ## Base layers
 
 CVFR (default), Navigation, Low Alt, Satellite and OpenStreetMap — plus Helicopters, which the live site does not currently offer ([why](Map-Layers)) — see [Map Layers](Map-Layers) for sources, native zoom and export quality. The aviation charts cover Israel; Satellite and OSM are worldwide.
