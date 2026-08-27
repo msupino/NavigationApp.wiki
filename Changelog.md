@@ -2,7 +2,37 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-08-26T02:56:51Z -->
+<!-- auto-changelog: last=2026-08-27T12:09:17Z -->
+
+## 2026-08-27 — merged this period _(auto-generated)_
+
+- Bump the hotspot key so the reset reaches everyone ([#1919](https://github.com/msupino/NavigationApp/pull/1919))
+- Haifa's clearance frequency, and no rows for services a field lacks ([#1921](https://github.com/msupino/NavigationApp/pull/1921))
+- Make a marked hotspot look marked ([#1923](https://github.com/msupino/NavigationApp/pull/1923))
+- The waypoint action row: order, and one meaning for the red circle ([#1926](https://github.com/msupino/NavigationApp/pull/1926))
+- One pressed style, and it is red ([#1928](https://github.com/msupino/NavigationApp/pull/1928))
+- Review: airspace retry, traffic race, a settable endpoint, and honest DA sources ([#1929](https://github.com/msupino/NavigationApp/pull/1929))
+- LLHA clearance is 127.80: the NOTAM that installed it was replaced ([#1931](https://github.com/msupino/NavigationApp/pull/1931))
+- Read the frequency a NOTAM states, and show it as its own dated row ([#1934](https://github.com/msupino/NavigationApp/pull/1934))
+- Follow the NOTAM frequency wherever the call sign is used ([#1935](https://github.com/msupino/NavigationApp/pull/1935))
+- A locked map still pans from on top of the route ([#1937](https://github.com/msupino/NavigationApp/pull/1937))
+- The outstanding punch list: pinch teleport, silent airspace failure, doc drift, four minors ([#1939](https://github.com/msupino/NavigationApp/pull/1939))
+- Review fixes: the leg-press pan fix never reached touch, and the pinch guard was backwards ([#1941](https://github.com/msupino/NavigationApp/pull/1941))
+- Re-engaging follow restores a zoom you can fly at ([#1942](https://github.com/msupino/NavigationApp/pull/1942))
+- The Freq table follows the NOTAM too ([#1944](https://github.com/msupino/NavigationApp/pull/1944))
+- A NOTAM is the value in force, not a new default ([#1946](https://github.com/msupino/NavigationApp/pull/1946))
+- One reset rule for the Freq table, and order it by ICAO ([#1947](https://github.com/msupino/NavigationApp/pull/1947))
+- A Source column on every frequency row: AIP or NOTAM ([#1949](https://github.com/msupino/NavigationApp/pull/1949))
+- The NOTAM source opens its NOTAM, and Hebrew calls the AIP פמ״ת ([#1950](https://github.com/msupino/NavigationApp/pull/1950))
+- Opening a NOTAM from the Freq table leaves the table open, and the table says when it scrolls ([#1952](https://github.com/msupino/NavigationApp/pull/1952))
+- Name each Freq table row for its field and its service ([#1953](https://github.com/msupino/NavigationApp/pull/1953))
+- Follow zoom knows whether you are in a CTR ([#1955](https://github.com/msupino/NavigationApp/pull/1955))
+- Frame the aeroplane on the first fix, not only when the switch is tapped ([#1957](https://github.com/msupino/NavigationApp/pull/1957))
+- Sync production merge history into dev ([#1960](https://github.com/msupino/NavigationApp/pull/1960))
+- Preserve production merge ancestry in dev ([#1962](https://github.com/msupino/NavigationApp/pull/1962))
+- An iPad is not a desktop: ask the pointer, not the width ([#1966](https://github.com/msupino/NavigationApp/pull/1966))
+- ios-location-permission: iOS app does not request location permission ([#1964](https://github.com/msupino/NavigationApp/pull/1964))
+- keep screen awake while NavAid is active ([#1970](https://github.com/msupino/NavigationApp/pull/1970))
 
 ## 2026-08-26 — merged this period _(auto-generated)_
 
