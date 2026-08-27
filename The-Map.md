@@ -64,7 +64,8 @@ Two different moments, on purpose:
   which runway, where the traffic is) and a 40-mile view answers none of them. It is a *clamp*,
   not a setting: a zoom already inside the band is a deliberate choice about how much chart to
   see, and is left alone. Tunable as `followZoomFloor` / `followZoomCeiling` and
-  `followZoomCtrFloor` / `followZoomCtrCeiling`.
+  `followZoomCtrFloor` / `followZoomCtrCeiling` — see [Auto zoom](Auto-Zoom) for every
+  automatic zoom in the app and the keys behind them.
 - **Following resuming after the grace period** does not touch the zoom at all. It re-centres
   at whatever zoom is on screen — otherwise a pilot who zoomed in deliberately would be pulled
   back out a second after they stopped panning, once per fix.
