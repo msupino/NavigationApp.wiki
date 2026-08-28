@@ -2,7 +2,19 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-08-27T12:09:17Z -->
+<!-- auto-changelog: last=2026-08-28T13:33:05Z -->
+
+## 2026-08-28 — merged this period _(auto-generated)_
+
+- Follow me: a live position link, with no server of ours ([#1974](https://github.com/msupino/NavigationApp/pull/1974))
+- An offline map floor, fetched on load rather than remembered ([#1977](https://github.com/msupino/NavigationApp/pull/1977))
+- Retire the flight plan's Return route picker, behind a flag ([#1973](https://github.com/msupino/NavigationApp/pull/1973))
+- Follow me: viewer boots without the gist, feed survives a dropped socket ([#1980](https://github.com/msupino/NavigationApp/pull/1980))
+- Follow me: a share that survives the app restarting ([#1983](https://github.com/msupino/NavigationApp/pull/1983))
+- Fix Follow me freshness and delivery state ([#1986](https://github.com/msupino/NavigationApp/pull/1986))
+- Fix Hebrew mobile toolbar expansion jump ([#1989](https://github.com/msupino/NavigationApp/pull/1989))
+- Fix responsive toolbar and inspector state transitions ([#1993](https://github.com/msupino/NavigationApp/pull/1993))
+- Unify compact airfield and instrument chart controls ([#2000](https://github.com/msupino/NavigationApp/pull/2000))
 
 ## 2026-08-27 — merged this period _(auto-generated)_
 
