@@ -2,7 +2,20 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-08-28T13:33:05Z -->
+<!-- auto-changelog: last=2026-08-29T08:25:35Z -->
+
+## 2026-08-29 — merged this period _(auto-generated)_
+
+- Fix follower link startup and aircraft tracking ([#2003](https://github.com/msupino/NavigationApp/pull/2003))
+- Add Python Follow Me route simulator ([#2007](https://github.com/msupino/NavigationApp/pull/2007))
+- Self-heal stale chart feeds before alerting ([#2012](https://github.com/msupino/NavigationApp/pull/2012))
+- Curve the live aircraft predictor during turns ([#2015](https://github.com/msupino/NavigationApp/pull/2015))
+- Keep Follow Me status below the toolbar ([#2010](https://github.com/msupino/NavigationApp/pull/2010))
+- Show one reload prompt per app update ([#2019](https://github.com/msupino/NavigationApp/pull/2019))
+- Fix Follow Me startup resume ([#2022](https://github.com/msupino/NavigationApp/pull/2022))
+- Fix MQTT feeder exception handling ([#2025](https://github.com/msupino/NavigationApp/pull/2025))
+- Add future NOTAMs to airfield NOTAM list ([#2028](https://github.com/msupino/NavigationApp/pull/2028))
+- Reuse the filtered NOTAM sheet for airfields ([#2030](https://github.com/msupino/NavigationApp/pull/2030))
 
 ## 2026-08-28 — merged this period _(auto-generated)_
 
