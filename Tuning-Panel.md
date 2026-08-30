@@ -48,6 +48,16 @@ Constants are grouped into collapsible sections. Each control edits one constant
 - **Weather (IMS)** — PWX overlay opacity, lat/lng offset & scale, rotation, dark-mode footer backdrop.
 - **SIGWX overlay** — map-panel opacity, lat/lng offset & scale, rotation, white-knockout (lightness + saturation), and the table-panel offset / scale / opacity.
 - **Graph legs review** — colours for the `?graphlegs=1` overlay (army airway, ATC-approval, hint-closed, one-way, ordinary), plus line width, arrowhead size and the zoom at which altitude labels appear.
+- **Follow me** — whether live-position sharing is offered (`featureFollowMe`), the public
+  relay URL, publish interval, when a feed is called stale, the follower's aircraft symbol size
+  and colour, how long a stored share may be resumed (`followMeResumeHr`, 12 h) and whether one
+  link per aircraft is kept forever (`featureFollowMePersist`). See [Follow me](Follow-Me).
+- **Offline CVFR** — `offlineAutoCvfr` (keep the whole CVFR chart on the device),
+  `offlineCvfrUnmeteredOnly`, and the zoom span stored (7–13). See [Offline and PWA](Offline-and-PWA).
+- **Live heading predictor** — the curved-track predictor used in a turn: the turn rate it
+  starts curving above and the maximum it believes, the longest arc it will draw, the
+  groundspeed below which it stays straight, how long a measured turn rate is held, and its
+  smoothing.
 - **Colors and fonts** — color pickers and font sizes for the various overlay elements.
 
 Each row offers a **number input** plus a **range slider** (or a color picker / text field / dropdown for non-numeric constants) and a **↻** button to reset that single value to its source default.

@@ -40,15 +40,23 @@ Toggle **Show NOTAMs** to overlay active NOTAMs for the Israel FIR (LLLL).
   the list modal shows the original source text.
 - **Timeline slider** (0–72 h) under the toggle scrubs which NOTAMs are active
   at a future time; the panel also shows the feed's last-update time.
-- **NOTAM list** — a full-text list button lives in the **Charts** section.
+- **NOTAM list** — a full-text list button lives in the **Charts** section. It opens sorted by
+  **relevance**: NOTAMs whose geometry touches your planned route first, then ones at your
+  departure or destination, then FIR-wide (`LLLL`), then the rest — soonest-mattering first
+  inside each band. A **Sort** dropdown offers NOTAM number, start time and end time instead.
+  Airfield names are shown beside the codes, the list includes NOTAMs that have not started
+  yet, and the sheet remembers the size you drag it to (`navaid.notamModalSize`, device-local).
+  An airfield's own NOTAMs open the same sheet, filtered.
 - **CVFR route closures** that name fixes (e.g. `BTN NEGEV-HOVAV`) are drawn as
   lines by resolving the fixes against the nav-waypoint / airfield / VOR data;
   reroute (`DIVERTED VIA …`) paths draw in a distinct colour.
 - **Border-buffer NOTAMs** (e.g. *"FM LEBANON BOUNDARY TO 8KM"*) carry no
   coordinates, so they're geocoded from an Israel border dataset
   (`data/notam-borders.json`) into a buffer polygon.
-- **Source:** autorouter (Eurocontrol EAD), refreshed daily by `notam.yml` to
-  the `notam-data` branch. Planning aid only — confirm against an official
+- **Source:** the **IAA Mobile AeroInfo** site (`brin.iaa.gov.il/MobileAeroinfo`), the
+  authoritative national source — refreshed by `notam.yml` to the `notam-data` branch. It
+  carries the domestic C-series (airfield / CVFR / UAS / airspace closures) that international
+  feeds like autorouter and FAA SWIM do not. Planning aid only — confirm against an official
   briefing.
 
 ### Which NOTAMs each chart shows
@@ -436,7 +444,7 @@ menu.
 
 ## Notes
 
-- IMS / NOAA / autorouter / Eurocontrol data is advisory and may lag; always
+- IMS / NOAA / IAA data is advisory and may lag; always
   confirm against an official briefing.
 - A scheduled monitor (`charts-monitor.yml`) checks each data feed's freshness
   and opens a tracking issue if a feed goes stale.

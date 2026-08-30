@@ -118,7 +118,7 @@ Planning aids, layered on the map. Full detail in [Extra layers](Extra-Layers).
 | Control | What it does |
 |---|---|
 | **Show SIGMET** | Overlays active SIGMET hazard areas (Israel region) + a count readout; click to decode. Mirrored from NOAA AWC. |
-| **Show NOTAMs** | Overlays active Israel-FIR NOTAMs (areas / lines / airport badges); click to read (decoded, with Raw toggle). Timeline slider scrubs by time; full list in **Charts**. Source: autorouter. |
+| **Show NOTAMs** | Overlays active Israel-FIR NOTAMs (areas / lines / airport badges); click to read (decoded, with Raw toggle). Timeline slider scrubs by time; full list in **Charts**. Source: IAA Mobile AeroInfo. |
 | **Show wind effect** | Per-leg wind arrows, route-wide wind readout, wind-triangle row in the leg inspector. Default route wind is calm (`000/0`, tunable). |
 | **Fetch wind** | Pulls forecast winds aloft and sets a per-leg wind (midpoint + altitude). |
 | **Show wind field** | Animated live winds-aloft field (~3000 ft) with altitude / time / opacity. |

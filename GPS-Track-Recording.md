@@ -179,6 +179,19 @@ every other heading in the app. The distance marks are always there; the time
 marks appear only while you are moving. Same line for a real fix and for a
 simulator feed.
 
+**In a turn the line curves.** A straight projection is a lie the moment you bank: it points
+where you were going, not where you will be. Above `livePredictorTurnMinDegSec` (0.25 °/s) and
+`livePredictorTurnMinKt` (10 kt) NavAid measures the turn rate and draws the arc you are
+actually flying, up to `livePredictorTurnMaxArcDeg` (90°). A rate beyond
+`livePredictorTurnMaxDegSec` (4 °/s) is treated as noise rather than a turn; the measured rate
+is held for `livePredictorTurnHoldSec` (6 s) so the line does not snap straight between fixes,
+and `livePredictorTurnSmoothing` damps the rest.
+
+## Sharing where you are
+
+While Location or Record is on, **Follow me** shares a live link with someone on the ground.
+See [Follow me](Follow-Me).
+
 ## Traffic around you (ADS-B)
 
 **View/Set → Traffic → Show live traffic** draws the other aeroplanes being heard on

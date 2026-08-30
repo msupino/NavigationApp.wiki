@@ -1,0 +1,134 @@
+🇮🇱 [עברית](Follow-Me-he)
+
+# Follow me (share a live position link)
+
+A link that shows someone where you are, right now, on the same chart you are flying.
+No account, no server of ours, nothing to sign up for. You share a URL; whoever opens it
+watches your aircraft move across NavAid's map until you stop.
+
+> **Planning and courtesy, not a tracking service.** The relay is a free public broker,
+> best-effort and unauthenticated. There is no history. A phone that loses signal simply
+> stops publishing, and the viewer says so rather than drawing you where you last were.
+
+## Sharing
+
+The feature is off until the gist enables it (`featureFollowMe`). When it is on:
+
+1. Turn on **Location** or **Record** — sharing a link that will never move is refused.
+2. Press **Follow me** in the toolbar, or the ⇪ button on the map (bottom right, next to
+   the follow lock — it appears only while a fix is driving the map).
+3. Type the **aircraft code** (`4X-CDE`, or whatever you like). It is required: a dot with
+   no name on it is a puzzle for whoever opens the link. Nothing verifies it.
+4. The share sheet opens on a phone; otherwise the link is copied to the clipboard.
+
+The button then reads **Stop sharing**, and the map button turns solid (◉). Press either to
+stop. Stopping clears the last position from the relay, so the link goes blank rather than
+freezing on the place you landed.
+
+The button also reports what the connection is doing: *connecting*, *reconnecting* while the
+socket is re-establishing, and *stopping* while the last position is being cleared.
+
+## Watching
+
+Opening the link shows the chart with the aircraft on it:
+
+- An **aircraft symbol** with the code beside it, nose pointing along the reported track —
+  and it stays correct when the map is rotated.
+- The **map follows every fix**. It is a live tracker, so each new position takes the centre.
+- A **banner** under the toolbar: `4X-ABC · 2001 ft · 95 kt · 007° · 32.1000, 34.8000 ·
+  Last position 3s ago`. Only what the aircraft actually sent — a missing altitude is left
+  out rather than shown as zero. It reads correctly in Hebrew, with every aviation value kept
+  left-to-right inside a right-to-left sentence.
+- **Staleness is stated, not hidden.** Past `followMeStaleSec` (30 s) the banner says the feed
+  has stopped and the aircraft fades. A map that quietly keeps drawing an aeroplane where it
+  last was is worse than one that admits it does not know.
+
+A viewer opening mid-flight sees the aircraft immediately: the last position is *retained* on
+the relay, so there is no wait for the next transmission.
+
+## A share that survives a restart
+
+The app being killed mid-flight used to kill the link — and nobody re-shares a link at
+2000 feet. The session (topic, key, aircraft code) is now kept on the device, and NavAid
+resumes it on the next start, with a toast saying so.
+
+| | |
+| --- | --- |
+| App force-quit, phone rebooted, tab reloaded | Same link, sharing resumes by itself |
+| You pressed **Stop** | Link is dead. The key is deleted with it |
+| More than `followMeResumeHr` (**12 h**) since it started | Not resumed; sharing again mints a new link |
+| A different aircraft code | Its own topic and key — the previous link's followers are not redirected to this aircraft |
+
+`featureFollowMePersist` (off) is the other end of that trade: **one link per aircraft, kept
+forever** — the kind that can live in a club WhatsApp group. Stop still stops publishing, and
+still clears the position, but the link stays valid for the next flight. It is off by default
+because a permanent link is a standing invitation to every future flight.
+
+## Who can see what
+
+| | |
+| --- | --- |
+| **The relay** | Sees encrypted bytes on an unguessable topic. It cannot read your position or your aircraft code |
+| **Anyone with the link** | Sees everything — and can also *publish* to it. The key grants both |
+| **Us** | Nothing. There is no NavAid server in this path |
+
+The position is encrypted (AES-GCM) before it leaves the aircraft. The key travels in the
+link's **fragment** — the part after `#` — which browsers never send to any server. The topic
+is 16 random bytes; the aircraft code is a label inside the encrypted payload, not part of the
+address.
+
+**Treat the link like a key, because it is one.** Share it with people, not with places.
+
+## Tunables (gist / tuning panel)
+
+| Key | Default | What it does |
+| --- | --- | --- |
+| `featureFollowMe` | `false` | Whether sharing is offered at all |
+| `featureFollowMePersist` | `false` | Keep one link per aircraft, forever |
+| `followMeResumeHr` | `12` | Hours a stored session may be resumed |
+| `followMeRateSec` | `2` | Seconds between published positions |
+| `followMeStaleSec` | `30` | When the viewer calls the feed stopped |
+| `followMeBroker` | `wss://broker.emqx.io:8084/mqtt` | The public relay |
+| `followMePlanePx` | `26` | Follower's aircraft symbol size |
+| `followMePlaneColor` | `#182839` | Follower's aircraft symbol colour |
+
+Turning `featureFollowMe` off in the gist also ends a session that is already running — a
+control that has just been hidden cannot be used to stop sharing. That only happens when the
+gist actually arrives: a failed fetch in the air never reads as "the feature was withdrawn".
+
+Stored on the device only, never synced to Drive: `navaid.followMeSession` (topic + key — a
+capability, not a setting) and `navaid.followMeCode`.
+
+## From the ground: two Python tools
+
+Both need `paho-mqtt` and `cryptography`:
+`python3 -m pip install -r scripts/requirements-follow-me.txt`
+
+**Print a feed as text** — useful for a flight log, or for checking a link really is
+publishing before blaming the phone:
+
+```bash
+./scripts/follow-me-tail.py 'https://navaid.supino.org/?follow=<id>#k=<key>'
+# 18:29:30  4X-TST   32.10000, 34.80000  2001 ft  95 kt  007°  age 2s
+./scripts/follow-me-tail.py --json '<link>' | tee flight.jsonl
+./scripts/follow-me-tail.py --once '<link>'
+```
+
+**Fly a simulated route** into a link, to see the viewer work without an aeroplane:
+
+```bash
+python3 scripts/follow-me-simulator.py                        # LLHZ → LLHA template
+python3 scripts/follow-me-simulator.py route.json --speed-kt 120
+python3 scripts/follow-me-simulator.py --speed-factor 10
+```
+
+It prints the follower URL it is publishing to. Keep that URL private — its fragment carries
+the key, which grants publishing as well as viewing.
+
+## If a follower sees nothing
+
+- **The link lost its fragment.** Chat apps sometimes truncate at `#`. Without `#k=…` there is
+  no key and nothing can be decrypted. `follow-me-tail.py` says so explicitly.
+- **The pilot stopped sharing**, or the app is not running. The banner says "waiting for a
+  position".
+- **The aircraft has no signal.** Publishing stops; the banner goes stale after 30 s.

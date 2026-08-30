@@ -59,6 +59,8 @@ The address comes from the AIP, pre-filled — not a suggestion:
 | Along published routes (טיסה בנתיבים) | `ais@iaa.gov.il` — or by telephone |
 | Cross-country (טיסת מרחב) | `fpl@iaa.gov.il`, email only |
 
+Every filed plan carries a one-line attribution — *Created using NavAid — https://navaid.supino.org — comments and feedback: navaid@supino.org* — so the desk receiving it knows what produced it and where to send a complaint about the format.
+
 You can type a different address under **Advanced**; it is remembered on that device. The published address itself is deliberately not stored as your preference, so if the AIP changes, NavAid follows it.
 
 Two things guard that override, because it decides where the plan goes:

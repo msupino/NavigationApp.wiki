@@ -238,6 +238,16 @@ for the next leg, the overhead call, altitude, drift and going off route. Below
 taxi speed the heading comes from the device compass, since a GPS course means
 nothing standing still. Full detail in [GPS track recording](GPS-Track-Recording).
 
+## Follow me
+
+While Location or Record is on, **Follow me** shares a link that shows someone where you are,
+live, on the same chart — no account and no server of ours. The position is encrypted before
+it leaves the aircraft and the key travels in the link's fragment, which browsers never send
+anywhere; the public relay carries bytes it cannot read. Whoever opens the link sees your
+aircraft with its code, altitude, speed and track, and is told plainly when the feed stops
+rather than shown a stale dot. A share now survives the app being killed mid-flight: the same
+link resumes by itself. Full detail in [Follow me](Follow-Me).
+
 ## LSA bubbles
 
 On the **Low Alt** base layer, **Show LSA bubbles** (Extra layers section)

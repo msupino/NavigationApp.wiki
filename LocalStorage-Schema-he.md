@@ -25,6 +25,11 @@
 - `navaid.*Pos`, `navaid.sec.*`, collapse/hint/search — גאומטריה ומצב UI מקומי.
 - `navaid.settingsSyncedAt`, `navaid.settingsSnapshot`,
   `navaid.settingsSnapKeys`, `navaid.syncSettings` — ניהול סנכרון.
+- `navaid.followMeSession`, `navaid.followMeCode` — הפעלת השיתוף החי (נושא, מפתח, קוד מטוס)
+  והקוד שהוקלד לאחרונה. **לעולם אינם מסונכרנים**: ההפעלה היא הרשאה לצפות במטוס הזה עכשיו, לא
+  העדפה, וסנכרון שלה היה מעמיד שני מכשירים על אותו נושא ומעביר את המפתח לכל מכשיר בחשבון. ראו
+  [עקבו אחריי](Follow-Me-he).
+- `navaid.notamModalSize` — הגודל שאליו נגרר חלון ה-NOTAM. גאומטריה מקומית למכשיר.
 - `navaid.selected`, `navaid.fpOpen`, `navaid.openChartModal` — מצב session זמני.
 
 בסנכרון הגדרות, `null` הוא tombstone של מחיקה ומפתח חסר פירושו שאין מידע.

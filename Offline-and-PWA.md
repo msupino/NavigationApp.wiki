@@ -9,14 +9,53 @@ The active navigation dataset is layer-specific (`cvfr-route-graph.json`,
 reporting points, leg altitudes, and comm-change points. Airfields and other
 fetched app assets are cached as they are used.
 
-## Offline map packs (pre-download the chart)
+## The CVFR chart is kept offline for you
 
-For CVFR, Navigation, Low Altitude, and Helicopter charts, use **Download
-offline maps** before flight. `offline-tiles.js` explicitly fills the dedicated
-`navaid-tiles-v1` cache from the CORS tile mirror. The service worker serves a
-matching `flight-maps.com/tiles/` request cache-first only when a pack exists;
-a miss goes to the network. Packs survive app-shell service-worker upgrades
-and are removed only by the explicit delete action or browser storage tools.
+The chart you fly with is no longer something to remember to download. On the live site,
+NavAid **keeps the whole CVFR chart on the device automatically** — zooms 7–13, the full
+sheet, not just the part you happened to look at. It audits what is already stored on each
+start and fetches only what is missing.
+
+- **It waits for a suitable connection.** With `offlineCvfrUnmeteredOnly` on (default), the
+  automatic transfer holds off on cellular, on a connection reporting 2G/3G, and when the
+  browser's data-saver is on. The status then reads *waiting for connection*.
+- **The route goes first.** Tiles within about 1.5 tiles of the planned route are fetched
+  before the rest of the country, keeping the low-to-high zoom order inside each group. Change
+  the route and the queue is re-prioritised around the new one — so the corridor you are about
+  to fly is complete first, even if the download is interrupted.
+- **Only on production.** PR previews, staging and local runs never start the large transfer;
+  they share the same origin and cache, and a preview must not mutate a pilot's real pack.
+  The manual button still works there.
+
+### The Offline maps sheet
+
+The **Charts** section carries a compact status button — *Offline CVFR: checking… / ready ✓ /
+⬇ Download CVFR offline — 62%*. It opens the **Offline maps** sheet, which shows tiles stored
+against tiles needed, a progress bar, and two actions:
+
+| Action | What it does |
+| --- | --- |
+| **⬇ Download missing CVFR tiles** | Fetches only what is absent, now, regardless of connection type |
+| **Clear offline CVFR** | Removes the stored chart from this device. Automatic maintenance resumes next time the app opens |
+
+Pressing the compact button while coverage is incomplete starts the download as well as
+opening the sheet.
+
+**Everything else is online only**: Navigation, Low Alt, Helicopters, ATS, Satellite and
+OpenStreetMap. One chart kept whole beats four kept partially, and CVFR is the one being
+flown.
+
+Storage lives in the dedicated `navaid-tiles-v1` cache, filled by `offline-tiles.js` from the
+CORS tile mirror. The service worker serves a matching tile request cache-first when the pack
+has it and goes to the network on a miss. Packs survive app-shell service-worker upgrades and
+are removed only by **Clear offline CVFR** or by browser storage tools.
+
+| Key | Default | |
+| --- | --- | --- |
+| `offlineAutoCvfr` | `true` | Keep the CVFR chart available offline |
+| `offlineCvfrUnmeteredOnly` | `true` | Update only on a suitable connection |
+| `offlineCvfrMinZoom` | `7` | Widest zoom stored |
+| `offlineCvfrMaxZoom` | `13` | Closest zoom stored |
 
 The app shell uses a separate versioned cache. HTML navigation is
 network-first with an offline shell fallback; versioned assets are cache-first

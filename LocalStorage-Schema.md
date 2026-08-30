@@ -31,6 +31,11 @@ human-readable map; the complete enforceable registry is
   Device-local: it is a copy of a remote file, refetched on every load.
 - `navaid.headingUp`, `navaid.gpsFollow` — the in-flight map controls
   (heading-up orientation, follow lock). Per device, like the rest of the map state.
+- `navaid.followMeSession`, `navaid.followMeCode` — the live-share session (topic, key,
+  aircraft code) and the code last typed. **Never synced**: the session is a capability to
+  watch this aircraft right now, not a preference, and syncing it would put two devices on one
+  topic and hand the key to every device on the account. See [Follow me](Follow-Me).
+- `navaid.notamModalSize` — the size the NOTAM sheet was dragged to. Device-local geometry.
 - `navaid.selected`, `navaid.fpOpen`, `navaid.openChartModal` — session-only
   restoration keys.
 
