@@ -2,7 +2,13 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-08-29T08:25:35Z -->
+<!-- auto-changelog: last=2026-08-30T07:39:51Z -->
+
+## 2026-08-30 — merged this period _(auto-generated)_
+
+- Keep CVFR automatically available offline ([#2034](https://github.com/msupino/NavigationApp/pull/2034))
+- Sort NOTAMs by flight relevance ([#2037](https://github.com/msupino/NavigationApp/pull/2037))
+- Show airfield names in NOTAM sheets ([#2040](https://github.com/msupino/NavigationApp/pull/2040))
 
 ## 2026-08-29 — merged this period _(auto-generated)_
 
