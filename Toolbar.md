@@ -15,7 +15,7 @@ Sections collapse to a single header row when closed; opening one closes the oth
 | 1 | **Edit** (✏️) | Add waypoint, Add note, Find, Reverse route, Undo, Clear map, Fit to screen, Reset all marker positions, Reset all waypoint names, Clear local store |
 | 2 | **View/Set** (👁) | Base layer + overlay toggles (nav-WP, airfields, VOR + VOR ref, waypoint names, cumulative time, drift lines, freq changes, route direction, mid-leg distance, highlight diff, keep kites inside leg, MSA, mandatory reports, snap to nearest), magnifier |
 | 3 | **Display** (👁) | Light mode (default) + sliders: label opacity, map opacity, waypoint size, leg arrow size, leg line width, drift line width |
-| 4 | **Charts** (📋) | Templates, Flight plan, Freq table, Alt pairs, Airport charts, 🌐 SIGWX charts, 🌬 Wind/temp charts, 📋 NOTAM list, 📋 LSA bubbles (Low Alt only), ⬇ Download / 🗑 Delete offline maps (chart layers only) |
+| 4 | **Charts** (📋) | Templates, Flight plan, Freq table, Alt pairs, Airport charts, 🌐 SIGWX charts, 🌬 Wind/temp charts, ⚠ SIGMET, ⚠ AIRMET, 📋 NOTAM list, 📋 LSA bubbles (Low Alt only), ⬇ Download / 🗑 Delete offline maps (chart layers only) |
 | 5 | **Export/import** (📤) | Export (JSON / GPX / PLN / FDR), Import (JSON / GPX / PLN), Saved routes (+ Sync with Google Drive), Share link, Open in Google Earth |
 | 6 | **Extra layers** (🗂) | Show NOTAMs (+ timeline), Show AIRMETs, Show wind effect + Fetch wind, Show wind field, Show wind/temp (PWX), Show SIGWX, Show LSA bubbles (Low Alt only) — see [Extra layers](Extra-Layers) |
 | 7 | **Print** (🖨) | A3 / A4 page frame, Landscape / Portrait toggle, Save PNG |
@@ -102,6 +102,8 @@ the way too.
 | **🗺️ Airport charts** | Charts modal: accordion of airfields, each expands to plates grouped by category (Approach / SID / STAR / Ground / VFR / Other). Click a plate to open the in-app PDF viewer. |
 | **🌐 SIGWX charts** | In-app viewer for the IMS significant-weather chart by valid time. |
 | **🌬 Wind/temp charts** | In-app viewer for the IMS PWX wind/temp chart by flight level + valid time. |
+| **⚠ SIGMET** | Decoded list of active international SIGMETs for the Israel region (NOAA). Appears only when one is active. |
+| **⚠ AIRMET** | Decoded list of active IMS AIRMETs for the Tel Aviv FIR — hazard, Zulu validity and raw text. Appears only when one is active; tapping an AIRMET area on the map opens the same list. See [Extra layers](Extra-Layers#airmet). |
 | **📋 NOTAM list** | Full active-NOTAM text list (decoded, with a Raw toggle). Appears once NOTAM data loads. |
 | **📋 LSA bubbles** | Lists the LSA airspace bubbles; click one to zoom to it. Only shown on the **Low Alt** layer while **Show LSA bubbles** is on. See [Extra layers](Extra-Layers#lsa-bubbles-low-alt-layer). |
 | **⬇ Download offline maps** | Pre-downloads the current chart layer's tiles (zoom 7–13) so the map works with no internet; tap again to cancel; shows progress + a stored-tile count. **🗑 Delete offline maps** removes the pack. Chart layers only (CVFR / Navigation / Low Alt, and Helicopters where it is enabled). See [Offline and PWA](Offline-and-PWA#offline-map-packs-pre-download-the-chart). |
