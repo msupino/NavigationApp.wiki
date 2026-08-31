@@ -19,9 +19,11 @@ other toolbar menu.
 
 ## SIGMET
 
-Toggle **Show SIGMET** to overlay active SIGMET hazard areas for the Israel
-region (turbulence, icing, mountain wave, volcanic ash, dust, tropical cyclone,
-thunderstorm). A corner readout shows the count; click it to decode the raw text.
+A **⚠ SIGMET** button appears in the **Charts** section whenever an international SIGMET is
+active for the Israel region (turbulence, icing, mountain wave, volcanic ash, dust, tropical
+cyclone, thunderstorm). It is hidden when there are none — most days. Pressing it opens a
+modal listing each active SIGMET's decoded text. This is a **list, not a map overlay**: the
+areas are read in the dialog, not drawn on the chart. (Israeli **AIRMETs** — a different product, issued by the IMS and drawn on the map — are a separate layer.)
 
 - **Source:** NOAA Aviation Weather Center, refreshed ~every 20 min by
   `aviation-data.yml` to the `sigmet-data` branch.
@@ -297,18 +299,6 @@ offer at all (see [Map Layers](Map-Layers)).
 
 Images live in `docs/heli-img/`; bounds are the `heli_overlay` field in
 `data/airfields.json`.
-
-## ATS departure routes
-
-Toggle **Show ATS departure routes** to overlay the field plate for leaving towards the ATS
-routes (LLHZ נספח ח׳, יציאה לנתיבי ATS).
-
-- **Coverage** — LLHZ only. It is the only airfield chart in the whole AIP that draws this;
-  everything else the AIP files under ATS is enroute material, not a field plate.
-
-Images live in `docs/atsdep-img/`; bounds are the `atsdep_overlay` field in
-`data/airfields.json`. Like the other plates it is **mutually exclusive** with them — turning
-it on turns the showing plate off.
 
 ## ATS routes chart
 

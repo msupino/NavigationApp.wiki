@@ -9,7 +9,7 @@ picked, and **Base map** (Display) chooses what shows through underneath.
 | Layer | Source | Notes |
 | --- | --- | --- |
 | **CVFR** | flight-maps.com | Default. Israeli combined VFR chart with airspace, NAVAIDs, terrain. |
-| **CVFR (AIP)** | CAA AIP — **not** flight-maps.com | The same chart, cut from the CAA's own two CVFR sheets. Carries the leg distances, magnetic tracks and altitude flags the extracted set drops. |
+| **CVFR (AIP)** *(not yet released)* | CAA AIP — **not** flight-maps.com | The same chart, cut from the CAA's own two CVFR sheets. Carries the leg distances, magnetic tracks and altitude flags the extracted set drops. **In development — not in the layer picker yet.** |
 | **Navigation** | flight-maps.com | Nav-focused chart series. |
 | **Low Alt** | flight-maps.com | Low-altitude chart for ultralights. |
 | **Helicopters** | flight-maps.com | Helicopter-relevant chart. **Not offered on the live site** — see below. |
@@ -20,6 +20,10 @@ picked, and **Base map** (Display) chooses what shows through underneath.
 > **Helicopters is not offered on the live site.** The layer is built and works, but it is switched off in the deployed configuration (`layerEnabledHelicopters`), so it does not appear in the Layer list. Anyone running their own copy can turn it back on from the tuning gist. The helicopter *route* overlays are a separate thing and still available — see [Extra Layers](Extra-Layers#helicopter-routes).
 
 ## CVFR (AIP)
+
+> **Not yet in the released app.** This layer and its build script (`scripts/build-cvfr-tiles.py`)
+> live on a development branch, not on `main`; the tiles are not yet served and the layer does
+> not appear in the picker. The method below is documented ahead of release.
 
 The CVFR chart, built here rather than downloaded. The CAA publishes it as two PDFs — AIP
 part II, northern and southern sheets — and those are **vector**, so what survives a render
