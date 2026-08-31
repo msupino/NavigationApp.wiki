@@ -14,12 +14,15 @@ watches your aircraft move across NavAid's map until you stop.
 
 The feature is off until the gist enables it (`featureFollowMe`). When it is on:
 
-1. Turn on **Location** or **Record** — sharing a link that will never move is refused.
-2. Press **Follow me** in the toolbar, or the ⇪ button on the map (bottom right, next to
-   the follow lock — it appears only while a fix is driving the map).
-3. Type the **aircraft code** (`4X-CDE`, or whatever you like). It is required: a dot with
+1. Press **Follow me** in the toolbar. You can do this **on the ground, before the flight** —
+   the link copies straight away and you can send it ahead; the viewer shows "waiting for a
+   position" until you are moving. (The ⇪ button on the map is the same action, but it only
+   appears once a fix is driving the map, so pre-flight sharing is the toolbar's job.)
+2. Type the **aircraft code** (`4X-CDE`, or whatever you like). It is required: a dot with
    no name on it is a puzzle for whoever opens the link. Nothing verifies it.
-4. The share sheet opens on a phone; otherwise the link is copied to the clipboard.
+3. The share sheet opens on a phone; otherwise the link is copied to the clipboard. If nothing
+   is flowing yet, the confirmation says so — *positions start once Location or Record is on*.
+4. Turn on **Location** or **Record** when you are ready; publishing begins with the first fix.
 
 The button then reads **Stop sharing**, and the map button turns solid (◉). Press either to
 stop. Stopping clears the last position from the relay, so the link goes blank rather than

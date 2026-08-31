@@ -31,6 +31,11 @@ is above the top of the screen. The head row (grip, ☰, language) is now pinned
 the panel while the sections scroll underneath, and it is the **same row the closed card
 shows**, so opening the menu does not rearrange its own head.
 
+**Tapping the map closes the menu.** On a phone the open column covers half the chart, so a
+tap on the map dismisses it — both the open section and the whole column collapse back to the
+☰. Any map interaction counts, so starting a pan or dropping a waypoint clears the menu out of
+the way too.
+
 ## Edit
 
 | Control | What it does |
