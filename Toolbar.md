@@ -17,7 +17,7 @@ Sections collapse to a single header row when closed; opening one closes the oth
 | 3 | **Display** (👁) | Light mode (default) + sliders: label opacity, map opacity, waypoint size, leg arrow size, leg line width, drift line width |
 | 4 | **Charts** (📋) | Templates, Flight plan, Freq table, Alt pairs, Airport charts, 🌐 SIGWX charts, 🌬 Wind/temp charts, 📋 NOTAM list, 📋 LSA bubbles (Low Alt only), ⬇ Download / 🗑 Delete offline maps (chart layers only) |
 | 5 | **Export/import** (📤) | Export (JSON / GPX / PLN / FDR), Import (JSON / GPX / PLN), Saved routes (+ Sync with Google Drive), Share link, Open in Google Earth |
-| 6 | **Extra layers** (🗂) | Show SIGMET, Show NOTAMs (+ timeline), Show wind effect + Fetch wind, Show wind field, Show wind/temp (PWX), Show SIGWX, Show LSA bubbles (Low Alt only) — see [Extra layers](Extra-Layers) |
+| 6 | **Extra layers** (🗂) | Show NOTAMs (+ timeline), Show AIRMETs, Show wind effect + Fetch wind, Show wind field, Show wind/temp (PWX), Show SIGWX, Show LSA bubbles (Low Alt only) — see [Extra layers](Extra-Layers) |
 | 7 | **Print** (🖨) | A3 / A4 page frame, Landscape / Portrait toggle, Save PNG |
 
 The **Simulator** is a small ✈ icon in the toolbar footer (next to Terms /
@@ -122,7 +122,7 @@ Planning aids, layered on the map. Full detail in [Extra layers](Extra-Layers).
 
 | Control | What it does |
 |---|---|
-| **Show SIGMET** | Overlays active SIGMET hazard areas (Israel region) + a count readout; click to decode. Mirrored from NOAA AWC. |
+| **Show AIRMETs** | Overlays active IMS AIRMET hazard areas (Tel Aviv FIR: mountain obscuration, IFR, surface wind) as dotted polygons labelled by hazard. Appears only when one is active. Source: ims.gov.il. *(SIGMET is a decoded-list button in **Charts**, not a map toggle.)* |
 | **Show NOTAMs** | Overlays active Israel-FIR NOTAMs (areas / lines / airport badges); click to read (decoded, with Raw toggle). Timeline slider scrubs by time; full list in **Charts**. Source: IAA Mobile AeroInfo. |
 | **Show wind effect** | Per-leg wind arrows, route-wide wind readout, wind-triangle row in the leg inspector. Default route wind is calm (`000/0`, tunable). |
 | **Fetch wind** | Pulls forecast winds aloft and sets a per-leg wind (midpoint + altitude). |

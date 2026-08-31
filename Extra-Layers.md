@@ -12,8 +12,9 @@ Every layer is a uniform card: a **Show …** toggle on top, its controls
 them. The cards render flat in dark mode and bordered in light, matching every
 other toolbar menu.
 
-> All map-layer toggles read consistently: **Show SIGMET**, **Show NOTAMs**,
-> **Show wind effect**, **Show wind field**, **Show wind/temp**, **Show SIGWX**.
+> All map-layer toggles read consistently: **Show NOTAMs**, **Show AIRMETs**,
+> **Show wind effect**, **Show wind field**, **Show wind/temp**, **Show SIGWX**. (SIGMET is a
+> list button in **Charts**, not a map toggle.)
 
 ![Extra layers menu](img/07-extra-layers.jpg)
 
@@ -23,10 +24,31 @@ A **⚠ SIGMET** button appears in the **Charts** section whenever an internatio
 active for the Israel region (turbulence, icing, mountain wave, volcanic ash, dust, tropical
 cyclone, thunderstorm). It is hidden when there are none — most days. Pressing it opens a
 modal listing each active SIGMET's decoded text. This is a **list, not a map overlay**: the
-areas are read in the dialog, not drawn on the chart. (Israeli **AIRMETs** — a different product, issued by the IMS and drawn on the map — are a separate layer.)
+areas are read in the dialog, not drawn on the chart. (Israeli **AIRMETs** — a different product, issued by the IMS and drawn on the map — are the [AIRMET layer](#airmet) below.)
 
 - **Source:** NOAA Aviation Weather Center, refreshed ~every 20 min by
   `aviation-data.yml` to the `sigmet-data` branch.
+
+## AIRMET
+
+Toggle **Show AIRMETs** to overlay active IMS AIRMET hazard areas for the Tel Aviv FIR —
+mountain obscuration, IFR, surface wind. These are **not** in the SIGMET feed above: that
+reads NOAA, which carries international SIGMETs, not Israel's domestic AIRMETs. They come
+straight from the IMS.
+
+- **On the map** — each AIRMET is a **dotted** polygon (distinct from the SIGMET dash),
+  labelled with its hazard (e.g. `MT OBSC`), in one tunable colour (`airmetColor`). The
+  toggle appears only while at least one AIRMET is active — most days there are none.
+- **Source** — `ims.gov.il/he/aviation_data`. A browser cannot read the IMS cross-origin, so
+  a scheduled Action (`aviation-data.yml`) fetches it, parses the phenomenon, the polygon
+  (the `WI …` coordinates) and the UTC validity out of the raw ICAO text, and publishes
+  `airmet.json` to the `airmet-data` branch — the same path the SIGMET and IMS-chart feeds
+  use. Planning aid only — confirm against an official briefing.
+- **AD / WS** — the IMS also issues aerodrome (`AD WRNG`) and wind-shear (`WS WRNG`) warnings.
+  Those are point/aerodrome products, not FIR polygons, and are **not** shown on this layer;
+  the feed reads the product type from the text so they are never mislabelled as AIRMETs.
+- **Gist** — `defaultShowAirmet` sets the default; `navaid.showAirmet` remembers your choice;
+  `airmetColor` sets the area colour.
 
 ## NOTAMs
 
