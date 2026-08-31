@@ -39,6 +39,11 @@ straight from the IMS.
 - **On the map** — each AIRMET is a **dotted** polygon (distinct from the SIGMET dash),
   labelled with its hazard (e.g. `MT OBSC`), in one tunable colour (`airmetColor`). The
   toggle appears only while at least one AIRMET is active — most days there are none.
+- **Reading the text** — the hazard label is only the headline. For the validity (in Zulu),
+  the exact phenomenon and the movement (`STNR`, `WKN`, …), open the decoded text: a
+  **⚠ AIRMET** button in the **Charts** section, which appears while one is active, or a
+  **tap on the area** on the map. Both open a list of every active AIRMET's hazard, validity
+  and raw ICAO line.
 - **Source** — `ims.gov.il/he/aviation_data`. A browser cannot read the IMS cross-origin, so
   a scheduled Action (`aviation-data.yml`) fetches it, parses the phenomenon, the polygon
   (the `WI …` coordinates) and the UTC validity out of the raw ICAO text, and publishes
