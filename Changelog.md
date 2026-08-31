@@ -2,7 +2,24 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-08-30T07:39:51Z -->
+<!-- auto-changelog: last=2026-08-31T07:54:24Z -->
+
+## 2026-08-31 — merged this period _(auto-generated)_
+
+**Docs**
+- correct the NOTAM feed source (IAA Mobile AeroInfo) ([#2054](https://github.com/msupino/NavigationApp/pull/2054))
+
+**Other**
+- Add attribution to filed flight plans ([#2044](https://github.com/msupino/NavigationApp/pull/2044))
+- Keep fresh inspector clear of map controls ([#2047](https://github.com/msupino/NavigationApp/pull/2047))
+- Keep the wind field from blanking map tiles ([#2050](https://github.com/msupino/NavigationApp/pull/2050))
+- Fix pale bands from missing CVFR tiles ([#2052](https://github.com/msupino/NavigationApp/pull/2052))
+- Curve the turn predictor from a windowed slope, not the last two fixes ([#2056](https://github.com/msupino/NavigationApp/pull/2056))
+- Follow me: let the link be copied before a position is flowing ([#2058](https://github.com/msupino/NavigationApp/pull/2058))
+- Mobile: a tap on the map closes an open toolbar menu ([#2060](https://github.com/msupino/NavigationApp/pull/2060))
+- Add an AIRMET layer from the IMS Tel Aviv FIR feed ([#2062](https://github.com/msupino/NavigationApp/pull/2062))
+- Read an AIRMET's text: decoded modal from a button and a tap ([#2064](https://github.com/msupino/NavigationApp/pull/2064))
+- Repair a self-crossing AIRMET polygon from the IMS vertex order ([#2066](https://github.com/msupino/NavigationApp/pull/2066))
 
 ## 2026-08-30 — merged this period _(auto-generated)_
 
