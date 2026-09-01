@@ -27,7 +27,8 @@ modal listing each active SIGMET's decoded text. This is a **list, not a map ove
 areas are read in the dialog, not drawn on the chart. (Israeli **AIRMETs** — a different product, issued by the IMS and drawn on the map — are the [AIRMET layer](#airmet) below.)
 
 - **Source:** NOAA Aviation Weather Center, refreshed ~every 20 min by
-  `aviation-data.yml` to the `sigmet-data` branch.
+  `aviation-data.yml` to the `sigmet-data` branch. The app also re-fetches it every
+  ~10 min in-session, so a new or expired SIGMET updates without a page reload.
 
 ## AIRMET
 
@@ -48,7 +49,9 @@ straight from the IMS.
   a scheduled Action (`aviation-data.yml`) fetches it, parses the phenomenon, the polygon
   (the `WI …` coordinates) and the UTC validity out of the raw ICAO text, and publishes
   `airmet.json` to the `airmet-data` branch — the same path the SIGMET and IMS-chart feeds
-  use. Planning aid only — confirm against an official briefing.
+  use. Planning aid only — confirm against an official briefing. The app re-fetches
+  the feed every ~10 min in-session, so a newly issued AIRMET appears — and an expired
+  one drops — without a page reload.
 - **AD / WS** — the IMS also issues aerodrome (`AD WRNG`) and wind-shear (`WS WRNG`) warnings.
   Those are point/aerodrome products, not FIR polygons, and are **not** shown on this layer;
   the feed reads the product type from the text so they are never mislabelled as AIRMETs.
@@ -67,8 +70,14 @@ Toggle **Show NOTAMs** to overlay active NOTAMs for the Israel FIR (LLLL).
 - **Decoded view** — the NOTAM text is decoded from the ICAO Q-code (subject +
   condition) with abbreviations expanded to plain English; a **Raw** toggle in
   the list modal shows the original source text.
-- **Timeline slider** (0–72 h) under the toggle scrubs which NOTAMs are active
-  at a future time; the panel also shows the feed's last-update time.
+- **Look-ahead slider** (0–72 h) under the toggle scrubs which NOTAMs are active
+  at a future time — one unified slider also drives the wind-effect and wind-field
+  look-ahead. Set forward, it points at a fixed Zulu instant and **counts itself
+  back toward live as time passes** (+3 h → +2 h → … → now), snapping to live once
+  now catches up. The panel also shows the feed's last-update time.
+- **Live refresh** — the NOTAM feed is re-fetched in-app every ~10 min, so a NOTAM
+  issued or cancelled mid-session appears (or drops) on the map, in the list and in
+  the count without a page reload.
 - **NOTAM list** — a full-text list button lives in the **Charts** section. It opens sorted by
   **relevance**: NOTAMs whose geometry touches your planned route first, then ones at your
   departure or destination, then FIR-wide (`LLLL`), then the rest — soonest-mattering first
@@ -119,7 +128,10 @@ the map.
 - **Flight levels** — all published levels: **FL030, FL050, FL100, FL180**,
   sorted low→high and defaulting to **FL030**.
 - **Valid time** — auto-selected to the forecast closest to **now (Zulu)**; the
-  period is kept when you switch level.
+  period is kept when you switch level. The dropdown (shared with SIGWX) refreshes
+  live: newly published valid times are added and the auto-selection advances as
+  Zulu passes — no page reload — while a time you pick yourself is left alone, and
+  is only released if it ages out of the feed.
 - **Opacity** slider (default 60 %, ↻ reset). In dark mode a footer backdrop
   band keeps the chart's footer legible.
 - **Source:** `ims-charts.yml` (hourly) → `ims-data` branch (`pwx.json`).
