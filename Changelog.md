@@ -2,7 +2,17 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-08-31T07:54:24Z -->
+<!-- auto-changelog: last=2026-09-01T06:58:55Z -->
+
+## 2026-09-01 — merged this period _(auto-generated)_
+
+- Ask to reload once per build, not once per controllerchange ([#2067](https://github.com/msupino/NavigationApp/pull/2067))
+- Draw an AIRMET only while it is in force ([#2069](https://github.com/msupino/NavigationApp/pull/2069))
+- Hazard controls never disappear; AD/WS in the airfield weather box ([#2073](https://github.com/msupino/NavigationApp/pull/2073))
+- Toolbar: Export/Import after Extra layers, before Print ([#2076](https://github.com/msupino/NavigationApp/pull/2076))
+- AIRMET rides the shared look-ahead slider ([#2078](https://github.com/msupino/NavigationApp/pull/2078))
+- wiki-screenshots: skip boot splash, stop clipping the plan modal ([#2079](https://github.com/msupino/NavigationApp/pull/2079))
+- Review follow-ups: dedupe look-ahead time helper, deterministic og-preview tile-wait ([#2081](https://github.com/msupino/NavigationApp/pull/2081))
 
 ## 2026-08-31 — merged this period _(auto-generated)_
 
