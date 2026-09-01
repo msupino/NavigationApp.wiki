@@ -78,6 +78,29 @@ one hour while reaching for the control that selects another.
 
 `featureDensityAltitude` in the tuning gist removes the section entirely.
 
+## Airfield: weather (METAR / TAF)
+
+Below the density altitude, an ICAO-coded field shows its live **METAR** and **TAF**,
+decoded into plain language — wind, visibility, weather, cloud, temperature and QNH (both
+hPa and inches). A **Show raw** toggle swaps the decode for the original coded report;
+**Show decoded** switches back. The TAF reads one line per forecast period, with the change
+indicators spelled out — **From** (FM), **Becoming** (BECMG) and **Temporary** (TEMPO); a
+period that changes only wind or cloud omits an empty visibility rather than printing a bare
+"Vis". The **↻** button re-fetches, bypassing the cache.
+
+- **Read aloud** — each report has its own **🔊** button: one on the METAR, one on the TAF,
+  so you can hear just the one you want. It speaks on demand — independent of the in-flight
+  voice alerts — always in an **English** voice (the decode is English), and reads whatever
+  the panel is showing: the decoded text, or the raw code with the raw toggle on. Only one
+  speaks at a time; pressing the speaking button, refreshing, or flipping the raw/decoded
+  toggle stops it. Where the device has no speech engine the buttons are dimmed, not hidden.
+- **AD / WS warnings** — aerodrome (`AD WRNG`) and wind-shear (`WS WRNG`) warnings the IMS
+  publishes for the field are listed here too, or **None** when none is in force.
+
+**Source:** the METAR/TAF feed is published to the `wx-data` branch (NOAA AWC), with a
+same-origin `data/wx.json` offline fallback. A field with no ICAO code — and so no METAR —
+still shows its density altitude.
+
 ## Airfield: Communication
 
 Primary, Clearance and ATIS sit in their own titled frame. On a field with all three this is
