@@ -2,7 +2,21 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-09-01T06:58:55Z -->
+<!-- auto-changelog: last=2026-09-02T02:47:52Z -->
+
+## 2026-09-02 — merged this period _(auto-generated)_
+
+- Read the airfield METAR/TAF aloud from the inspector ([#2083](https://github.com/msupino/NavigationApp/pull/2083))
+- TAF decode: expand BECMG/TEMPO, drop empty visibility ([#2085](https://github.com/msupino/NavigationApp/pull/2085))
+- AD/WS weather label: RTL in Hebrew (stop forcing LTR) ([#2087](https://github.com/msupino/NavigationApp/pull/2087))
+- METAR readability: 'Temperature', speak QNH as digits ([#2089](https://github.com/msupino/NavigationApp/pull/2089))
+- wx decode: spell out truncated words + expand units for speech ([#2091](https://github.com/msupino/NavigationApp/pull/2091))
+- wx decode: label the cloud segment 'Clouds' ([#2093](https://github.com/msupino/NavigationApp/pull/2093))
+- wx decode: show SM unit on a '6+' visibility ([#2095](https://github.com/msupino/NavigationApp/pull/2095))
+- Weather source: IAA MobileAeroinfo primary (native metric), AWC fallback ([#2097](https://github.com/msupino/NavigationApp/pull/2097))
+- iaa weather: decode &#39; so row ids match (use IAA, not AWC fallback) ([#2098](https://github.com/msupino/NavigationApp/pull/2098))
+- log IAA weather detail pages (temporary) ([#2100](https://github.com/msupino/NavigationApp/pull/2100))
+- iaa weather: add &mode=weather to detail URL (unblock Imperva) ([#2102](https://github.com/msupino/NavigationApp/pull/2102))
 
 ## 2026-09-01 — merged this period _(auto-generated)_
 
