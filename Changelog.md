@@ -2,7 +2,12 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-09-02T02:47:52Z -->
+<!-- auto-changelog: last=2026-09-02T06:37:48Z -->
+
+## 2026-09-02 — merged this period _(auto-generated)_
+
+- Weather overlays: loading banner for wind/temp + SIGWX charts ([#2104](https://github.com/msupino/NavigationApp/pull/2104))
+- Fix all ten findings from the origin/main review ([#2106](https://github.com/msupino/NavigationApp/pull/2106))
 
 ## 2026-09-02 — merged this period _(auto-generated)_
 
