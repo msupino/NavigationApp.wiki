@@ -17,6 +17,9 @@ human-readable map; the complete enforceable registry is
 - `navaid.fpl.<field>`, `navaid.aircraft`, `navaid.profileVS` — flight-plan and
   aircraft profile values. `aisEmail` is device-local because it controls the
   filing destination; the user's `replyTo` may sync.
+  The checkbox says so in place: ticking **Sync settings too** names the pilot
+  details (name, licence, phone) and aircraft profile it uploads, since "settings"
+  otherwise reads as layers and opacities.
 - `navaid.ai.*` — provider/model/key/base URL. Provider and model choices may
   sync when **Sync settings too** is enabled. API keys and the **base URL** stay
   device-local. A successful settings sync removes any API-key copy left in
