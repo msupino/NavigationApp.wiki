@@ -181,6 +181,43 @@ That frequency is a *proxy* for a controlled field, not a declaration of one —
 
 Press submit with any outstanding and it says *Confirm the checks above before submitting the plan.* and marks them.
 
+## Requesting parking at the destination
+
+Several Israeli fields require parking to be **arranged before you depart**, and the AIP names
+where to ask. When your destination is one of them, a **Request parking** button appears beside
+*Submit flight plan*.
+
+| Field | What the AIP asks for | Where |
+|---|---|---|
+| **LLHZ** Herzliya | parking over an hour, overnight or for maintenance needs the airfield manager's prior approval, arranged with the operations centre **before you leave your origin field** | `llhz.ops@iaa.gov.il`, cc `MerkazTi@iaa.gov.il` |
+| **LLHA** Haifa | the **helicopter apron G** stand, coordinated in advance by email | `mail_haifaairport@iaa.gov.il` |
+| **LLEY** Ein Yahav | parking coordination | `yonatan@arava.co.il` |
+| **LLBS** Beer Sheva | landing coordination before arrival | `Office@ayit.co.il` |
+| **LLMG** Megiddo · **LLBO** Habonim · **LLKS** Kiryat Shmona | visiting aircraft coordinate in advance | by phone with the operator |
+
+The button opens a dialog rather than jumping straight to your mail app, because the AIP asks
+for things the plan cannot know:
+
+- **Parking** — transit (over an hour), overnight, or maintenance.
+- **Expected departure from the destination** — date and time, both required. This is *not*
+  taken from the plan: when you leave again is not in it, and an overnight stay departs the
+  following day, so a prefilled date would be a guess.
+- **Refuelling** and free-text **notes**.
+
+Everything else is written from the plan you have already filled in — registration, type,
+pilot, licence, mobile, persons on board, both aerodromes and the date. The message is shown
+in full and **you can edit it**; once you do, changing the options above stops rewriting it.
+Times carry the clock they are on (`19:30 LT (16:30Z)`), since you type local and the desk
+reads Zulu.
+
+**Open in mail** hands it to your mail app; **Copy** is there for a device with no mail app
+set up. A field that publishes only a phone number opens an unaddressed draft rather than
+mailing nowhere — fill the address in, or call.
+
+> The rules and addresses are read from the AIP and shipped in `airfields.json`. Confirm
+> against the current AIP before you rely on one: aerodrome text pages are amended without
+> notice.
+
 ## If nothing opens
 
 `mailto:` fails silently on a device with no mail app set up — no error, nothing to detect. After you press submit, the dialog shows the address to use; press **Copy** and send the plan yourself.

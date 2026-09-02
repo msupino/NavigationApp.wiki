@@ -16,6 +16,14 @@ The source and validation contract is encoded in the file metadata and
 `tests/airfields-dataset.spec.js`. After a coordinate update, run
 `node scripts/sync-airfield-test-arps.js` and the airfield dataset/ARP suites.
 
+## Prior parking coordination
+
+A field the AIP requires parking to be arranged with **before departure** carries a `parking`
+object: `rule` (`over1h`, `always`, `heli` or `landing`), and the published `email` / `opsEmail`
+/ `phone` where one exists. The flight plan's **Request parking** button reads it — see
+[Submit a flight plan](Submit-Flight-Plan#requesting-parking-at-the-destination). Fields that
+ask nothing carry no `parking` key at all.
+
 ## BYOP plates
 
 `docs/byop/` is a stable public Pages URL space. Deploy keeps one copy at the
