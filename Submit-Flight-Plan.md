@@ -193,7 +193,12 @@ where to ask. When your destination is one of them, a **Request parking** button
 | **LLHA** Haifa | the **helicopter apron G** stand, coordinated in advance by email | `mail_haifaairport@iaa.gov.il` |
 | **LLEY** Ein Yahav | parking coordination | `yonatan@arava.co.il` |
 | **LLBS** Beer Sheva | landing coordination before arrival | `Office@ayit.co.il` |
-| **LLMG** Megiddo · **LLBO** Habonim · **LLKS** Kiryat Shmona | visiting aircraft coordinate in advance | by phone with the operator |
+| **LLMZ** Masada | all activity requires prior coordination; you may not enter the airfield area without arranging it **by phone** first | `Avib@ma-tamar.co.il` · 050-5969324 |
+| **LLFK** Pik | prior coordination with the operator | `HCL-PIK@MEGOLAN.ORG.IL` · 04-6969777 |
+| **LLES** Ein Shemer | landing only in coordination with the licensed operator | 050-4245652 |
+| **LLRS** Rishon | all activity requires prior coordination | 052-5040014 |
+| **LLKZ** Ktziot | names parking itself — *aircraft parking by prior arrangement* | 08-943-3600 |
+| **LLMG** Megiddo · **LLBO** Habonim · **LLKS** Kiryat Shmona | visiting aircraft coordinate in advance | 04-6528847 · 04-6391068 · 04-6943646 |
 
 The button opens a dialog rather than jumping straight to your mail app, because the AIP asks
 for things the plan cannot know:
@@ -211,8 +216,19 @@ Times carry the clock they are on (`19:30 LT (16:30Z)`), since you type local an
 reads Zulu.
 
 **Open in mail** hands it to your mail app; **Copy** is there for a device with no mail app
-set up. A field that publishes only a phone number opens an unaddressed draft rather than
-mailing nowhere — fill the address in, or call.
+set up.
+
+The button is **always offered at an aerodrome**, including one this table does not list —
+its absence would read as *nothing to arrange here*, and that is not something the dataset can
+promise (the first pass over the AIP missed five of the fields above). What it does depends on
+what the AIP publishes:
+
+- **an address** — opens the dialog described here;
+- **a phone only** — says *No email defined in AIP for \<ICAO\>* and gives you the number;
+- **neither** — says *No parking contact on file for \<ICAO\> — check the AIP*.
+
+A destination that is **not an aerodrome** dims the button instead, so it keeps its place and
+says why rather than vanishing.
 
 > The rules and addresses are read from the AIP and shipped in `airfields.json`. Confirm
 > against the current AIP before you rely on one: aerodrome text pages are amended without
