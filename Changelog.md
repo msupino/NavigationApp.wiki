@@ -2,7 +2,24 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-09-02T06:37:48Z -->
+<!-- auto-changelog: last=2026-09-03T06:40:08Z -->
+
+## 2026-09-03 — merged this period _(auto-generated)_
+
+- wx box: match the no-report state to AD/WS, and say 'No information' ([#2108](https://github.com/msupino/NavigationApp/pull/2108))
+- wx box: separate METAR / TAF / AD-WS blocks, each stating presence or absence ([#2111](https://github.com/msupino/NavigationApp/pull/2111))
+- Inspector: a header tap no longer collapses the phone bottom sheet ([#2113](https://github.com/msupino/NavigationApp/pull/2113))
+- Runways: drop LLIB 05/23, correct LLES to 10/28 (AIP audit) ([#2115](https://github.com/msupino/NavigationApp/pull/2115))
+- Flight plan: 'Request parking' button for destinations that require it ([#2117](https://github.com/msupino/NavigationApp/pull/2117))
+- aip-plate-titles: retry the CAA index instead of failing on a cold start ([#2119](https://github.com/msupino/NavigationApp/pull/2119))
+- LLHZ parking: use the coordination address the current AIP publishes ([#2121](https://github.com/msupino/NavigationApp/pull/2121))
+- Route templates: Herzliya ↔ Megiddo via Eiron ([#2124](https://github.com/msupino/NavigationApp/pull/2124))
+- Parking request: say when the AIP publishes no address ([#2123](https://github.com/msupino/NavigationApp/pull/2123))
+- Name the personal data the Drive settings sync uploads ([#2126](https://github.com/msupino/NavigationApp/pull/2126))
+- Show the Drive sync disclosure only while the opt-in is ticked ([#2129](https://github.com/msupino/NavigationApp/pull/2129))
+- Name email in the sync disclosure — replyTo is on the allowlist ([#2131](https://github.com/msupino/NavigationApp/pull/2131))
+- Stack chart modals above the inspector that opens them ([#2132](https://github.com/msupino/NavigationApp/pull/2132))
+- Zoom in the plate viewer and the satellite thumbnail ([#2133](https://github.com/msupino/NavigationApp/pull/2133))
 
 ## 2026-09-02 — merged this period _(auto-generated)_
 
