@@ -2,7 +2,14 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-09-03T06:40:08Z -->
+<!-- auto-changelog: last=2026-09-04T06:44:46Z -->
+
+## 2026-09-04 — merged this period _(auto-generated)_
+
+- Report issue times in the weather box, and inspector text zoom ([#2135](https://github.com/msupino/NavigationApp/pull/2135))
+- refresh plate designations from the CAA index ([#2138](https://github.com/msupino/NavigationApp/pull/2138))
+- Inspector: stop the read on close, and gist-gate the satellite zoom buttons ([#2139](https://github.com/msupino/NavigationApp/pull/2139))
+- Let the inspector be resized, and remember the size ([#2142](https://github.com/msupino/NavigationApp/pull/2142))
 
 ## 2026-09-03 — merged this period _(auto-generated)_
 
