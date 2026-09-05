@@ -2,7 +2,13 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-09-04T06:44:46Z -->
+<!-- auto-changelog: last=2026-09-05T06:30:34Z -->
+
+## 2026-09-05 — merged this period _(auto-generated)_
+
+- Review findings: inspector reachability, NOTAM docs, i18n scan coverage ([#2144](https://github.com/msupino/NavigationApp/pull/2144))
+- Lift three pure helpers out of showFlightPlan() ([#2147](https://github.com/msupino/NavigationApp/pull/2147))
+- Dispatch the promotion checks that are missing, not the ones we guessed ([#2148](https://github.com/msupino/NavigationApp/pull/2148))
 
 ## 2026-09-04 — merged this period _(auto-generated)_
 
