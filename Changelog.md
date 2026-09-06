@@ -2,7 +2,20 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-09-05T06:30:34Z -->
+<!-- auto-changelog: last=2026-09-06T06:39:47Z -->
+
+## 2026-09-06 — merged this period _(auto-generated)_
+
+- Move the follow-me cryptography pin past GHSA-jwv3-5hgf-82ww ([#2150](https://github.com/msupino/NavigationApp/pull/2150))
+- Fix four findings from the origin/main review ([#2152](https://github.com/msupino/NavigationApp/pull/2152))
+- Freq table comm labels, and no "undefined" in a sent email ([#2154](https://github.com/msupino/NavigationApp/pull/2154))
+- Two defects I introduced with the review fixes ([#2156](https://github.com/msupino/NavigationApp/pull/2156))
+- Stop the frequency table stacking a resize listener per re-render ([#2158](https://github.com/msupino/NavigationApp/pull/2158))
+- A NIL report is a station saying it has nothing ([#2160](https://github.com/msupino/NavigationApp/pull/2160))
+- Assert the iOS app-bound domain, and make the offline shell bilingual ([#2162](https://github.com/msupino/NavigationApp/pull/2162))
+- NIL is a report body, not a word anywhere in the text ([#2164](https://github.com/msupino/NavigationApp/pull/2164))
+- Airfield surface wind: a barb at every field, on the shared look-ahead ([#2166](https://github.com/msupino/NavigationApp/pull/2166))
+- Anchor the airfield-wind barb on its airfield, and halo it ([#2168](https://github.com/msupino/NavigationApp/pull/2168))
 
 ## 2026-09-05 — merged this period _(auto-generated)_
 
