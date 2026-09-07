@@ -2,7 +2,13 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-09-06T06:39:47Z -->
+<!-- auto-changelog: last=2026-09-07T06:48:34Z -->
+
+## 2026-09-07 — merged this period _(auto-generated)_
+
+- Hebrew: knots in Hebrew, and a runway id that keeps its colon ([#2170](https://github.com/msupino/NavigationApp/pull/2170))
+- Keep inspector content and resize controls within the screen ([#2173](https://github.com/msupino/NavigationApp/pull/2173))
+- Keep the runway-wind time on the label line ([#2175](https://github.com/msupino/NavigationApp/pull/2175))
 
 ## 2026-09-06 — merged this period _(auto-generated)_
 
