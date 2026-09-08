@@ -2,7 +2,11 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-09-07T06:48:34Z -->
+<!-- auto-changelog: last=2026-09-08T06:44:20Z -->
+
+## 2026-09-08 — merged this period _(auto-generated)_
+
+- The AIP drift job never saw the drift: tee ate the exit code ([#2178](https://github.com/msupino/NavigationApp/pull/2178))
 
 ## 2026-09-07 — merged this period _(auto-generated)_
 
