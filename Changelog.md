@@ -2,7 +2,16 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-09-08T06:44:20Z -->
+<!-- auto-changelog: last=2026-09-09T06:53:20Z -->
+
+## 2026-09-09 — merged this period _(auto-generated)_
+
+- Refresh the AIP plates the CAA amended (13 files, 4 aerodromes + 4 strips) ([#2183](https://github.com/msupino/NavigationApp/pull/2183))
+- Record what a reworked plate was derived from, so drift can tell why it differs ([#2186](https://github.com/msupino/NavigationApp/pull/2186))
+- Ship each Eilat chart once, and take the designations that exposed the duplicates ([#2188](https://github.com/msupino/NavigationApp/pull/2188))
+- Refresh the fifteen Ben Gurion charts that back no overlay ([#2190](https://github.com/msupino/NavigationApp/pull/2190))
+- Clear map takes the extra layers with it ([#2193](https://github.com/msupino/NavigationApp/pull/2193))
+- Write down what each plate IS, in the CAA's own words ([#2192](https://github.com/msupino/NavigationApp/pull/2192))
 
 ## 2026-09-08 — merged this period _(auto-generated)_
 
