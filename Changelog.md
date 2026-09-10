@@ -2,7 +2,14 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-09-09T06:53:20Z -->
+<!-- auto-changelog: last=2026-09-10T06:49:37Z -->
+
+## 2026-09-10 — merged this period _(auto-generated)_
+
+- One clock, on the map ([#2195](https://github.com/msupino/NavigationApp/pull/2195))
+- Give a note its own angle ([#2198](https://github.com/msupino/NavigationApp/pull/2198))
+- refresh plate designations from the CAA index ([#2197](https://github.com/msupino/NavigationApp/pull/2197))
+- Let the Android app actually save a file ([#2201](https://github.com/msupino/NavigationApp/pull/2201))
 
 ## 2026-09-09 — merged this period _(auto-generated)_
 
