@@ -2,7 +2,16 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-09-11T06:49:11Z -->
+<!-- auto-changelog: last=2026-09-11T12:08:03Z -->
+
+## 2026-09-11 — merged this period _(auto-generated)_
+
+- Keep a drawn route on the chart it was planned on ([#2215](https://github.com/msupino/NavigationApp/pull/2215))
+- Profile a saved route without loading it ([#2217](https://github.com/msupino/NavigationApp/pull/2217))
+- Save the profile as a picture ([#2219](https://github.com/msupino/NavigationApp/pull/2219))
+- One follow-me link per device, whatever it is called ([#2221](https://github.com/msupino/NavigationApp/pull/2221))
+- Show the altimeter's altitude on a recorded profile ([#2223](https://github.com/msupino/NavigationApp/pull/2223))
+- Two frames in the saved-route library, and a filter to pick one ([#2224](https://github.com/msupino/NavigationApp/pull/2224))
 
 ## 2026-09-11 — merged this period _(auto-generated)_
 
