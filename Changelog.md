@@ -2,7 +2,17 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-09-10T06:49:37Z -->
+<!-- auto-changelog: last=2026-09-11T06:49:11Z -->
+
+## 2026-09-11 — merged this period _(auto-generated)_
+
+- Let the look-ahead clock keep up with the clock ([#2203](https://github.com/msupino/NavigationApp/pull/2203))
+- Bump smol-toml past the malformed-document DoS ([#2204](https://github.com/msupino/NavigationApp/pull/2204))
+- Put density altitude on the same clock as everything else ([#2206](https://github.com/msupino/NavigationApp/pull/2206))
+- Take the density-altitude slider off the panel ([#2208](https://github.com/msupino/NavigationApp/pull/2208))
+- Read the runways next to the density altitude ([#2210](https://github.com/msupino/NavigationApp/pull/2210))
+- Inspector: one badge per section, a clock on the panel, a position on one line ([#2211](https://github.com/msupino/NavigationApp/pull/2211))
+- Say what the Share button shares ([#2213](https://github.com/msupino/NavigationApp/pull/2213))
 
 ## 2026-09-10 — merged this period _(auto-generated)_
 
