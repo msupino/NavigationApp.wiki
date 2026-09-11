@@ -39,6 +39,7 @@ human-readable map; the complete enforceable registry is
   watch this aircraft right now, not a preference, and syncing it would put two devices on one
   topic and hand the key to every device on the account. See [Follow me](Follow-Me).
 - `navaid.notamModalSize` — the size the NOTAM sheet was dragged to. Device-local geometry.
+- `navaid.notamSeen` — NOTAM ids this device has already been shown, with the time each was first seen, so the list can badge what is **new**. Marked on closing the sheet; entries older than `notamSeenDays` (90) are dropped. Device-local: it records what this pilot has read.
 - `navaid.routeLibraryFilter` — which half of the saved-route library is on screen
   (`all` / `route` / `gps`). A view choice made on this device while looking for something,
   not a setting worth carrying to another.

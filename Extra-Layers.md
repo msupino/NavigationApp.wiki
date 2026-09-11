@@ -85,6 +85,15 @@ Toggle **Show NOTAMs** to overlay active NOTAMs for the Israel FIR (LLLL).
   Airfield names are shown beside the codes, the list includes NOTAMs that have not started
   yet, and the sheet remembers the size you drag it to (`navaid.notamModalSize`, device-local).
   An airfield's own NOTAMs open the same sheet, filtered.
+- **New since you last looked** — the list is identical every time it opens, which makes
+  "what changed?" a re-read of the whole thing. Every NOTAM this device has already been
+  shown is remembered, so anything else is badged **NEW** and counted in the title —
+  *Active NOTAMs (LLLL) — 3 · 2 new*. The **first** look badges nothing: with nothing
+  stored, every NOTAM in the country would be new. Marking happens when you **close** the
+  sheet, not as it draws, so the badges stay readable while you read them — and everything
+  shown is marked, not only what a filter left visible. Ids are forgotten after
+  `notamSeenDays` (90). Kept in `navaid.notamSeen`, device-local and never synced: it
+  records what *you* have read, and a new phone has read nothing.
 - **CVFR route closures** that name fixes (e.g. `BTN NEGEV-HOVAV`) are drawn as
   lines by resolving the fixes against the nav-waypoint / airfield / VOR data;
   reroute (`DIVERTED VIA …`) paths draw in a distinct colour.
