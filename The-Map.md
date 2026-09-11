@@ -114,9 +114,13 @@ snaps them to the newest sheet issued at or before the chosen hour and **says wh
 rather than leaving two layers quietly disagreeing about what "+3h" means.
 
 With nothing time-dependent on screen the control goes quiet rather than disappearing — dim,
-never hidden. An open airfield panel counts, because its density altitude answers to this
-clock. On a phone the inspector is a bottom sheet that covers the map's copy, so the panel
-carries its own face of the same clock at the top; scrubbing either moves both.
+never hidden. An open airfield panel counts, because its density altitude answers to this clock.
+
+On a phone the inspector is a bottom sheet that covers the map's copy, so the panel carries its
+own face of the same clock at the top; scrubbing either moves both. It appears only when there
+is something for a clock to move — a timed layer, or a density altitude in the panel. A
+waypoint, a note or an ADS-B aircraft has nothing that answers to time, and a slider there
+would offer to change something you cannot see.
 
 `featureMapClock` withdraws it.
 

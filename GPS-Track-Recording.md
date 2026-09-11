@@ -151,11 +151,23 @@ heading from the current fix — `90 kt · 800 ft · 045°` — the same three w
 the position comes from the device GPS or a connected simulator. Its text size is
 tunable (`gpsReadoutFontPx`) for a kneeboard at arm's length.
 
+**It always fits on one line.** The toolbar is a fixed-width panel, so a line too long for it
+is not wrapped but cut — and what it loses is the tail. Instead the readout measures itself and
+drops the least useful field until it fits: the subscale setting first (it is a setting, and
+the airfield panel carries it), then the point count, then the elapsed clock. Ground speed,
+altitude and heading are the instrument and are never dropped. While recording, a wide screen
+shows all six — `128 pts · 12:34 · 104 kt · 2450 ft · 29.83″ · 045°`.
+
 ### Heading when you are not moving
 
 A GPS gives you a *course*, derived from movement, so it says nothing useful while you sit on the
 apron — and nothing at all below a walking pace. Under **3 kt** (`compassMaxKt`) NavAid falls back to
 the **device compass**, so the readout and the heading-up map still point where the nose points.
+
+A compass heading is marked with a leading tilde — **`~045°`** against a GPS course's `045°` —
+because it is where the *phone* points, not where the aircraft is going. The degree sign stays
+on either way, so the number always reads as a heading. (It used to be a trailing `m`, for
+magnetic, which beside an altitude in feet read as metres.)
 
 It only accepts an *absolute* heading — a compass reading referenced to true north, not a relative
 one that drifts — so a device without a magnetometer simply keeps the GPS course. On iOS the browser
@@ -264,8 +276,24 @@ route you are working on.
 - A **key** names each line, drawn inside the picture so the export carries it too.
 - **⤓ PNG** saves the strip as an image — the browser's download in a browser, the **system
   share sheet** in the APK — redrawn at export size with the name and figures across the top.
+- **⤢** opens it larger, over the map: 150px is enough to see the shape of a flight and not
+  enough to read it. The larger view shows whatever the panel is showing.
 
 The totals read `NM · time · max ft · flown`.
+
+### Against the plan you flew
+
+**Compare with** — above the strip — draws a saved route underneath the flown line, dashed and
+in its own colour. That is the debrief: where the climb actually finished, where the cruise sat
+low, where the descent began early.
+
+The list offers **the route on the map** first when there is one, then every saved route in the
+library. A saved plan is read the way the profile itself is read — **without loading it** — so
+the route you are working on is never replaced to answer a question about a past flight.
+
+Both lines are drawn against **absolute distance from the start**, on one scale. A flight that
+turned back early therefore *looks* short against its plan rather than being stretched to agree
+with it.
 
 ## Exporting a track
 

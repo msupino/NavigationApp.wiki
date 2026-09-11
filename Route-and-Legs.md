@@ -173,6 +173,8 @@ months ago has no wind to correct by. It is drawn as a **step**, because a leg i
 speed and changes at the waypoint — a sloped line would draw an acceleration nobody planned —
 and a leg with no speed set draws no claim at all.
 
+**⤢** opens the strip larger, over the map, showing whatever the panel is showing.
+
 A **key** names each line, and **⤓ PNG** saves the picture: the browser's download in a
 browser, the system share sheet on a phone, redrawn at export size with the route's name and
 its totals across the top.
