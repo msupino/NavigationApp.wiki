@@ -227,7 +227,8 @@ hosted. **In a browser the Traffic box is still there but dimmed**, with the rea
 a control that vanishes between the phone and the desktop makes you wonder what else moved.
 Only `featureLiveTraffic` removes it.
 
-`featureLiveTraffic` in the tuning gist decides whether the feature exists; it ships off.
+`featureLiveTraffic` in the tuning gist decides whether the feature exists. It is **on** in
+the live app — the Traffic box is there, dimmed in a browser and live in the APK.
 
 ### Tuning
 

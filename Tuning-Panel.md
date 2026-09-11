@@ -50,8 +50,11 @@ Constants are grouped into collapsible sections. Each control edits one constant
 - **Graph legs review** — colours for the `?graphlegs=1` overlay (army airway, ATC-approval, hint-closed, one-way, ordinary), plus line width, arrowhead size and the zoom at which altitude labels appear.
 - **Follow me** — whether live-position sharing is offered (`featureFollowMe`), the public
   relay URL, publish interval, when a feed is called stale, the follower's aircraft symbol size
-  and colour, how long a stored share may be resumed (`followMeResumeHr`, 12 h) and whether one
-  link per aircraft is kept forever (`featureFollowMePersist`). See [Follow me](Follow-Me).
+  and colour, how long a stored share may be resumed (`followMeResumeHr`, 12 h — only while
+  persistence is off), whether one link per **device** is kept for good (`featureFollowMePersist`,
+  on), whether the **New link** button is offered (`featureFollowMeNewLink`, on) and whether a
+  different identifier mints a different link (`followMeLinkPerName`, off).
+  See [Follow me](Follow-Me).
 - **Offline CVFR** — `offlineAutoCvfr` (keep the whole CVFR chart on the device),
   `offlineCvfrUnmeteredOnly`, and the zoom span stored (7–13). See [Offline and PWA](Offline-and-PWA).
 - **Live heading predictor** — the curved-track predictor used in a turn: the turn rate it
