@@ -12,7 +12,7 @@ watches your aircraft move across NavAid's map until you stop.
 
 ## Sharing
 
-The feature is off until the gist enables it (`featureFollowMe`). When it is on:
+Follow me is **on** in the live app.
 
 1. Press **Follow me** in the toolbar. You can do this **on the ground, before the flight** —
    the link copies straight away and you can send it ahead; the viewer shows "waiting for a
@@ -115,7 +115,9 @@ because it now outlives the flight, the stop and the name, **🔑 New link** is 
 
 ## Tunables (gist / tuning panel)
 
-| Key | Default | What it does |
+Values are what the live app runs with — the shipped defaults as amended by the tuning gist.
+
+| Key | Live value | What it does |
 | --- | --- | --- |
 | `featureFollowMe` | `true` | Whether sharing is offered at all |
 | `featureFollowMePersist` | `true` | Keep one link per device, forever. Off: a stop deletes it, and it expires after `followMeResumeHr` |
