@@ -93,6 +93,33 @@ Toggled in **View/Set**: nav waypoints, airfields, VOR stations, waypoint names,
 
 Colours, sizes and opacities are adjustable — the **Display** menu for the common ones, the [Tuning Panel](Tuning-Panel) for the rest.
 
+## The clock on the map
+
+A slider across the bottom of the chart (the top, on a phone), from **now** to **+24 h**
+(`mapClockHoursAhead`). It is the one clock: every layer that depends on time answers to it —
+NOTAM and AIRMET, the wind effect, the wind-field grid, the airfield wind barbs, and the
+density altitude in an open airfield panel. The readout names the hour it has selected, and
+**Now** returns to live.
+
+**Forward only.** There is no arguing with what the weather did yesterday; the question a
+pilot scrubs for is what it will be doing when they get there.
+
+It points at a fixed **instant**, not a rolling offset: choosing +3h at 12:00Z means 15:00Z,
+so as the real clock advances the slider walks itself back — +3h, +2h, … — and snaps to live
+when now catches up. The hour it names moves on its own at live, too, so a chart left open
+across the top of the hour does not go on naming the hour it was opened in.
+
+The weather charts cannot follow an hourly clock: they publish at 00/03/06/12/18Z. Scrubbing
+snaps them to the newest sheet issued at or before the chosen hour and **says which one**,
+rather than leaving two layers quietly disagreeing about what "+3h" means.
+
+With nothing time-dependent on screen the control goes quiet rather than disappearing — dim,
+never hidden. An open airfield panel counts, because its density altitude answers to this
+clock. On a phone the inspector is a bottom sheet that covers the map's copy, so the panel
+carries its own face of the same clock at the top; scrubbing either moves both.
+
+`featureMapClock` withdraws it.
+
 ## Around the edges
 
 - **Route summary** — legs, distance, ETE and fuel, in the legend card.

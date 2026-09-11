@@ -37,8 +37,13 @@ Both buttons are disabled when the browser has no Geolocation support.
 
 Saved tracks are stored as a **track** (a line), not a waypoint route, so a long
 flight doesn't bloat your saved-routes storage. In the Saved routes list a track
-row shows point count, distance in NM, and the date — and offers **Show / Hide**
-and **GPX** actions instead of the usual route Load / Save / Duplicate.
+row shows point count, distance in NM, and the date — and offers **Show / Hide**,
+**Profile**, **GPX** and **JSON** instead of the usual route Load / Save / Duplicate.
+
+Recordings sit in their **own frame**, under *Recordings*, separate from the saved routes
+above them — they are two kinds of thing, and a recording is never loaded over the route on
+the map. A **Show** dropdown narrows the list to one kind or the other, remembered on the
+device, for a pilot who opens the library with a season of flights in it.
 
 ## Showing a recorded track (one-at-a-time, zoom & glow)
 
@@ -239,11 +244,35 @@ A single dropped request says nothing and leaves what is on the map alone. Only 
 several failures in a row, *and* with nothing on the map to look at, does it say *Live
 traffic unavailable* — with the reason in brackets.
 
+## The profile of a recording
+
+**Profile** opens the flight underneath the row: **altitude flown** and **ground speed**
+against distance, with the terrain beneath them. It is drawn from the saved fixes alone — no
+fetch — so it answers on the ground and in flight mode, and without loading anything over the
+route you are working on.
+
+- **Altitude** is the height the receiver reported, put through the same geoid correction as
+  the live readout, so the strip agrees with what the altimeter showed rather than reading
+  ~59 ft high. A fix that reported no height leaves a gap rather than a line drawn across
+  ground that was never measured; a recording with no height at all says so.
+- **Ground speed** is derived between consecutive fixes, because a recording carries no speed
+  of its own — the exported GPX does not either. One fix landing a few metres off becomes a
+  spike of tens of knots, so the trace is averaged over a short run (`trackProfileSmoothFixes`).
+- Nothing is dashed and there is no TOC or safe-altitude line: a recording has no plan to be
+  measured against, and marking one would invent it.
+- A **key** names each line, drawn inside the picture so the export carries it too.
+- **⤓ PNG** saves the strip as an image — the browser's download in a browser, the **system
+  share sheet** in the APK — redrawn at export size with the name and figures across the top.
+
+The totals read `NM · time · max ft · flown`.
+
 ## Exporting a track
 
 Each saved track has a **GPX** button in the Saved routes list that downloads it
 as a GPX `<trk>` (track), the natural format for a flown path — with elevation
-and timestamps where recorded. See [Print and Export](Print-and-Export).
+and timestamps where recorded (in metres, as the GPX spec requires). A **JSON** button saves
+the library entry itself, which imports back. On a phone both go to the share sheet rather
+than a download. See [Print and Export](Print-and-Export).
 
 ## See also
 

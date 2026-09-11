@@ -61,6 +61,15 @@ Notes are free-standing map objects — text you place anywhere, independent of 
 
 **Editing** — select it and type; drag to move it. Fill colour and opacity come from the Display menu and the tuning keys.
 
+**Rotation** — a note is a piece of paper laid on the chart, and it has an angle of its own:
+a label that reads along a coastline, a runway or a valley. The inspector's **Rotation**
+dialer turns it in 5° steps, and that angle belongs to the note and to nothing else — turning
+the chart does not move it, and it is not the map bearing. The clickable area turns with it,
+so a rotated note is hit where it is painted. It rides along when the route is saved, in the
+JSON export and in the saved-routes library; a note left straight adds nothing to the file.
+Identification points are not offered the control, because they are aligned across their leg
+by rule.
+
 **Deleting** — the inspector's delete action while the note is selected.
 
 ### Identification points

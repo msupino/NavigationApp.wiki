@@ -95,6 +95,23 @@ Dim the top one with **Layer opacity** (View/Set) to see through it; `baseLayerO
 (default 0.7) sets how strongly the base map itself is drawn. A chart is never laid under
 itself, and only one base map is on at a time. Your choice is saved as `navaid.baseLayer`.
 
+## A drawn route pins its chart
+
+**CVFR**, **ATS** and **Low Alt** each carry their own route graph — their own waypoints,
+reporting points and names. A route drawn on one is a list of names the other two do not
+have, so with a route on screen NavAid refuses to switch between them and says which chart
+the route was planned on. The picker snaps back to where the map actually is.
+
+Everything else in the picker is scenery over the same ground — **Navigation**, **Satellite**,
+**OpenStreetMap**, the helicopter chart — and changes what is underneath rather than what the
+route means. Those are never blocked.
+
+The chart a route belongs to is remembered rather than read from the active layer, so a
+detour through Satellite cannot launder the switch; its own chart is always reachable again.
+Two escapes stay open: **clearing the route** unpins it (and a route drawn afterwards belongs
+to whichever chart you are on then), and a chart the gist withdraws can still fall back to
+CVFR — a route does not outrank a chart that is no longer in service.
+
 ## Persistence
 
 Your selection is saved in `localStorage` under `navaid.layer`. Older saved values (`Nav`, `Heli`) are migrated to the new names automatically.

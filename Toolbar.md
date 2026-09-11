@@ -114,8 +114,8 @@ the way too.
 |---|---|
 | **⬇ Export** | A format dropdown — **JSON** (NavAid route + notes), **GPX** (GPS track), **PLN** (MSFS / P3D flight plan), or **FDR** (X-Plane replay). Filename is timestamped. See [Print and Export](Print-and-Export). |
 | **⬆ Import** | Loads a route from **JSON / GPX / PLN** (dispatched by file extension). Strict schema check for JSON; file size capped at 2 MB before parsing. |
-| **💾 Saved routes** | Opens the route library to save / load / manage named routes and recorded [GPS tracks](GPS-Track-Recording). Includes **Sync with Google Drive** (when configured) — backs up the library to the user's own private Drive app-data area. See [Features](Features#google-drive-sync). |
-| **🔗 Share** | Copies a shareable URL that encodes the route in the query string (≤ 64 waypoints). |
+| **💾 Saved routes** | Opens the route library to save / load / manage named routes and recorded [GPS tracks](GPS-Track-Recording). **Saved routes** and **Recordings** are framed separately, with a **Show** dropdown to narrow to one; every entry has a **Profile** button that draws it without loading it. Includes **Sync with Google Drive** (when configured) — backs up the library to the user's own private Drive app-data area. See [Features](Features#google-drive-sync). |
+| **🔗 Share route** | Copies a shareable URL that encodes the route in the query string (≤ 64 waypoints). Named for what it shares: it sits beside **Follow me**, which shares a live position instead. |
 | **✈️ Open in Google Earth** | Saves a `.kml` flythrough tour; prompts to open Pro (KML) or Web. See [Google Earth](Google-Earth). |
 
 ## Extra layers

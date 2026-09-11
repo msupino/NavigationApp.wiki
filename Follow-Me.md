@@ -18,8 +18,11 @@ The feature is off until the gist enables it (`featureFollowMe`). When it is on:
    the link copies straight away and you can send it ahead; the viewer shows "waiting for a
    position" until you are moving. (The ⇪ button on the map is the same action, but it only
    appears once a fix is driving the map, so pre-flight sharing is the toolbar's job.)
-2. Type the **aircraft code** (`4X-CDE`, or whatever you like). It is required: a dot with
-   no name on it is a puzzle for whoever opens the link. Nothing verifies it.
+2. Type an **identifier** — an aircraft code (`4X-CDE`) is the obvious one, but a callsign or
+   a name does just as well. It is required: a dot with no name on it is a puzzle for whoever
+   opens the link. Nothing verifies it, and it is **not** part of the link's address — see
+   *One link per device* below. Spaces are stripped, so the space a phone keyboard adds after
+   autocomplete does not travel with the name.
 3. The share sheet opens on a phone; otherwise the link is copied to the clipboard. If nothing
    is flowing yet, the confirmation says so — *positions start once Location or Record is on*.
 4. Turn on **Location** or **Record** when you are ready; publishing begins with the first fix.
@@ -49,23 +52,50 @@ Opening the link shows the chart with the aircraft on it:
 A viewer opening mid-flight sees the aircraft immediately: the last position is *retained* on
 the relay, so there is no wait for the next transmission.
 
-## A share that survives a restart
+## One link per device
 
 The app being killed mid-flight used to kill the link — and nobody re-shares a link at
-2000 feet. The session (topic, key, aircraft code) is now kept on the device, and NavAid
-resumes it on the next start, with a toast saying so.
+2000 feet. The session (topic and key) is kept on the device, and NavAid resumes it on the
+next start, with a toast saying so.
+
+`featureFollowMePersist` is **on** by default, in the shipped code as well as in the gist:
+"the same link every time" cannot depend on a network fetch succeeding. So the link belongs
+to the **device**, and it is the kind that can live in a club WhatsApp group.
 
 | | |
 | --- | --- |
 | App force-quit, phone rebooted, tab reloaded | Same link, sharing resumes by itself |
-| You pressed **Stop** | Link is dead. The key is deleted with it |
-| More than `followMeResumeHr` (**12 h**) since it started | Not resumed; sharing again mints a new link |
-| A different aircraft code | Its own topic and key — the previous link's followers are not redirected to this aircraft |
+| You pressed **Stop** | Same link. Publishing stops and the last position is cleared, so the viewer goes blank — but sharing again revives that same URL |
+| A month later | Same link. `followMeResumeHr` no longer expires it while persistence is on |
+| A different identifier typed | Same link. The name is a label on the feed, not part of its address |
+| You pressed **🔑 New link** | A new topic and key. The old link stops working for everyone holding it |
+| Cleared site data, another phone, another browser profile | A new link — the session lives only on this device |
 
-`featureFollowMePersist` (off) is the other end of that trade: **one link per aircraft, kept
-forever** — the kind that can live in a club WhatsApp group. Stop still stops publishing, and
-still clears the position, but the link stays valid for the next flight. It is off by default
-because a permanent link is a standing invitation to every future flight.
+**The trade, stated plainly.** A link handed to someone keeps working for every later flight
+from that device, under any name. Stopping does not take it back and renaming does not take it
+back. **New link** is the only thing that does.
+
+## 🔑 New link
+
+Beside **Follow me**, and offered whenever this device holds a link — sharing or not, because
+thinking better of who has it usually happens on the ground.
+
+It confirms first, and the confirmation says what is actually lost rather than asking whether
+you are sure: *the link this device has been sharing stops working for everyone who has it,
+including anyone you meant to keep.*
+
+- **While sharing** — a fresh link is minted and handed straight to the share sheet or clipboard.
+- **While idle** — the stored capability is thrown away; the next share mints a new one.
+
+The identifier survives either way: it is the label, not the capability.
+
+`featureFollowMeNewLink` withdraws the button on its own — for a fleet that shares one standing
+link per aircraft and does not want it broken mid-season — without withdrawing Follow me.
+
+`followMeLinkPerName` (off) puts the identifier back inside the capability, which is how this
+worked before: a different name mints a different topic and key, so one aircraft's followers
+can never be handed the next one's flight. Note what it does **not** do — one session is stored
+per device, so returning to an earlier name mints a third link rather than recovering the first.
 
 ## Who can see what
 
@@ -80,15 +110,18 @@ link's **fragment** — the part after `#` — which browsers never send to any 
 is 16 random bytes; the aircraft code is a label inside the encrypted payload, not part of the
 address.
 
-**Treat the link like a key, because it is one.** Share it with people, not with places.
+**Treat the link like a key, because it is one.** Share it with people, not with places — and
+because it now outlives the flight, the stop and the name, **🔑 New link** is the lock change.
 
 ## Tunables (gist / tuning panel)
 
 | Key | Default | What it does |
 | --- | --- | --- |
-| `featureFollowMe` | `false` | Whether sharing is offered at all |
-| `featureFollowMePersist` | `false` | Keep one link per aircraft, forever |
-| `followMeResumeHr` | `12` | Hours a stored session may be resumed |
+| `featureFollowMe` | `true` | Whether sharing is offered at all |
+| `featureFollowMePersist` | `true` | Keep one link per device, forever. Off: a stop deletes it, and it expires after `followMeResumeHr` |
+| `featureFollowMeNewLink` | `true` | Offer the **🔑 New link** button |
+| `followMeLinkPerName` | `false` | On: a different identifier mints a different link |
+| `followMeResumeHr` | `12` | Hours a stored session may be resumed — **only while persistence is off** |
 | `followMeRateSec` | `2` | Seconds between published positions |
 | `followMeStaleSec` | `30` | When the viewer calls the feed stopped |
 | `followMeBroker` | `wss://broker.emqx.io:8084/mqtt` | The public relay |

@@ -2,12 +2,19 @@
 
 # Print and Export
 
-NavAid produces four things you might want to save or print:
+NavAid produces five things you might want to save or print:
 
 1. A **PNG of the map + route**, framed for A3 or A4.
 2. A **flight plan table**, sent to your printer / saved as PDF.
 3. A **route file (JSON / GPX / PLN / FDR)** you can re-load, share, fly in a sim, or version-control.
 4. A **Google Earth tour (KML)** you can fly through.
+5. A **profile PNG** of a saved route or a recording — see [GPS track recording](GPS-Track-Recording#the-profile-of-a-recording).
+
+> **On a phone, "download" means the share sheet.** An Android WebView has no download manager
+> behind an `<a download>`, so every export in the APK used to be swallowed silently. Files now
+> leave through one path: the browser's own download in a browser, and the **system share
+> sheet** on a native shell — which is how a file reaches Drive, mail or WhatsApp. Nothing else
+> about the formats changes. (An APK older than that release says so rather than doing nothing.)
 
 ## 1. PNG of the framed map
 

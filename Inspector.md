@@ -65,16 +65,24 @@ and where they came from. Hour zero prefers the field's own **METAR** — measur
 and falls back to the hourly **forecast** (Open-Meteo) at fields that publish no observation,
 which is most of them.
 
-**The slider runs 24 hours ahead** (`daForecastHours`), because the useful question is rarely
-*what is it now* but *what time can I get out of here*. It re-reads the fetched hours rather
-than asking again, so scrubbing costs nothing.
+**It answers to the clock on the map**, up to 24 hours ahead (`daForecastHours`), because the
+useful question is rarely *what is it now* but *what time can I get out of here*. It re-reads
+the fetched hours rather than asking again, so scrubbing costs nothing.
+
+The panel has no slider of its own. It used to, and beside a runway wind that names an hour
+without offering one to change, that read as a control of something else. Scrub the
+[map clock](The-Map#the-clock-on-the-map) — or the copy of it at the top of the panel on a
+phone — and the density altitude moves with the NOTAMs, the winds and everything else timed.
+Opening an airfield while the chart is already scrubbed forward opens on that hour.
 
 With neither an observation nor a forecast the row shows `—` and says *no temperature
 available*, rather than quietly computing a standard day — which would read as a measurement
 and be wrong by thousands of feet.
 
-The time slider sits **above** the figures it changes, so you cannot read an altitude for
-one hour while reaching for the control that selects another.
+The hour it is showing is named **above** the figure, so a density altitude is never read
+without the time it belongs to. The **runways** and the wind on each of them follow directly
+after the weather box: density altitude and head/crosswind answer one question between them —
+*can this aeroplane use this runway today* — and they used to sit a satellite photograph apart.
 
 `featureDensityAltitude` in the tuning gist removes the section entirely.
 

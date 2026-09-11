@@ -161,6 +161,25 @@ The route builder holds you to it in the two places a route grows:
 Routes saved before this rule still load and draw: the limit is on building, not on what the
 app will open.
 
+## The profile of a saved route
+
+Every route in the **Saved routes** library has a **Profile** button that draws it in place —
+**altitude** and **planned speed** against distance, with the terrain underneath — without
+loading it over the route you are working on. Checking *was that the one I planned at 3500?*
+used to cost you your working route, or a save first.
+
+Planned speed, not ground speed: it is the only speed a saved route carries, and a route saved
+months ago has no wind to correct by. It is drawn as a **step**, because a leg is flown at one
+speed and changes at the waypoint — a sloped line would draw an acceleration nobody planned —
+and a leg with no speed set draws no claim at all.
+
+A **key** names each line, and **⤓ PNG** saves the picture: the browser's download in a
+browser, the system share sheet on a phone, redrawn at export size with the route's name and
+its totals across the top.
+
+Saved routes and recordings sit in **separate frames**, with a **Show** dropdown to narrow the
+library to one or the other.
+
 ## See also
 
 - [Waypoints and Notes](Waypoints-and-Notes) · [Flight Plan](Flight-Plan) · [Inspector](Inspector) · [The Map](The-Map)
