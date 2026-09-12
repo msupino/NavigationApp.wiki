@@ -2,7 +2,23 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-09-11T12:08:03Z -->
+<!-- auto-changelog: last=2026-09-12T06:41:08Z -->
+
+## 2026-09-12 — merged this period _(auto-generated)_
+
+- Paint the two dropdowns that were still the browser's ([#2226](https://github.com/msupino/NavigationApp/pull/2226))
+- No clock on a panel with nothing timed in it ([#2227](https://github.com/msupino/NavigationApp/pull/2227))
+- Paint the frequency table's aerodrome filter too ([#2229](https://github.com/msupino/NavigationApp/pull/2229))
+- Run the suite the change can actually break ([#2230](https://github.com/msupino/NavigationApp/pull/2230))
+- Keep the live readout on one line ([#2233](https://github.com/msupino/NavigationApp/pull/2233))
+- Drop the voice-alerts spec and plan: it shipped ([#2236](https://github.com/msupino/NavigationApp/pull/2236))
+- Flown against planned, an expanded profile, and a readout that fits ([#2240](https://github.com/msupino/NavigationApp/pull/2240))
+- Say which NOTAMs are new since you last looked ([#2241](https://github.com/msupino/NavigationApp/pull/2241))
+- Delete the specs and plans whose features have shipped ([#2243](https://github.com/msupino/NavigationApp/pull/2243))
+- Stop the live readout from swapping its fields every second ([#2245](https://github.com/msupino/NavigationApp/pull/2245))
+- Keep the speed's place on the readout before the first one arrives ([#2247](https://github.com/msupino/NavigationApp/pull/2247))
+- Clear map takes the shown recorded track with it ([#2249](https://github.com/msupino/NavigationApp/pull/2249))
+- One chrome language on the phone, and one panel at a time ([#2251](https://github.com/msupino/NavigationApp/pull/2251))
 
 ## 2026-09-11 — merged this period _(auto-generated)_
 
