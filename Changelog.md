@@ -2,7 +2,20 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-09-12T06:41:08Z -->
+<!-- auto-changelog: last=2026-09-13T06:58:38Z -->
+
+## 2026-09-13 — merged this period _(auto-generated)_
+
+- Put the map clock away while a position is live ([#2252](https://github.com/msupino/NavigationApp/pull/2252))
+- Put the follow-me icon with the in-flight group, not under the dial ([#2256](https://github.com/msupino/NavigationApp/pull/2256))
+- Option B: the phone gets a strip, a deck, a sheet and a chart that answers ([#2255](https://github.com/msupino/NavigationApp/pull/2255))
+- Deck: a running button lights its whole cell, and Follow me asks in the app ([#2259](https://github.com/msupino/NavigationApp/pull/2259))
+- Stop sharing that cannot get stuck, a deck that toggles, and a strip that fits ([#2262](https://github.com/msupino/NavigationApp/pull/2262))
+- One aeroplane per page: a viewer does not share, and the banner clears the strip ([#2264](https://github.com/msupino/NavigationApp/pull/2264))
+- A gist switch for sharing while watching, off by default ([#2266](https://github.com/msupino/NavigationApp/pull/2266))
+- Safe-area edges on iPad, and the inspector switch that had no control ([#2268](https://github.com/msupino/NavigationApp/pull/2268))
+- The point chooser obeys the rule the panel obeys ([#2270](https://github.com/msupino/NavigationApp/pull/2270))
+- Share the plan beside the position, and offer it to the viewer ([#2272](https://github.com/msupino/NavigationApp/pull/2272))
 
 ## 2026-09-12 — merged this period _(auto-generated)_
 
