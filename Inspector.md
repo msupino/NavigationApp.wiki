@@ -155,8 +155,20 @@ dragged towards.
 Recording a track, showing your location, or a connected simulator **locks the route layout**: the
 waypoints, kites, notes and comm callouts cannot be dragged. A nudge in flight rewrites the plan
 underneath the alerts that are measuring against it, and on a kneeboard the nudge is usually
-accidental. Reading the inspector still works; only moving things is blocked. The page frame (print
-layout) is not route data and stays free.
+accidental. The page frame (print layout) is not route data and stays free.
+
+**The panel itself stays shut**, for the same reason: in flight the chart is what is being read,
+and the inspector covers it. A tap meant to check where you are — or a stray one on a
+kneeboard-mounted phone — should not put a waypoint panel over the map. Where several things
+overlap, or on a frequency-change arrow, the *chooser* that would ask which one is refused too,
+rather than opening a modal over the chart in flight.
+
+It says so once per tracking session rather than doing nothing, and it is a switch, not a rule:
+**View/Set → "Panel while showing position"** (off). Your choice is remembered and travels with
+you; a device that has never touched it takes the gist's answer (`featureInspectorWhileTracking`).
+
+Aircraft are the exception either way: a tap on ADS-B traffic opens its panel while tracking,
+because those marks exist only while a fix is driving the map.
 
 ## See also
 

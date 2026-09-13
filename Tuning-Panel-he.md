@@ -49,8 +49,15 @@
   השידור, מתי שידור נחשב מיושן, גודל וצבע סמל המטוס אצל העוקב, כמה זמן אפשר להמשיך שיתוף שמור
   (`followMeResumeHr`, 12 שעות — רק כשההתמדה כבויה), האם נשמר קישור אחד ל**מכשיר** לתמיד
   (`featureFollowMePersist`, דלוק), האם מוצע כפתור **קישור חדש** (`featureFollowMeNewLink`,
-  דלוק) והאם מזהה אחר יוצר קישור אחר (`followMeLinkPerName`, כבוי).
+  דלוק) והאם מזהה אחר יוצר קישור אחר (`followMeLinkPerName`, כבוי). כמו כן כמה זמן עצירה
+  ממתינה לממסר לפני שהיא נעצרת מקומית (`followMeStopMaxSec`, 25 שניות), האם דף רשאי לשתף בזמן
+  שהוא עוקב אחרי מישהו אחר (`featureFollowMeShareWhileViewing`, כבוי), וערוץ המסלול:
+  `featureFollowMeRoute` (דלוק), `followMeRouteCompress` (gzip / deflate-raw / off),
+  `followMeRouteMaxKb` (64) ו-`followMeRouteDebounceMs` (1500).
   ראו [עקבו אחריי](Follow-Me-he).
+- **פריסת הטלפון** — `featureMobileDeck` (דלוק) מציב את רצועת הנתונים, הסרגל התחתון והמגירה
+  במסכים צרים, ו-`hideMapClockWhileLive` (דלוק) מסלק את שעון ההיערכות מהמפה כשמיקום חי מניע
+  אותה. ראו [פריסת הטלפון](Phone-Layout-he).
 - **CVFR לא מקוון** — `offlineAutoCvfr` (שמירת כל מפת ה-CVFR במכשיר),
   `offlineCvfrUnmeteredOnly`, וטווח הזומים שנשמר (7–13). ראו [לא מקוון ו-PWA](Offline-and-PWA-he).
 - **חזאי כיוון חי** — החזאי המעוקל בפנייה: קצב הפנייה שמעליו הוא מתעקל והקצב המרבי שהוא מאמין

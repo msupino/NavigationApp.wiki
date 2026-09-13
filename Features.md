@@ -246,7 +246,17 @@ it leaves the aircraft and the key travels in the link's fragment, which browser
 anywhere; the public relay carries bytes it cannot read. Whoever opens the link sees your
 aircraft with its code, altitude, speed and track, and is told plainly when the feed stops
 rather than shown a stale dot. A share now survives the app being killed mid-flight: the same
-link resumes by itself. Full detail in [Follow me](Follow-Me).
+link resumes by itself, and the **route travels with the position** — the viewer is asked
+whether to load the plan rather than having it applied to their map. A page opened on someone
+else's link watches them and does not share; pressing Follow me there offers to leave the
+flight first. Full detail in [Follow me](Follow-Me).
+
+## On a phone
+
+A narrow screen gets a data strip along the top (flight, speed, altitude, track), a deck of five
+targets along the bottom (Map · Menu · Plan · Record · Location) and one sheet at three heights
+for everything else — with press-and-hold on the chart for *what is here*, *Direct to* and *Add
+waypoint*. See [Phone layout](Phone-Layout).
 
 ## LSA bubbles
 

@@ -53,8 +53,15 @@ Constants are grouped into collapsible sections. Each control edits one constant
   and colour, how long a stored share may be resumed (`followMeResumeHr`, 12 h — only while
   persistence is off), whether one link per **device** is kept for good (`featureFollowMePersist`,
   on), whether the **New link** button is offered (`featureFollowMeNewLink`, on) and whether a
-  different identifier mints a different link (`followMeLinkPerName`, off).
+  different identifier mints a different link (`followMeLinkPerName`, off). Also how long Stop
+  waits for the relay before stopping locally (`followMeStopMaxSec`, 25 s), whether a page may
+  share while it is watching someone else (`featureFollowMeShareWhileViewing`, off), and the
+  route channel: `featureFollowMeRoute` (on), `followMeRouteCompress` (gzip / deflate-raw /
+  off), `followMeRouteMaxKb` (64) and `followMeRouteDebounceMs` (1500).
   See [Follow me](Follow-Me).
+- **Phone layout** — `featureMobileDeck` (on) puts the data strip, the bottom deck and the sheet
+  on narrow screens, and `hideMapClockWhileLive` (on) takes the look-ahead clock off the chart
+  while a position is driving the map. See [Phone layout](Phone-Layout).
 - **Offline CVFR** — `offlineAutoCvfr` (keep the whole CVFR chart on the device),
   `offlineCvfrUnmeteredOnly`, and the zoom span stored (7–13). See [Offline and PWA](Offline-and-PWA).
 - **Live heading predictor** — the curved-track predictor used in a turn: the turn rate it

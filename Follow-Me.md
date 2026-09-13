@@ -19,10 +19,18 @@ Follow me is **on** in the live app.
    position" until you are moving. (The ⇪ button on the map is the same action, but it only
    appears once a fix is driving the map, so pre-flight sharing is the toolbar's job.)
 2. Type an **identifier** — an aircraft code (`4X-CDE`) is the obvious one, but a callsign or
-   a name does just as well. It is required: a dot with no name on it is a puzzle for whoever
-   opens the link. Nothing verifies it, and it is **not** part of the link's address — see
-   *One link per device* below. Spaces are stripped, so the space a phone keyboard adds after
-   autocomplete does not travel with the name.
+   a name does just as well. Nothing verifies it, and it is **not** part of the link's address
+   — see *One link per device* below. Spaces are stripped, so the space a phone keyboard adds
+   after autocomplete does not travel with the name.
+
+   The field is never empty when it opens: the code this device used last, or the flight it is
+   about to fly (`LLHZ-LLHA`), or `NavAid`. The name is a label, not an address — nothing
+   collides — and a blank field is a share nobody makes. It opens **selected**, so typing a
+   registration replaces the suggestion in one go.
+
+   The question is asked in an app dialog, not `window.prompt`: a browser may suppress that
+   after you dismiss one, and an Android WebView shows it only if the host app implements it —
+   which is exactly where Follow me gets used. A dialog nobody sees is a share nobody makes.
 3. The share sheet opens on a phone; otherwise the link is copied to the clipboard. If nothing
    is flowing yet, the confirmation says so — *positions start once Location or Record is on*.
 4. Turn on **Location** or **Record** when you are ready; publishing begins with the first fix.
@@ -33,6 +41,29 @@ freezing on the place you landed.
 
 The button also reports what the connection is doing: *connecting*, *reconnecting* while the
 socket is re-establishing, and *stopping* while the last position is being cleared.
+
+**Stopping cannot hang.** Clearing that last position needs the relay to acknowledge it, and a
+relay that never answers — no signal, broker down, captive wifi — used to leave the button
+reading *stopping…* for good. The wait is bounded (`followMeStopMaxSec`, 25 s), and pressing
+the button again ends it immediately: sharing stops **here**, publishing ceases and the device
+revokes its own consent. What cannot be promised is the position already retained on the relay,
+so the app says the relay never answered and points at **🔑 New link**, which does revoke it.
+
+## Watching and sharing are separate
+
+A page opened on someone else's link is watching **them**, and it does not share. Pressing
+Follow me there asks whether to leave the flight you are following: on yes it drops the watch
+and reloads the map **without** the link, which is the state you want to share from anyway.
+Everything else in the address is kept — language, tuning switches, a loaded route.
+
+Opening a link while your own sharing is running stops it, and a stored share is not resumed on
+a page whose address carries a link.
+
+Why so firm: the link a viewer holds carries a capability that can *publish* to the topic it is
+watching. A page doing both is one mistake away from a share pointed at somebody else's
+aeroplane. A fleet that wants both anyway — a chase plane, two aircraft flown off one phone —
+turns on `featureFollowMeShareWhileViewing`, and even then a share mints this device's own id
+and key.
 
 ## Watching
 
@@ -51,6 +82,25 @@ Opening the link shows the chart with the aircraft on it:
 
 A viewer opening mid-flight sees the aircraft immediately: the last position is *retained* on
 the relay, so there is no wait for the next transmission.
+
+## The plan travels with the position
+
+A share carries the route as well, on its own retained topic beside the position. A viewer is
+**asked**, never overruled: *the pilot is sharing a route (LLHZ → LLHA). Load it? This replaces
+the route on your map.* Answering no means no for that plan — a reconnect re-delivers the same
+retained packet, and a second identical prompt is how a prompt gets dismissed unread.
+
+- Sent when the share connects, so a link opened before the aeroplane moves still has the plan,
+  and re-sent when the route changes — **a diversion agreed in the air reaches the people
+  watching**. Debounced, and skipped entirely when the plan has not actually changed.
+- Encrypted with the same key as the position: the relay carries a plan it cannot read.
+- Gzipped first, because the payload is *retained* and sits on a free public relay until the
+  share stops — a 20-waypoint plan with comm changes goes from about 7.6 KB to 0.6 KB. The
+  packet says which compressor it used, so a viewer never has to guess or agree.
+- Stopping clears it with the position. A link that no longer says where the aeroplane is must
+  not still hand out where it was going.
+- A route too big for `followMeRouteMaxKb` is not published at all rather than half-published,
+  and nothing else about the share stops working.
 
 ## One link per device
 
@@ -125,6 +175,12 @@ Values are what the live app runs with — the shipped defaults as amended by th
 | `followMeLinkPerName` | `false` | On: a different identifier mints a different link |
 | `followMeResumeHr` | `12` | Hours a stored session may be resumed — **only while persistence is off** |
 | `followMeRateSec` | `2` | Seconds between published positions |
+| `followMeStopMaxSec` | `25` | How long Stop waits for the relay before stopping here anyway |
+| `featureFollowMeRoute` | `true` | Share the route beside the position |
+| `followMeRouteCompress` | `gzip` | How the shared route is compressed: `gzip`, `deflate-raw` or `off` |
+| `followMeRouteMaxKb` | `64` | Largest route to publish, measured on what goes on the wire |
+| `followMeRouteDebounceMs` | `1500` | Wait after a route edit before re-sending |
+| `featureFollowMeShareWhileViewing` | `false` | Let a page share while it is watching someone else |
 | `followMeStaleSec` | `30` | When the viewer calls the feed stopped |
 | `followMeBroker` | `wss://broker.emqx.io:8084/mqtt` | The public relay |
 | `followMePlanePx` | `26` | Follower's aircraft symbol size |

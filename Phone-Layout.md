@@ -1,0 +1,102 @@
+🇮🇱 [עברית](Phone-Layout-he)
+
+# The phone layout (strip, deck, sheet)
+
+A narrow screen gets a different set of furniture from a desktop one. The chart is the thing
+being read, the two actions a pilot reaches for in the air are Record and Location, and a
+phone has one screen — so the layout is a **data strip** along the top, a **deck** of five
+targets along the bottom, and one **sheet** for everything else.
+
+It is on by default on narrow screens and on touch devices. `?deck=0` in the address brings
+back the floating menu card (which is also what a desktop gets), and the gist can withdraw it
+for everyone with `featureMobileDeck`.
+
+## The strip
+
+`LLBS → LLHZ` and then the numbers: `104 kt · 2450 ft · 075°`. A second line carries the Zulu
+time and the look-ahead hour.
+
+- The flight is named **first**, because a readout with no idea what it belongs to is a
+  dashboard rather than an instrument.
+- The numbers are the live readout's own text, not a second calculation, so the strip cannot
+  disagree with the panel.
+- When the line does not fit, the strip drops in the readout's own order of importance — the
+  subscale setting, then the point count, then the elapsed clock. Speed, altitude and heading
+  are the instrument and never go; the **flight name** gives way instead, because a shortened
+  name still names the flight.
+- In Hebrew each piece keeps its own direction. `+2ש 09:00Z` and `07:22Z` in one run reorder
+  into nonsense; in their own isolates they read as written.
+
+## The deck
+
+| Button | What it does |
+| --- | --- |
+| 🗺 **Map** | Puts everything away: the sheet, the menu, any section left open in it, the inspector, the flight plan, the chart viewers, the search panel and the assistant. The chart, and nothing over it |
+| ▤ **Menu** | The whole menu, in the sheet, at the top of it. Pressing it again closes it |
+| 📋 **Plan** | The flight plan. Pressing it again closes it, and opening it puts the menu away |
+| ⏺ **Record** | Starts and stops the track recording |
+| 📍 **Location** | Shows and hides your position |
+
+Record and Location **light while they are running**, not when they were last tapped: the
+whole cell takes a tinted ground and a bar along its top edge, and the pin pulses while a fix
+is coming in. Each keeps the colour it has elsewhere in the app — Record red, Location the
+green of a live fix.
+
+## The sheet
+
+One surface for everything that is not the chart, at one of three heights:
+
+| | |
+| --- | --- |
+| **Peek** | A glance. The aeroplane and the leg ahead of it stay visible |
+| **Half** | The working height for a list |
+| **Full** | For reading |
+
+Drag the grip and it follows your finger, then snaps to the nearest height. Tap the grip and
+it cycles. Drag it below the smallest height and that is a dismissal. Arrow keys and Escape do
+the same from a keyboard.
+
+**Menu opens the menu itself inside the sheet** — the same element, moved in and put back on
+close, so every section, every handler and every remembered choice is the one that already
+works. While it is hosted it gives up only what made it a floating card: its corner, its width
+cap, its own scroll, its drag handle and the hamburger. And a menu item that opens something —
+a chart, the route templates, the NOTAM list — has finished being a menu, so the sheet closes
+behind it.
+
+Modals open **between** the strip and the deck rather than centred in a window two bars are
+covering.
+
+## Press and hold the chart
+
+Half a second anywhere on the chart and the sheet answers what is there:
+
+- the position, in the coordinate format the readout uses;
+- the nearest published field, with bearing and distance;
+- the highest terrain in that square.
+
+And two things to do with the point:
+
+- **Add waypoint** — onto the end of the plan, through the same nav snap the Add tool uses, so
+  a held point and a tapped one make the same waypoint and one undo step.
+- **Direct to** — replaces the route with a leg from where the aeroplane actually is to that
+  point. It asks first when a plan is already drawn.
+
+A pan is not a press (10 px cancels it) and neither is a tap. Both actions dim rather than
+vanish and say why: Direct to needs a position. A **deliberate** edit lock refuses them; the
+automatic in-flight one does not — that lock is there to stop a finger nudging a waypoint by
+accident, and holding the chart then pressing a button is not an accident.
+
+## Edges
+
+On a tablet or a phone in a standalone window, the status bar and the home indicator are drawn
+**on** the page. Every edge-anchored surface reserves the room it needs — the strip at the top
+and sides, the deck at the bottom and sides, the map controls in their corners.
+
+## Tunables
+
+| Key | Live value | What it does |
+| --- | --- | --- |
+| `featureMobileDeck` | `true` | The strip, the deck and the sheet on narrow screens |
+| `hideMapClockWhileLive` | `true` | Put the look-ahead clock away while a position is driving the map |
+
+Related: [Toolbar](Toolbar) · [Inspector](Inspector) · [GPS Track Recording](GPS-Track-Recording) · [Follow me](Follow-Me)
