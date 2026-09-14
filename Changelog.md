@@ -2,7 +2,19 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-09-13T06:58:38Z -->
+<!-- auto-changelog: last=2026-09-14T07:21:17Z -->
+
+## 2026-09-14 — merged this period _(auto-generated)_
+
+- Only announce a new build when the build actually changed ([#2274](https://github.com/msupino/NavigationApp/pull/2274))
+- Chart markers open on release on touch, as they already do with a mouse ([#2276](https://github.com/msupino/NavigationApp/pull/2276))
+- Fit the flight plan's action row on one line ([#2278](https://github.com/msupino/NavigationApp/pull/2278))
+- A refusal you can see, and a sheet that stays where it was put ([#2280](https://github.com/msupino/NavigationApp/pull/2280))
+- Keep the flight plan inside the space the deck leaves it ([#2282](https://github.com/msupino/NavigationApp/pull/2282))
+- Two fixes for the follower's side of Follow me ([#2284](https://github.com/msupino/NavigationApp/pull/2284))
+- The Satellite heading is the same chip as every other one ([#2287](https://github.com/msupino/NavigationApp/pull/2287))
+- Refresh the eight LLBG approach plates the CAA has amended ([#2290](https://github.com/msupino/NavigationApp/pull/2290))
+- Take the published SID sheets, and re-fit what was fitted to the old images ([#2292](https://github.com/msupino/NavigationApp/pull/2292))
 
 ## 2026-09-13 — merged this period _(auto-generated)_
 
