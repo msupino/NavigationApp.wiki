@@ -105,6 +105,12 @@ Toggle **Show NOTAMs** to overlay active NOTAMs for the Israel FIR (LLLL).
   carries the domestic C-series (airfield / CVFR / UAS / airspace closures) that international
   feeds like autorouter and FAA SWIM do not. Planning aid only — confirm against an official
   briefing.
+- **Straight from the source, never via another service.** Other Israeli flight-planning sites
+  publish the same NOTAM, and some of them receive that data under agreements that forbid
+  passing it to a third party. Reading it from them would make NavAid that third party, so
+  every aviation feed here is fetched from the body that publishes it —
+  `tests/no-third-party-flightplan-api.spec.js` keeps it that way across the app, the data,
+  the scripts and the workflows.
 
 ### Which NOTAMs each chart shows
 

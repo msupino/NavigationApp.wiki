@@ -44,8 +44,11 @@ recorded by a tap on a screen which never showed the words is worth nothing.
 
 ## Reading it in the other language
 
-The notice carries its own language control (**HE / EN**), because it is the first thing on
-screen and the menu's own control is behind it. Choosing a language is the **app's** language,
+The notice carries its own language control — a dropdown listing **HE** and **EN** — because
+it is the first thing on screen and the menu's own control is behind it. Two letters rather
+than *עברית* and *English*: a list whose entries are translated is one a reader cannot use when
+the page is in the language they do not read, which is exactly the reader it exists for. Each
+option carries the language's own name as its title and its `aria-label`. Choosing a language is the **app's** language,
 not the notice's: the map, the menu and every panel follow, and the notice opens again in the
 language now on screen — which is the point. A follower's link (`?follow=…#k=…`) survives the
 switch intact.
@@ -64,3 +67,9 @@ switches it off with `window.__navaidNoDisclaimer`; the specs that are *about* t
 back in with `test.use({ acknowledgeDisclaimer: false })` and take the boot screen down
 themselves. `tests/disclaimer.spec.js` covers the wording, the single way out, the boot-screen
 order and the language control.
+
+The same switch is why the screenshot generators are unaffected: `wiki-screenshots.spec.js`
+and `og-preview.spec.js` run on the shared fixture, so the notice never opens in front of a
+screenshot, and `scripts/appstore-screenshots.mjs` sets the flag for itself. A store listing
+shows the app, not its front door — and a reviewer meets the notice on the build's first
+launch anyway.
