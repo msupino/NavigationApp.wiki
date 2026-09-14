@@ -16,9 +16,20 @@ The choice (on every page load) is:
 
 1. `?lang=he` or `?lang=en` in the URL, **else**
 2. `navaid.lang` in `localStorage`, **else**
-3. Default to English.
+3. Default to **Hebrew** — NavAid is flown in Israeli airspace and read in Hebrew by most of
+   the people who open it.
 
 When chosen, the bootstrap sets `<html lang>` and `<html dir>`, persists the choice to `localStorage`, and adds `?lang=…` to the URL so the picked language is shareable.
+
+Two other places carry the same decision:
+
+- **The safety notice** has its own language control, because it is the first thing on screen
+  and the toolbar's picker is behind it. What it picks is the app's language, not the notice's.
+  See [Safety notice](Safety-Notice).
+- **About, Privacy and Terms** resolve language the same way and default to Hebrew as well —
+  but they persist only an explicit `?lang`, never their own fallback. They used to default to
+  English *and write that fallback*, so opening Terms before the planner flipped the whole app
+  to English.
 
 ## Where strings live
 

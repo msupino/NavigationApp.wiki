@@ -4,6 +4,12 @@
 
 NavAid is installable as a PWA on iOS, Android, and desktop. After an online
 load, its service worker can serve the cached app shell and fetched datasets.
+
+**What "offline" covers, exactly.** The planner works without a connection — the chart you
+downloaded, the route, the navigation log, the plates you have opened. What needs a connection
+is anything published by somebody else while you fly: weather, NOTAM, traffic, the satellite
+and street-map layers, and airfield plates you have not opened before. The pages used to say
+*runs fully offline once loaded*, which was more than the product does.
 The active navigation dataset is layer-specific (`cvfr-route-graph.json`,
 `lsa-route-graph.json`, or `heli-route-graph.json`). The app projects it into
 reporting points, leg altitudes, and comm-change points. Airfields and other
@@ -119,3 +125,24 @@ Editing is local by default, but NavAid is not an absolute local-only system:
 
 API keys and endpoint/destination overrides remain device-local. BYOP PDFs are
 public files served from the stable root `docs/byop/` Pages URL space.
+
+## The App Store build carries the app inside it
+
+The installed app normally loads the live site, so every web deploy reaches every phone the
+next time it starts. App Review treats an app whose entire content is a remote URL as a
+repackaged website (guidelines 4.2 and 2.5.2), so the **iOS** build bundles the app instead
+and fetches only *data* over the network — charts, the tuning gist, weather, NOTAM, traffic,
+the Follow me relay. Android keeps the self-updating shell.
+
+Two consequences worth knowing:
+
+- **Offline charts are stored differently there.** The Cache API is not usable on the app's
+  own origin, so the downloaded CVFR tiles live in the app's container through the Filesystem
+  plugin, and the map and the magnifier read them from there. Same chart, same download, no
+  service worker involved.
+- **Web fixes still arrive without a submission.** Guideline 2.5.2 permits updating the
+  interpreted code a WebView runs, so the bundled app checks for a newer web bundle, verifies
+  it, and arms it for the **next cold start** — never mid-flight, never on a metered
+  connection. A bundle that does not come up is rolled back to the one that did, ultimately to
+  the bundle Apple reviewed. Native changes — plugins, permissions, an SDK bump — still need a
+  release.

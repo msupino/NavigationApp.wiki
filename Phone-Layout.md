@@ -100,3 +100,14 @@ and sides, the deck at the bottom and sides, the map controls in their corners.
 | `hideMapClockWhileLive` | `true` | Put the look-ahead clock away while a position is driving the map |
 
 Related: [Toolbar](Toolbar) · [Inspector](Inspector) · [GPS Track Recording](GPS-Track-Recording) · [Follow me](Follow-Me)
+
+## The map clock gets out of the way
+
+The time strip lies across the bottom of the chart, and the deck's own strip along the top
+already carries its readout beside the Zulu clock. So on a phone it **goes away when nothing
+answers to it** — no NOTAM, no weather, no wind, no open airfield panel — and comes straight
+back when something does. A live position hides it either way: the hour being flown is now.
+
+On a desktop it dims instead. There is room for it, it has a fixed place, and a control that
+vanishes from a fixed place is one a pilot hunts for. `hideIdleMapClockOnPhone` puts it back
+on a phone too.

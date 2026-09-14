@@ -72,10 +72,21 @@ Opening the link shows the chart with the aircraft on it:
 - An **aircraft symbol** with the code beside it, nose pointing along the reported track —
   and it stays correct when the map is rotated.
 - The **map follows every fix**. It is a live tracker, so each new position takes the centre.
-- A **banner** under the toolbar: `4X-ABC · 2001 ft · 95 kt · 007° · 32.1000, 34.8000 ·
+- A **banner** under the toolbar: `4X-ABC · 2001 ft · 95 kt · 002° · 32.1000, 34.8000 ·
   Last position 3s ago`. Only what the aircraft actually sent — a missing altitude is left
   out rather than shown as zero. It reads correctly in Hebrew, with every aviation value kept
   left-to-right inside a right-to-left sentence.
+- **The heading is the one the pilot is reading.** The wire carries a true track; the banner
+  prints it magnetic, through the same formatter as the pilot's own readout — reported from a
+  flight where the phone said `299` and the computer following it said `304`, which is exactly
+  the variation. A stationary aeroplane reports no course at all, so the phone falls back to
+  its compass and the banner marks that the same way the readout does: `~299°`, where the
+  aircraft is pointing rather than where it is going.
+- **The aeroplane is drawn above the chart, not under it.** The route, its waypoints and their
+  names are painted on a canvas that sits above every map marker, so the followed aircraft
+  used to disappear beneath a reporting point's circle. It has its own layer now.
+- **The map clock goes away while following.** A follower's page is a live tracker: the hour is
+  now, and nothing on it answers to a look-ahead.
 - **Staleness is stated, not hidden.** Past `followMeStaleSec` (30 s) the banner says the feed
   has stopped and the aircraft fades. A map that quietly keeps drawing an aeroplane where it
   last was is worse than one that admits it does not know.
@@ -89,6 +100,21 @@ A share carries the route as well, on its own retained topic beside the position
 **asked**, never overruled: *the pilot is sharing a route (LLHZ → LLHA). Load it? This replaces
 the route on your map.* Answering no means no for that plan — a reconnect re-delivers the same
 retained packet, and a second identical prompt is how a prompt gets dismissed unread.
+
+The question is the app's own dialog, not the browser's `confirm()`. A WebView shows one only
+when the host app implements it, so in the APK that question was never asked and silently
+answered *no*.
+
+Three things decide whether it is asked at all:
+
+- **A plan is only offered while an aeroplane is flying it.** Both topics are retained, and the
+  route outlives the position — after a stop the relay may still hold the plan — so the route
+  waits until a live, non-stale position has arrived. Reported as *stopping the share tells me
+  the pilot has a route*.
+- **A plan already on your map is not a question.** Waypoint for waypoint: if it matches, there
+  is nothing to decide, which is why answering either way appeared to do nothing.
+- **A "no" survives a refresh.** Both topics re-deliver on every page load, so the answer is
+  kept per tab. Reported as *refreshing asks about the route that is already loaded*.
 
 - Sent when the share connects, so a link opened before the aeroplane moves still has the plan,
   and re-sent when the route changes — **a diversion agreed in the air reaches the people

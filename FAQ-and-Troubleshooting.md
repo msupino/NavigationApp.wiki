@@ -89,6 +89,17 @@ Open the site once with internet so the service worker re-registers and re-cache
 
 The site has SEO metadata, sitemap, hreflang, and Bing verification. Search indexing can still lag behind deploys by a few days.
 
+### "A button does nothing in the installed app"
+
+It used to, and the cause was always the same one. A page does not own `alert()`, `confirm()`
+or `prompt()`: a browser may suppress them, and an Android WebView shows one **only if the
+host app implements it** — NavAid's shell does not. So in the APK every refusal was silent,
+and the control looked broken: the flight plan would not open, *Stop sharing* seemed stuck,
+the follow-me name button did nothing.
+
+Every refusal is a toast now, and every question the app asks is its own dialog. If you find a
+control that still says nothing, that is worth reporting — it is a bug of this exact shape.
+
 ## Reporting a bug
 
 1. Check the [open issues](https://github.com/msupino/NavigationApp/issues).
