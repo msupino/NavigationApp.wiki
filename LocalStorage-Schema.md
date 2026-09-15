@@ -9,8 +9,9 @@ human-readable map; the complete enforceable registry is
 
 ## Main families
 
-- `navaid.route`, `navaid.routes`, `navaid.view`, `navaid.layer`,
-  `navaid.lang` — working route/library and map state.
+- `navaid.route`, `navaid.routes`, `navaid.view`, `navaid.layer` — working route/library and
+  map state. **Not** the language: nothing stores one any more, and a `navaid.lang` left by an
+  older version is ignored — see [Bilingual UI](Bilingual-UI#how-language-is-chosen).
 - `navaid.show*`, opacity/size/color keys, `navaid.navDataPrefix`,
   `navaid.imsPwx`, `navaid.sigwxOv`, `navaid.wxTime`, and wind-field keys —
   active layer/display choices.
@@ -38,6 +39,9 @@ human-readable map; the complete enforceable registry is
   aircraft code) and the code last typed. **Never synced**: the session is a capability to
   watch this aircraft right now, not a preference, and syncing it would put two devices on one
   topic and hand the key to every device on the account. See [Follow me](Follow-Me).
+- `navaid.followVerified` — the signing key this device has seen for each aircraft it has
+  followed (up to 32), so a link with the verify key stripped out cannot downgrade a viewer
+  that was already checking signatures. Never synced, for the same reason as the session below.
 - `navaid.notamModalSize` — the size the NOTAM sheet was dragged to. Device-local geometry.
 - `navaid.notamSeen` — NOTAM ids this device has already been shown, with the time each was first seen, so the list can badge what is **new**. Marked on closing the sheet; entries older than `notamSeenDays` (90) are dropped. Device-local: it records what this pilot has read.
 - `navaid.routeLibraryFilter` — which half of the saved-route library is on screen

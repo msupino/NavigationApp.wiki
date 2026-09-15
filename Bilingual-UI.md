@@ -12,24 +12,32 @@ The same app in Hebrew (RTL):
 
 ## How language is chosen
 
-The choice (on every page load) is:
+The choice (on every page load) is short:
 
-1. `?lang=he` or `?lang=en` in the URL, **else**
-2. `navaid.lang` in `localStorage`, **else**
-3. Default to **Hebrew** — NavAid is flown in Israeli airspace and read in Hebrew by most of
-   the people who open it.
+1. `?lang=he` or `?lang=en` in the address, **else**
+2. **Hebrew** — NavAid is flown in Israeli airspace and read in Hebrew by most of the people
+   who open it.
 
-When chosen, the bootstrap sets `<html lang>` and `<html dir>`, persists the choice to `localStorage`, and adds `?lang=…` to the URL so the picked language is shareable.
+That is the whole rule. **A language is not remembered.** A plain `navaid.supino.org` is
+Hebrew every time, not only the first, and English is a choice the address carries — which the
+toolbar picker, the safety notice's selector and every link shared from inside the app all set.
+
+What this replaced was a stored `navaid.lang`: it made a plain address mean different things on
+different devices, so "open navaid.supino.org" became an unanswerable question about what a
+pilot would actually see — including for whoever was talking them through it over the radio. A
+key left behind by an older version is ignored, not honoured.
+
+The bootstrap sets `<html lang>` and `<html dir>` before the stylesheet, and writes `?lang=…`
+into the address so the language on screen is the language in the link you copy.
 
 Two other places carry the same decision:
 
 - **The safety notice** has its own language control, because it is the first thing on screen
   and the toolbar's picker is behind it. What it picks is the app's language, not the notice's.
   See [Safety notice](Safety-Notice).
-- **About, Privacy and Terms** resolve language the same way and default to Hebrew as well —
-  but they persist only an explicit `?lang`, never their own fallback. They used to default to
-  English *and write that fallback*, so opening Terms before the planner flipped the whole app
-  to English.
+- **About, Privacy and Terms** resolve language exactly the same way — `?lang`, else Hebrew —
+  and store nothing either. They used to default to English *and write that fallback*, so
+  opening Terms before the planner flipped the whole app to English.
 
 ## Where strings live
 

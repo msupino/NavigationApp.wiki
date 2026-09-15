@@ -194,7 +194,7 @@ per device, so returning to an earlier name mints a third link rather than recov
 | | |
 | --- | --- |
 | **The relay** | Sees encrypted bytes on an unguessable topic. It cannot read your position or your aircraft code |
-| **Anyone with the link** | Sees everything — and can also *publish* to it. The key grants both |
+| **Anyone with the link** | Sees everything the aeroplane sends. It cannot publish: the link carries the *verify* half of the signing key, never the signing half |
 | **Us** | Nothing. There is no NavAid server in this path |
 
 The position is encrypted (AES-GCM) before it leaves the aircraft. The key travels in the
@@ -204,6 +204,23 @@ address.
 
 **Treat the link like a key, because it is one.** Share it with people, not with places — and
 because it now outlives the flight, the stop and the name, **🔑 New link** is the lock change.
+
+### A follower reads, and cannot write
+
+Every packet is signed. The aeroplane holds an ECDSA P-256 private key; the link carries the
+public half beside the encryption key (`#k=<encryption>&v=<verify>`), and the viewer checks the
+signature on every fix and every route before drawing it. A follower who re-sent the topic with
+a position of their own would be signing with a key they do not have, and the other followers
+would ignore it.
+
+The signature travels **inside** the sealed object, not appended to it — appending would have
+broken AES-GCM for every link already in the air.
+
+A device remembers the verify key it has seen for an aircraft (up to 32 of them, in
+`navaid.followVerified`), so a link with the `v=` stripped out cannot quietly downgrade a
+viewer that was already checking. `followMeRequireSignedLinks` (off) goes further and refuses a
+link with no verify key at all; off by default so links minted before signing existed still
+open.
 
 ## Tunables (gist / tuning panel)
 

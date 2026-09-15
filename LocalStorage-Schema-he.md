@@ -10,7 +10,11 @@
 
 ## משפחות עיקריות
 
-- `navaid.route`, `navaid.routes`, `navaid.view`, `navaid.layer`, `navaid.lang` — מסלול, ספרייה ומפה.
+- `navaid.route`, `navaid.routes`, `navaid.view`, `navaid.layer` — מסלול, ספרייה ומפה. **לא**
+  השפה: איש אינו שומר שפה יותר, ו-`navaid.lang` שנשאר מגרסה ישנה מתעלמים ממנו — ראו
+  [ממשק דו-לשוני](Bilingual-UI-he).
+- `navaid.followVerified` — מפתח החתימה שהמכשיר ראה עבור כל מטוס שאחריו עקב (עד 32), כך
+  שקישור שממנו הוסר מפתח האימות אינו יכול להוריד צופה שכבר בדק חתימות. לעולם אינו מסונכרן.
 - `navaid.show*`, מפתחות צבע/גודל/שקיפות, `navaid.navDataPrefix`,
   `navaid.imsPwx`, `navaid.sigwxOv`, `navaid.wxTime` ומפתחות שדה הרוח — תצוגה ושכבות.
 - `navaid.fpl.<field>`, `navaid.aircraft`, `navaid.profileVS` — פרופיל ותכנית טיסה.
