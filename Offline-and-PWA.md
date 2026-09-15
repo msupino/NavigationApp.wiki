@@ -98,17 +98,24 @@ require a new APK.
 
 ## iPhone and iPad
 
-**There is no iOS package.** The repository does carry a Capacitor iOS project and CI builds it, but
-nothing is published — no App Store listing and no TestFlight build — because a distributed iOS app
-needs a paid developer account and a signing identity.
+**Nothing is published yet** — no App Store listing and no TestFlight build — because a distributed
+iOS app needs a paid developer account (99 USD/year) and a signing identity, and a public beta needs
+testers invited through TestFlight.
+
+What the repository carries is no longer only a project that compiles. The iOS build is prepared for
+submission: the app is bundled inside it rather than loaded from the site (below), `PrivacyInfo.xcprivacy`
+declares the required-reason APIs, `mobile/appstore/` holds the listing metadata and the reviewer notes,
+`scripts/appstore-screenshots.mjs` renders the store screenshots, and `mobile/scripts/validate-capacitor.mjs`
+checks both shells in CI. What is missing is the account, not the work.
 
 On an iPhone or iPad, use the site in Safari and **Add to Home Screen** (the PWA above). That gives
 you the offline shell and the map packs. What it cannot give you is the background GPS the Android
 APK has: iOS stops a web app from tracking position with the screen off, so in-flight alerts need
 the app in the foreground.
 
-If you want an iOS build, say so — [open an issue](https://github.com/msupino/NavigationApp/issues/new/choose)
-or write to <marco@supino.org>. It is a question of demand, not of work already refused.
+If you would use an iOS build — or would take a TestFlight seat when there is one — say so:
+[open an issue](https://github.com/msupino/NavigationApp/issues/new/choose) or write to
+<marco@supino.org>. It is a question of the account and of demand, not of work already refused.
 
 ## Privacy and external data flows
 
@@ -146,3 +153,11 @@ Two consequences worth knowing:
   connection. A bundle that does not come up is rolled back to the one that did, ultimately to
   the bundle Apple reviewed. Native changes — plugins, permissions, an SDK bump — still need a
   release.
+
+`featureOtaUpdates` (default `true`) is the gist switch for that check: turn it off and the
+embedded build stays on the bundle it shipped with until the next release. For maintainers:
+`docs/app/ota.js` holds the client, `mobile/scripts/build-ota.mjs` packs a bundle,
+`mobile/scripts/bundle-web.mjs` builds the embedded web root, and `tests/ota-updates.spec.js`
+and `tests/ota-bundle.spec.js` cover both ends. The one storage key involved is
+`navaid.otaInstalling`, which limits a pending bundle to one install attempt — see
+[Local storage schema](LocalStorage-Schema).

@@ -116,6 +116,11 @@ rather than leaving two layers quietly disagreeing about what "+3h" means.
 With nothing time-dependent on screen the control goes quiet rather than disappearing — dim,
 never hidden. An open airfield panel counts, because its density altitude answers to this clock.
 
+**A phone is the exception**: there the strip lies across the chart itself, so an idle clock is
+not dim furniture but a bar over the map, and it is taken away instead
+(`hideIdleMapClockOnPhone`, on by default) — see [Phone layout](Phone-Layout#the-map-clock-gets-out-of-the-way).
+A live position puts it away on any screen (`hideMapClockWhileLive`): the hour being flown is now.
+
 On a phone the inspector is a bottom sheet that covers the map's copy, so the panel carries its
 own face of the same clock at the top; scrubbing either moves both. It appears only when there
 is something for a clock to move — a timed layer, or a density altitude in the panel. A

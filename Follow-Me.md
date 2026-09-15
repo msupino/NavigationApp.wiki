@@ -59,6 +59,22 @@ Everything else in the address is kept — language, tuning switches, a loaded r
 Opening a link while your own sharing is running stops it, and a stored share is not resumed on
 a page whose address carries a link.
 
+### Leaving a flight you are watching
+
+There is no separate **leave** control, on the banner or anywhere else — the watch is wired into
+the page from the address it opened with, so the honest way out is the same page without that
+address. Three ways to get there:
+
+- **Press Follow me** and confirm. That is the one in-app route: it drops the watch and reloads
+  the map without `?follow=…#k=…`, keeping language, tuning switches and the route you had.
+- **Open the address without the link** — delete `?follow=…` and the `#k=…` fragment, or open
+  navaid.supino.org fresh.
+- **Close the tab.** Nothing is left running: the watch is the page, and a viewer stores nothing
+  about the aircraft it watched.
+
+Simply walking away also ends it in practice — a viewer only reads a retained position, it never
+publishes — but the banner stays on screen until one of the above.
+
 Why so firm: the link a viewer holds carries a capability that can *publish* to the topic it is
 watching. A page doing both is one mistake away from a share pointed at somebody else's
 aeroplane. A fleet that wants both anyway — a chase plane, two aircraft flown off one phone —

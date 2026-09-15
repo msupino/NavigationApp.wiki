@@ -44,7 +44,14 @@ human-readable map; the complete enforceable registry is
   (`all` / `route` / `gps`). A view choice made on this device while looking for something,
   not a setting worth carrying to another.
 - `navaid.selected`, `navaid.fpOpen`, `navaid.openChartModal` — session-only
-  restoration keys.
+  restoration keys. So are `navaid.buildNoticeFor` (which build this tab has already been told
+  about) and `navaid.apkReloadedForBuild` (the once-per-build guard that stops an APK reload
+  loop): both are per tab on purpose, so a page that cannot pick a new build up asks once
+  rather than on every check.
+- `navaid.otaInstalling` — the bundle id the embedded iOS build is currently trying to install,
+  so a bundle that does not come up is attempted once and then left alone. Device-local, and
+  cleared as soon as the install succeeds. See
+  [Offline and PWA](Offline-and-PWA#the-app-store-build-carries-the-app-inside-it).
 
 ## Settings-sync protocol
 
