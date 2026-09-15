@@ -2,7 +2,20 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-09-14T07:21:17Z -->
+<!-- auto-changelog: last=2026-09-15T06:57:36Z -->
+
+## 2026-09-15 — merged this period _(auto-generated)_
+
+- App Store: a safety notice, an embedded build, and the paperwork ([#2286](https://github.com/msupino/NavigationApp/pull/2286))
+- Take the map clock off a phone when nothing answers to it ([#2295](https://github.com/msupino/NavigationApp/pull/2295))
+- The safety notice: after the boot screen, and once per language ([#2297](https://github.com/msupino/NavigationApp/pull/2297))
+- refresh plate designations from the CAA index ([#2299](https://github.com/msupino/NavigationApp/pull/2299))
+- Open the safety notice on every launch ([#2301](https://github.com/msupino/NavigationApp/pull/2301))
+- Legal pages stop choosing the planner's language, and stop overclaiming offline ([#2303](https://github.com/msupino/NavigationApp/pull/2303))
+- A HE / EN switch on the safety notice ([#2306](https://github.com/msupino/NavigationApp/pull/2306))
+- Make the notice's language control a dropdown ([#2308](https://github.com/msupino/NavigationApp/pull/2308))
+- Do not name, or read from, that flight-plan service ([#2310](https://github.com/msupino/NavigationApp/pull/2310))
+- Sign every Follow me packet, so a follower can read but not publish ([#2305](https://github.com/msupino/NavigationApp/pull/2305))
 
 ## 2026-09-14 — merged this period _(auto-generated)_
 
