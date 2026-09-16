@@ -1,3 +1,5 @@
+<div dir="rtl">
+
 🇬🇧 [English](Extra-Layers)
 
 <div dir="rtl">
@@ -430,5 +432,7 @@ SIGWX), **מרחב אווירי** (בועות LSA), **תרשימי שדה** (ש�
   תדריך רשמי.
 - ניטור מתוזמן (`charts-monitor.yml`) בודק את טריות כל מקור נתונים ופותח issue אם
   מקור מתיישן.
+
+</div>
 
 </div>

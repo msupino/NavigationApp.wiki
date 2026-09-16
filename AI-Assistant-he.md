@@ -1,3 +1,5 @@
+<div dir="rtl">
+
 [English](AI-Assistant)
 
 <div dir="rtl">
@@ -75,5 +77,7 @@
   מסיר מ-Drive גם עותק ישן של מפתח.
 - אין מעורבות של שרת NavAid; אין תיעוד שרת של השיחות.
 - ראו [סכמת LocalStorage](LocalStorage-Schema-he) עבור מפתחות `navaid.ai.*`.
+
+</div>
 
 </div>

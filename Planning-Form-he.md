@@ -1,3 +1,5 @@
+<div dir="rtl">
+
 🇬🇧 [English](Planning-Form)
 
 # טופס תכנון טיסה
@@ -140,3 +142,5 @@
 `tests/navlog-golden.spec.js` משחזר תרגיל שפורסם תא אחר תא מתוך
 `tests/fixtures/navlog-herzliya-rosh-pina.json`; `navlog-rules.spec.js` מכסה כל כלל ואת המקרים
 שמסלול אמיתי אינו מגיע אליהם; `navlog-view.spec.js` מפעיל את החלון.
+
+</div>
