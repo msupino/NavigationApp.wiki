@@ -127,7 +127,7 @@ Editing is local by default, but NavAid is not an absolute local-only system:
 | AI assistant (BYOK) | The prompt/context required for the request, to the chosen provider |
 | Flight-plan filing | Pilot, aircraft, route, and filing form fields to the configured filing service |
 | Remote tuning configuration | A small GitHub Gist JSON is requested automatically at startup unless `?nogist` or `?gist=0` is used; no route/profile payload is sent |
-| Analytics | No third-party analytics runtime is loaded |
+| Analytics | Google Analytics (GA4) on the public web site only — anonymous usage, no route, position or profile data. Not loaded in the Android/iOS app, on staging, PR-preview or branch builds, or locally. See [privacy](https://navaid.supino.org/privacy.html) |
 | Maps/assets and live aviation/weather | Ordinary asset/map requests plus requests needed to fetch selected live data |
 
 API keys and endpoint/destination overrides remain device-local. BYOP PDFs are

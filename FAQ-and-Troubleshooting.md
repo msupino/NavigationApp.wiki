@@ -16,7 +16,9 @@ Yes for map display (you can pan anywhere; OSM / Esri cover the world). The **Na
 
 Most editing state lives in browser storage. Optional Drive sync, AI requests,
 flight-plan filing, and live aviation/weather requests send only the data needed
-for the invoked feature. No third-party analytics runtime is loaded.
+for the invoked feature. The public web site also loads Google Analytics (GA4), which sees
+anonymous usage only — never a route, a position, a flight plan or a profile. It is not loaded
+in the Android/iOS app, on staging, PR-preview or branch builds, or locally.
 
 ### Can I use it offline?
 
