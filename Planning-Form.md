@@ -114,6 +114,16 @@ A typed value is a decision and outlives the route. The **↺** beside a field h
 what the app knows; it is always there, dimmed while there is nothing to undo, and emptying the
 box does the same thing.
 
+## Try it: the Herzliya → Rosh Pina exercise
+
+[**Download the exercise**](https://raw.githubusercontent.com/wiki/msupino/NavigationApp/files/navaid-exercise-herzliya-rosh-pina.json) — the route (5 points, legs at 6,000 ft), the met table, the
+compass card, 4°E variation, and the climb and descent figures the sheet states. Open it with
+**Import/Export → Open**: the route lands on the map with its altitudes, and the form fills in.
+
+It is the sheet the arithmetic here was checked against, so what comes out should match the
+published answers cell for cell — 74.2 / 98.3 / 105.2 KCAS→TAS, pressure altitudes 4033 and 3450,
+TOC inside the first leg, 14.4 gallons at the bottom.
+
 ## Exercises as files
 
 An exercise is a file: a route, a met table, a compass card and a set of assumptions. It opens

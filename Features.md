@@ -67,6 +67,13 @@ The selected layer is remembered across reloads. See [Map Layers](Map-Layers) fo
 - Labels appear at higher zoom; below that you see only the dot or triangle.
 - A placed waypoint hides any nav-waypoint or airfield marker sharing its position (proximity-based, so it still works after rename).
 - The **search** opens as a floating overlay (top-center) — press **Ctrl-F / Cmd-F** anywhere, or click the **🔍 Find** button in the **Edit** menu. Matches nav-waypoint Hebrew / English names and airfield ICAO / English / Hebrew labels; the 12-result budget is split 6/6 between airfields and nav-WPs. Enter jumps to the first match; Escape closes.
+- The search also takes a **coordinate**, and opens the inspector on it: decimal (`32.5, 35.0`),
+  degrees and minutes (`N32 30 E035 00`), seconds (`N32 30 30 E035 00 30`), either order
+  (`E035 00 N32 30`), a minus sign instead of a hemisphere, and the packed ICAO form a flight
+  plan carries (`3230N03500E`). The map flies there, leaves the go-to marker, and the inspector
+  shows where the point falls, the VOR radial it sits on, and the same **➕ Add to route** every
+  chart point has. The whole box is read as one coordinate before the space-separated route
+  syntax below, so `N32 30 E035 00` is a place rather than four waypoints.
 - Snap-on-drop and snap-on-drag use both datasets; airfields take priority when both are nearby. **Force snap** toggle (View/Set menu) makes every click snap to the absolute nearest known point regardless of distance.
 
 ![Floating search overlay](img/04-search.jpg)
