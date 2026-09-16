@@ -116,9 +116,273 @@ box does the same thing.
 
 ## Try it: the Herzliya → Rosh Pina exercise
 
-[**Download the exercise**](https://raw.githubusercontent.com/wiki/msupino/NavigationApp/files/navaid-exercise-herzliya-rosh-pina.json) — the route (5 points, legs at 6,000 ft), the met table, the
-compass card, 4°E variation, and the climb and descent figures the sheet states. Open it with
+[**The exercise file**](https://raw.githubusercontent.com/wiki/msupino/NavigationApp/files/navaid-exercise-herzliya-rosh-pina.json) — the route (5 points, legs at 6,000 ft), the met table, the compass
+card, 4°E variation, and the climb and descent figures the sheet states. Open it with
 **Import/Export → Open**: the route lands on the map with its altitudes, and the form fills in.
+
+**Saving it.** GitHub serves that link as plain text, so a browser shows it rather than
+downloading it — **right-click the link → Save link as…**, or open it and save the page. Or copy
+it out of the block below into a file ending in `.json`; the app reads the text, not the name.
+
+<details>
+<summary>The file, to copy</summary>
+
+```json
+{
+  "waypoints": [
+    {
+      "lat": 32.17944,
+      "lng": 34.83444,
+      "name": "LLHZ"
+    },
+    {
+      "lat": 32.5,
+      "lng": 35,
+      "name": "א"
+    },
+    {
+      "lat": 32.66667,
+      "lng": 35.5,
+      "name": "ב"
+    },
+    {
+      "lat": 32.96667,
+      "lng": 35.16667,
+      "name": "ג"
+    },
+    {
+      "lat": 32.98111,
+      "lng": 35.57194,
+      "name": "LLIB"
+    }
+  ],
+  "legs": [
+    {
+      "inboundAltitude": 6000,
+      "outboundAltitude": 6000,
+      "flightSpeed": 90,
+      "outboundSpeed": 90,
+      "inLabel": {
+        "a": 0,
+        "_default": 1,
+        "_m": 1
+      },
+      "outLabel": {
+        "a": 0,
+        "_default": 1,
+        "_m": 1
+      },
+      "speedAuto": 1,
+      "retSpeedAuto": 1,
+      "cumLabel": {
+        "a": 0,
+        "_default": 1,
+        "_m": 1
+      },
+      "cumLabelRet": {
+        "a": 0,
+        "_default": 1,
+        "_m": 1
+      }
+    },
+    {
+      "inboundAltitude": 6000,
+      "outboundAltitude": 6000,
+      "flightSpeed": 90,
+      "outboundSpeed": 90,
+      "inLabel": {
+        "a": 0,
+        "_default": 1,
+        "_m": 1
+      },
+      "outLabel": {
+        "a": 0,
+        "_default": 1,
+        "_m": 1
+      },
+      "speedAuto": 1,
+      "retSpeedAuto": 1,
+      "cumLabel": {
+        "a": 0,
+        "_default": 1,
+        "_m": 1
+      },
+      "cumLabelRet": {
+        "a": 0,
+        "_default": 1,
+        "_m": 1
+      }
+    },
+    {
+      "inboundAltitude": 6000,
+      "outboundAltitude": 6000,
+      "flightSpeed": 90,
+      "outboundSpeed": 90,
+      "inLabel": {
+        "a": 0,
+        "_default": 1,
+        "_m": 1
+      },
+      "outLabel": {
+        "a": 0,
+        "_default": 1,
+        "_m": 1
+      },
+      "speedAuto": 1,
+      "retSpeedAuto": 1,
+      "cumLabel": {
+        "a": 0,
+        "_default": 1,
+        "_m": 1
+      },
+      "cumLabelRet": {
+        "a": 0,
+        "_default": 1,
+        "_m": 1
+      }
+    },
+    {
+      "inboundAltitude": 6000,
+      "outboundAltitude": 6000,
+      "flightSpeed": 90,
+      "outboundSpeed": 90,
+      "inLabel": {
+        "a": 0,
+        "_default": 1,
+        "_m": 1
+      },
+      "outLabel": {
+        "a": 0,
+        "_default": 1,
+        "_m": 1
+      },
+      "speedAuto": 1,
+      "retSpeedAuto": 1,
+      "cumLabel": {
+        "a": 0,
+        "_default": 1,
+        "_m": 1
+      },
+      "cumLabelRet": {
+        "a": 0,
+        "_default": 1,
+        "_m": 1
+      }
+    }
+  ],
+  "notes": [],
+  "title": "Herzliya - Rosh Pina (CVFR exercise)",
+  "navlog": {
+    "cruiseAltFt": 6000,
+    "variationDeg": 4,
+    "depElevFt": 100,
+    "destElevFt": 900,
+    "cas": {
+      "climb": 70,
+      "cruise": 90,
+      "descent": 100
+    },
+    "rates": {
+      "climbFpm": 800,
+      "descentFpm": 1000
+    },
+    "fuel": {
+      "climbGal": 7,
+      "cruiseGph": 8
+    },
+    "met": [
+      {
+        "alt": 2000,
+        "dir": 315,
+        "kt": 17,
+        "tempC": 10
+      },
+      {
+        "alt": 3000,
+        "dir": 290,
+        "kt": 17,
+        "tempC": 8
+      },
+      {
+        "alt": 4000,
+        "dir": 300,
+        "kt": 20,
+        "tempC": 6
+      },
+      {
+        "alt": 5000,
+        "dir": 300,
+        "kt": 22,
+        "tempC": 4
+      },
+      {
+        "alt": 6000,
+        "dir": 320,
+        "kt": 25,
+        "tempC": 2
+      },
+      {
+        "alt": 7000,
+        "dir": 325,
+        "kt": 27,
+        "tempC": 0
+      }
+    ],
+    "deviation": [
+      {
+        "mh": 0,
+        "ch": 358
+      },
+      {
+        "mh": 30,
+        "ch": 27
+      },
+      {
+        "mh": 60,
+        "ch": 59
+      },
+      {
+        "mh": 90,
+        "ch": 90
+      },
+      {
+        "mh": 120,
+        "ch": 122
+      },
+      {
+        "mh": 150,
+        "ch": 152
+      },
+      {
+        "mh": 180,
+        "ch": 180
+      },
+      {
+        "mh": 210,
+        "ch": 209
+      },
+      {
+        "mh": 240,
+        "ch": 241
+      },
+      {
+        "mh": 270,
+        "ch": 272
+      },
+      {
+        "mh": 300,
+        "ch": 300
+      },
+      {
+        "mh": 330,
+        "ch": 332
+      }
+    ]
+  }
+}
+```
+
+</details>
 
 It is the sheet the arithmetic here was checked against, so what comes out should match the
 published answers cell for cell — 74.2 / 98.3 / 105.2 KCAS→TAS, pressure altitudes 4033 and 3450,
