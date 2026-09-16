@@ -39,10 +39,16 @@ is named here because it does **not**.
 **True airspeed** is `CAS ÷ √σ`, where σ is the density ratio at the segment's density altitude:
 
 ```
-ISA temp at PA   = 15 − 1.98 °C per 1000 ft
+ISA temp at PA   = 15 − 2 °C per 1000 ft
 density altitude = PA + 120 × (OAT − ISA temp)
 σ                = (1 − 6.8756e−6 × DA) ^ 4.2561
 ```
+
+Two degrees per thousand feet, not the physical 1.98: the figure the exercise is worked in and
+the one a pilot can check without a calculator. The two differ in the first decimal of a TAS at
+one place on the reference sheet — 6,000 ft, where 1.98 gives 98.24 and 2 gives 98.26, printing
+98.2 and 98.3. The in-flight altimetry correction keeps 1.98; it is flown against rather than
+checked by hand.
 
 **Where each segment reads its air.** The climb takes two thirds of the height *gained*, above
 the field it left; the descent takes half the height *lost*, above the field it is landing at.
