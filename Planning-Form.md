@@ -8,6 +8,8 @@ out on.
 
 Open it with **📐 Flight planning form** in the **Charts** menu.
 
+![The flight planning form](img/15-planning-form.jpg)
+
 ## It is not the flight plan
 
 They are different documents and both are kept.
