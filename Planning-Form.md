@@ -89,6 +89,13 @@ and a note under the sheet says which of these happened, in the colour the app w
 
 Typed, because an exercise hands you one. Sorted by altitude, however it arrives.
 
+**Add a level** adds a level this flight actually reads its air at — the first of the altitudes
+the sheet asks the forecast for that has no row yet, falling back to a thousand feet above the
+top once the flight is covered. The new row's temperature is ISA for that altitude, not a flat
+15 °C: every true airspeed on the sheet comes out of that column, so a wrong number there is a
+wrong number everywhere. The wind stays calm, which claims nothing. The caret lands in the new
+row's altitude, and the button says which level it is about to add.
+
 **Fetch forecast** fills it from the same Open-Meteo pressure-level data the wind overlay and the
 density-altitude panel use — at the middle of the route, at the hour the shared look-ahead clock
 is pointing at, for exactly the altitudes the sheet reads its air at (every row's pressure
@@ -104,8 +111,15 @@ planning data. A fetch that fails leaves the table exactly as it was.
 ## The compass card
 
 Twelve marks at the 30° headings a card is swung on, laid out two pairs of columns wide as it is
-printed. Only the "steer" column is typed. Deviation starts at zero everywhere: a made-up card
-looks exactly like data.
+printed. Only the "steer" column is typed, in three digits like the magnetic column beside it, and
+it stays on the circle: type 364 and it reads 004, step up from 359 and it reads 000. There is no
+maximum on the box, because a maximum would make the spinner stop at 359 and a compass does not
+stop.
+
+Deviation starts at zero everywhere: a made-up card looks exactly like data. Each steer box has
+its own **↺**, lit only while that heading carries a deviation, and the one beside the card's
+title clears the whole table back to steer-what-you-are-told. Emptying a box does the same for
+its row.
 
 ## What the form fills in for you
 
@@ -401,7 +415,7 @@ through the app's **own Open**, in Import/Export — one door, one place to look
 carrying a `navlog` block is recognised there, and if it also validates as a route the route takes
 the ordinary route path first, so the plan lands complete with its legs and planned altitudes.
 
-**Save exercise** writes the same shape back.
+**Save as a file** writes the same shape back.
 
 It is somebody else's JSON, so it is read as such: coordinates must be coordinates, the met table
 is capped at 60 levels and the card at 72 entries, names are clipped, and a file with neither a
@@ -413,6 +427,15 @@ drawn route is asked first — and saying no still lands the met table and the c
 Dragged by its title bar and remembered where you put it (`navaid.navlogPos`), resizable by its
 corner, and it comes back after a reload or a language switch like every other chart window.
 Opening the flight plan closes it: one chart on screen.
+
+It opens at the sheet's width rather than the screen's, and the sheet scrolls inside the window
+while the title and its ✕ stay put. The 23 columns scroll sideways on a narrow screen, with a
+shadow at whichever edge has more table past it — a phone's scrollbar only appears while it is
+moving, so without that the sheet simply looked cut off.
+
+The figures line up on an edge rather than centred, and the columns are ruled into the three
+things they are: what you were given (to TAS), the wind triangle worked through it (to CH), and
+what comes out (from GS). Every abbreviated heading — TT, FF, Dev — names itself in a tooltip.
 
 ## Tunables
 

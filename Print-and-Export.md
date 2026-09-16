@@ -94,6 +94,11 @@ The Flight Plan modal also has a **CSV** button that downloads the same table as
   - **GPX** — reads `<rtept>` points.
   - **PLN** — reads each `ATCWaypoint`'s DMS `WorldPosition` (decimal `lat,lng` accepted as a fallback), names waypoints from `ICAOIdent`.
   - File size is capped at 2 MB before parsing.
+  - **An opened route replaces the one on the map, and NavAid asks first** — in its own dialog,
+    only when there is a plan to lose (waypoints or notes). Saying no leaves the map untouched.
+    The same question now guards every door a route arrives through: this Open, a saved route
+    from the library, a route shared over Follow Me, and an exercise file opened into the
+    planning form.
 - If a saved `localStorage["navaid.route"]` blob is invalid or corrupt, NavAid warns and preserves the original value instead of overwriting it with empty state.
 
 ### JSON schema (simplified)
