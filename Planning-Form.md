@@ -120,6 +120,25 @@ A typed value is a decision and outlives the route. The **↺** beside a field h
 what the app knows; it is always there, dimmed while there is nothing to undo, and emptying the
 box does the same thing.
 
+## Try them: five published exercises
+
+Each file is a route this app loads whole -- waypoints, legs and planned altitudes -- with the
+exercise's own met table, compass card, variation, speeds, rates and field elevations beside it.
+Open one with **Import/Export → Open**: the map draws the route and the form fills in.
+
+| Exercise | Cruise | CAS climb/cruise/descent | Rates (fpm) | Fields | File |
+| --- | --- | --- | --- | --- | --- |
+| Herzliya → Rosh Pina | 6,000 ft | 70 / 90 / 100 | 800 / 1000 | +100 / +900 | [json](https://raw.githubusercontent.com/wiki/msupino/NavigationApp/files/navaid-exercise-herzliya-rosh-pina.json) |
+| Masada → Herzliya | 7,000 ft | 70 / 90 / 100 | 800 / 1000 | −1,200 / +100 | [json](https://raw.githubusercontent.com/wiki/msupino/NavigationApp/files/navaid-exercise-masada-herzliya.json) |
+| Atarot → Haifa | 6,000 ft | 70 / 90 / 100 | 625 / 700 | +2,500 / +30 | [json](https://raw.githubusercontent.com/wiki/msupino/NavigationApp/files/navaid-exercise-atarot-haifa.json) |
+| Haifa → Atarot | 7,000 ft | 65 / 85 / 100 | 850 / 1000 | +100 / +2,500 | [json](https://raw.githubusercontent.com/wiki/msupino/NavigationApp/files/navaid-exercise-haifa-atarot.json) |
+| Teyman → Sdom | 7,000 ft | 110 / 140 / 150 | 600 / 1000 | +1,000 / −1,000 | [json](https://raw.githubusercontent.com/wiki/msupino/NavigationApp/files/navaid-exercise-teyman-sdom.json) |
+
+Four of them come with published answer sheets, and the form reproduces those: the pressure
+altitudes to the foot, the true airspeeds to within a knot of a flight computer, and the tracks to
+a degree or two of a line drawn on paper. `tests/navlog-exercises.spec.js` in the repository is
+that comparison, run on every build.
+
 ## Try it: the Herzliya → Rosh Pina exercise
 
 [**The exercise file**](https://raw.githubusercontent.com/wiki/msupino/NavigationApp/files/navaid-exercise-herzliya-rosh-pina.json) — the route (5 points, legs at 6,000 ft), the met table, the compass

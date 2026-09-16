@@ -110,6 +110,24 @@
 ערך שהוקלד הוא החלטה, והוא שורד שינוי מסלול. ה-**↺** שליד השדה מחזיר אותו למה שהאפליקציה יודעת;
 הוא תמיד שם, מעומעם כשאין מה להחזיר, וריקון התיבה עושה אותו דבר.
 
+## לנסות: חמישה תרגילים
+
+כל קובץ הוא מסלול שהאפליקציה טוענת במלואו — נקודות, קטעים וגבהים מתוכננים — ולצידו טבלת
+המטאורולוגיה של התרגיל, טבלת הסטיות, הנטייה, המהירויות, השיעורים וגבהי השדות. פותחים דרך
+**ייבוא/ייצוא ← פתיחה**: המפה משרטטת את המסלול והטופס מתמלא.
+
+| תרגיל | שיוט | מ.א.מ נסיקה/שיוט/הנמכה | שיעורים (רגל/דקה) | שדות | קובץ |
+| --- | --- | --- | --- | --- | --- |
+| Herzliya → Rosh Pina | 6,000 רגל | 70 / 90 / 100 | 800 / 1000 | +100 / +900 | [json](https://raw.githubusercontent.com/wiki/msupino/NavigationApp/files/navaid-exercise-herzliya-rosh-pina.json) |
+| Masada → Herzliya | 7,000 רגל | 70 / 90 / 100 | 800 / 1000 | −1,200 / +100 | [json](https://raw.githubusercontent.com/wiki/msupino/NavigationApp/files/navaid-exercise-masada-herzliya.json) |
+| Atarot → Haifa | 6,000 רגל | 70 / 90 / 100 | 625 / 700 | +2,500 / +30 | [json](https://raw.githubusercontent.com/wiki/msupino/NavigationApp/files/navaid-exercise-atarot-haifa.json) |
+| Haifa → Atarot | 7,000 רגל | 65 / 85 / 100 | 850 / 1000 | +100 / +2,500 | [json](https://raw.githubusercontent.com/wiki/msupino/NavigationApp/files/navaid-exercise-haifa-atarot.json) |
+| Teyman → Sdom | 7,000 רגל | 110 / 140 / 150 | 600 / 1000 | +1,000 / −1,000 | [json](https://raw.githubusercontent.com/wiki/msupino/NavigationApp/files/navaid-exercise-teyman-sdom.json) |
+
+לארבעה מהם יש גיליונות תשובות שפורסמו, והטופס משחזר אותם: גבהי הלחץ עד הרגל, המהירויות האמיתיות
+בתוך קשר ממחשב טיסה, והנתיבים בתוך מעלה או שתיים מקו שנמתח על נייר. הקובץ
+`tests/navlog-exercises.spec.js` במאגר הוא ההשוואה הזו, והיא רצה בכל בנייה.
+
 ## לנסות: התרגיל הרצליה ← ראש פינה
 
 [**קובץ התרגיל**](https://raw.githubusercontent.com/wiki/msupino/NavigationApp/files/navaid-exercise-herzliya-rosh-pina.json) — המסלול (5 נקודות, קטעים ב-6,000 רגל), טבלת המטאורולוגיה, טבלת הסטיות,

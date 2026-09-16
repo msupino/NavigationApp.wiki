@@ -21,8 +21,8 @@
       "name": "ג"
     },
     {
-      "lat": 32.98111,
-      "lng": 35.57194,
+      "lat": 32.98056,
+      "lng": 35.57083,
       "name": "LLIB"
     }
   ],
@@ -144,9 +144,9 @@
   "title": "Herzliya - Rosh Pina (CVFR exercise)",
   "navlog": {
     "cruiseAltFt": 6000,
-    "variationDeg": 4,
     "depElevFt": 100,
     "destElevFt": 900,
+    "variationDeg": 4,
     "cas": {
       "climb": 70,
       "cruise": 90,
