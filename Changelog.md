@@ -2,7 +2,22 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-09-15T06:57:36Z -->
+<!-- auto-changelog: last=2026-09-16T07:00:01Z -->
+
+## 2026-09-16 — merged this period _(auto-generated)_
+
+- An X on the follower's banner, and three questions asked in the app ([#2313](https://github.com/msupino/NavigationApp/pull/2313))
+- Share the altitude the pilot is reading, and keep sharing while recording ([#2315](https://github.com/msupino/NavigationApp/pull/2315))
+- Say "still here" when there is no new position to send ([#2317](https://github.com/msupino/NavigationApp/pull/2317))
+- The wire carries the cockpit's numbers, and the follower prints them ([#2319](https://github.com/msupino/NavigationApp/pull/2319))
+- A nav table: the wind-triangle sheet the flight plan deliberately is not ([#2321](https://github.com/msupino/NavigationApp/pull/2321))
+- One TOC, a window that moves and resizes, and a clock you can find ([#2323](https://github.com/msupino/NavigationApp/pull/2323))
+- Review: three ways the planning sheet came up short and said nothing ([#2324](https://github.com/msupino/NavigationApp/pull/2324))
+- ISA at two degrees, and the search at the top of the phone menu ([#2325](https://github.com/msupino/NavigationApp/pull/2325))
+- A searched airfield opens its panel ([#2326](https://github.com/msupino/NavigationApp/pull/2326))
+- The reference sheet's last row is wrong, and the fixture now says so ([#2328](https://github.com/msupino/NavigationApp/pull/2328))
+- Five exercises as fixtures, and a spec that works all of them ([#2330](https://github.com/msupino/NavigationApp/pull/2330))
+- Ask before an exercise replaces the route on the map ([#2331](https://github.com/msupino/NavigationApp/pull/2331))
 
 ## 2026-09-15 — merged this period _(auto-generated)_
 
