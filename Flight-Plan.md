@@ -6,6 +6,11 @@ The Flight Plan modal turns the map route into an editable per-leg table with di
 
 Open it with the **📋 Flight Plan** button in the **Charts** menu.
 
+> **This table is zero-wind, deliberately.** Headings are the leg's own track and times come
+> from the planned speed, so a printed plan never changes because a weather fetch landed. The
+> wind triangle -- CAS, TAS, drift, compass heading -- is the
+> [flight planning form](Planning-Form), a separate document.
+
 ![Flight Plan modal](img/03-flight-plan.jpg)
 
 ## Columns

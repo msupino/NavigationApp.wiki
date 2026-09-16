@@ -24,6 +24,7 @@
 - [VOR and Radial/DME](VOR-and-Radial-DME) - station overlay, reference selector, map/inspector/flight-plan readouts
 - [Map Layers](Map-Layers) - CVFR / Navigation / Low Alt / Satellite / OSM
 - [Flight Plan](Flight-Plan) - using the Plan modal, editable speeds and altitudes
+- [Flight planning form](Planning-Form) - the wind triangle: CAS to compass heading, leg by leg
 - [Print and Export](Print-and-Export) - A3/A4 frames, PNG, JSON, Google Earth
 - [Google Earth](Google-Earth) - KML tour with per-leg altitudes, how to fly the route
 - [GPS Track Recording](GPS-Track-Recording) - record the flown path, show live location, one-at-a-time track overlays

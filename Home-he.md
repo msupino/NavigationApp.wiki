@@ -36,6 +36,7 @@
 - [שכבות נוספות](Extra-Layers-he) — נוטאמים, מזג אוויר, דפיות שדה, בועות LSA
 - [דפיות שדה](Charts-Modal-he) — גישה, SID, STAR ותרשימי קרקע
 - [תוכנית טיסה](Flight-Plan-he) — חלון התוכנית, מהירויות וגבהים לעריכה
+- [טופס תכנון טיסה](Planning-Form-he) — משולש הרוח: ממהירות מצוינת לכיוון מצפני, קטע אחר קטע
 - [הגשת תוכנית טיסה](Submit-Flight-Plan-he) — הודעת ICAO ותוכנית מרחב
 - [דלק](Fuel-Calculator-he) — מחשב הדלק
 - [הדפסה וייצוא](Print-and-Export-he) — מסגרות A3/A4, PNG, JSON, Google Earth

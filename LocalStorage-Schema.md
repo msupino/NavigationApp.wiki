@@ -39,6 +39,11 @@ human-readable map; the complete enforceable registry is
   aircraft code) and the code last typed. **Never synced**: the session is a capability to
   watch this aircraft right now, not a preference, and syncing it would put two devices on one
   topic and hand the key to every device on the account. See [Follow me](Follow-Me).
+- `navaid.navlog` — the flight planning form's own inputs: the met table, the compass card, and
+  ONLY those settings the pilot typed over. Everything else is re-derived each time, which is what
+  lets an untouched field elevation follow the route. Device-local and never synced: a met table
+  from another day is worse than none. `navaid.navlogPos` is the window's position, like every
+  other `*Pos`. See [Flight planning form](Planning-Form).
 - `navaid.followVerified` — the signing key this device has seen for each aircraft it has
   followed (up to 32), so a link with the verify key stripped out cannot downgrade a viewer
   that was already checking signatures. Never synced, for the same reason as the session below.
