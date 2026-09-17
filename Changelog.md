@@ -2,7 +2,22 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-09-16T07:00:01Z -->
+<!-- auto-changelog: last=2026-09-17T06:54:58Z -->
+
+## 2026-09-17 — merged this period _(auto-generated)_
+
+- A pass over the planning form: what it is, and in what order it is read ([#2335](https://github.com/msupino/NavigationApp/pull/2335))
+- Keep the compass card on the circle, and give it a way back ([#2333](https://github.com/msupino/NavigationApp/pull/2333))
+- Add the level the flight is missing, not the next rung of a ladder ([#2336](https://github.com/msupino/NavigationApp/pull/2336))
+- Name the button for the action, not for the exam ([#2337](https://github.com/msupino/NavigationApp/pull/2337))
+- Keep the planning form's header while the sheet scrolls ([#2338](https://github.com/msupino/NavigationApp/pull/2338))
+- Start the cumulative clock at a waypoint, not only at the departure field ([#2340](https://github.com/msupino/NavigationApp/pull/2340))
+- Restore Google Analytics, disclose it, and make its removal fail the build ([#2342](https://github.com/msupino/NavigationApp/pull/2342))
+- Four things the review found, three of them mine from today ([#2344](https://github.com/msupino/NavigationApp/pull/2344))
+- Three more from a review of the review fixes ([#2346](https://github.com/msupino/NavigationApp/pull/2346))
+- The disclaimer's links are the app's blue, not the browser's ([#2350](https://github.com/msupino/NavigationApp/pull/2350))
+- Route check: the four things that can say "not this plan, not at this time" ([#2348](https://github.com/msupino/NavigationApp/pull/2348))
+- dev is red: SIGMET/AIRMET is not a Hebrew translation gap ([#2352](https://github.com/msupino/NavigationApp/pull/2352))
 
 ## 2026-09-16 — merged this period _(auto-generated)_
 
