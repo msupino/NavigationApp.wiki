@@ -2,7 +2,11 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-09-17T06:54:58Z -->
+<!-- auto-changelog: last=2026-09-20T07:15:32Z -->
+
+## 2026-09-20 — merged this period _(auto-generated)_
+
+- Read the TAF, and stop pretending scattered cloud is not in the way ([#2354](https://github.com/msupino/NavigationApp/pull/2354))
 
 ## 2026-09-17 — merged this period _(auto-generated)_
 
