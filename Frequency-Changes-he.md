@@ -26,14 +26,14 @@ NavAid יכול לסמן נקודות דיווח שבהן נדרש מעבר תד
 - מחיקת קריאת התדר אינה מוחקת את נקודת המסלול.
 - הזזת נקודת המסלול הרחק ממיקום שינוי התדר המוכר מסירה את הקריאה המקושרת.
 
-הקריאות נשמרות בתוך <bdi dir="ltr"><code>navaid.route</code></bdi> כרשומות הערה עם <bdi dir="ltr"><code>cc</code></bdi>, ובנוסף השדות הניתנים לעריכה <bdi dir="ltr"><code>freqName</code></bdi> ו-<bdi dir="ltr"><code>freq</code></bdi>.
+הקריאות נשמרות בתוך <span dir="ltr"><code>navaid.route</code></span> כרשומות הערה עם <span dir="ltr"><code>cc</code></span>, ובנוסף השדות הניתנים לעריכה <span dir="ltr"><code>freqName</code></span> ו-<span dir="ltr"><code>freq</code></span>.
 
 ### מתי לא נזרעת קריאה
 
 קריאה מסמנת קריאה אמיתית בקשר, ולכן שני מקרים נשארים שקטים:
 
 - **התדר כבר בתוקף** מנקודה מוקדמת יותר במסלול — לא משנה כמה נקודות אחורה. חציית נקודה נוספת שמשרתת אותה תחנה אינה דורשת דבר בקשר. קריאה שערכתם ידנית נחשבת כמה שבתוקף, בדיוק כפי שהיא נקראת על המסך; ביטול ידני מסתיר את ההערה, לא את התדר, ולכן נקודות מאוחרות עדיין משוות אליו.
-- **[נקודת החזרה](Route-and-Legs-he#נקודת-חזרה)** — ממשיכים בתדר שבו הגעתם, ולכן לא נזרעת שם קריאה וגם אי אפשר להוסיף אחת: **הוסף שינוי תדר** מעומעם עם ההסבר, ומקש <bdi dir="ltr"><code>Z</code></bdi> אינו עושה דבר.
+- **[נקודת החזרה](Route-and-Legs-he#נקודת-חזרה)** — ממשיכים בתדר שבו הגעתם, ולכן לא נזרעת שם קריאה וגם אי אפשר להוסיף אחת: **הוסף שינוי תדר** מעומעם עם ההסבר, ומקש <span dir="ltr"><code>Z</code></span> אינו עושה דבר.
 
 ## אינספקטור
 
@@ -58,7 +58,7 @@ NavAid יכול לסמן נקודות דיווח שבהן נדרש מעבר תד
 - הטבלה נגללת לצדדים במסך צר, ואומרת זאת: הצללה מופיעה בצד שבו יש עוד.
 - העמודות הן **עקיפה**, **מקור**, **ברירת מחדל** — הערך שבתוקף ראשון, כי אותו קוראים ואותו עורכים, אחריו מהיכן הגיע, ולבסוף מה הספר אומר שהיה.
 - תיבת **חיפוש** ולצידה **תפריט שדות**, אותו פקד שיש ברשימת הנוטאמים: כל קוד שיש לו שורות, עם הספירה שלו, ו*הכול* ראשון.
-- הקלדת ערך מ"ה חדש עוקפת אות קריאה בכל מקום שבו היא בשימוש במפה; שורות שעוקפו מודגשות והעקיפה נשמרת ב-<bdi dir="ltr"><code>localStorage</code></bdi> תחת <bdi dir="ltr"><code>navaid.commFreqOverrides</code></bdi>.
+- הקלדת ערך מ"ה חדש עוקפת אות קריאה בכל מקום שבו היא בשימוש במפה; שורות שעוקפו מודגשות והעקיפה נשמרת ב-<span dir="ltr"><code>localStorage</code></span> תחת <span dir="ltr"><code>navaid.commFreqOverrides</code></span>.
 - לכל שורה יש כפתור **↻** לאיפוס, ו**שחזר מקור** מנקה את כל העקיפות בבת אחת.
 - העקיפות מאומתות לאותו טווח 118 – 136.975 מ"ה; ערכים שגויים מסומנים ואינם נשמרים.
 - מכיוון שהעקיפות ממופתחות לפי אות קריאה (ולא לפי נקודה), שינוי כאן מעדכן כל קריאה שמשתמשת באותה תחנה.
@@ -82,9 +82,9 @@ NavAid יכול לסמן נקודות דיווח שבהן נדרש מעבר תד
 
 ## מקור נתונים
 
-נתוני CVFR נמצאים ב־<bdi dir="ltr"><code>docs/data/cvfr-route-graph.json</code></bdi>; שכבות LSA ומסוקים משתמשות
-בגרפים המקבילים. נקודות חילופי התדר נישאות על צמתי הגרף (<bdi dir="ltr"><code>commChange</code></bdi> יחד עם
-<bdi dir="ltr"><code>callSigns</code></bdi>) ונגזרות בזמן ריצה למבנה שהיישום צורך.
+נתוני CVFR נמצאים ב־<span dir="ltr"><code>docs/data/cvfr-route-graph.json</code></span>; שכבות LSA ומסוקים משתמשות
+בגרפים המקבילים. נקודות חילופי התדר נישאות על צמתי הגרף (<span dir="ltr"><code>commChange</code></span> יחד עם
+<span dir="ltr"><code>callSigns</code></span>) ונגזרות בזמן ריצה למבנה שהיישום צורך.
 
 - קטלוג אותות קריאה עם תדר ראשי / משני.
 - רשימת אותות קריאה מותרים לכל נקודת דיווח.
@@ -92,8 +92,8 @@ NavAid יכול לסמן נקודות דיווח שבהן נדרש מעבר תד
 
 המאגר מכיל גם סיכומים קריאים:
 
-- [<bdi dir="ltr"><code>known-frequencies.md</code></bdi>](https://github.com/msupino/NavigationApp/blob/dev/known-frequencies.md)
-- [<bdi dir="ltr"><code>known-freq-points.md</code></bdi>](https://github.com/msupino/NavigationApp/blob/dev/known-freq-points.md)
+- [<span dir="ltr"><code>known-frequencies.md</code></span>](https://github.com/msupino/NavigationApp/blob/dev/known-frequencies.md)
+- [<span dir="ltr"><code>known-freq-points.md</code></span>](https://github.com/msupino/NavigationApp/blob/dev/known-freq-points.md)
 
 ## תדר ששונה בנוטאם
 
@@ -128,7 +128,7 @@ NavAid יכול לסמן נקודות דיווח שבהן נדרש מעבר תד
 
 **שום דבר אינו נשמר.** הערך מחושב בכל פעם שהחלונית משורטטת, ולכן כשהנוטאם יוצא מההזנה התדר
 חוזר מעצמו לזה של ה-AIP — אין קובץ להחזיר, ואין מספר מיושן ששורד את הסיבה שבגללה היה נכון. זה
-ההבדל בין זה לבין העתקת המספר אל <bdi dir="ltr"><code>airfields.json</code></bdi>, מה שנהוג היה קודם והתיישן תוך שבועות:
+ההבדל בין זה לבין העתקת המספר אל <span dir="ltr"><code>airfields.json</code></span>, מה שנהוג היה קודם והתיישן תוך שבועות:
 121.80 של A0680/26 הוחלף ב-127.80 של A0685/26, ורק מי שקרא את ההזנה היה יודע.
 
 ### מה לא נקרא
@@ -138,13 +138,13 @@ NavAid יכול לסמן נקודות דיווח שבהן נדרש מעבר תד
 
 | טקסט הנוטאם | נקרא כ |
 | --- | --- |
-| <bdi dir="ltr"><code>NEW FREQ INSTL FOR CLEARANCE … 127.800MHZ</code></bdi> | קלירנס 127.80 |
-| <bdi dir="ltr"><code>TWR FREQ TEMPO CHG TO 125.600MHZ</code></bdi> | מגדל 125.60 |
-| <bdi dir="ltr"><code>CLEARANCE (CPT) FREQ CHG TO 118.550MHZ</code></bdi> | קלירנס 118.55 |
-| <bdi dir="ltr"><code>TWR FREQ 122.10MHZ U/S</code></bdi> | כלום |
-| <bdi dir="ltr"><code>CTC TWR ON 122.100MHZ FOR TAXI</code></bdi> | כלום |
-| <bdi dir="ltr"><code>CLEARANCE FREQ 118.550MHZ NOT AVBL</code></bdi> | כלום |
-| <bdi dir="ltr"><code>TWR FREQ CHG TO BE PUBLISHED AT A LATER DATE</code></bdi> | כלום |
+| <span dir="ltr"><code>NEW FREQ INSTL FOR CLEARANCE … 127.800MHZ</code></span> | קלירנס 127.80 |
+| <span dir="ltr"><code>TWR FREQ TEMPO CHG TO 125.600MHZ</code></span> | מגדל 125.60 |
+| <span dir="ltr"><code>CLEARANCE (CPT) FREQ CHG TO 118.550MHZ</code></span> | קלירנס 118.55 |
+| <span dir="ltr"><code>TWR FREQ 122.10MHZ U/S</code></span> | כלום |
+| <span dir="ltr"><code>CTC TWR ON 122.100MHZ FOR TAXI</code></span> | כלום |
+| <span dir="ltr"><code>CLEARANCE FREQ 118.550MHZ NOT AVBL</code></span> | כלום |
+| <span dir="ltr"><code>TWR FREQ CHG TO BE PUBLISHED AT A LATER DATE</code></span> | כלום |
 
 מה שלא הותאם אינו מניב ערך ושומר על ההתנהגות הקודמת — תג הפניה שמציין את הנוטאם ופותח אותו,
 כדי שתקראו ותחליטו:
@@ -159,12 +159,12 @@ NavAid יכול לסמן נקודות דיווח שבהן נדרש מעבר תד
 
 התג אינו מושפע מכל זה, ונשאר גם כשתדר *כן* נקרא.
 
-<bdi dir="ltr"><code>featureNotamFreqRows</code></bdi> ב-gist מכבה את התדרים המוחלים; התג נשאר.
+<span dir="ltr"><code>featureNotamFreqRows</code></span> ב-gist מכבה את התדרים המוחלים; התג נשאר.
 
 ## איפה הקריאה יושבת, ומתי היא נעלמת
 
 תווית הקריאה יושבת הרחק מנקודת הציון בזווית קבועה ביחס למסלול הקטע — **230°-** כברירת מחדל
-(<bdi dir="ltr"><code>commCalloutAngleDeg</code></bdi>, חיובי = שמאלה מהמסלול): מאחור ומשמאל, מחוץ לרביע שבו יושב עפיפון הזמן
+(<span dir="ltr"><code>commCalloutAngleDeg</code></span>, חיובי = שמאלה מהמסלול): מאחור ומשמאל, מחוץ לרביע שבו יושב עפיפון הזמן
 המצטבר ומחוץ לעפיפון הניווט שלפנים. גרירה של קריאה משאירה אותה במקום שקבעתם; הזווית קובעת רק
 היכן מתחילה קריאה שלא נגעו בה.
 
@@ -174,6 +174,6 @@ NavAid יכול לסמן נקודות דיווח שבהן נדרש מעבר תד
 
 ## כוונון
 
-פתחו את האפליקציה עם <bdi dir="ltr"><code>?tune=1</code></bdi> כדי לבדוק ערכי תצוגה בלי לשמור אותם. קבועי שינויי התדר כוללים את גודל הטבעת האדומה, עובי קו הברק, נקודות השבירה, סיבוב הברק, מרווח הקצה, גדלי הטקסט, מרווח הטקסט וה-halo.
+פתחו את האפליקציה עם <span dir="ltr"><code>?tune=1</code></span> כדי לבדוק ערכי תצוגה בלי לשמור אותם. קבועי שינויי התדר כוללים את גודל הטבעת האדומה, עובי קו הברק, נקודות השבירה, סיבוב הברק, מרווח הקצה, גדלי הטקסט, מרווח הטקסט וה-halo.
 
 </div>

@@ -10,33 +10,33 @@
 
 | כתובת | מה נפתח | הערות |
 | --- | --- | --- |
-| <bdi dir="ltr"><code>?tune=1</code></bdi> | [פאנל הכוונון](Tuning-Panel-he) — כל קבוע ציור כמחוון חי | גם <bdi dir="ltr"><code>?tune</code></bdi>, <bdi dir="ltr"><code>?dev=tune</code></bdi>, <bdi dir="ltr"><code>#tune</code></bdi>. ראו את הדף שלו. |
-| <bdi dir="ltr"><code>?editor=1</code></bdi> | עורך נתוני מפה — דיגיטציה ידנית של נקודות ומצולעים, וייצוא JSON להדבקה חזרה | הצורה המדויקת בלבד: <bdi dir="ltr"><code>?editor=1</code></bdi>. |
-| <bdi dir="ltr"><code>?align=1</code></bdi> | מצב יישור שכבות — חושף את תיבת הסימון "יישור שכבות" ב**שכבות נוספות**, להזזת דפי מפה למקומם | הצורה המדויקת בלבד: <bdi dir="ltr"><code>?align=1</code></bdi>. |
-| <bdi dir="ltr"><code>?graphlegs=1</code></bdi> | שכבת סקירה של גרף המסלולים — כל קטע מפורסם בשכבה הפעילה, עם הכיוון שמותר לטוס בו | רק בצורה המדויקת: <bdi dir="ltr"><code>?graphlegs=1</code></bdi>. |
-| <bdi dir="ltr"><code>?hotspots=1</code></bdi> | מקיף בטבעת כל נקודת צומת על המפה, לא רק את אלה שהמסלול עובר בהן | רק בצורה המדויקת: <bdi dir="ltr"><code>?hotspots=1</code></bdi>. |
+| <span dir="ltr"><code>?tune=1</code></span> | [פאנל הכוונון](Tuning-Panel-he) — כל קבוע ציור כמחוון חי | גם <span dir="ltr"><code>?tune</code></span>, <span dir="ltr"><code>?dev=tune</code></span>, <span dir="ltr"><code>#tune</code></span>. ראו את הדף שלו. |
+| <span dir="ltr"><code>?editor=1</code></span> | עורך נתוני מפה — דיגיטציה ידנית של נקודות ומצולעים, וייצוא JSON להדבקה חזרה | הצורה המדויקת בלבד: <span dir="ltr"><code>?editor=1</code></span>. |
+| <span dir="ltr"><code>?align=1</code></span> | מצב יישור שכבות — חושף את תיבת הסימון "יישור שכבות" ב**שכבות נוספות**, להזזת דפי מפה למקומם | הצורה המדויקת בלבד: <span dir="ltr"><code>?align=1</code></span>. |
+| <span dir="ltr"><code>?graphlegs=1</code></span> | שכבת סקירה של גרף המסלולים — כל קטע מפורסם בשכבה הפעילה, עם הכיוון שמותר לטוס בו | רק בצורה המדויקת: <span dir="ltr"><code>?graphlegs=1</code></span>. |
+| <span dir="ltr"><code>?hotspots=1</code></span> | מקיף בטבעת כל נקודת צומת על המפה, לא רק את אלה שהמסלול עובר בהן | רק בצורה המדויקת: <span dir="ltr"><code>?hotspots=1</code></span>. |
 
-לדוגמה: <bdi dir="ltr"><code>https://navaid.supino.org/?editor=1</code></bdi>
+לדוגמה: <span dir="ltr"><code>https://navaid.supino.org/?editor=1</code></span>
 
 אף אחד מהם אינו נשמר. טעינה מחדש בלי הפרמטר — והכלי נעלם, יחד עם המתג שלו.
 
-### עורך נתוני מפה (<bdi dir="ltr"><code>?editor=1</code></bdi>)
+### עורך נתוני מפה (<span dir="ltr"><code>?editor=1</code></span>)
 
 פאנל צף קטן עם שני מצבים:
 
 - **נקודה** — לחיצה על המפה מפילה סמן נקודה שניתן לגרור (ציוני דרך).
 - **מצולע** — לחיצות מוסיפות קודקודים; לחיצה כפולה או **סיום** סוגרת את הטבעת (בועות LSA, אזורי מרחב אווירי).
 
-מצב הנקודות מייצא **מקטע <bdi dir="ltr"><code>nodes</code></bdi> של גרף המסלולים**, לפי שם — המבנה של
-<bdi dir="ltr"><code>&lt;prefix&gt;-route-graph.json</code></bdi>, שם נמצאות נקודות הדיווח. הוא משמר כל שדה שהעורך אינו עורך
-(<bdi dir="ltr"><code>code</code></bdi>, <bdi dir="ltr"><code>kind</code></bdi>, <bdi dir="ltr"><code>layers</code></bdi>, <bdi dir="ltr"><code>commChange</code></bdi>, <bdi dir="ltr"><code>callSigns</code></bdi>, <bdi dir="ltr"><code>active</code></bdi>, <bdi dir="ltr"><code>noSegmentsReason</code></bdi>),
+מצב הנקודות מייצא **מקטע <span dir="ltr"><code>nodes</code></span> של גרף המסלולים**, לפי שם — המבנה של
+<span dir="ltr"><code>&lt;prefix&gt;-route-graph.json</code></span>, שם נמצאות נקודות הדיווח. הוא משמר כל שדה שהעורך אינו עורך
+(<span dir="ltr"><code>code</code></span>, <span dir="ltr"><code>kind</code></span>, <span dir="ltr"><code>layers</code></span>, <span dir="ltr"><code>commChange</code></span>, <span dir="ltr"><code>callSigns</code></span>, <span dir="ltr"><code>active</code></span>, <span dir="ltr"><code>noSegmentsReason</code></span>),
 ו**"טען מוכר" קורא את הגרף הגולמי** כך שדבר לא אובד בהלוך ושוב. נקודות ללא שם מופיעות תחת
-מציין המקום <bdi dir="ltr"><code>UNNAMED_n</code></bdi> במקום להימחק, כך שהקואורדינטות שנלכדו נשמרות עד שתעניק להן שם.
+מציין המקום <span dir="ltr"><code>UNNAMED_n</code></span> במקום להימחק, כך שהקואורדינטות שנלכדו נשמרות עד שתעניק להן שם.
 
-**קשתות אינן מיוצאות** — הכלי אינו מצייר אותן. יש למזג את המקטע לתוך מפת ה־<bdi dir="ltr"><code>nodes</code></bdi> של
+**קשתות אינן מיוצאות** — הכלי אינו מצייר אותן. יש למזג את המקטע לתוך מפת ה־<span dir="ltr"><code>nodes</code></span> של
 הקובץ, ולא להדביק אותו על כל הגרף. מצב המצולעים עדיין מייצא מערך (בועות LSA), ללא שינוי.
 
-### כל הצמתים (<bdi dir="ltr"><code>?hotspots=1</code></bdi>)
+### כל הצמתים (<span dir="ltr"><code>?hotspots=1</code></span>)
 
 מקיפה בטבעת **כל** נקודת ציון שהיישום מחשיב כצומת, על פני כל המפה.
 
@@ -47,24 +47,24 @@
 - השכבה מצוירת גם אם שכבת **נקודות הניווט** כבויה: כיבוי השכבה אינו סיבה להסתיר את מה
   שנבדק. כשהשכבה כבויה השכבה ממלאת את הנקודה ומוסיפה תווית, כדי שהטבעת לא תהיה עיגול ריק
   על המפה.
-- היא קוראת את אותו כלל שהמפה קוראת, ולכן <bdi dir="ltr"><code>hotspot: false</code></bdi> ברשומה עדיין גובר. מה שרואים
+- היא קוראת את אותו כלל שהמפה קוראת, ולכן <span dir="ltr"><code>hotspot: false</code></span> ברשומה עדיין גובר. מה שרואים
   הוא מה שהיישום מאמין, לא דעה שנייה.
 - הצבעים והעוביים הם אותם כפתורי צומת רגילים ב[פאנל הכוונון](Tuning-Panel-he) תחת
   **Route waypoints**.
 
 ראו [נקודות ציון והערות](Waypoints-and-Notes-he) למשמעות של צומת בטיסה.
 
-### סקירת גרף המסלולים (<bdi dir="ltr"><code>?graphlegs=1</code></bdi>)
+### סקירת גרף המסלולים (<span dir="ltr"><code>?graphlegs=1</code></span>)
 
 מציירת **כל קטע מפורסם** בגרף של השכבה הפעילה מעל המפה, כפי שהוא שמור בנתונים — כדי
 שניתן יהיה לבדוק כיוון שמור מול המפה שמתחתיו. כלי סקירה, לא תכונה.
 
 | סימון | משמעות |
 | --- | --- |
-| <bdi dir="ltr"><code>───▶</code></bdi> | חד־כיווני; מצויר בכיוון שהניתוב רשאי לטוס בו בפועל |
-| <bdi dir="ltr"><code>◀──▶</code></bdi> | דו־כיווני |
+| <span dir="ltr"><code>───▶</code></span> | חד־כיווני; מצויר בכיוון שהניתוב רשאי לטוס בו בפועל |
+| <span dir="ltr"><code>◀──▶</code></span> | דו־כיווני |
 | צבע | נתיב צבאי · טעון אישור פיקוח · סגור לפי רמז (מקווקו) · חד־כיווני · רגיל |
-| מספר | הגובה של אותו כיוון, או <bdi dir="ltr"><code>—</code></bdi> |
+| מספר | הגובה של אותו כיוון, או <span dir="ltr"><code>—</code></span> |
 
 קו אחד לכל קטע, לעולם לא שניים חופפים. כל ראש חץ והגובה שלו יושבים יחד בקצה שממנו
 הכיוון **מתחיל** — באותו מקום שבו מפת ה־CVFR המפורסמת מדפיסה את המספר, כך שאפשר לקרוא
@@ -73,18 +73,18 @@
 לקטע דו־כיווני יש שני גבהים והם שונים לא אחת (4000 לכיוון אחד, 3500 לשני), ולכן שניהם
 מוצגים, כל אחד ליד החץ שלו.
 
-<bdi dir="ltr"><code>—</code></bdi> פירושו שאין בגרף גובה לאותו כיוון. בדרך כלל מציין מקום שמור <bdi dir="ltr"><code>status: unknown</code></bdi>
+<span dir="ltr"><code>—</code></span> פירושו שאין בגרף גובה לאותו כיוון. בדרך כלל מציין מקום שמור <span dir="ltr"><code>status: unknown</code></span>
 הממתין לקריאה מהמפה — לשון הסכימה עצמה היא *"מציין מקום הניתן לעריכה, לא טענה שהמסדרון
 סגור"*. הוא מוצג ולא מוסתר: חשיפת פערים היא כל התכלית.
 
-הכלי קורא את אותם שדות שהניתוב קורא, ולכן מה שמצויר הוא מה ש־<bdi dir="ltr"><code>fplGraphChain</code></bdi> יעשה. כך
-התגלה ש־<bdi dir="ltr"><code>blocked</code></bdi> נכתב לרשומה הלא נכונה ב־7 מתוך 21 הקטעים החד־כיווניים ב־CVFR — הם
+הכלי קורא את אותם שדות שהניתוב קורא, ולכן מה שמצויר הוא מה ש־<span dir="ltr"><code>fplGraphChain</code></span> יעשה. כך
+התגלה ש־<span dir="ltr"><code>blocked</code></span> נכתב לרשומה הלא נכונה ב־7 מתוך 21 הקטעים החד־כיווניים ב־CVFR — הם
 נותבו בכיוון שלא נשא גובה, ולכן לא צויר להם עפיפון גובה.
 
 הצבעים והגדלים הם כפתורי כוונון ב[פאנל הכוונון](Tuning-Panel) תחת **Graph legs review**,
 משום שהניגודיות הנכונה תלויה במפה שמתחת.
 
-### יישור שכבות (<bdi dir="ltr"><code>?align=1</code></bdi>)
+### יישור שכבות (<span dir="ltr"><code>?align=1</code></span>)
 
 מדליק תיבת סימון בשכבות נוספות. במצב יישור אפשר לבחור שכבת דף ולהזיז או למתוח אותה, עד שהפרטים שלה מתלכדים עם המפה שמתחתיה.
 
@@ -95,7 +95,7 @@
 | משטח | איפה |
 | --- | --- |
 | **סימולטור** ([חיבור סימולטור](Simulator-Connect-he)) | אייקון ✈ בקצה הימני של סרגל התפריטים — גשר SimConnect ל-MSFS / Little NavMap |
-| **עוזר AI** ([עוזר AI](AI-Assistant-he)) | בועת הצ׳אט העגולה בפינה התחתונה של המפה — **כבוי באתר החי**; יש להדליק <bdi dir="ltr"><code>featureAssistant</code></bdi> |
+| **עוזר AI** ([עוזר AI](AI-Assistant-he)) | בועת הצ׳אט העגולה בפינה התחתונה של המפה — **כבוי באתר החי**; יש להדליק <span dir="ltr"><code>featureAssistant</code></span> |
 | **הקלטת GPS** ([הקלטת מסלול GPS](GPS-Track-Recording-he)) | אייקון ⏺ בכותרת התחתונה — עצירה שומרת את המסלול שנטס למסלולים שלכם |
 | **מיקום חי** | אייקון 📍 בכותרת התחתונה — המטוס שלכם על המפה, בלי הקלטה |
 | **הגדרות זכוכית מגדלת** | מופיעות רק כשהזכוכית המגדלת (**M**) דולקת — גרירה מהכותרת מזיזה אותן |
@@ -106,7 +106,7 @@
 
 | כתובת | אפקט |
 | --- | --- |
-| <bdi dir="ltr"><code>?nogist</code></bdi> (או <bdi dir="ltr"><code>?gist=0</code></bdi>) | דילוג על ה-gist המרוחק והרצה על ברירות המחדל המוטמעות בלבד — לשחזור תקלה בלי הדריסות של ה-gist החי, או לבדיקת ברירות המחדל שנשלחו |
+| <span dir="ltr"><code>?nogist</code></span> (או <span dir="ltr"><code>?gist=0</code></span>) | דילוג על ה-gist המרוחק והרצה על ברירות המחדל המוטמעות בלבד — לשחזור תקלה בלי הדריסות של ה-gist החי, או לבדיקת ברירות המחדל שנשלחו |
 
 ---
 

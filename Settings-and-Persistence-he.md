@@ -4,10 +4,10 @@
 
 # הגדרות ושמירת מצב
 
-NavAid שומר מצב דפדפן במפתחות <bdi dir="ltr"><code>navaid.*</code></bdi>: המסלול הפעיל והתצוגה, בחירות UI,
-שכבות, פרטי פרופיל וספריית מסלולים. בחירה/חלון זמניים נשמרים ב־<bdi dir="ltr"><code>sessionStorage</code></bdi>.
+NavAid שומר מצב דפדפן במפתחות <span dir="ltr"><code>navaid.*</code></span>: המסלול הפעיל והתצוגה, בחירות UI,
+שכבות, פרטי פרופיל וספריית מסלולים. בחירה/חלון זמניים נשמרים ב־<span dir="ltr"><code>sessionStorage</code></span>.
 
-המדיניות הנאכפת נמצאת ב־<bdi dir="ltr"><code>tests/settings-sync-allowlist.spec.js</code></bdi>: כל מפתח חייב
+המדיניות הנאכפת נמצאת ב־<span dir="ltr"><code>tests/settings-sync-allowlist.spec.js</code></span>: כל מפתח חייב
 להיכלל ברשימת הסנכרון ל־Drive או לקבל סיבה מפורשת לכך שהוא מקומי למכשיר. ראו
 [LocalStorage Schema](LocalStorage-Schema-he).
 
@@ -22,13 +22,13 @@ NavAid שומר מצב דפדפן במפתחות <bdi dir="ltr"><code>navaid.*</
 רוב העריכה מקומית. תוכן מסלול/פרופיל יוצא מהמכשיר רק כאשר המשתמש מפעיל Drive,
 שולח בקשה לספק AI או מגיש תכנית טיסה. בנוסף מתבצעות בקשות רגילות למפות, לנכסי
 אפליקציה ולנתוני מזג אוויר/תעופה שנבחרו. בזמן הפעלה נטען אוטומטית קובץ הגדרות
-tuning קטן מ־GitHub Gist, אלא אם הכתובת כוללת <bdi dir="ltr"><code>?nogist</code></bdi> או <bdi dir="ltr"><code>?gist=0</code></bdi>; בקשה זו
+tuning קטן מ־GitHub Gist, אלא אם הכתובת כוללת <span dir="ltr"><code>?nogist</code></span> או <span dir="ltr"><code>?gist=0</code></span>; בקשה זו
 אינה שולחת מסלול או פרופיל.
 
 ברירות המחדל שנשלחות עם הקוד כוללות כיום את התצורה הפרוסה, ולכן הבקשה הזו אינה משנה
 דבר בטעינה רגילה — היא קיימת כדי שאפשר יהיה לשנות ערך בלי גרסה חדשה. התצורה האחרונה
-שנראתה נשמרת ב־<bdi dir="ltr"><code>navaid.gistCache</code></bdi> ומוחלת **לפני הציור הראשון**, וזה מה שהפסיק את
-"קפיצת" הצבעים והגדלים רגע אחרי כל טעינה; הבקשה עדיין גוברת כשהיא חוזרת, ו־<bdi dir="ltr"><code>?nogist</code></bdi>
+שנראתה נשמרת ב־<span dir="ltr"><code>navaid.gistCache</code></span> ומוחלת **לפני הציור הראשון**, וזה מה שהפסיק את
+"קפיצת" הצבעים והגדלים רגע אחרי כל טעינה; הבקשה עדיין גוברת כשהיא חוזרת, ו־<span dir="ltr"><code>?nogist</code></span>
 מתעלם גם מהמטמון וגם מהבקשה.
 
 </div>

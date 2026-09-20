@@ -26,12 +26,12 @@
 שכבת מפה**: האזורים נקראים בחלון, לא מצוירים על המפה. (**AIRMET** ישראלי — מוצר אחר, של השמ״ט,
 המצויר על המפה — הוא שכבה נפרדת.)
 
-- **מקור:** NOAA AWC, מרוענן כל ~20 דקות ע״י <bdi dir="ltr"><code>aviation-data.yml</code></bdi> לענף <bdi dir="ltr"><code>sigmet-data</code></bdi>.
+- **מקור:** NOAA AWC, מרוענן כל ~20 דקות ע״י <span dir="ltr"><code>aviation-data.yml</code></span> לענף <span dir="ltr"><code>sigmet-data</code></span>.
   האפליקציה גם מושכת אותו מחדש כל ~10 דקות תוך כדי הפעלה, כך ש-SIGMET חדש או שפג מתעדכן ללא רענון דף.
 - **ישירות מהמקור, לעולם לא דרך שירות אחר.** אתרים ישראליים אחרים לתכנון טיסה מפרסמים את אותם
   NOTAM, וחלקם מקבלים את הנתונים תחת הסכם שאוסר להעביר אותם לצד שלישי. קריאה מהם הייתה הופכת את
   NavAid לאותו צד שלישי, ולכן כל הזנה תעופתית כאן נמשכת מהגוף שמפרסם אותה —
-  <bdi dir="ltr"><code>tests/no-third-party-flightplan-api.spec.js</code></bdi> שומר על כך באפליקציה, בנתונים, בסקריפטים
+  <span dir="ltr"><code>tests/no-third-party-flightplan-api.spec.js</code></span> שומר על כך באפליקציה, בנתונים, בסקריפטים
   ובתהליכים האוטומטיים.
 
 ## AIRMET
@@ -41,22 +41,22 @@
 בינלאומי ולא את ה-AIRMET המקומי של ישראל. הם מגיעים ישירות מהשמ״ט.
 
 - **על המפה** — כל AIRMET הוא מצולע **מנוקד** (שונה מהמקווקו של SIGMET), מסומן בשם המפגע
-  (למשל <bdi dir="ltr"><code>MT OBSC</code></bdi>), בצבע אחד הניתן לכוונון (<bdi dir="ltr"><code>airmetColor</code></bdi>). המתג מופיע רק כשיש לפחות AIRMET
+  (למשל <span dir="ltr"><code>MT OBSC</code></span>), בצבע אחד הניתן לכוונון (<span dir="ltr"><code>airmetColor</code></span>). המתג מופיע רק כשיש לפחות AIRMET
   אחד פעיל — רוב הימים אין.
 - **קריאת הטקסט** — תווית המפגע היא רק הכותרת. לתוקף (ב-Zulu), למפגע המדויק ולתנועה
-  (<bdi dir="ltr"><code>STNR</code></bdi>, <bdi dir="ltr"><code>WKN</code></bdi> וכו׳), פתחו את הטקסט המפוענח: כפתור **⚠ AIRMET** בקטע **דפיות**, שמופיע
+  (<span dir="ltr"><code>STNR</code></span>, <span dir="ltr"><code>WKN</code></span> וכו׳), פתחו את הטקסט המפוענח: כפתור **⚠ AIRMET** בקטע **דפיות**, שמופיע
   כשיש AIRMET פעיל, או **הקשה על האזור** במפה. שניהם פותחים רשימה של כל AIRMET פעיל — המפגע,
   התוקף והשורה הגולמית.
-- **מקור** — <bdi dir="ltr"><code>ims.gov.il/he/aviation_data</code></bdi>. דפדפן אינו יכול לקרוא את השמ״ט חוצה-מקור, ולכן
-  Action מתוזמן (<bdi dir="ltr"><code>aviation-data.yml</code></bdi>) מושך אותו, מפרק מהטקסט את המפגע, את המצולע (קואורדינטות
-  <bdi dir="ltr"><code>WI …</code></bdi>) ואת תוקף ה-UTC, ומפרסם את <bdi dir="ltr"><code>airmet.json</code></bdi> לענף <bdi dir="ltr"><code>airmet-data</code></bdi> — אותו נתיב שבו משתמשות
+- **מקור** — <span dir="ltr"><code>ims.gov.il/he/aviation_data</code></span>. דפדפן אינו יכול לקרוא את השמ״ט חוצה-מקור, ולכן
+  Action מתוזמן (<span dir="ltr"><code>aviation-data.yml</code></span>) מושך אותו, מפרק מהטקסט את המפגע, את המצולע (קואורדינטות
+  <span dir="ltr"><code>WI …</code></span>) ואת תוקף ה-UTC, ומפרסם את <span dir="ltr"><code>airmet.json</code></span> לענף <span dir="ltr"><code>airmet-data</code></span> — אותו נתיב שבו משתמשות
   הזנות ה-SIGMET ותרשימי השמ״ט. אמצעי תכנון בלבד — אמתו מול תדריך רשמי. האפליקציה מושכת
   את ההזנה מחדש כל ~10 דקות תוך כדי הפעלה, כך ש-AIRMET חדש מופיע — ושפג נעלם — ללא רענון דף.
-- **AD / WS** — השמ״ט מנפיק גם אזהרות שדה (<bdi dir="ltr"><code>AD WRNG</code></bdi>) וגזירת רוח (<bdi dir="ltr"><code>WS WRNG</code></bdi>). אלה מוצרי
+- **AD / WS** — השמ״ט מנפיק גם אזהרות שדה (<span dir="ltr"><code>AD WRNG</code></span>) וגזירת רוח (<span dir="ltr"><code>WS WRNG</code></span>). אלה מוצרי
   נקודה/שדה, לא מצולעי FIR, ו**אינם** מוצגים בשכבה זו; ההזנה קוראת את סוג המוצר מהטקסט כך שהם
   לעולם אינם מסומנים בטעות כ-AIRMET.
-- **Gist** — <bdi dir="ltr"><code>defaultShowAirmet</code></bdi> קובע את ברירת המחדל; <bdi dir="ltr"><code>navaid.showAirmet</code></bdi> זוכר את בחירתכם;
-  <bdi dir="ltr"><code>airmetColor</code></bdi> קובע את צבע האזור.
+- **Gist** — <span dir="ltr"><code>defaultShowAirmet</code></span> קובע את ברירת המחדל; <span dir="ltr"><code>navaid.showAirmet</code></span> זוכר את בחירתכם;
+  <span dir="ltr"><code>airmetColor</code></span> קובע את צבע האזור.
 
 ## NOTAM
 
@@ -76,38 +76,38 @@
   באמצע ההפעלה מופיע (או נעלם) על המפה, ברשימה ובמונה — ללא רענון דף.
 - **רשימת NOTAM** — כפתור רשימת הטקסט המלא נמצא בקטע **דפיות**. היא נפתחת ממוינת לפי
   **רלוונטיות**: תחילה NOTAM שהגאומטריה שלהם נוגעת במסלול המתוכנן, אחר כך אלה שבשדה המוצא או
-  היעד, אחר כך כלל-FIR (<bdi dir="ltr"><code>LLLL</code></bdi>), ולבסוף השאר — ובתוך כל קבוצה, לפי מה שרלוונטי קודם בזמן.
+  היעד, אחר כך כלל-FIR (<span dir="ltr"><code>LLLL</code></span>), ולבסוף השאר — ובתוך כל קבוצה, לפי מה שרלוונטי קודם בזמן.
   תפריט **מיון** מציע במקום זאת מספר NOTAM, זמן התחלה או זמן סיום. שמות שדות מוצגים לצד
   הקודים, הרשימה כוללת גם NOTAM שטרם החלו, והחלון זוכר את הגודל שגררתם אליו
-  (<bdi dir="ltr"><code>navaid.notamModalSize</code></bdi>, מקומי למכשיר). NOTAM של שדה מסוים נפתחים באותו חלון, מסונן.
+  (<span dir="ltr"><code>navaid.notamModalSize</code></span>, מקומי למכשיר). NOTAM של שדה מסוים נפתחים באותו חלון, מסונן.
 - **חדש מאז הפעם הקודמת** — הרשימה נפתחת אותו דבר בכל פעם, ולכן השאלה "מה השתנה?"
   מחייבת קריאה מחדש של הכול. כל NOTAM שכבר הוצג במכשיר הזה נשמר, וכל השאר מסומן בתג
   **חדש** ונספר בכותרת — *NOTAM פעילים (LLLL) — 3 · 2 חדשים*. בפעם **הראשונה** לא
   מסומן דבר: בלי היסטוריה, כל NOTAM במדינה היה "חדש". הסימון נעשה ב**סגירת** החלון ולא
   בעת הציור, כך שהתגים נשארים לקריאה — ומסומן כל מה שהוצג, לא רק מה שהמסנן השאיר.
-  מזהים נשכחים אחרי <bdi dir="ltr"><code>notamSeenDays</code></bdi> (90 יום). נשמר ב-<bdi dir="ltr"><code>navaid.notamSeen</code></bdi>, מקומי למכשיר
+  מזהים נשכחים אחרי <span dir="ltr"><code>notamSeenDays</code></span> (90 יום). נשמר ב-<span dir="ltr"><code>navaid.notamSeen</code></span>, מקומי למכשיר
   ואינו מסונכרן: הוא מתעד מה *אתם* קראתם, ומכשיר חדש לא קרא דבר.
-- **סגירות מסלול CVFR** הנוקבות בציוני ניווט (למשל <bdi dir="ltr"><code>BTN NEGEV-HOVAV</code></bdi>) מצוירות
+- **סגירות מסלול CVFR** הנוקבות בציוני ניווט (למשל <span dir="ltr"><code>BTN NEGEV-HOVAV</code></span>) מצוירות
   כקווים ע״י פתרון הציונים מול נתוני ציוני הניווט / שדות / VOR; מסלולי הסטה
-  (<bdi dir="ltr"><code>DIVERTED VIA …</code></bdi>) בצבע נפרד.
+  (<span dir="ltr"><code>DIVERTED VIA …</code></span>) בצבע נפרד.
 - **NOTAM של רצועות גבול** (למשל *"FM LEBANON BOUNDARY TO 8KM"*) חסרי קואורדינטות,
-  ולכן מומרים לפוליגון חיץ ממאגר גבולות ישראל (<bdi dir="ltr"><code>data/notam-borders.json</code></bdi>).
-- **מקור:** אתר **IAA Mobile AeroInfo** (<bdi dir="ltr"><code>brin.iaa.gov.il/MobileAeroinfo</code></bdi>), המקור הלאומי הרשמי — מרוענן ע״י <bdi dir="ltr"><code>notam.yml</code></bdi> לענף
-  <bdi dir="ltr"><code>notam-data</code></bdi>. אמצעי תכנון בלבד — אמת מול תדריך רשמי.
+  ולכן מומרים לפוליגון חיץ ממאגר גבולות ישראל (<span dir="ltr"><code>data/notam-borders.json</code></span>).
+- **מקור:** אתר **IAA Mobile AeroInfo** (<span dir="ltr"><code>brin.iaa.gov.il/MobileAeroinfo</code></span>), המקור הלאומי הרשמי — מרוענן ע״י <span dir="ltr"><code>notam.yml</code></span> לענף
+  <span dir="ltr"><code>notam-data</code></span>. אמצעי תכנון בלבד — אמת מול תדריך רשמי.
 
 ### אילו NOTAM מוצגים בכל מפה
 
-הפיד הוא כלל-FIR (מקור <bdi dir="ltr"><code>LLLL</code></bdi> אחד, כ-120 הודעות) ואין בו שדה לפי מפה, אבל שני דברים
+הפיד הוא כלל-FIR (מקור <span dir="ltr"><code>LLLL</code></span> אחד, כ-120 הודעות) ואין בו שדה לפי מפה, אבל שני דברים
 כן תלויי-מפה:
 
 - **NOTAM של רחיפה קלה מוצגים במפת "גובה נמוך" בלבד.** הודעה שהטקסט שלה מזכיר בועת
-  ultralight (למשל <bdi dir="ltr"><code>ULTRALIGHT BUBBLE CLSD HAHULA (BHULA)</code></bdi>), מצנח ממונע, מיקרולייט או
+  ultralight (למשל <span dir="ltr"><code>ULTRALIGHT BUBBLE CLSD HAHULA (BHULA)</code></span>), מצנח ממונע, מיקרולייט או
   רחפן — שייכת למפה הזו ומיותרת בתכנון CVFR. כל השאר מוצג בכל המפות.
-- **NOTAM של מסוקים לא מופרדים בכוונה.** רוב אזכורי <bdi dir="ltr"><code>HEL</code></bdi> בפיד הם סגירות כלליות שרק
+- **NOTAM של מסוקים לא מופרדים בכוונה.** רוב אזכורי <span dir="ltr"><code>HEL</code></span> בפיד הם סגירות כלליות שרק
   מזכירות מסוקים ("AD CLSD TO ALL FLT INCLUDING HEL"), כך שסינון לפיהם היה מסתיר
   הודעות כלל-FIR ממפת CVFR — גרוע יותר מהצגת סגירת נתיב מסוקים בכל המפות.
 
-**הצג NOTAM נזכר לכל מפה בנפרד** (<bdi dir="ltr"><code>navaid.showNotam.&lt;cvfr|lsa|heli&gt;</code></bdi>): אפשר להשאיר את
+**הצג NOTAM נזכר לכל מפה בנפרד** (<span dir="ltr"><code>navaid.showNotam.&lt;cvfr|lsa|heli&gt;</code></span>): אפשר להשאיר את
 ההודעות דלוקות ב-CVFR ולטוס עם מפת גובה נמוך או מסוקים בלעדיהן. מפה שלא נגעת בה
 **יורשת** את הבחירה האחרונה שלך, כך ששום דבר לא נעלם במעבר הראשון; ההפרדה מתרחשת רק
 אחרי שינוי מפורש. במפות לוויין / OSM / ניווט הבחירה עוקבת אחרי **ציוני ניווט מתוך**.
@@ -115,7 +115,7 @@
 ## השפעת רוח
 
 מתג **הצג השפעת רוח** מצייר חצי רוח לכל קטע, קריאת רוח כלל-מסלולית, ושורת משולש
-הרוח במפקח הקטע. ברירת המחדל רגועה (<bdi dir="ltr"><code>000°/0</code></bdi>, ניתן לכוונון). **שלוף רוח** מושך
+הרוח במפקח הקטע. ברירת המחדל רגועה (<span dir="ltr"><code>000°/0</code></span>, ניתן לכוונון). **שלוף רוח** מושך
 תחזית רוחות גובה לכל קטע.
 
 ## שדה רוח (חי)
@@ -134,7 +134,7 @@
   ככל שזמן הזולו חולף — ללא רענון דף — בעוד זמן שבחרת בעצמך נשמר, ומשוחרר רק אם פג מההזנה.
 - מחוון **בהירות** (ברירת מחדל 60%, איפוס ↻). במצב כהה רצועת רקע תחתונה שומרת על
   קריאות שורת הכותרת התחתונה.
-- **מקור:** <bdi dir="ltr"><code>ims-charts.yml</code></bdi> (שעתי) → ענף <bdi dir="ltr"><code>ims-data</code></bdi> (<bdi dir="ltr"><code>pwx.json</code></bdi>).
+- **מקור:** <span dir="ltr"><code>ims-charts.yml</code></span> (שעתי) → ענף <span dir="ltr"><code>ims-data</code></span> (<span dir="ltr"><code>pwx.json</code></span>).
 - **כוונון** היישור ב[פאנל הכוונון](Tuning-Panel-he) → *Weather (IMS)*.
 
 המפות המקוריות נפתחות מ**דפיות → 🌬 מפות רוח/טמפ׳** (מציג לפי גובה + זמן תוקף).
@@ -171,7 +171,7 @@
 
 ### המרווח הוא מינימום ה-VFR, לא MSA
 
-<bdi dir="ltr"><code>terrainWarnClearanceFt</code></bdi> נשלח עם **500 רגל**, הכלל מחוץ לאזורים בנויים. מעל שטח בנוי הכלל הוא
+<span dir="ltr"><code>terrainWarnClearanceFt</code></span> נשלח עם **500 רגל**, הכלל מחוץ לאזורים בנויים. מעל שטח בנוי הכלל הוא
 **1000 רגל מעל המכשול הגבוה ביותר ברדיוס 2000 רגל**; הגדירו 1000 כדי לראות את התמונה המחמירה.
 
 בכוונה אין שימוש בחוצץ ה-MSA: MSA הוא תבליט + 1000 רגל לכל קטע — נתון תכנוני, לא מגבלה —
@@ -222,7 +222,7 @@
   נטענו בשכבת גובה נמוך). הוא פותח רשימה של הבועות (בועות סוף-שבוע מסומנות);
   **לחיצה על שורה מזומה אל אותה בועה**, שמהבהבת בענבר לרגע כדי לאתרה.
 
-נתוני הבועות מגיעים מ-<bdi dir="ltr"><code>data/lsa-areas.json</code></bdi>.
+נתוני הבועות מגיעים מ-<span dir="ltr"><code>data/lsa-areas.json</code></span>.
 
 ## בחירת השדות המוצגים ("הצג תרשימים עבור")
 
@@ -236,7 +236,7 @@
   הנוכחי; מתעדכן בזמן אמת עם עריכת המסלול.
 - **שדה בודד** — הצגת התרשימים של אותו שדה בלבד.
 
-הבחירה חלה על כל חמש השכבות ונשמרת (<bdi dir="ltr"><code>navaid.plateAirfield</code></bdi>).
+הבחירה חלה על כל חמש השכבות ונשמרת (<span dir="ltr"><code>navaid.plateAirfield</code></span>).
 
 ## שכבות הקפה
 
@@ -251,8 +251,8 @@
 - **מיקום גאוגרפי** — כל תרשים נחתך לקו המסגרת שלו וממוקם כך שהמסלול יושב על
   המסלול האמיתי, כלומר נרשם עם תרשים ה-CVFR.
 
-תמונות התרשימים ב-<bdi dir="ltr"><code>docs/circuit-img/</code></bdi>; הגבולות הם השדה <bdi dir="ltr"><code>circuit_overlay</code></bdi> בכל שדה
-ב-<bdi dir="ltr"><code>data/airfields.json</code></bdi>.
+תמונות התרשימים ב-<span dir="ltr"><code>docs/circuit-img/</code></span>; הגבולות הם השדה <span dir="ltr"><code>circuit_overlay</code></span> בכל שדה
+ב-<span dir="ltr"><code>data/airfields.json</code></span>.
 
 ## שכבות אזורי אימון
 
@@ -264,8 +264,8 @@
 - **מיקום גאוגרפי** — הגבולות נגזרים מקווי הרוחב/אורך המסומנים בתרשים (אותה רשת
   קואורדינטות אמיתית שבה משתמש תרשים ה-CVFR), כך שהאזורים נרשמים עם תרשים הבסיס.
 
-תמונות ב-<bdi dir="ltr"><code>docs/training-img/</code></bdi>; הגבולות הם השדה <bdi dir="ltr"><code>training_overlay</code></bdi>
-ב-<bdi dir="ltr"><code>data/airfields.json</code></bdi>.
+תמונות ב-<span dir="ltr"><code>docs/training-img/</code></span>; הגבולות הם השדה <span dir="ltr"><code>training_overlay</code></span>
+ב-<span dir="ltr"><code>data/airfields.json</code></span>.
 
 ## נתיבי CVFR
 
@@ -274,19 +274,19 @@
 
 - **כיסוי** — כל שדה שמפרסם תרשים נתיבים: LLAR, LLBO, LLBS, LLEY, LLFK, LLHA,
   LLHZ, LLIB, LLKS, LLMG, LLMZ, LLRS. ארבעה מהתרשימים אינם מודפסים צפון-למעלה —
-  LLFK, LLIB, LLMG ו-LLRS — ולכן השכבות שלהם נושאות שלוש פינות (<bdi dir="ltr"><code>tl</code></bdi>/<bdi dir="ltr"><code>tr</code></bdi>/<bdi dir="ltr"><code>bl</code></bdi>)
-  במקום תיבה צפון-למעלה (<bdi dir="ltr"><code>sw</code></bdi>/<bdi dir="ltr"><code>ne</code></bdi>).
+  LLFK, LLIB, LLMG ו-LLRS — ולכן השכבות שלהם נושאות שלוש פינות (<span dir="ltr"><code>tl</code></span>/<span dir="ltr"><code>tr</code></span>/<span dir="ltr"><code>bl</code></span>)
+  במקום תיבה צפון-למעלה (<span dir="ltr"><code>sw</code></span>/<span dir="ltr"><code>ne</code></span>).
 - **מיקום גאוגרפי** — נחתך לקו המסגרת, הגבולות מותאמים לקווי הרשת המסומנים על
   התרשים ומוצמדים לשנתות הדקות שברווח שבין קווי המסגרת הכפולים (רק אחת משתי שורות
   התוויות ממורכזת עליהן). שתי בדיקות לפני שתרשים נכנס: יחס המעלות-לפיקסל חייב
   להיות שווה ל-cos(קו הרוחב) — נכון רק אם ההיטל נקרא נכון — והשדה חייב לנחות
   במקום שבו התרשים מצייר אותו.
-- **כלי** — <bdi dir="ltr"><code>scripts/georef-plate.py</code></bdi> מבצע את ההתאמה והחיתוך:
-  <bdi dir="ltr"><code>python3 scripts/georef-plate.py "docs/byop/&lt;plate&gt;.pdf" &lt;ICAO&gt; --write</code></bdi>. בתרשימים
+- **כלי** — <span dir="ltr"><code>scripts/georef-plate.py</code></span> מבצע את ההתאמה והחיתוך:
+  <span dir="ltr"><code>python3 scripts/georef-plate.py "docs/byop/&lt;plate&gt;.pdf" &lt;ICAO&gt; --write</code></span>. בתרשימים
   שהתוויות בהם מצוירות כקווי מתאר (LLBO) אין טקסט קריא; מודדים את מרכזי התוויות
-  מהתמונה ומעבירים <bdi dir="ltr"><code>--lon</code></bdi>/<bdi dir="ltr"><code>--lat</code></bdi>.
+  מהתמונה ומעבירים <span dir="ltr"><code>--lon</code></span>/<span dir="ltr"><code>--lat</code></span>.
 
-תמונות ב-<bdi dir="ltr"><code>docs/cvfr-img/</code></bdi>; הגבולות הם השדה <bdi dir="ltr"><code>cvfr_overlay</code></bdi> ב-<bdi dir="ltr"><code>data/airfields.json</code></bdi>.
+תמונות ב-<span dir="ltr"><code>docs/cvfr-img/</code></span>; הגבולות הם השדה <span dir="ltr"><code>cvfr_overlay</code></span> ב-<span dir="ltr"><code>data/airfields.json</code></span>.
 
 ## הצטרפות בתקלת קשר
 
@@ -297,12 +297,12 @@ CVFR — הנתיבים לחזרה לשדה לאחר תקלת קשר. מחוון
 - **כיסוי** — LLHA (תרשים תקלת קשר ייעודי) ו-LLHZ (תרשים אובדן קשר משלו). שדות
   שנוהל תקלת הקשר שלהם הוא טקסט בלבד (ללא מפה) אינם נכללים.
 
-תמונות ב-<bdi dir="ltr"><code>docs/commfail-img/</code></bdi>; הגבולות הם השדה <bdi dir="ltr"><code>commfail_overlay</code></bdi>
-ב-<bdi dir="ltr"><code>data/airfields.json</code></bdi>.
+תמונות ב-<span dir="ltr"><code>docs/commfail-img/</code></span>; הגבולות הם השדה <span dir="ltr"><code>commfail_overlay</code></span>
+ב-<span dir="ltr"><code>data/airfields.json</code></span>.
 
 ## נתיבי מסוקים
 
-השכבה כבויה כברירת מחדל (<bdi dir="ltr"><code>defaultShowHeli</code></bdi>), ואינה קשורה ל*מפת הבסיס* של המסוקים, שאינה מוצעת
+השכבה כבויה כברירת מחדל (<span dir="ltr"><code>defaultShowHeli</code></span>), ואינה קשורה ל*מפת הבסיס* של המסוקים, שאינה מוצעת
 כלל באתר החי (ראו [שכבות מפה](Map-Layers-he)).
 
 הפעילו **הצג נתיבי כניסה/יציאה מסוקים** כדי להציג את תרשים נתיבי הכניסה/יציאה למסוקים של כל
@@ -311,7 +311,7 @@ CVFR — הנתיבים לחזרה לשדה לאחר תקלת קשר. מחוון
 - **כיסוי** — LLBS, LLHA, LLHZ, LLIB. (תרשים ה"מסוקים" היחיד של LLMG הוא תרשים
   אזורי האימון שלו, שכבר מכוסה בשכבת אזורי האימון.)
 
-תמונות ב-<bdi dir="ltr"><code>docs/heli-img/</code></bdi>; הגבולות הם השדה <bdi dir="ltr"><code>heli_overlay</code></bdi> ב-<bdi dir="ltr"><code>data/airfields.json</code></bdi>.
+תמונות ב-<span dir="ltr"><code>docs/heli-img/</code></span>; הגבולות הם השדה <span dir="ltr"><code>heli_overlay</code></span> ב-<span dir="ltr"><code>data/airfields.json</code></span>.
 
 ## מפת נתיבי ATS
 
@@ -340,7 +340,7 @@ CVFR — הנתיבים לחזרה לשדה לאחר תקלת קשר. מחוון
 חיפה הם סכמטיים, בלי רשת קואורדינטות: אין לפי מה למקם אותם, וניחוש סביר בתרשים גישה גרוע
 מכלום. הם נשארים ב[תרשימים](Charts-Modal-he).
 
-התמונות ב-<bdi dir="ltr"><code>docs/ifr-img/</code></bdi>; הגבולות, השם והנקודות הם השדה <bdi dir="ltr"><code>ifr_overlays</code></bdi> ב-<bdi dir="ltr"><code>data/airfields.json</code></bdi>.
+התמונות ב-<span dir="ltr"><code>docs/ifr-img/</code></span>; הגבולות, השם והנקודות הם השדה <span dir="ltr"><code>ifr_overlays</code></span> ב-<span dir="ltr"><code>data/airfields.json</code></span>.
 
 ## הצגה על המפה מתוך תרשים
 
@@ -351,17 +351,17 @@ CVFR — הנתיבים לחזרה לשדה לאחר תקלת קשר. מחוון
 
 ## מרחב מבוקר ומוגבל
 
-**שכבות נוספות ← מרחב מבוקר ומוגבל** מציירת 46 אזורים מתוך ה-AIP: 15 אזורים אסורים (<bdi dir="ltr"><code>LLP*</code></bdi>)
-ו-22 אזורים מוגבלים (<bdi dir="ltr"><code>LLR*</code></bdi>) מתוך **ENR 5.1**, ותשעת מגזרי ה-TMA של נתב״ג מתוך **ENR 2.1**.
+**שכבות נוספות ← מרחב מבוקר ומוגבל** מציירת 46 אזורים מתוך ה-AIP: 15 אזורים אסורים (<span dir="ltr"><code>LLP*</code></span>)
+ו-22 אזורים מוגבלים (<span dir="ltr"><code>LLR*</code></span>) מתוך **ENR 5.1**, ותשעת מגזרי ה-TMA של נתב״ג מתוך **ENR 2.1**.
 אסור באדום, מוגבל בכתום, TMA בכחול, כל אחד עם המזהה וגבולות הגובה שלו מזום 9 ומעלה.
 
 שלושה דברים שונים חולקים את השכבה, ולכן היא אינה נקראת ״מרחב חסום״:
 
 | | משמעות |
 |---|---|
-| <bdi dir="ltr"><code>LLP12</code></bdi> | **אסור** — סגור |
-| <bdi dir="ltr"><code>LLR24</code></bdi> | **מוגבל** — מותנה: שעות מפורסמות, NOTAM מפעיל, או חלון של אש חיה או צניחה |
-| <bdi dir="ltr"><code>BG TMA W</code></bdi> | **מבוקר** — המרחב של נתב״ג, נכנסים אליו באישור |
+| <span dir="ltr"><code>LLP12</code></span> | **אסור** — סגור |
+| <span dir="ltr"><code>LLR24</code></span> | **מוגבל** — מותנה: שעות מפורסמות, NOTAM מפעיל, או חלון של אש חיה או צניחה |
+| <span dir="ltr"><code>BG TMA W</code></span> | **מבוקר** — המרחב של נתב״ג, נכנסים אליו באישור |
 
 **הקו על המפה הוא רק חצי מהתשובה.** הגבולות אופקיים: קטע שחוצה אזור על המפה עשוי להיות אלפי
 רגל מעליו או מתחתיו. לכן כל אזור מסומן בגבולות הגובה שלו, ולכן חלון הפרטים משווה אותם למסלול.
@@ -377,18 +377,18 @@ CVFR — הנתיבים לחזרה לשדה לאחר תקלת קשר. מחוון
 כשטעון מסלול הוא גם אומר היכן המסלול עומד ביחס אליו: *אינו נכנס אליו*, *חוצה אותו בתוך גבולות
 הגובה*, או *חוצה אותו מתחת לרצפה (4000 רגל)*.
 
-**״פעיל כעת״ נאמר רק כשהטקסט מכריע.** <bdi dir="ltr"><code>H24</code></bdi> וחלונות כמו <bdi dir="ltr"><code>Sun 04:00 (UTCW) – Thu 19:00 (UTCW)</code></bdi>
+**״פעיל כעת״ נאמר רק כשהטקסט מכריע.** <span dir="ltr"><code>H24</code></span> וחלונות כמו <span dir="ltr"><code>Sun 04:00 (UTCW) – Thu 19:00 (UTCW)</code></span>
 נקראים ב-UTC. כל דבר שתלוי בזריחה, בשקיעה או בלוח החגים אינו מוצג במקום להיות מנוחש — ״אינו
 פעיל״ שגוי מעל אזור אש חיה הוא התשובה השגויה היחידה שבאמת מסוכנת.
 
 ### מהיכן מגיעים הנתונים
 
-<bdi dir="ltr"><code>docs/data/airspace.json</code></bdi>, שנבנה על ידי <bdi dir="ltr"><code>scripts/extract-airspace.py</code></bdi> מקובצי ה-AIP השמורים
-ב-<bdi dir="ltr"><code>docs/byop-enr/</code></bdi>. ה-AIP מתאר גבול כפי שפקח מקריא אותו — רשימת פינות, *״מעגל ברדיוס 6 ק״מ
+<span dir="ltr"><code>docs/data/airspace.json</code></span>, שנבנה על ידי <span dir="ltr"><code>scripts/extract-airspace.py</code></span> מקובצי ה-AIP השמורים
+ב-<span dir="ltr"><code>docs/byop-enr/</code></span>. ה-AIP מתאר גבול כפי שפקח מקריא אותו — רשימת פינות, *״מעגל ברדיוס 6 ק״מ
 סביב…״*, *״ואז קשת עם כיוון השעון ברדיוס 47 מייל ימי סביב…״* — והסקריפט הופך זאת לטבעות סגורות.
 
 הוא מסרב במקום לנחש: ל-LLP20 אין קואורדינטות מודפסות כלל והוא מושמט בשמו, וגבול העובר לאורך
-גבול מדיני מדווח ולא מומצא. הריצו אותו מחדש אחרי עדכון AIRAC ועדכנו את <bdi dir="ltr"><code>?v=</code></bdi> ב-<bdi dir="ltr"><code>loadAirspace()</code></bdi>.
+גבול מדיני מדווח ולא מומצא. הריצו אותו מחדש אחרי עדכון AIRAC ועדכנו את <span dir="ltr"><code>?v=</code></span> ב-<span dir="ltr"><code>loadAirspace()</code></span>.
 
 ## הסרת שכבה מהמפה (✕)
 
@@ -397,12 +397,12 @@ CVFR — הנתיבים לחזרה לשדה לאחר תקלת קשר. מחוון
 תיבת סימון הביאה אותה לשם. הוא מסתיר את כל המשפחה ולא גיליון בודד: זו המשמעות של ״להסיר את
 זה״ כשמסתכלים עליו.
 
-## יישור שכבות (<bdi dir="ltr"><code>?align=1</code></bdi>)
+## יישור שכבות (<span dir="ltr"><code>?align=1</code></span>)
 
 ניתן להזיז, לשנות קנה מידה ולסובב את שכבות תרשימי השדה (הקפה / אימון / CVFR /
 מסוקים / תקלת קשר) בהתאמה חזותית מול מפת הבסיס — כלי מפתח/משתמש-על מוסתר, כבוי
-כברירת מחדל (כמו [פאנל הכיוונון](Tuning-Panel-he)). הפעילו אותו עם <bdi dir="ltr"><code>?align=1</code></bdi>
-בכתובת (למשל <bdi dir="ltr"><code>https://navaid.supino.org/?align=1</code></bdi>); מתג **יישור שכבות** יופיע אז
+כברירת מחדל (כמו [פאנל הכיוונון](Tuning-Panel-he)). הפעילו אותו עם <span dir="ltr"><code>?align=1</code></span>
+בכתובת (למשל <span dir="ltr"><code>https://navaid.supino.org/?align=1</code></span>); מתג **יישור שכבות** יופיע אז
 בקבוצת **תרשימי שדה**.
 
 1. הפעילו את שכבת התרשים שברצונכם לתקן (למשל *הצג שכבות הקפה*).
@@ -410,13 +410,13 @@ CVFR — הנתיבים לחזרה לשדה לאחר תקלת קשר. מחוון
 3. גררו ליישור: **מרכז** = הזזה, **ריבועי הפינות** = שינוי קנה מידה,
    **הנקודה העליונה** = סיבוב.
 4. החלון הצף מציג את הפינות בזמן אמת; כל גרירה **נשמרת אוטומטית** ל-
-   <bdi dir="ltr"><code>localStorage["navaid.overlayBoundsOverrides"]</code></bdi> (שורד רענון).
+   <span dir="ltr"><code>localStorage["navaid.overlayBoundsOverrides"]</code></span> (שורד רענון).
 5. **העתק קואורדינטות** מייצא את הגאומטריה המותאמת כ-JSON להטמעה ב-
-   <bdi dir="ltr"><code>airfields.json</code></bdi>; **אפס זו** / **אפס הכל** מוחקים דריסות.
+   <span dir="ltr"><code>airfields.json</code></span>; **אפס זו** / **אפס הכל** מוחקים דריסות.
 
-דריסה גוברת על גבולות ה-<bdi dir="ltr"><code>airfields.json</code></bdi> של אותו תרשים עד לאיפוס. שכבות יכולות
-להיות מיושרות-צירים (<bdi dir="ltr"><code>sw</code></bdi>/<bdi dir="ltr"><code>ne</code></bdi>) או מסובבות (שלוש פינות <bdi dir="ltr"><code>tl</code></bdi>/<bdi dir="ltr"><code>tr</code></bdi>/<bdi dir="ltr"><code>bl</code></bdi>, מוצגות
-דרך <bdi dir="ltr"><code>L.imageOverlay.rotated</code></bdi>) — למשל תרשימי ההקפה של LLHZ ו-LLBO נשמרים מסובבים.
+דריסה גוברת על גבולות ה-<span dir="ltr"><code>airfields.json</code></span> של אותו תרשים עד לאיפוס. שכבות יכולות
+להיות מיושרות-צירים (<span dir="ltr"><code>sw</code></span>/<span dir="ltr"><code>ne</code></span>) או מסובבות (שלוש פינות <span dir="ltr"><code>tl</code></span>/<span dir="ltr"><code>tr</code></span>/<span dir="ltr"><code>bl</code></span>, מוצגות
+דרך <span dir="ltr"><code>L.imageOverlay.rotated</code></span>) — למשל תרשימי ההקפה של LLHZ ו-LLBO נשמרים מסובבים.
 
 ## קבוצות שכבות
 
@@ -430,7 +430,7 @@ SIGWX), **מרחב אווירי** (בועות LSA), **תרשימי שדה** (ש�
 
 - נתוני השמ״ט / NOAA / IAA הם לייעוץ בלבד ועלולים להתעכב; תמיד אמת מול
   תדריך רשמי.
-- ניטור מתוזמן (<bdi dir="ltr"><code>charts-monitor.yml</code></bdi>) בודק את טריות כל מקור נתונים ופותח issue אם
+- ניטור מתוזמן (<span dir="ltr"><code>charts-monitor.yml</code></span>) בודק את טריות כל מקור נתונים ופותח issue אם
   מקור מתיישן.
 
 </div>

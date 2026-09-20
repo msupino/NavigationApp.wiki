@@ -12,54 +12,54 @@
 
 | כתובת | אפקט |
 | --- | --- |
-| <bdi dir="ltr"><code>?tune=1</code></bdi> (או רק <bdi dir="ltr"><code>?tune</code></bdi>) | פתיחת פאנל הכוונון. |
-| <bdi dir="ltr"><code>?dev=tune</code></bdi> | זהה — מתג חלופי. |
-| <bdi dir="ltr"><code>#tune</code></bdi> | זהה — מתג hash. |
-| <bdi dir="ltr"><code>?tune=0</code></bdi> (או <bdi dir="ltr"><code>false</code></bdi> / <bdi dir="ltr"><code>no</code></bdi> / <bdi dir="ltr"><code>off</code></bdi>) | **השבתה** מפורשת (גובר על <bdi dir="ltr"><code>?tune</code></bdi> ריק). |
+| <span dir="ltr"><code>?tune=1</code></span> (או רק <span dir="ltr"><code>?tune</code></span>) | פתיחת פאנל הכוונון. |
+| <span dir="ltr"><code>?dev=tune</code></span> | זהה — מתג חלופי. |
+| <span dir="ltr"><code>#tune</code></span> | זהה — מתג hash. |
+| <span dir="ltr"><code>?tune=0</code></span> (או <span dir="ltr"><code>false</code></span> / <span dir="ltr"><code>no</code></span> / <span dir="ltr"><code>off</code></span>) | **השבתה** מפורשת (גובר על <span dir="ltr"><code>?tune</code></span> ריק). |
 
-דוגמה: <bdi dir="ltr"><code>https://navaid.supino.org/?tune=1</code></bdi>.
+דוגמה: <span dir="ltr"><code>https://navaid.supino.org/?tune=1</code></span>.
 
-הפאנל הוא חלון צף — **גוררים אותו מהכותרת** כדי למקם מחדש. מיקומו הוא הדבר היחיד שנשמר, תחת <bdi dir="ltr"><code>localStorage["navaid.tunePanelPos"]</code></bdi>.
+הפאנל הוא חלון צף — **גוררים אותו מהכותרת** כדי למקם מחדש. מיקומו הוא הדבר היחיד שנשמר, תחת <span dir="ltr"><code>localStorage["navaid.tunePanelPos"]</code></span>.
 
 ## מה הוא שולט בו
 
 הקבועים מקובצים לקטעים מתכווצים. כל פקד עורך קבוע אחד ומצייר מחדש את המפה מיד. הקטגוריות כוללות:
 
 - **קווי מסלול** — עובי קו מסלול, עובי קו מסלול נבחר, ופיצול ההלוך-חזור:
-  <bdi dir="ltr"><code>splitRetracedLegs</code></bdi> (דלוק) מצייר קטע שנטס בשני הכיוונים בשני קווים, ו-<bdi dir="ltr"><code>retracedLegOffsetPx</code></bdi>
+  <span dir="ltr"><code>splitRetracedLegs</code></span> (דלוק) מצייר קטע שנטס בשני הכיוונים בשני קווים, ו-<span dir="ltr"><code>retracedLegOffsetPx</code></span>
   (5 פיקסלים) קובע את המרווח ביניהם. ראו [מסלול וקטעים](Route-and-Legs-he#סימון-קטעים-על-המפה).
 - **קווי סחיפה** — זווית סחיפה, מקדם אורך, אורך/מרווח מקווקו, עובי קו.
 - **עפיפון רגל (Leg kite)** — גובה, רוחב תא, אורך משולש, עובי גבול/מפריד/הילה, גדלי טקסט כיוון ותא, עוגן כיוון.
 - **עפיפון זמן מצטבר** — גובה, רוחב תא, אורך משולש, גבול, גודל טקסט, וכן **הזווית ביחס לעפיפון
-  הניווט** (<bdi dir="ltr"><code>cumKiteAngleDeg</code></bdi>, ברירת מחדל 180°): נמדדת סביב נקודת הציון מצד עפיפון הניווט לכיוון
+  הניווט** (<span dir="ltr"><code>cumKiteAngleDeg</code></span>, ברירת מחדל 180°): נמדדת סביב נקודת הציון מצד עפיפון הניווט לכיוון
   הטיסה, כך ש-0 מניח את השניים זה על זה, 90 מציב את עפיפון הזמן קדימה לאורך הקטע ו-180 מנגד.
   המרחק זהה בכל זווית, ולכן העפיפון נשאר מחוץ לעיגול נקודת הציון לכל כיוון, ועפיפון מסלול החזרה
   משקף אותו.
 - **סמני דקות** — גופן תווית, אורך/עובי סימון זוגי/אי-זוגי, היסט תווית.
 - **תג מרחק** — רדיוס, עובי גבול, גודל טקסט.
-- **נקודות ציון** — רדיוס בסיס, גודל טקסט, מקדם ריפוד טקסט, סקאלת זום מינימלי, תוספת רדיוס לנבחר, עובי קו, וכן צבע/עובי/מרווח טבעת ה[צומת](Waypoints-and-Notes-he) והמילוי שלה (משמשים גם את <bdi dir="ltr"><code>?hotspots=1</code></bdi>).
+- **נקודות ציון** — רדיוס בסיס, גודל טקסט, מקדם ריפוד טקסט, סקאלת זום מינימלי, תוספת רדיוס לנבחר, עובי קו, וכן צבע/עובי/מרווח טבעת ה[צומת](Waypoints-and-Notes-he) והמילוי שלה (משמשים גם את <span dir="ltr"><code>?hotspots=1</code></span>).
 - **שדות תעופה** — מקדמי רדיוס/רוחב/בסיס של המשולש, עובי קו, גופן/היסט/הילה של תווית.
 - **נקודות ניווט** — רדיוס נקודה, עובי קו, גופן/היסט/הילה של תווית.
 - **שינוי-תדר** — רדיוס/עובי טבעת, היסטי lat/lng של זנב החץ, **הזווית ביחס למסלול**
-  (<bdi dir="ltr"><code>commCalloutAngleDeg</code></bdi>, ברירת מחדל 230°-, חיובי = שמאלה), מרווח התחלה/עובי/miter/הילה/אטימות של החץ, אטימות נבחר.
+  (<span dir="ltr"><code>commCalloutAngleDeg</code></span>, ברירת מחדל 230°-, חיובי = שמאלה), מרווח התחלה/עובי/miter/הילה/אטימות של החץ, אטימות נבחר.
 - **ניווט** — שינוי מגנטי, חוצץ MSA, תיקון גובה ואונדולציית גיאואיד, השהיית חידוש המעקב, גודל
   הגופן של קריאת ה-GPS, והקבועים שבטבלה למטה.
-- **Graph legs review** — צבעים לשכבת הסקירה <bdi dir="ltr"><code>?graphlegs=1</code></bdi> (נתיב צבאי, טעון אישור פיקוח, סגור לפי רמז, חד־כיווני, רגיל), וכן עובי הקו, גודל ראש החץ והזום שממנו מוצגות תוויות הגובה.
-- **עקבו אחריי** — האם שיתוף מיקום חי מוצע (<bdi dir="ltr"><code>featureFollowMe</code></bdi>), כתובת הממסר הציבורי, תדירות
+- **Graph legs review** — צבעים לשכבת הסקירה <span dir="ltr"><code>?graphlegs=1</code></span> (נתיב צבאי, טעון אישור פיקוח, סגור לפי רמז, חד־כיווני, רגיל), וכן עובי הקו, גודל ראש החץ והזום שממנו מוצגות תוויות הגובה.
+- **עקבו אחריי** — האם שיתוף מיקום חי מוצע (<span dir="ltr"><code>featureFollowMe</code></span>), כתובת הממסר הציבורי, תדירות
   השידור, מתי שידור נחשב מיושן, גודל וצבע סמל המטוס אצל העוקב, כמה זמן אפשר להמשיך שיתוף שמור
-  (<bdi dir="ltr"><code>followMeResumeHr</code></bdi>, 12 שעות — רק כשההתמדה כבויה), האם נשמר קישור אחד ל**מכשיר** לתמיד
-  (<bdi dir="ltr"><code>featureFollowMePersist</code></bdi>, דלוק), האם מוצע כפתור **קישור חדש** (<bdi dir="ltr"><code>featureFollowMeNewLink</code></bdi>,
-  דלוק) והאם מזהה אחר יוצר קישור אחר (<bdi dir="ltr"><code>followMeLinkPerName</code></bdi>, כבוי). כמו כן כמה זמן עצירה
-  ממתינה לממסר לפני שהיא נעצרת מקומית (<bdi dir="ltr"><code>followMeStopMaxSec</code></bdi>, 25 שניות), האם דף רשאי לשתף בזמן
-  שהוא עוקב אחרי מישהו אחר (<bdi dir="ltr"><code>featureFollowMeShareWhileViewing</code></bdi>, כבוי), וערוץ המסלול:
-  <bdi dir="ltr"><code>featureFollowMeRoute</code></bdi> (דלוק), <bdi dir="ltr"><code>followMeRouteCompress</code></bdi> (gzip / deflate-raw / off),
-  <bdi dir="ltr"><code>followMeRouteMaxKb</code></bdi> (64) ו-<bdi dir="ltr"><code>followMeRouteDebounceMs</code></bdi> (1500).
+  (<span dir="ltr"><code>followMeResumeHr</code></span>, 12 שעות — רק כשההתמדה כבויה), האם נשמר קישור אחד ל**מכשיר** לתמיד
+  (<span dir="ltr"><code>featureFollowMePersist</code></span>, דלוק), האם מוצע כפתור **קישור חדש** (<span dir="ltr"><code>featureFollowMeNewLink</code></span>,
+  דלוק) והאם מזהה אחר יוצר קישור אחר (<span dir="ltr"><code>followMeLinkPerName</code></span>, כבוי). כמו כן כמה זמן עצירה
+  ממתינה לממסר לפני שהיא נעצרת מקומית (<span dir="ltr"><code>followMeStopMaxSec</code></span>, 25 שניות), האם דף רשאי לשתף בזמן
+  שהוא עוקב אחרי מישהו אחר (<span dir="ltr"><code>featureFollowMeShareWhileViewing</code></span>, כבוי), וערוץ המסלול:
+  <span dir="ltr"><code>featureFollowMeRoute</code></span> (דלוק), <span dir="ltr"><code>followMeRouteCompress</code></span> (gzip / deflate-raw / off),
+  <span dir="ltr"><code>followMeRouteMaxKb</code></span> (64) ו-<span dir="ltr"><code>followMeRouteDebounceMs</code></span> (1500).
   ראו [עקבו אחריי](Follow-Me-he).
-- **פריסת הטלפון** — <bdi dir="ltr"><code>featureMobileDeck</code></bdi> (דלוק) מציב את רצועת הנתונים, הסרגל התחתון והמגירה
-  במסכים צרים, ו-<bdi dir="ltr"><code>hideMapClockWhileLive</code></bdi> (דלוק) מסלק את שעון ההיערכות מהמפה כשמיקום חי מניע
+- **פריסת הטלפון** — <span dir="ltr"><code>featureMobileDeck</code></span> (דלוק) מציב את רצועת הנתונים, הסרגל התחתון והמגירה
+  במסכים צרים, ו-<span dir="ltr"><code>hideMapClockWhileLive</code></span> (דלוק) מסלק את שעון ההיערכות מהמפה כשמיקום חי מניע
   אותה. ראו [פריסת הטלפון](Phone-Layout-he).
-- **CVFR לא מקוון** — <bdi dir="ltr"><code>offlineAutoCvfr</code></bdi> (שמירת כל מפת ה-CVFR במכשיר),
-  <bdi dir="ltr"><code>offlineCvfrUnmeteredOnly</code></bdi>, וטווח הזומים שנשמר (7–13). ראו [לא מקוון ו-PWA](Offline-and-PWA-he).
+- **CVFR לא מקוון** — <span dir="ltr"><code>offlineAutoCvfr</code></span> (שמירת כל מפת ה-CVFR במכשיר),
+  <span dir="ltr"><code>offlineCvfrUnmeteredOnly</code></span>, וטווח הזומים שנשמר (7–13). ראו [לא מקוון ו-PWA](Offline-and-PWA-he).
 - **חזאי כיוון חי** — החזאי המעוקל בפנייה: קצב הפנייה שמעליו הוא מתעקל והקצב המרבי שהוא מאמין
   לו, הקשת המרבית שיצייר, המהירות הקרקעית שמתחתיה הוא נשאר ישר, כמה זמן נשמר קצב פנייה שנמדד,
   והחלקה.
@@ -74,30 +74,30 @@
 
 | מפתח | ברירת מחדל | מה הוא קובע |
 | --- | --- | --- |
-| <bdi dir="ltr"><code>altToleranceFt</code></bdi> | 100 | כמה רחוק מהגובה המתוכנן נחשב סטייה. |
-| <bdi dir="ltr"><code>altMaxAlertsPerLeg</code></bdi> | 2 | כמה התראות גובה קטע אחד רשאי להשמיע. |
-| <bdi dir="ltr"><code>legEtaLeadSec</code></bdi> | 120 | כמה מוקדם מגיעה התראת הקטע הבא. |
-| <bdi dir="ltr"><code>legCaptureNm</code></bdi> | 0.3 | מה נחשב "מעל" נקודת הציון (קריאת טופ). |
-| <bdi dir="ltr"><code>driftTrackErrorDeg</code></bdi> | 10 | שגיאת זווית מסלול שמעליה מתריעים על סטייה. |
-| <bdi dir="ltr"><code>driftCheckSec</code></bdi> | 120 | כל כמה זמן הבדיקה הזו רשאית לדבר. |
-| <bdi dir="ltr"><code>coneUnknownSec</code></bdi> | 15 | כמה זמן מחוץ לכל הקטעים עד "מחוץ למסלול". |
-| <bdi dir="ltr"><code>gpsMaxAccuracyM</code></bdi> | 100 | הדיוק הגרוע ביותר שעוד משתמשים בו. |
-| <bdi dir="ltr"><code>gpsMinMoveM</code></bdi> | 10 | תזוזה מתחת לזה היא רעידה, לא נסיעה. |
-| <bdi dir="ltr"><code>gpsStaleSec</code></bdi> | 20 | גיל מרבי של מיקום לפני שמתעלמים ממנו. |
-| <bdi dir="ltr"><code>compassMaxKt</code></bdi> | 3 | מהירות שמתחתיה המצפן מספק את המגמה. |
-| <bdi dir="ltr"><code>compassFallback</code></bdi> | פעיל | האם המצפן רשאי להחליף את כיוון ה-GPS בכלל. |
-| <bdi dir="ltr"><code>alertNotifyTtlSec</code></bdi> | 15 | כמה זמן התראה חיה לפני שהיא נמשכת מעצמה (0 = עד לסגירה ידנית). |
-| <bdi dir="ltr"><code>headingUpMinDeltaDeg</code></bdi> | 3 | שינוי מגמה קטן מכדי לסובב מפה במצב "מגמה למעלה". |
-| <bdi dir="ltr"><code>crosshair*</code></bdi> | — | גודל, עובי, צבע, הילה ושקיפות של צלב המרכז במסכי מגע. |
+| <span dir="ltr"><code>altToleranceFt</code></span> | 100 | כמה רחוק מהגובה המתוכנן נחשב סטייה. |
+| <span dir="ltr"><code>altMaxAlertsPerLeg</code></span> | 2 | כמה התראות גובה קטע אחד רשאי להשמיע. |
+| <span dir="ltr"><code>legEtaLeadSec</code></span> | 120 | כמה מוקדם מגיעה התראת הקטע הבא. |
+| <span dir="ltr"><code>legCaptureNm</code></span> | 0.3 | מה נחשב "מעל" נקודת הציון (קריאת טופ). |
+| <span dir="ltr"><code>driftTrackErrorDeg</code></span> | 10 | שגיאת זווית מסלול שמעליה מתריעים על סטייה. |
+| <span dir="ltr"><code>driftCheckSec</code></span> | 120 | כל כמה זמן הבדיקה הזו רשאית לדבר. |
+| <span dir="ltr"><code>coneUnknownSec</code></span> | 15 | כמה זמן מחוץ לכל הקטעים עד "מחוץ למסלול". |
+| <span dir="ltr"><code>gpsMaxAccuracyM</code></span> | 100 | הדיוק הגרוע ביותר שעוד משתמשים בו. |
+| <span dir="ltr"><code>gpsMinMoveM</code></span> | 10 | תזוזה מתחת לזה היא רעידה, לא נסיעה. |
+| <span dir="ltr"><code>gpsStaleSec</code></span> | 20 | גיל מרבי של מיקום לפני שמתעלמים ממנו. |
+| <span dir="ltr"><code>compassMaxKt</code></span> | 3 | מהירות שמתחתיה המצפן מספק את המגמה. |
+| <span dir="ltr"><code>compassFallback</code></span> | פעיל | האם המצפן רשאי להחליף את כיוון ה-GPS בכלל. |
+| <span dir="ltr"><code>alertNotifyTtlSec</code></span> | 15 | כמה זמן התראה חיה לפני שהיא נמשכת מעצמה (0 = עד לסגירה ידנית). |
+| <span dir="ltr"><code>headingUpMinDeltaDeg</code></span> | 3 | שינוי מגמה קטן מכדי לסובב מפה במצב "מגמה למעלה". |
+| <span dir="ltr"><code>crosshair*</code></span> | — | גודל, עובי, צבע, הילה ושקיפות של צלב המרכז במסכי מגע. |
 
 ## פעולות הפאנל
 
 - **Reset all** — החזרת כל הקבועים לברירת המחדל במקור.
-- **Copy JSON** — העתקת מלוא הערכים הנוכחיים ללוח, מוכנים להדבקה חזרה בברירות המחדל של הקבועים ב-<bdi dir="ltr"><code>docs/app/core.js</code></bdi>.
+- **Copy JSON** — העתקת מלוא הערכים הנוכחיים ללוח, מוכנים להדבקה חזרה בברירות המחדל של הקבועים ב-<span dir="ltr"><code>docs/app/core.js</code></span>.
 
 ## שמירה
 
-שינויי כוונון הם **מקומיים לעמוד ואינם נשמרים** — טעינה מחדש (בלי <bdi dir="ltr"><code>?tune=1</code></bdi>, או עם <bdi dir="ltr"><code>?tune=0</code></bdi>) מחזירה את האפליקציה לברירות המחדל במקור. רק מיקום חלון הפאנל נשמר. כך ניסויים אינם דולפים לסשן רגיל; כדי להפוך ערך לקבוע, השתמשו ב-**Copy JSON** ובצעו commit לקבועי המקור.
+שינויי כוונון הם **מקומיים לעמוד ואינם נשמרים** — טעינה מחדש (בלי <span dir="ltr"><code>?tune=1</code></span>, או עם <span dir="ltr"><code>?tune=0</code></span>) מחזירה את האפליקציה לברירות המחדל במקור. רק מיקום חלון הפאנל נשמר. כך ניסויים אינם דולפים לסשן רגיל; כדי להפוך ערך לקבוע, השתמשו ב-**Copy JSON** ובצעו commit לקבועי המקור.
 
 ## ראו גם
 

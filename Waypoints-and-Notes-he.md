@@ -39,23 +39,23 @@
 ### צמתים (hotspots)
 
 נקודת ציון שיושבת על **צומת** — נקודה מפורסמת שבה נפגשים יותר משני נתיבים — מצוירת עם טבעת
-אדומה ומילוי חם יותר (<bdi dir="ltr"><code>waypointHotspot*</code></bdi> ב[פאנל הכוונון](Tuning-Panel-he)). לנקודות כאלה
+אדומה ומילוי חם יותר (<span dir="ltr"><code>waypointHotspot*</code></span> ב[פאנל הכוונון](Tuning-Panel-he)). לנקודות כאלה
 מתנקזת תנועה מכמה כיוונים בו-זמנית, וכדאי לראות זאת בשלב התכנון ולא באוויר.
 
 מי נחשב צומת נגזר מגרף המסלולים ואינו מתוחזק ביד: צומת הוא צומת מסוג נקודת ציון שיש לו
 **יותר משני שכנים דו-כיווניים שונים** (קטעים חד-כיווניים או חסומים אינם נספרים). רשומה
-במאגר יכולה לשאת <bdi dir="ltr"><code>hotspot: true</code></bdi> / <bdi dir="ltr"><code>hotspot: false</code></bdi> משלה, וזה תמיד גובר — כולל <bdi dir="ltr"><code>false</code></bdi>, כך
+במאגר יכולה לשאת <span dir="ltr"><code>hotspot: true</code></span> / <span dir="ltr"><code>hotspot: false</code></span> משלה, וזה תמיד גובר — כולל <span dir="ltr"><code>false</code></span>, כך
 שנקודה שנמדדת כצומת אך אינה מתנהגת ככזו ניתנת לכיבוי.
 
 **הצג נקודות חמות** בקבוצת מידע המסלול בסרגל הכלים מכבה ומדליקה את ההדגשה מבלי לגעת
-בהגדרה של ציון דרך כלשהו (<bdi dir="ltr"><code>navaid.showHotspots</code></bdi>, דלוק כברירת מחדל). ערך מפורש
-<bdi dir="ltr"><code>hotspot: true</code></bdi> / <bdi dir="ltr"><code>false</code></bdi> על נקודה הוא עקיפה ושורד זאת.
+בהגדרה של ציון דרך כלשהו (<span dir="ltr"><code>navaid.showHotspots</code></span>, דלוק כברירת מחדל). ערך מפורש
+<span dir="ltr"><code>hotspot: true</code></span> / <span dir="ltr"><code>false</code></span> על נקודה הוא עקיפה ושורד זאת.
 
 במסלול עם נקודת חזרה, נקודה חמה השייכת רק לחצי המוסתר מוסתרת איתו: כיוון הקטעים
 הנבחר הוא מקור האמת לשאלה אם הנקודה מוצגת.
 
 כדי לראות את כולם בבת אחת ולא מסלול אחד בכל פעם, פתחו את המפה עם
-[<bdi dir="ltr"><code>?hotspots=1</code></bdi>](Hidden-Tools-he).
+[<span dir="ltr"><code>?hotspots=1</code></span>](Hidden-Tools-he).
 
 ## נקודות נתיב VFR
 

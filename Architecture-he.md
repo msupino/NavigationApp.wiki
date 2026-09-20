@@ -4,15 +4,15 @@
 
 # ארכיטקטורה
 
-NavAid הוא HTML / CSS / JavaScript פשוט מעל Leaflet. **ללא שלב בנייה (build)**, ללא bundler, ללא transpiler. מה שמופץ ב-<bdi dir="ltr"><code>docs/</code></bdi> הוא בדיוק מה שרץ.
+NavAid הוא HTML / CSS / JavaScript פשוט מעל Leaflet. **ללא שלב בנייה (build)**, ללא bundler, ללא transpiler. מה שמופץ ב-<span dir="ltr"><code>docs/</code></span> הוא בדיוק מה שרץ.
 
 ## מבנה הקבצים
 
-ראו [Directory Structure](Directory-Structure-he) לעץ <bdi dir="ltr"><code>docs/</code></bdi> הנוכחי. בקצרה: קוד זמן-ריצה יושב ב-<bdi dir="ltr"><code>docs/app/</code></bdi>, מאגרי נתונים ב-<bdi dir="ltr"><code>docs/data/</code></bdi>, חבילות שפה ב-<bdi dir="ltr"><code>docs/i18n/</code></bdi>, תמונות דפדפן ב-<bdi dir="ltr"><code>docs/assets/</code></bdi>, וקובצי מפה סטטית ישנים ב-<bdi dir="ltr"><code>docs/legacy/</code></bdi>.
+ראו [Directory Structure](Directory-Structure-he) לעץ <span dir="ltr"><code>docs/</code></span> הנוכחי. בקצרה: קוד זמן-ריצה יושב ב-<span dir="ltr"><code>docs/app/</code></span>, מאגרי נתונים ב-<span dir="ltr"><code>docs/data/</code></span>, חבילות שפה ב-<span dir="ltr"><code>docs/i18n/</code></span>, תמונות דפדפן ב-<span dir="ltr"><code>docs/assets/</code></span>, וקובצי מפה סטטית ישנים ב-<span dir="ltr"><code>docs/legacy/</code></span>.
 
 ## סדר טעינת המודולים
 
-תגי <bdi dir="ltr"><code>&lt;script&gt;</code></bdi> ב-<bdi dir="ltr"><code>index.html</code></bdi> נטענים בסדר המדויק הזה — אין <bdi dir="ltr"><code>import</code></bdi>ים:
+תגי <span dir="ltr"><code>&lt;script&gt;</code></span> ב-<span dir="ltr"><code>index.html</code></span> נטענים בסדר המדויק הזה — אין <span dir="ltr"><code>import</code></span>ים:
 
 <div dir="ltr">
 
@@ -49,11 +49,11 @@ app/offline-tiles.js
 
 </div>
 
-כל מודול מצרף את הממשק הציבורי שלו ל-<bdi dir="ltr"><code>window.NavAid</code></bdi> או נשען על פונקציה גלובלית ממודול קודם. אין מערכת מודולים.
+כל מודול מצרף את הממשק הציבורי שלו ל-<span dir="ltr"><code>window.NavAid</code></span> או נשען על פונקציה גלובלית ממודול קודם. אין מערכת מודולים.
 
 ## מצב (State)
 
-מרחב שמות גלובלי יחיד <bdi dir="ltr"><code>window.NavAid</code></bdi> בתוספת מספר משתנים מקומיים למודול. צורת המצב המרכזית:
+מרחב שמות גלובלי יחיד <span dir="ltr"><code>window.NavAid</code></span> בתוספת מספר משתנים מקומיים למודול. צורת המצב המרכזית:
 
 <div dir="ltr">
 
@@ -68,17 +68,17 @@ app/offline-tiles.js
 
 </div>
 
-מספר ה-<bdi dir="ltr"><code>legs</code></bdi> תמיד <bdi dir="ltr"><code>max(0, waypoints.length - 1)</code></bdi>.
+מספר ה-<span dir="ltr"><code>legs</code></span> תמיד <span dir="ltr"><code>max(0, waypoints.length - 1)</code></span>.
 
 ## צינור הציור (Draw pipeline)
 
-הרינדור מתבצע על <bdi dir="ltr"><code>&lt;canvas id="overlay"&gt;</code></bdi> הממוקם מעל מפת Leaflet. Leaflet מטפל באריחים + זום/הסחה; NavAid מצייר את כל השאר.
+הרינדור מתבצע על <span dir="ltr"><code>&lt;canvas id="overlay"&gt;</code></span> הממוקם מעל מפת Leaflet. Leaflet מטפל באריחים + זום/הסחה; NavAid מצייר את כל השאר.
 
-כל קריאת <bdi dir="ltr"><code>draw()</code></bdi>:
+כל קריאת <span dir="ltr"><code>draw()</code></span>:
 
 1. שינוי גודל הקנבס להתאמה לגודל המפה.
 2. ניקוי.
-3. הקרנת כל המיקומים דרך <bdi dir="ltr"><code>map.latLngToContainerPoint(...)</code></bdi> לקואורדינטות פיקסל נוכחיות.
+3. הקרנת כל המיקומים דרך <span dir="ltr"><code>map.latLngToContainerPoint(...)</code></span> לקואורדינטות פיקסל נוכחיות.
 4. ציור **רכיבי המסלול המרכזיים בסדר מפושט זה** (מאחור לפנים):
    - נקודות ניווט (אם המתג פעיל).
    - שדות תעופה (אם המתג פעיל).
@@ -88,17 +88,17 @@ app/offline-tiles.js
    - מסגרת עמוד (מלבן מקווקו אם A3/A4 פעיל).
 5. שמירת המצב אם לא מייצאים.
 
-הרשימה מקוצרת בכוונה. <bdi dir="ltr"><code>draw()</code></bdi> ב־<bdi dir="ltr"><code>docs/app/draw.js</code></bdi> הוא המקור המוסמך לסדר
+הרשימה מקוצרת בכוונה. <span dir="ltr"><code>draw()</code></span> ב־<span dir="ltr"><code>docs/app/draw.js</code></span> הוא המקור המוסמך לסדר
 המלא, לרבות שטח, אזורים, טבעות, שכבות VOR/NOTAM, עפיפונים, עקבות, מיקום עצמי,
 מידע וכרטיס תוכנית הטיסה.
 
-<bdi dir="ltr"><code>draw()</code></bdi> עטוף ב-<bdi dir="ltr"><code>scheduleDraw()</code></bdi> שמכווץ קריאות מרובות ל-<bdi dir="ltr"><code>requestAnimationFrame</code></bdi> יחיד, ומונע צייר-יתר בזמן הסחה/זום/סיבוב.
+<span dir="ltr"><code>draw()</code></span> עטוף ב-<span dir="ltr"><code>scheduleDraw()</code></span> שמכווץ קריאות מרובות ל-<span dir="ltr"><code>requestAnimationFrame</code></span> יחיד, ומונע צייר-יתר בזמן הסחה/זום/סיבוב.
 
 ## בדיקת פגיעה (Hit testing)
 
-<bdi dir="ltr"><code>interact.js</code></bdi> משקף בדרך כלל את עדיפות הציור **בסדר הפוך** כך שהרכיב העליון
+<span dir="ltr"><code>interact.js</code></span> משקף בדרך כלל את עדיפות הציור **בסדר הפוך** כך שהרכיב העליון
 מנצח. קואורדינטות הלחיצה מומרות לפיקסלים במכל המפה; לכל סוג רכיב יש פונקציית
-<bdi dir="ltr"><code>hit*</code></bdi>. הסדר המפושט של רכיבי המסלול המרכזיים הוא:
+<span dir="ltr"><code>hit*</code></span>. הסדר המפושט של רכיבי המסלול המרכזיים הוא:
 
 <div dir="ltr">
 
@@ -109,21 +109,21 @@ hitNote -> hitWaypoint -> hitLegLabel -> hitLeg -> hitPageFrame
 </div>
 
 זה תואם את סדר הציור כך שהערות חופפות נשארות ניתנות לבחירה מעל נקודות ציון.
-<bdi dir="ltr"><code>interact.js</code></bdi> הוא המקור המוסמך גם לעדיפויות הנוספות של תוויות קשר, סמני שכבה,
+<span dir="ltr"><code>interact.js</code></span> הוא המקור המוסמך גם לעדיפויות הנוספות של תוויות קשר, סמני שכבה,
 NOTAM/בועות, עפיפוני מרחק מצטבר ופריטים נבחרים.
 
 ## סיבוב המפה
 
-דרך תוסף <bdi dir="ltr"><code>leaflet-rotate</code></bdi>. החוגה היא פקד DOM מותאם ליד כפתורי הזום של Leaflet. אירוע ה-<bdi dir="ltr"><code>rotate</code></bdi> מפעיל <bdi dir="ltr"><code>refreshDial()</code></bdi> + <bdi dir="ltr"><code>scheduleDraw()</code></bdi> ושומר את <bdi dir="ltr"><code>map.getBearing()</code></bdi> ל-<bdi dir="ltr"><code>localStorage</code></bdi> (מושתק בזמן ייצוא).
+דרך תוסף <span dir="ltr"><code>leaflet-rotate</code></span>. החוגה היא פקד DOM מותאם ליד כפתורי הזום של Leaflet. אירוע ה-<span dir="ltr"><code>rotate</code></span> מפעיל <span dir="ltr"><code>refreshDial()</code></span> + <span dir="ltr"><code>scheduleDraw()</code></span> ושומר את <span dir="ltr"><code>map.getBearing()</code></span> ל-<span dir="ltr"><code>localStorage</code></span> (מושתק בזמן ייצוא).
 
 ## צינור ייצוא PNG
 
-ממומש ב-<bdi dir="ltr"><code>io.js</code></bdi>:
+ממומש ב-<span dir="ltr"><code>io.js</code></span>:
 
 1. צילום גאומטריית מסגרת-העמוד הנוכחית.
 2. בחירת זום אריח היעד: הזום המקורי הגבוה ביותר שמשאיר את תיבת התוחם המסובבת ≤ 10,000 × 10,000 פיקסל.
 3. בניית רשת אריחים המכסה את המסגרת המסובבת.
-4. גזירת בקשות אריחי flight-maps.com לגבולות המפה המפורסמים ומשיכת כל אריח (ישירות ל-OSM / Esri; דרך מראת הייצוא <bdi dir="ltr"><code>navaid-tiles.supino.org</code></bdi> עבור שכבות המפה). אריחי 404 הם ריקים צפויים ומדולגים.
+4. גזירת בקשות אריחי flight-maps.com לגבולות המפה המפורסמים ומשיכת כל אריח (ישירות ל-OSM / Esri; דרך מראת הייצוא <span dir="ltr"><code>navaid-tiles.supino.org</code></span> עבור שכבות המפה). אריחי 404 הם ריקים צפויים ומדולגים.
 5. הרכבת האריחים על קנבס מחוץ-למסך, תוך כיבוד מחוון Map opacity.
 6. הקרנה + ציור השכבה מעל, כולל נקודות ניווט ושדות תעופה כשהם מופעלים.
 7. המרה ל-Blob, שחרור אינטראקציית המפה, והפעלת ההורדה.
@@ -134,10 +134,10 @@ NOTAM/בועות, עפיפוני מרחק מצטבר ופריטים נבחרים
 
 ## בינאום (i18n)
 
-ראו [Bilingual UI](Bilingual-UI-he). ברמת ה-DOM: תכונות <bdi dir="ltr"><code>data-i18n="key"</code></bdi> / <bdi dir="ltr"><code>data-i18n-title="key"</code></bdi> / <bdi dir="ltr"><code>data-i18n-placeholder="key"</code></bdi> נקראות מ-<bdi dir="ltr"><code>window.S</code></bdi>. אין MessageFormat / ICU; רק חיפושי מחרוזות.
+ראו [Bilingual UI](Bilingual-UI-he). ברמת ה-DOM: תכונות <span dir="ltr"><code>data-i18n="key"</code></span> / <span dir="ltr"><code>data-i18n-title="key"</code></span> / <span dir="ltr"><code>data-i18n-placeholder="key"</code></span> נקראות מ-<span dir="ltr"><code>window.S</code></span>. אין MessageFormat / ICU; רק חיפושי מחרוזות.
 
 ## בנייה / פריסה
 
-ללא בנייה. תיקיית <bdi dir="ltr"><code>docs/</code></bdi> היא התוצר. תהליך עבודה של GitHub Actions מרכיב <bdi dir="ltr"><code>main/docs/</code></bdi> ‎-> <bdi dir="ltr"><code>/</code></bdi> ו-<bdi dir="ltr"><code>dev/docs/</code></bdi> ‎-> <bdi dir="ltr"><code>/staging/</code></bdi>, משכתב את <bdi dir="ltr"><code>?v=</code></bdi> ואת <bdi dir="ltr"><code>NavAid.version</code></bdi> ל-short SHA של הענף, ומפרסם ל-GitHub Pages. ראו [Deployment](Deployment-he).
+ללא בנייה. תיקיית <span dir="ltr"><code>docs/</code></span> היא התוצר. תהליך עבודה של GitHub Actions מרכיב <span dir="ltr"><code>main/docs/</code></span> ‎-> <span dir="ltr"><code>/</code></span> ו-<span dir="ltr"><code>dev/docs/</code></span> ‎-> <span dir="ltr"><code>/staging/</code></span>, משכתב את <span dir="ltr"><code>?v=</code></span> ואת <span dir="ltr"><code>NavAid.version</code></span> ל-short SHA של הענף, ומפרסם ל-GitHub Pages. ראו [Deployment](Deployment-he).
 
 </div>

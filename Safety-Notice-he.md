@@ -36,8 +36,8 @@
 
 ## היא ממתינה למסך הפתיחה
 
-ההודעה מופיעה אחרי שמסך הטעינה נעלם, ולא באירוע <bdi dir="ltr"><code>load</code></bdi> של הדף. מסך הפתיחה מכסה את כל החלון
-ושורד את <bdi dir="ltr"><code>load</code></bdi> — הוא יורד כשהאריחים הראשונים של התרשים מצוירים — ולכן הודעה שהוצגה ב-<bdi dir="ltr"><code>load</code></bdi>
+ההודעה מופיעה אחרי שמסך הטעינה נעלם, ולא באירוע <span dir="ltr"><code>load</code></span> של הדף. מסך הפתיחה מכסה את כל החלון
+ושורד את <span dir="ltr"><code>load</code></span> — הוא יורד כשהאריחים הראשונים של התרשים מצוירים — ולכן הודעה שהוצגה ב-<span dir="ltr"><code>load</code></span>
 ישבה **מאחוריו**: בלתי נראית, וניתנת ללחיצה דרכו ברגע שהמסך הפסיק לתפוס נגיעות. אישור שאפשר
 לתת בנגיעה במסך שמעולם לא הציג את המילים אינו שווה דבר.
 
@@ -46,27 +46,27 @@
 להודעה יש בורר שפה משלה — רשימה נפתחת עם **HE** ו-**EN** — כי היא הדבר הראשון על המסך והבורר של
 התפריט נמצא מאחוריה. שתי אותיות ולא *עברית* ו-*English*: רשימה שהערכים בה מתורגמים היא רשימה
 שקורא לא יכול להשתמש בה כשהדף בשפה שהוא לא קורא, וזה בדיוק הקורא שהיא נועדה לו. לכל אפשרות נשמר
-שם השפה עצמה ככותרת וכ-<bdi dir="ltr"><code>aria-label</code></bdi>.
+שם השפה עצמה ככותרת וכ-<span dir="ltr"><code>aria-label</code></span>.
 בחירת שפה היא שפת **האפליקציה**, לא של ההודעה: המפה, התפריט וכל החלוניות עוברים איתה, וההודעה
-נפתחת שוב בשפה שעל המסך — וזו בדיוק הכוונה. קישור של עוקב (<bdi dir="ltr"><code>?follow=…#k=…</code></bdi>) שורד את המעבר במלואו.
+נפתחת שוב בשפה שעל המסך — וזו בדיוק הכוונה. קישור של עוקב (<span dir="ltr"><code>?follow=…#k=…</code></span>) שורד את המעבר במלואו.
 
 ## מפתחות כוונון
 
 | מפתח | ברירת מחדל | מה הוא עושה |
 |---|---|---|
-| <bdi dir="ltr"><code>featureDisclaimer</code></bdi> | <bdi dir="ltr"><code>true</code></bdi> | להציג את ההודעה בכלל. ה-gist יכול למשוך אותה |
+| <span dir="ltr"><code>featureDisclaimer</code></span> | <span dir="ltr"><code>true</code></span> | להציג את ההודעה בכלל. ה-gist יכול למשוך אותה |
 
 ## למתחזקים
 
-<bdi dir="ltr"><code>docs/app/disclaimer.js</code></bdi>, עם המחרוזות ב-<bdi dir="ltr"><code>docs/app/core.js</code></bdi> וב-<bdi dir="ltr"><code>docs/i18n/he/strings.js</code></bdi>. מערך
+<span dir="ltr"><code>docs/app/disclaimer.js</code></span>, עם המחרוזות ב-<span dir="ltr"><code>docs/app/core.js</code></span> וב-<span dir="ltr"><code>docs/i18n/he/strings.js</code></span>. מערך
 הבדיקות היה נתקל בהודעה בכל אחת מהבדיקות, ולכן ה-fixture המשותף מכבה אותה עם
-<bdi dir="ltr"><code>window.__navaidNoDisclaimer</code></bdi>; הבדיקות ש*עוסקות* בהודעה נרשמות בחזרה עם
-<bdi dir="ltr"><code>test.use({ acknowledgeDisclaimer: false })</code></bdi> ומורידות את מסך הפתיחה בעצמן.
-<bdi dir="ltr"><code>tests/disclaimer.spec.js</code></bdi> מכסה את הנוסח, את הדרך היחידה החוצה, את הסדר מול מסך הפתיחה ואת בורר
+<span dir="ltr"><code>window.__navaidNoDisclaimer</code></span>; הבדיקות ש*עוסקות* בהודעה נרשמות בחזרה עם
+<span dir="ltr"><code>test.use({ acknowledgeDisclaimer: false })</code></span> ומורידות את מסך הפתיחה בעצמן.
+<span dir="ltr"><code>tests/disclaimer.spec.js</code></span> מכסה את הנוסח, את הדרך היחידה החוצה, את הסדר מול מסך הפתיחה ואת בורר
 השפה.
 
-אותו מתג הוא הסיבה שמחוללי צילומי המסך לא נתקעים: <bdi dir="ltr"><code>wiki-screenshots.spec.js</code></bdi> ו-<bdi dir="ltr"><code>og-preview.spec.js</code></bdi>
-רצים על ה-fixture המשותף, ולכן ההודעה לעולם לא נפתחת מול צילום מסך, ו-<bdi dir="ltr"><code>scripts/appstore-screenshots.mjs</code></bdi>
+אותו מתג הוא הסיבה שמחוללי צילומי המסך לא נתקעים: <span dir="ltr"><code>wiki-screenshots.spec.js</code></span> ו-<span dir="ltr"><code>og-preview.spec.js</code></span>
+רצים על ה-fixture המשותף, ולכן ההודעה לעולם לא נפתחת מול צילום מסך, ו-<span dir="ltr"><code>scripts/appstore-screenshots.mjs</code></span>
 מדליק את הדגל בעצמו. דף בחנות מציג את האפליקציה, לא את דלת הכניסה שלה — ובודק ממילא פוגש את ההודעה
 בהפעלה הראשונה של הגרסה.
 

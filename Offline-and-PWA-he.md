@@ -6,8 +6,8 @@
 
 ניתן להתקין את NavAid כ־PWA ב־iOS, Android ושולחן עבודה. לאחר טעינה מקוונת,
 ה־service worker מגיש את קבצי האפליקציה והנתונים שנשמרו. מאגר נקודות הניווט
-נקבע לפי השכבה (<bdi dir="ltr"><code>cvfr-route-graph.json</code></bdi>, <bdi dir="ltr"><code>lsa-route-graph.json</code></bdi> או
-<bdi dir="ltr"><code>heli-route-graph.json</code></bdi>). ממנו היישום גוזר נקודות דיווח, גבהי קטעים ונקודות
+נקבע לפי השכבה (<span dir="ltr"><code>cvfr-route-graph.json</code></span>, <span dir="ltr"><code>lsa-route-graph.json</code></span> או
+<span dir="ltr"><code>heli-route-graph.json</code></span>). ממנו היישום גוזר נקודות דיווח, גבהי קטעים ונקודות
 חילופי תדר.
 
 
@@ -22,7 +22,7 @@
 במכשיר אוטומטית** — זומים 7–13, הגיליון כולו, לא רק החלק שבמקרה הסתכלתם עליו. בכל הפעלה היא
 בודקת מה כבר שמור ומורידה רק את החסר.
 
-- **היא ממתינה לחיבור מתאים.** כש-<bdi dir="ltr"><code>offlineCvfrUnmeteredOnly</code></bdi> פעיל (ברירת מחדל), ההורדה
+- **היא ממתינה לחיבור מתאים.** כש-<span dir="ltr"><code>offlineCvfrUnmeteredOnly</code></span> פעיל (ברירת מחדל), ההורדה
   האוטומטית נמנעת ברשת סלולרית, בחיבור שמדווח 2G/3G, וכשמצב חיסכון בנתונים פעיל. הסטטוס אז
   מציג *ממתין לחיבור*.
 - **המסלול קודם.** אריחים במרחק של כ-1.5 אריחים מהמסלול המתוכנן נמשכים לפני שאר הארץ, תוך
@@ -48,17 +48,17 @@
 **כל השאר מקוון בלבד**: ניווט, גובה נמוך, מסוקים, ATS, לוויין ו-OpenStreetMap. מפה אחת שמורה
 במלואה עדיפה על ארבע שמורות חלקית, ו-CVFR היא זו שטסים איתה.
 
-האחסון נמצא במטמון הייעודי <bdi dir="ltr"><code>navaid-tiles-v1</code></bdi>, שממולא על ידי <bdi dir="ltr"><code>offline-tiles.js</code></bdi> מהמראה התומכת
+האחסון נמצא במטמון הייעודי <span dir="ltr"><code>navaid-tiles-v1</code></span>, שממולא על ידי <span dir="ltr"><code>offline-tiles.js</code></span> מהמראה התומכת
 CORS. ה-service worker מגיש בקשת אריח תואמת מהמטמון תחילה כשהחבילה מכילה אותה, ופונה לרשת
 במקרה של miss. החבילה שורדת שדרוגי service worker ונמחקת רק דרך **מחיקת CVFR לא מקוון** או
 בכלי אחסון הדפדפן.
 
 | מפתח | ברירת מחדל | |
 | --- | --- | --- |
-| <bdi dir="ltr"><code>offlineAutoCvfr</code></bdi> | <bdi dir="ltr"><code>true</code></bdi> | שמירת מפת CVFR זמינה לא-מקוון |
-| <bdi dir="ltr"><code>offlineCvfrUnmeteredOnly</code></bdi> | <bdi dir="ltr"><code>true</code></bdi> | עדכון רק בחיבור מתאים |
-| <bdi dir="ltr"><code>offlineCvfrMinZoom</code></bdi> | <bdi dir="ltr"><code>7</code></bdi> | הזום הרחב ביותר שנשמר |
-| <bdi dir="ltr"><code>offlineCvfrMaxZoom</code></bdi> | <bdi dir="ltr"><code>13</code></bdi> | הזום הקרוב ביותר שנשמר |
+| <span dir="ltr"><code>offlineAutoCvfr</code></span> | <span dir="ltr"><code>true</code></span> | שמירת מפת CVFR זמינה לא-מקוון |
+| <span dir="ltr"><code>offlineCvfrUnmeteredOnly</code></span> | <span dir="ltr"><code>true</code></span> | עדכון רק בחיבור מתאים |
+| <span dir="ltr"><code>offlineCvfrMinZoom</code></span> | <span dir="ltr"><code>7</code></span> | הזום הרחב ביותר שנשמר |
+| <span dir="ltr"><code>offlineCvfrMaxZoom</code></span> | <span dir="ltr"><code>13</code></span> | הזום הקרוב ביותר שנשמר |
 
 מטמון האפליקציה נפרד: ניווט HTML הוא network-first עם fallback, ונכסים עם גרסה הם cache-first.
 ראו [Service Worker](Service-Worker-he).
@@ -72,25 +72,25 @@ CORS. ה-service worker מגיש בקשת אריח תואמת מהמטמון ת�
 ב־Safari אפשר לבחור **הוסף למסך הבית**. יש להשאיר את האפליקציה בחזית עבור
 מיקום והתראות; אין להסתמך על מעקב ברקע או כשהמסך נעול ב־iOS.
 
-לשאלות הפצה: <bdi dir="ltr">navaid@supino.org</bdi>.
+לשאלות הפצה: <span dir="ltr">navaid@supino.org</span>.
 
 ## מסך הטעינה
 
-עוד לפני שהגיעו גיליון הסגנון או קוד ה-JS, <bdi dir="ltr"><code>index.html</code></bdi> כבר מצייר את סמל NavAid —
+עוד לפני שהגיעו גיליון הסגנון או קוד ה-JS, <span dir="ltr"><code>index.html</code></span> כבר מצייר את סמל NavAid —
 נקודת יציאה, הקטע שמטפס ממנה, והמטוס שטס אותו — ומטוס שני, קטן יותר, טס סביבו הקפה.
 ההקפה היא מעגל אמיתי במישור נטוי מהמצלמה, ולכן הדפדפן מקצר אותה לאליפסה, מקטין את
 המטוס עם המרחק, ומסתיר אותו מאחורי הסמל בצד הרחוק של הפנייה.
 
-- המסך **מוצג לפחות 2 שניות** (<bdi dir="ltr"><code>bootLogoMinMs</code></bdi>). כשהמטמון חם המפה מציירת כמה מאות
+- המסך **מוצג לפחות 2 שניות** (<span dir="ltr"><code>bootLogoMinMs</code></span>). כשהמטמון חם המפה מציירת כמה מאות
   אלפיות שנייה אחרי העמוד, והסמל היה חולף חצי-מצויר. זו רצפה, לא המתנה: מפה איטית
   עדיין מנקה את המסך ברגע שהיא מגיעה, ופסק זמן של 6 שניות מנקה אותו בכל מקרה.
 - ברגע שהמפה מוכנה מאחוריו, המסך **מפסיק לקלוט מגע**, כך שהנגיעה הראשונה בהפעלה
   מהירה מגיעה לאפליקציה ולא למסך הטעינה.
-- <bdi dir="ltr"><code>prefers-reduced-motion: reduce</code></bdi> משאיר את הסמל ואת ההקפה ועוצר את התנועה.
+- <span dir="ltr"><code>prefers-reduced-motion: reduce</code></span> משאיר את הסמל ואת ההקפה ועוצר את התנועה.
 
 אותו סמל נוצר לכל האייקונים שמהם מתקינים את האפליקציה — favicon, שני אייקוני ה-PWA
 (בתוך מעגל הבטיחות של maskable), אייקון המשגר של אנדרואיד בגרסאות ריבוע / עגול /
-adaptive בחמש צפיפויות, ומסכי הפתיחה — על ידי <bdi dir="ltr"><code>scripts/make-icons.mjs</code></bdi>, מתיאור אחד,
+adaptive בחמש צפיפויות, ומסכי הפתיחה — על ידי <span dir="ltr"><code>scripts/make-icons.mjs</code></span>, מתיאור אחד,
 כך שהם אינם יכולים להתפצל זה מזה.
 
 ## אפליקציית מובייל (Android APK)
@@ -104,12 +104,12 @@ adaptive בחמש צפיפויות, ומסכי הפתיחה — על ידי <bdi
 והגדרות מורשות ל־Google Drive, prompt/context לספק AI שנבחר, פרטי תכנית טיסה
 לשירות ההגשה ובקשות לנתוני תעופה/מזג אוויר חיים. בקשות רגילות לנכסי האפליקציה
 ולמפות חיצוניות מתבצעות לפי הצורך. בנוסף, בזמן הפעלה מתבצעת אוטומטית בקשה
-לקובץ הגדרות tuning קטן ב־GitHub Gist, אלא אם הכתובת כוללת <bdi dir="ltr"><code>?nogist</code></bdi> או
-<bdi dir="ltr"><code>?gist=0</code></bdi>; הבקשה אינה שולחת מסלול או פרופיל. אתר הייצור הציבורי טוען Google
+לקובץ הגדרות tuning קטן ב־GitHub Gist, אלא אם הכתובת כוללת <span dir="ltr"><code>?nogist</code></span> או
+<span dir="ltr"><code>?gist=0</code></span>; הבקשה אינה שולחת מסלול או פרופיל. אתר הייצור הציבורי טוען Google
 Analytics; אפליקציות נייטיב, staging, תצוגות מקדימות והרצה מקומית מוחרגים.
 ראו [מדיניות הפרטיות](https://navaid.supino.org/privacy.html).
 מפתחות API וכתובות יעד נשארים במכשיר. קובצי BYOP
-ציבוריים ומוגשים ממרחב <bdi dir="ltr"><code>docs/byop/</code></bdi> היציב.
+ציבוריים ומוגשים ממרחב <span dir="ltr"><code>docs/byop/</code></span> היציב.
 
 ## גרסת ה-App Store נושאת את האפליקציה בתוכה
 

@@ -8,7 +8,7 @@
 NavAid מציע מספר אפשרויות להדפסה וייצוא של המסלול.
 
 > **בטלפון, ״הורדה״ פירושה גיליון השיתוף.** ל-WebView באנדרואיד אין מנהל הורדות מאחורי
-> <bdi dir="ltr"><code>&lt;a download&gt;</code></bdi>, ולכן כל ייצוא באפליקציה נבלע בשקט. כעת הקבצים יוצאים בדרך אחת: הורדה רגילה
+> <span dir="ltr"><code>&lt;a download&gt;</code></span>, ולכן כל ייצוא באפליקציה נבלע בשקט. כעת הקבצים יוצאים בדרך אחת: הורדה רגילה
 > בדפדפן, ו**גיליון השיתוף** של המערכת באפליקציה — כך קובץ מגיע ל-Drive, לדואר או לוואטסאפ.
 > הפורמטים עצמם לא השתנו.
 
@@ -17,12 +17,12 @@ NavAid מציע מספר אפשרויות להדפסה וייצוא של המס�
 כפתור **⬇ Export** הוא תפריט נפתח לבחירת הפורמט; לאחר ההורדה התפריט חוזר למציין:
 
 - **JSON** — המסלול המלא (נקודות ציון, קטעים, הערות) כקובץ NavAid מקורי.
-- **GPX** — נקודת <bdi dir="ltr"><code>&lt;rtept&gt;</code></bdi> לכל נקודת ציון, עם גובה הרגל כ-<bdi dir="ltr"><code>&lt;ele&gt;</code></bdi> (מטרים).
-- **PLN** — תוכנית טיסה MSFS / FSX (AceXML). <bdi dir="ltr"><code>&lt;ATCWaypoint&gt;</code></bdi> לכל נקודה (סוג <bdi dir="ltr"><code>Airport</code></bdi> בשדות ידועים, <bdi dir="ltr"><code>User</code></bdi> אחרת), <bdi dir="ltr"><code>&lt;WorldPosition&gt;</code></bdi> ב-DMS, ומטא-נתוני יציאה/יעד. <bdi dir="ltr"><code>AppVersionMajor</code></bdi> הוא **12** כדי ש-Microsoft Flight Simulator 2024 יקבל את הקובץ.
-- **FMS** — <bdi dir="ltr"><code>route-&lt;timestamp&gt;.fms</code></bdi>, תוכנית טיסה ל-X-Plane 12 (תבנית הטקסט v11/1100) עם
+- **GPX** — נקודת <span dir="ltr"><code>&lt;rtept&gt;</code></span> לכל נקודת ציון, עם גובה הרגל כ-<span dir="ltr"><code>&lt;ele&gt;</code></span> (מטרים).
+- **PLN** — תוכנית טיסה MSFS / FSX (AceXML). <span dir="ltr"><code>&lt;ATCWaypoint&gt;</code></span> לכל נקודה (סוג <span dir="ltr"><code>Airport</code></span> בשדות ידועים, <span dir="ltr"><code>User</code></span> אחרת), <span dir="ltr"><code>&lt;WorldPosition&gt;</code></span> ב-DMS, ומטא-נתוני יציאה/יעד. <span dir="ltr"><code>AppVersionMajor</code></span> הוא **12** כדי ש-Microsoft Flight Simulator 2024 יקבל את הקובץ.
+- **FMS** — <span dir="ltr"><code>route-&lt;timestamp&gt;.fms</code></span>, תוכנית טיסה ל-X-Plane 12 (תבנית הטקסט v11/1100) עם
   מחזור ה-AIRAC הנוכחי. שדות מוכרים שומרים על מזהי ה-ICAO שלהם; נקודות דיווח נכתבות
   כציוני דרך לפי קואורדינטות, כי ייתכן שאינן קיימות במאגר הניווט של X-Plane.
-- **FDR** — <bdi dir="ltr"><code>route-&lt;timestamp&gt;.fdr</code></bdi>, מסלול שחזור של רשם נתוני הטיסה של X-Plane.
+- **FDR** — <span dir="ltr"><code>route-&lt;timestamp&gt;.fdr</code></span>, מסלול שחזור של רשם נתוני הטיסה של X-Plane.
 
 מבנה קובץ ה-JSON:
 <div dir="ltr">
@@ -43,9 +43,9 @@ NavAid מציע מספר אפשרויות להדפסה וייצוא של המס�
 ## יבוא (JSON / GPX / PLN)
 
 **⬆ Import** — טעינת מסלול מקובץ (לפי סיומת):
-- **JSON** — קובץ שיוצא מ-NavAid. אימות קפדני: כל השדות המתועדים נדרשים ומטופסים נכון, <bdi dir="ltr"><code>legs.length</code></bdi> חייב להיות <bdi dir="ltr"><code>waypoints.length - 1</code></bdi>.
-- **GPX** — קריאת נקודות <bdi dir="ltr"><code>&lt;rtept&gt;</code></bdi>.
-- **PLN** — קריאת <bdi dir="ltr"><code>WorldPosition</code></bdi> ב-DMS מכל <bdi dir="ltr"><code>ATCWaypoint</code></bdi> (זוג עשרוני <bdi dir="ltr"><code>lat,lng</code></bdi> מתקבל כגיבוי); שמות הנקודות מ-<bdi dir="ltr"><code>ICAOIdent</code></bdi>.
+- **JSON** — קובץ שיוצא מ-NavAid. אימות קפדני: כל השדות המתועדים נדרשים ומטופסים נכון, <span dir="ltr"><code>legs.length</code></span> חייב להיות <span dir="ltr"><code>waypoints.length - 1</code></span>.
+- **GPX** — קריאת נקודות <span dir="ltr"><code>&lt;rtept&gt;</code></span>.
+- **PLN** — קריאת <span dir="ltr"><code>WorldPosition</code></span> ב-DMS מכל <span dir="ltr"><code>ATCWaypoint</code></span> (זוג עשרוני <span dir="ltr"><code>lat,lng</code></span> מתקבל כגיבוי); שמות הנקודות מ-<span dir="ltr"><code>ICAOIdent</code></span>.
 - גודל הקובץ מוגבל ל-2 MB לפני הפענוח.
 - **מסלול שנפתח מחליף את זה שעל המפה, והאפליקציה שואלת קודם** — בדיאלוג שלה עצמה, ורק כשיש מה
   לאבד (נקודות או הערות). תשובה שלילית משאירה את המפה כמות שהיא. אותה שאלה שומרת עכשיו על כל
@@ -91,7 +91,7 @@ NavAid מציע מספר אפשרויות להדפסה וייצוא של המס�
   הוא בדיוק החצי שרואים במסגרת, עם תווית "PAGE n OF 2" וקו מקווקו בקצה המשותף
   לחיתוך/הדבקה. מדפיסים את שניהם, מדביקים — ומקבלים A3 אמיתי בקנה מידה.
 
-במהלך הייצוא, המפה ננעלת כדי לשמור על יישור האריחים והשכבות, ומופיע חיווי <bdi dir="ltr"><code>Saving...</code></bdi>
+במהלך הייצוא, המפה ננעלת כדי לשמור על יישור האריחים והשכבות, ומופיע חיווי <span dir="ltr"><code>Saving...</code></span>
 בזמן שהאריחים נמשכים ומורכבים.
 
 ### הערות איכות
@@ -103,21 +103,21 @@ NavAid מציע מספר אפשרויות להדפסה וייצוא של המס�
   הוא מה שראיתם.
 - מחוון **שקיפות המפה** מוחל על מפת הבסיס המיוצאת; תוויות המסלול, ההערות, נקודות הניווט
   ושדות התעופה נשארים באטימות מלאה.
-- אריחי הייצוא נמשכים מהמראה התומכת CORS ב-<bdi dir="ltr"><code>navaid-tiles.supino.org</code></bdi>; אריחי OSM ו-Esri
+- אריחי הייצוא נמשכים מהמראה התומכת CORS ב-<span dir="ltr"><code>navaid-tiles.supino.org</code></span>; אריחי OSM ו-Esri
   תומכים ב-CORS ישירות.
 - בקשות אריחים נחתכות לגבולות המפה המפורסמים. אריחי 404 מחוץ לכיסוי מדולגים בשקט כשטח
   ריק; כשל אמיתי עדיין מפיק אזהרה.
 
 ## Google Earth KML
 
-**✈️ פתח מסלול ב-Google Earth** — כותב קובץ <bdi dir="ltr"><code>.kml</code></bdi> שמכיל <bdi dir="ltr"><code>gx:Tour</code></bdi>.
+**✈️ פתח מסלול ב-Google Earth** — כותב קובץ <span dir="ltr"><code>.kml</code></span> שמכיל <span dir="ltr"><code>gx:Tour</code></span>.
 
-- המצלמה משתמשת בגבהים המתוכננים לכל קטע כגובה מעל פני הים (<bdi dir="ltr"><code>absolute</code></bdi>). אם כל הגבהים
-  ריקים, נעשה שימוש בגיבוי של 800 רגל מעל הקרקע / גובה השדה, ואולי ב-<bdi dir="ltr"><code>relativeToGround</code></bdi>.
+- המצלמה משתמשת בגבהים המתוכננים לכל קטע כגובה מעל פני הים (<span dir="ltr"><code>absolute</code></span>). אם כל הגבהים
+  ריקים, נעשה שימוש בגיבוי של 800 רגל מעל הקרקע / גובה השדה, ואולי ב-<span dir="ltr"><code>relativeToGround</code></span>.
 - קו המסלול ונקודות הציון צמודים לקרקע.
 - הטיית המצלמה קבועה על **70°**.
 - פתחו את הקובץ ב-Google Earth Pro (מחשב) לצפייה בסיור; לקוחות מובייל מקבלים את הקובץ אך
-  לא תמיד מנגנים <bdi dir="ltr"><code>gx:Tour</code></bdi>.
+  לא תמיד מנגנים <span dir="ltr"><code>gx:Tour</code></span>.
 
 ראו [Google Earth](Google-Earth-he) למדריך המלא, למבנה ה-KML ולפתרון תקלות.
 
@@ -126,12 +126,12 @@ NavAid מציע מספר אפשרויות להדפסה וייצוא של המס�
 בתוך חלון תוכנית הטיסה (📋), לחצו על **🖨️ הדפס** להדפסת הטבלה בלבד (ללא המפה).
 
 כפתור **CSV** באותו חלון מוריד את הטבלה כקובץ גליון אלקטרוני בשם
-<bdi dir="ltr"><code>flight-plan-&lt;timestamp&gt;.csv</code></bdi>:
+<span dir="ltr"><code>flight-plan-&lt;timestamp&gt;.csv</code></span>:
 
 - שורה אחת לכל קטע, עם אותן עמודות שבטבלה שעל המסך.
 - UTF-8 עם BOM בראש הקובץ, כך שכותרות ושמות בעברית נפתחים נכון ב-Excel.
 - סיומי שורה CRLF וציטוט CSV תקני לתאים שמכילים פסיק, מרכאות או שורה חדשה.
-- תא שמתחיל ב-<bdi dir="ltr"><code>=</code></bdi>, <bdi dir="ltr"><code>+</code></bdi>, <bdi dir="ltr"><code>-</code></bdi> או <bdi dir="ltr"><code>@</code></bdi> מקבל גרש מוביל, כדי ששם נקודה מיובא לא ירוץ כנוסחה
+- תא שמתחיל ב-<span dir="ltr"><code>=</code></span>, <span dir="ltr"><code>+</code></span>, <span dir="ltr"><code>-</code></span> או <span dir="ltr"><code>@</code></span> מקבל גרש מוביל, כדי ששם נקודה מיובא לא ירוץ כנוסחה
   בגליון האלקטרוני.
 
 ## טיפים

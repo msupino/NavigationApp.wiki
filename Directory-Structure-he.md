@@ -23,18 +23,18 @@ tests/         # בדיקות Playwright ובדיקות סטטיות
 
 </div>
 
-סדר הסקריפטים מוגדר ב־<bdi dir="ltr"><code>docs/index.html</code></bdi>: ‏<bdi dir="ltr"><code>core</code></bdi>, ‏<bdi dir="ltr"><code>route-graph-shapes</code></bdi>, ‏<bdi dir="ltr"><code>terrain</code></bdi>,
-‏<bdi dir="ltr"><code>draw</code></bdi>, ‏<bdi dir="ltr"><code>interact</code></bdi>, ‏<bdi dir="ltr"><code>io</code></bdi>, עזרי גובה, ‏<bdi dir="ltr"><code>gdrive</code></bdi>, ‏<bdi dir="ltr"><code>gps</code></bdi>, ‏<bdi dir="ltr"><code>ui</code></bdi>, ‏<bdi dir="ltr"><code>editor</code></bdi>, ‏<bdi dir="ltr"><code>assistant</code></bdi>,
-ולבסוף ‏<bdi dir="ltr"><code>offline-tiles</code></bdi>. יש להריץ <bdi dir="ltr"><code>node --check</code></bdi> לכל JavaScript ששונה.
+סדר הסקריפטים מוגדר ב־<span dir="ltr"><code>docs/index.html</code></span>: ‏<span dir="ltr"><code>core</code></span>, ‏<span dir="ltr"><code>route-graph-shapes</code></span>, ‏<span dir="ltr"><code>terrain</code></span>,
+‏<span dir="ltr"><code>draw</code></span>, ‏<span dir="ltr"><code>interact</code></span>, ‏<span dir="ltr"><code>io</code></span>, עזרי גובה, ‏<span dir="ltr"><code>gdrive</code></span>, ‏<span dir="ltr"><code>gps</code></span>, ‏<span dir="ltr"><code>ui</code></span>, ‏<span dir="ltr"><code>editor</code></span>, ‏<span dir="ltr"><code>assistant</code></span>,
+ולבסוף ‏<span dir="ltr"><code>offline-tiles</code></span>. יש להריץ <span dir="ltr"><code>node --check</code></span> לכל JavaScript ששונה.
 
-מאגרי שכבה משתמשים בקידומות <bdi dir="ltr"><code>cvfr-</code></bdi>, <bdi dir="ltr"><code>lsa-</code></bdi> או <bdi dir="ltr"><code>heli-</code></bdi>. נקודות הדיווח, גבהי
-הקטעים ונקודות חילופי התדר מגיעים מקובץ אחד לכל שכבה, <bdi dir="ltr"><code>*-route-graph.json</code></bdi>, ו־
-<bdi dir="ltr"><code>docs/app/route-graph-shapes.js</code></bdi> גוזר ממנו את שלושת המבנים בזמן ריצה.
+מאגרי שכבה משתמשים בקידומות <span dir="ltr"><code>cvfr-</code></span>, <span dir="ltr"><code>lsa-</code></span> או <span dir="ltr"><code>heli-</code></span>. נקודות הדיווח, גבהי
+הקטעים ונקודות חילופי התדר מגיעים מקובץ אחד לכל שכבה, <span dir="ltr"><code>*-route-graph.json</code></span>, ו־
+<span dir="ltr"><code>docs/app/route-graph-shapes.js</code></span> גוזר ממנו את שלושת המבנים בזמן ריצה.
 
-ברירת המחדל האנגלית ב־<bdi dir="ltr"><code>docs/app/core.js</code></bdi>; הקובץ <bdi dir="ltr"><code>docs/i18n/en/strings.js</code></bdi> ריק
-בכוונה ו־<bdi dir="ltr"><code>docs/i18n/he/strings.js</code></bdi> מכיל דריסות בעברית.
+ברירת המחדל האנגלית ב־<span dir="ltr"><code>docs/app/core.js</code></span>; הקובץ <span dir="ltr"><code>docs/i18n/en/strings.js</code></span> ריק
+בכוונה ו־<span dir="ltr"><code>docs/i18n/he/strings.js</code></span> מכיל דריסות בעברית.
 
-פריסה מהימנה ממפה <bdi dir="ltr"><code>main/docs/</code></bdi> לשורש ו־<bdi dir="ltr"><code>dev/docs/</code></bdi> ל־<bdi dir="ltr"><code>/staging/</code></bdi>. קוד PR קיים
+פריסה מהימנה ממפה <span dir="ltr"><code>main/docs/</code></span> לשורש ו־<span dir="ltr"><code>dev/docs/</code></span> ל־<span dir="ltr"><code>/staging/</code></span>. קוד PR קיים
 רק ב־artifact של הריצה לבדיקות localhost ואינו תצוגה ציבורית להרצה.
 
 </div>

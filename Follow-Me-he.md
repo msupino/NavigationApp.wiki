@@ -21,15 +21,15 @@
    מיד ואפשר לשלוח אותו מראש; הצופה מציג "ממתין למיקום" עד שמתחילים לזוז. (כפתור ⇪ שעל המפה
    הוא אותה פעולה, אבל הוא מופיע רק כשיש מיקום חי שמזין את המפה, ולכן שיתוף לפני הטיסה נעשה
    מסרגל הכלים.)
-2. הקלידו **מזהה** — קוד מטוס (<bdi dir="ltr"><code>4X-CDE</code></bdi>) הוא הבחירה המתבקשת, אבל גם אות קריאה או שם עושים
+2. הקלידו **מזהה** — קוד מטוס (<span dir="ltr"><code>4X-CDE</code></span>) הוא הבחירה המתבקשת, אבל גם אות קריאה או שם עושים
    את העבודה. שום דבר לא מאמת אותו, והוא **אינו** חלק מכתובת הקישור — ראו *קישור אחד למכשיר*
    למטה. רווחים מוסרים, כך שהרווח שמקלדת הטלפון מוסיפה אחרי השלמה אוטומטית אינו נוסע עם השם.
 
    השדה לעולם אינו ריק כשהוא נפתח: הקוד שהמכשיר הזה השתמש בו לאחרונה, או הטיסה שעומדת להתבצע
-   (<bdi dir="ltr"><code>LLHZ-LLHA</code></bdi>), או <bdi dir="ltr"><code>NavAid</code></bdi>. השם הוא תווית ולא כתובת — אין התנגשויות — ושדה ריק הוא שיתוף
+   (<span dir="ltr"><code>LLHZ-LLHA</code></span>), או <span dir="ltr"><code>NavAid</code></span>. השם הוא תווית ולא כתובת — אין התנגשויות — ושדה ריק הוא שיתוף
    שלא קורה. הטקסט נפתח **מסומן**, כך שהקלדת אות רישום מחליפה את ההצעה בבת אחת.
 
-   השאלה נשאלת בחלון של האפליקציה ולא ב-<bdi dir="ltr"><code>window.prompt</code></bdi>: דפדפן יכול לחסום אותו אחרי שסוגרים
+   השאלה נשאלת בחלון של האפליקציה ולא ב-<span dir="ltr"><code>window.prompt</code></span>: דפדפן יכול לחסום אותו אחרי שסוגרים
    אחד, ו-WebView באנדרואיד מציג אותו רק אם האפליקציה המארחת מממשת זאת — וזה בדיוק המקום שבו
    משתמשים בעקבו אחריי. חלון שאיש אינו רואה הוא שיתוף שלא קורה.
 3. בטלפון נפתח חלון השיתוף; אחרת הקישור מועתק ללוח. אם עדיין שום דבר לא זורם, אישור ההעתקה
@@ -44,7 +44,7 @@
 
 **עצירה לא יכולה להיתקע.** ניקוי המיקום האחרון דורש אישור מהממסר, וממסר שלא עונה — אין קליטה,
 הברוקר למטה, רשת אורחים חוסמת — השאיר את הכפתור על *עוצר…* לתמיד. ההמתנה מוגבלת עכשיו
-(<bdi dir="ltr"><code>followMeStopMaxSec</code></bdi>, 25 שניות), ולחיצה נוספת על הכפתור מסיימת אותה מיד: השיתוף נעצר **כאן**,
+(<span dir="ltr"><code>followMeStopMaxSec</code></span>, 25 שניות), ולחיצה נוספת על הכפתור מסיימת אותה מיד: השיתוף נעצר **כאן**,
 השידור פוסק והמכשיר מבטל את ההסכמה שלו. מה שאי אפשר להבטיח הוא המיקום ששמור כבר בממסר, ולכן
 האפליקציה אומרת שהממסר לא ענה ומפנה ל**🔑 קישור חדש**, שכן מבטל אותו.
 
@@ -62,8 +62,8 @@
 הדרך הישרה החוצה היא אותו דף בלי אותה כתובת. שלוש דרכים להגיע לשם:
 
 - **ללחוץ על "עקבו אחריי"** ולאשר. זו הדרך היחידה מתוך האפליקציה: המעקב נפסק והמפה נטענת מחדש
-  בלי <bdi dir="ltr"><code>?follow=…#k=…</code></bdi>, עם השפה, מתגי הכוונון והמסלול שהיו.
-- **לפתוח את הכתובת בלי הקישור** — למחוק את <bdi dir="ltr"><code>?follow=…</code></bdi> ואת <bdi dir="ltr"><code>#k=…</code></bdi>, או לפתוח את
+  בלי <span dir="ltr"><code>?follow=…#k=…</code></span>, עם השפה, מתגי הכוונון והמסלול שהיו.
+- **לפתוח את הכתובת בלי הקישור** — למחוק את <span dir="ltr"><code>?follow=…</code></span> ואת <span dir="ltr"><code>#k=…</code></span>, או לפתוח את
   navaid.supino.org מחדש.
 - **לסגור את הלשונית.** שום דבר אינו נשאר פועל: המעקב הוא הדף, וצופה אינו שומר דבר על המטוס
   שאחריו עקב.
@@ -73,7 +73,7 @@
 
 למה כל כך נחרץ: הקישור שצופה מחזיק נושא יכולת שמאפשרת גם **לשדר** לנושא שאחריו עוקבים. דף
 שעושה את שניהם רחוק טעות אחת משיתוף שמכוון למטוס של מישהו אחר. צי שרוצה בכל זאת את שניהם —
-מטוס מלווה, שני מטוסים מטלפון אחד — מפעיל את <bdi dir="ltr"><code>featureFollowMeShareWhileViewing</code></bdi>, וגם אז שיתוף
+מטוס מלווה, שני מטוסים מטלפון אחד — מפעיל את <span dir="ltr"><code>featureFollowMeShareWhileViewing</code></span>, וגם אז שיתוף
 יוצר מזהה ומפתח משלו למכשיר הזה.
 
 ## לצפות
@@ -87,14 +87,14 @@
   האחרון לפני 3 שניות`. רק מה שהמטוס באמת שידר — גובה חסר פשוט לא מוצג, במקום להופיע כאפס.
   השורה נקראית נכון בעברית: כל ערך תעופתי נשמר משמאל לימין בתוך משפט מימין לשמאל.
 - **הכיוון הוא זה שהטייס קורא.** ברשת נוסע מסלול אמיתי; השורה מציגה אותו מגנטי, דרך אותה פונקציה
-  שמציגה את הכיוון לטייס עצמו — דווח מטיסה שבה הטלפון הראה <bdi dir="ltr"><code>299</code></bdi> והמחשב שעקב אחריו הראה <bdi dir="ltr"><code>304</code></bdi>,
+  שמציגה את הכיוון לטייס עצמו — דווח מטיסה שבה הטלפון הראה <span dir="ltr"><code>299</code></span> והמחשב שעקב אחריו הראה <span dir="ltr"><code>304</code></span>,
   שזה בדיוק הסטייה המגנטית. מטוס עומד לא מדווח מסלול כלל, ולכן הטלפון נופל למצפן — והשורה מסמנת
-  זאת בדיוק כמו התצוגה של הטייס: <bdi dir="ltr"><code>~299°</code></bdi>, לאן המטוס מכוון ולא לאן הוא נוסע.
+  זאת בדיוק כמו התצוגה של הטייס: <span dir="ltr"><code>~299°</code></span>, לאן המטוס מכוון ולא לאן הוא נוסע.
 - **המטוס מצויר מעל התרשים, לא מתחתיו.** המסלול, ציוני הדרך והשמות שלהם מצוירים על קנבס שיושב מעל
   כל סמן של המפה, ולכן המטוס הנעקב היה נעלם מתחת לעיגול של נקודת דיווח. עכשיו יש לו שכבה משלו.
 - **שעון המפה נעלם בזמן מעקב.** דף של עוקב הוא מעקב חי: השעה היא עכשיו, ואין בו דבר שמגיב להסתכלות
   קדימה בזמן.
-- **התיישנות נאמרת, לא מוסתרת.** אחרי <bdi dir="ltr"><code>followMeStaleSec</code></bdi> (30 שניות) השורה אומרת שהשידור נפסק
+- **התיישנות נאמרת, לא מוסתרת.** אחרי <span dir="ltr"><code>followMeStaleSec</code></span> (30 שניות) השורה אומרת שהשידור נפסק
   והמטוס מתעמעם. מפה שממשיכה בשקט לצייר מטוס במקום האחרון גרועה ממפה שמודה שאינה יודעת.
 
 צופה שנכנס באמצע הטיסה רואה את המטוס מיד: המיקום האחרון *נשמר* בממסר, ואין צורך לחכות לשידור
@@ -107,7 +107,7 @@
 תכנית — חיבור מחדש מביא שוב את אותה חבילה שמורה, ושאלה זהה שנייה היא הדרך שבה שאלות נסגרות בלי
 שקוראים אותן.
 
-השאלה היא חלון של האפליקציה עצמה, לא <bdi dir="ltr"><code>confirm()</code></bdi> של הדפדפן. WebView מציג כזה רק אם האפליקציה
+השאלה היא חלון של האפליקציה עצמה, לא <span dir="ltr"><code>confirm()</code></span> של הדפדפן. WebView מציג כזה רק אם האפליקציה
 המארחת מממשת אותו, ולכן ב-APK השאלה מעולם לא נשאלה ונענתה בשקט "לא".
 
 שלושה דברים מחליטים אם בכלל שואלים:
@@ -129,7 +129,7 @@
   שהצופה לעולם לא צריך לנחש או להסכים מראש.
 - עצירה מנקה גם אותה יחד עם המיקום. קישור שכבר לא אומר איפה המטוס לא צריך להמשיך לחלק לאן הוא
   התכוון.
-- מסלול גדול מ-<bdi dir="ltr"><code>followMeRouteMaxKb</code></bdi> לא מתפרסם כלל במקום להתפרסם חלקית, ושום דבר אחר בשיתוף לא
+- מסלול גדול מ-<span dir="ltr"><code>followMeRouteMaxKb</code></span> לא מתפרסם כלל במקום להתפרסם חלקית, ושום דבר אחר בשיתוף לא
   מפסיק לעבוד.
 
 ## שיתוף ששורד הפעלה מחדש
@@ -142,12 +142,12 @@
 | --- | --- |
 | האפליקציה נסגרה בכוח, הטלפון אותחל, הלשונית נטענה מחדש | אותו קישור, השיתוף ממשיך מעצמו |
 | לחצתם **הפסק** | אותו קישור. השידור נפסק והמיקום האחרון נמחק, כך שהצופה רואה מסך ריק — אבל שיתוף מחדש מחייה בדיוק את אותה כתובת |
-| עבר חודש | אותו קישור. <bdi dir="ltr"><code>followMeResumeHr</code></bdi> אינו מפקיע אותו כל עוד ההתמדה דלוקה |
+| עבר חודש | אותו קישור. <span dir="ltr"><code>followMeResumeHr</code></span> אינו מפקיע אותו כל עוד ההתמדה דלוקה |
 | הוקלד מזהה אחר | אותו קישור. השם הוא תווית על השידור, לא חלק מהכתובת שלו |
 | לחצתם **🔑 קישור חדש** | נושא ומפתח חדשים. הקישור הישן מפסיק לעבוד לכל מי שמחזיק בו |
 | נמחקו נתוני האתר, טלפון אחר, פרופיל דפדפן אחר | קישור חדש — ההפעלה חיה רק במכשיר הזה |
 
-<bdi dir="ltr"><code>featureFollowMePersist</code></bdi> **דלוק** כברירת מחדל, גם בקוד וגם בגיסט: "אותו קישור בכל פעם" לא יכול
+<span dir="ltr"><code>featureFollowMePersist</code></span> **דלוק** כברירת מחדל, גם בקוד וגם בגיסט: "אותו קישור בכל פעם" לא יכול
 להיות תלוי בהצלחת בקשת רשת. הקישור שייך ל**מכשיר**, והוא מהסוג שיכול לחיות בקבוצת ואטסאפ של
 המועדון.
 
@@ -165,7 +165,7 @@
 
 המזהה שורד בשני המקרים: הוא התווית, לא היכולת.
 
-<bdi dir="ltr"><code>featureFollowMeNewLink</code></bdi> מסיר את הכפתור בלבד, בלי להסיר את עקבו אחריי. <bdi dir="ltr"><code>followMeLinkPerName</code></bdi>
+<span dir="ltr"><code>featureFollowMeNewLink</code></span> מסיר את הכפתור בלבד, בלי להסיר את עקבו אחריי. <span dir="ltr"><code>followMeLinkPerName</code></span>
 (כבוי) מחזיר את המזהה לתוך היכולת: שם אחר יוצר נושא ומפתח אחרים. שימו לב למה שהוא **לא** עושה —
 נשמרת הפעלה אחת למכשיר, ולכן חזרה לשם קודם יוצרת קישור שלישי ולא משחזרת את הראשון.
 
@@ -178,7 +178,7 @@
 | **אנחנו** | כלום. אין שרת של NavAid בנתיב הזה |
 
 המיקום מוצפן (AES-GCM) לפני שהוא עוזב את המטוס. המפתח נוסע ב**פרגמנט** של הקישור — החלק אחרי
-<bdi dir="ltr"><code>#</code></bdi> — שדפדפנים לעולם אינם שולחים לשום שרת. הנושא הוא 16 בתים אקראיים; קוד המטוס הוא תווית
+<span dir="ltr"><code>#</code></span> — שדפדפנים לעולם אינם שולחים לשום שרת. הנושא הוא 16 בתים אקראיים; קוד המטוס הוא תווית
 בתוך המטען המוצפן, לא חלק מהכתובת.
 
 **התייחסו לקישור כמו למפתח, כי זה מה שהוא.** שתפו אותו עם אנשים, לא עם מקומות.
@@ -192,8 +192,8 @@
 החתימה נוסעת **בתוך** האובייקט המוצפן ולא מוצמדת אחריו — הצמדה הייתה שוברת את AES-GCM לכל
 קישור שכבר באוויר.
 
-מכשיר זוכר את מפתח האימות שראה עבור מטוס (עד 32 מהם, ב-<bdi dir="ltr"><code>navaid.followVerified</code></bdi>), כך שקישור
-שממנו הוסר <bdi dir="ltr"><code>v=</code></bdi> אינו יכול להוריד בשקט צופה שכבר בדק. <bdi dir="ltr"><code>followMeRequireSignedLinks</code></bdi> (כבוי) מרחיק
+מכשיר זוכר את מפתח האימות שראה עבור מטוס (עד 32 מהם, ב-<span dir="ltr"><code>navaid.followVerified</code></span>), כך שקישור
+שממנו הוסר <span dir="ltr"><code>v=</code></span> אינו יכול להוריד בשקט צופה שכבר בדק. <span dir="ltr"><code>followMeRequireSignedLinks</code></span> (כבוי) מרחיק
 לכת ומסרב לקישור בלי מפתח אימות בכלל; כבוי כברירת מחדל כדי שקישורים שנוצרו לפני החתימות
 ימשיכו להיפתח.
 
@@ -201,33 +201,33 @@
 
 | מפתח | ברירת מחדל | מה הוא עושה |
 | --- | --- | --- |
-| <bdi dir="ltr"><code>featureFollowMe</code></bdi> | <bdi dir="ltr"><code>true</code></bdi> | האם השיתוף מוצע בכלל |
-| <bdi dir="ltr"><code>featureFollowMePersist</code></bdi> | <bdi dir="ltr"><code>true</code></bdi> | קישור אחד למכשיר, לתמיד |
-| <bdi dir="ltr"><code>featureFollowMeNewLink</code></bdi> | <bdi dir="ltr"><code>true</code></bdi> | להציע את הכפתור **🔑 קישור חדש** |
-| <bdi dir="ltr"><code>followMeLinkPerName</code></bdi> | <bdi dir="ltr"><code>false</code></bdi> | דלוק: מזהה אחר יוצר קישור אחר |
-| <bdi dir="ltr"><code>followMeResumeHr</code></bdi> | <bdi dir="ltr"><code>12</code></bdi> | כמה שעות אפשר להמשיך הפעלה שמורה — **רק כשההתמדה כבויה** |
-| <bdi dir="ltr"><code>followMeRateSec</code></bdi> | <bdi dir="ltr"><code>2</code></bdi> | שניות בין שידורי מיקום |
-| <bdi dir="ltr"><code>followMeStopMaxSec</code></bdi> | <bdi dir="ltr"><code>25</code></bdi> | כמה זמן עצירה ממתינה לממסר לפני שהיא נעצרת כאן בכל מקרה |
-| <bdi dir="ltr"><code>featureFollowMeRoute</code></bdi> | <bdi dir="ltr"><code>true</code></bdi> | לשתף את המסלול לצד המיקום |
-| <bdi dir="ltr"><code>followMeRouteCompress</code></bdi> | <bdi dir="ltr"><code>gzip</code></bdi> | כיצד המסלול המשותף נדחס: <bdi dir="ltr"><code>gzip</code></bdi>, <bdi dir="ltr"><code>deflate-raw</code></bdi> או <bdi dir="ltr"><code>off</code></bdi> |
-| <bdi dir="ltr"><code>followMeRouteMaxKb</code></bdi> | <bdi dir="ltr"><code>64</code></bdi> | המסלול הגדול ביותר שיפורסם, נמדד לפי מה שיוצא לרשת |
-| <bdi dir="ltr"><code>followMeRouteDebounceMs</code></bdi> | <bdi dir="ltr"><code>1500</code></bdi> | המתנה אחרי עריכת מסלול לפני שידור מחדש |
-| <bdi dir="ltr"><code>featureFollowMeShareWhileViewing</code></bdi> | <bdi dir="ltr"><code>false</code></bdi> | לאפשר לדף לשתף בזמן שהוא עוקב אחרי מישהו אחר |
-| <bdi dir="ltr"><code>followMeStaleSec</code></bdi> | <bdi dir="ltr"><code>30</code></bdi> | מתי הצופה קובע שהשידור נפסק |
-| <bdi dir="ltr"><code>followMeBroker</code></bdi> | <bdi dir="ltr"><code>wss://broker.emqx.io:8084/mqtt</code></bdi> | הממסר הציבורי |
-| <bdi dir="ltr"><code>followMePlanePx</code></bdi> | <bdi dir="ltr"><code>26</code></bdi> | גודל סמל המטוס אצל העוקב |
-| <bdi dir="ltr"><code>followMePlaneColor</code></bdi> | <bdi dir="ltr"><code>#182839</code></bdi> | צבע סמל המטוס אצל העוקב |
+| <span dir="ltr"><code>featureFollowMe</code></span> | <span dir="ltr"><code>true</code></span> | האם השיתוף מוצע בכלל |
+| <span dir="ltr"><code>featureFollowMePersist</code></span> | <span dir="ltr"><code>true</code></span> | קישור אחד למכשיר, לתמיד |
+| <span dir="ltr"><code>featureFollowMeNewLink</code></span> | <span dir="ltr"><code>true</code></span> | להציע את הכפתור **🔑 קישור חדש** |
+| <span dir="ltr"><code>followMeLinkPerName</code></span> | <span dir="ltr"><code>false</code></span> | דלוק: מזהה אחר יוצר קישור אחר |
+| <span dir="ltr"><code>followMeResumeHr</code></span> | <span dir="ltr"><code>12</code></span> | כמה שעות אפשר להמשיך הפעלה שמורה — **רק כשההתמדה כבויה** |
+| <span dir="ltr"><code>followMeRateSec</code></span> | <span dir="ltr"><code>2</code></span> | שניות בין שידורי מיקום |
+| <span dir="ltr"><code>followMeStopMaxSec</code></span> | <span dir="ltr"><code>25</code></span> | כמה זמן עצירה ממתינה לממסר לפני שהיא נעצרת כאן בכל מקרה |
+| <span dir="ltr"><code>featureFollowMeRoute</code></span> | <span dir="ltr"><code>true</code></span> | לשתף את המסלול לצד המיקום |
+| <span dir="ltr"><code>followMeRouteCompress</code></span> | <span dir="ltr"><code>gzip</code></span> | כיצד המסלול המשותף נדחס: <span dir="ltr"><code>gzip</code></span>, <span dir="ltr"><code>deflate-raw</code></span> או <span dir="ltr"><code>off</code></span> |
+| <span dir="ltr"><code>followMeRouteMaxKb</code></span> | <span dir="ltr"><code>64</code></span> | המסלול הגדול ביותר שיפורסם, נמדד לפי מה שיוצא לרשת |
+| <span dir="ltr"><code>followMeRouteDebounceMs</code></span> | <span dir="ltr"><code>1500</code></span> | המתנה אחרי עריכת מסלול לפני שידור מחדש |
+| <span dir="ltr"><code>featureFollowMeShareWhileViewing</code></span> | <span dir="ltr"><code>false</code></span> | לאפשר לדף לשתף בזמן שהוא עוקב אחרי מישהו אחר |
+| <span dir="ltr"><code>followMeStaleSec</code></span> | <span dir="ltr"><code>30</code></span> | מתי הצופה קובע שהשידור נפסק |
+| <span dir="ltr"><code>followMeBroker</code></span> | <span dir="ltr"><code>wss://broker.emqx.io:8084/mqtt</code></span> | הממסר הציבורי |
+| <span dir="ltr"><code>followMePlanePx</code></span> | <span dir="ltr"><code>26</code></span> | גודל סמל המטוס אצל העוקב |
+| <span dir="ltr"><code>followMePlaneColor</code></span> | <span dir="ltr"><code>#182839</code></span> | צבע סמל המטוס אצל העוקב |
 
-כיבוי <bdi dir="ltr"><code>featureFollowMe</code></bdi> ב-gist גם מסיים שיתוף שכבר רץ — אי אפשר לעצור שיתוף בעזרת פקד שהרגע
+כיבוי <span dir="ltr"><code>featureFollowMe</code></span> ב-gist גם מסיים שיתוף שכבר רץ — אי אפשר לעצור שיתוף בעזרת פקד שהרגע
 הוסתר. זה קורה רק כשה-gist באמת מגיע: כשל בטעינה באוויר לעולם אינו נחשב "התכונה בוטלה".
 
-נשמר במכשיר בלבד ואינו מסונכרן ל-Drive: <bdi dir="ltr"><code>navaid.followMeSession</code></bdi> (נושא + מפתח — הרשאה, לא
-העדפה) ו-<bdi dir="ltr"><code>navaid.followMeCode</code></bdi>.
+נשמר במכשיר בלבד ואינו מסונכרן ל-Drive: <span dir="ltr"><code>navaid.followMeSession</code></span> (נושא + מפתח — הרשאה, לא
+העדפה) ו-<span dir="ltr"><code>navaid.followMeCode</code></span>.
 
 ## מהקרקע: שני כלי Python
 
-שניהם דורשים <bdi dir="ltr"><code>paho-mqtt</code></bdi> ו-<bdi dir="ltr"><code>cryptography</code></bdi>:
-<bdi dir="ltr"><code>python3 -m pip install -r scripts/requirements-follow-me.txt</code></bdi>
+שניהם דורשים <span dir="ltr"><code>paho-mqtt</code></span> ו-<span dir="ltr"><code>cryptography</code></span>:
+<span dir="ltr"><code>python3 -m pip install -r scripts/requirements-follow-me.txt</code></span>
 
 **הדפסת השידור כטקסט** — שימושי ליומן טיסה, או לבדיקה שהקישור באמת משדר לפני שמאשימים את
 הטלפון:
@@ -260,8 +260,8 @@ python3 scripts/follow-me-simulator.py --speed-factor 10
 
 ## אם העוקב לא רואה כלום
 
-- **הקישור איבד את הפרגמנט.** אפליקציות צ׳אט לפעמים חותכות ב-<bdi dir="ltr"><code>#</code></bdi>. בלי <bdi dir="ltr"><code>#k=…</code></bdi> אין מפתח ואי
-  אפשר לפענח דבר. <bdi dir="ltr"><code>follow-me-tail.py</code></bdi> אומר זאת במפורש.
+- **הקישור איבד את הפרגמנט.** אפליקציות צ׳אט לפעמים חותכות ב-<span dir="ltr"><code>#</code></span>. בלי <span dir="ltr"><code>#k=…</code></span> אין מפתח ואי
+  אפשר לפענח דבר. <span dir="ltr"><code>follow-me-tail.py</code></span> אומר זאת במפורש.
 - **הטייס הפסיק לשתף**, או שהאפליקציה אינה פועלת. השורה אומרת "ממתין למיקום".
 - **למטוס אין קליטה.** השידור נפסק, והשורה מתיישנת אחרי 30 שניות.
 
