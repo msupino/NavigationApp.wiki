@@ -6,7 +6,7 @@
 
 NavAid כולל תחנות VOR/DME בישראל כשכבת עזר, ויכול לחשב רדיאל מגנטי + DME מתחנת ייחוס נבחרת אל נקודות במסלול.
 
-הנתונים נמצאים ב-`docs/data/vor.json`. מזהי התחנות, השמות והסוגים נלקחו מרשימת עזרי הניווט ברת"א/eAIP; התדרים והקואורדינטות המשוערות של האנטנות נלקחו ממאגר OurAirports, עם השלמה ל-RAM מקואורדינטה ברמת NOTAM. לשימוש מבצעי יש לוודא תמיד מול ה-eAIP הרשמי העדכני.
+הנתונים נמצאים ב-<bdi dir="ltr"><code>docs/data/vor.json</code></bdi>. מזהי התחנות, השמות והסוגים נלקחו מרשימת עזרי הניווט ברת"א/eAIP; התדרים והקואורדינטות המשוערות של האנטנות נלקחו ממאגר OurAirports, עם השלמה ל-RAM מקואורדינטה ברמת NOTAM. לשימוש מבצעי יש לוודא תמיד מול ה-eAIP הרשמי העדכני.
 
 ## פקדים
 
@@ -69,14 +69,14 @@ NAT R-263° / 12.4 NM
 
 | אחסון | משמעות |
 | --- | --- |
-| `navaid.showVorStations` | האם להציג סמני תחנות VOR (`navaid.showVor` הוא המפתח הישן שהומר). |
-| `navaid.vorRef` | מזהה תחנת הייחוס הכללית. |
-| `state.legs[i].vorRef` | עקיפת VOR אופציונלית לקטע, נשמרת בתוך `navaid.route`. |
+| <bdi dir="ltr"><code>navaid.showVorStations</code></bdi> | האם להציג סמני תחנות VOR (<bdi dir="ltr"><code>navaid.showVor</code></bdi> הוא המפתח הישן שהומר). |
+| <bdi dir="ltr"><code>navaid.vorRef</code></bdi> | מזהה תחנת הייחוס הכללית. |
+| <bdi dir="ltr"><code>state.legs[i].vorRef</code></bdi> | עקיפת VOR אופציונלית לקטע, נשמרת בתוך <bdi dir="ltr"><code>navaid.route</code></bdi>. |
 
 ## הערות
 
 - רדיאלים הם מגנטיים ומשתמשים במוסכמת הנטייה המגנטית של NavAid.
 - DME הוא מרחק great-circle במייל ימי.
-- אפשר לצפות בערכי תצוגת סמני VOR בפאנל הכוונון המוסתר (`?tune=1`) תחת **VOR stations**.
+- אפשר לצפות בערכי תצוגת סמני VOR בפאנל הכוונון המוסתר (<bdi dir="ltr"><code>?tune=1</code></bdi>) תחת **VOR stations**.
 
 </div>

@@ -13,10 +13,10 @@
 
 | שדה | משמעות |
 | --- | --- |
-| **גלונים לשעה** | צריכה בשיוט. נטען מברירת המחדל `defaultGph` בפעם הראשונה. |
+| **גלונים לשעה** | צריכה בשיוט. נטען מברירת המחדל <bdi dir="ltr"><code>defaultGph</code></bdi> בפעם הראשונה. |
 | **הסעה והמראה (גל')** | תוספת חד-פעמית, ורק כשהקטע מתחיל בשדה תעופה בפועל. |
 
-שני השדות נשמרים למכשיר תחת `navaid.aircraft` (`{ gph, taxiGal }`) ומסונכרנים בין
+שני השדות נשמרים למכשיר תחת <bdi dir="ltr"><code>navaid.aircraft</code></bdi> (<bdi dir="ltr"><code>{ gph, taxiGal }</code></bdi>) ומסונכרנים בין
 המכשירים כשסנכרון ההגדרות ל-Drive פעיל — ראו [הגדרות ושמירה](Settings-and-Persistence-he).
 
 ## מה NavAid מחשב
@@ -52,6 +52,6 @@
 
 - [תוכנית טיסה](Flight-Plan-he) — החלון שבו השדות האלה נמצאים
 - [מסלול וקטעים](Route-and-Legs-he) — איך מחושב זמן קטע
-- [פאנל כיול](Tuning-Panel-he) — `defaultGph`, `defaultTaxiGal`
+- [פאנל כיול](Tuning-Panel-he) — <bdi dir="ltr"><code>defaultGph</code></bdi>, <bdi dir="ltr"><code>defaultTaxiGal</code></bdi>
 
 </div>

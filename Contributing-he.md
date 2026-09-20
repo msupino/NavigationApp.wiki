@@ -9,17 +9,17 @@ NavAid הוא יישום HTML/CSS/JavaScript ללא build step. התרומות �
 
 ## כללים
 
-- אין להוסיף תלויות runtime ללא אישור מפורש. הרשימה העדכנית נמצאת ב־`docs/index.html`.
-- ברירות המחדל באנגלית נמצאות ב־`docs/app/core.js`; הדריסות בעברית נמצאות
-  ב־`docs/i18n/he/strings.js`. הקובץ האנגלי ב־`docs/i18n/en/strings.js` ריק בכוונה.
-- שמירת מצב מותרת רק במפתחות `navaid.*`; יש לעדכן את רישום הסנכרון/המכשיר
-  ב־`tests/settings-sync-allowlist.spec.js` ואת התיעוד.
-- כל ערכי `?v=` ב־`docs/index.html` חייבים להיות זהים. תהליך הפריסה מחליף אותם ב־SHA.
+- אין להוסיף תלויות runtime ללא אישור מפורש. הרשימה העדכנית נמצאת ב־<bdi dir="ltr"><code>docs/index.html</code></bdi>.
+- ברירות המחדל באנגלית נמצאות ב־<bdi dir="ltr"><code>docs/app/core.js</code></bdi>; הדריסות בעברית נמצאות
+  ב־<bdi dir="ltr"><code>docs/i18n/he/strings.js</code></bdi>. הקובץ האנגלי ב־<bdi dir="ltr"><code>docs/i18n/en/strings.js</code></bdi> ריק בכוונה.
+- שמירת מצב מותרת רק במפתחות <bdi dir="ltr"><code>navaid.*</code></bdi>; יש לעדכן את רישום הסנכרון/המכשיר
+  ב־<bdi dir="ltr"><code>tests/settings-sync-allowlist.spec.js</code></bdi> ואת התיעוד.
+- כל ערכי <bdi dir="ltr"><code>?v=</code></bdi> ב־<bdi dir="ltr"><code>docs/index.html</code></bdi> חייבים להיות זהים. תהליך הפריסה מחליף אותם ב־SHA.
 
 ## תהליך עבודה מחייב
 
-כל שינוי מתחיל ב־Issue, ממשיך בענף תכונה שנוצר מ־`dev` מעודכן, ונכנס דרך Pull
-Request אל `dev`. אין לבצע commit או push ישירות ל־`main` או ל־`dev`.
+כל שינוי מתחיל ב־Issue, ממשיך בענף תכונה שנוצר מ־<bdi dir="ltr"><code>dev</code></bdi> מעודכן, ונכנס דרך Pull
+Request אל <bdi dir="ltr"><code>dev</code></bdi>. אין לבצע commit או push ישירות ל־<bdi dir="ltr"><code>main</code></bdi> או ל־<bdi dir="ltr"><code>dev</code></bdi>.
 
 <div dir="ltr">
 
@@ -43,9 +43,9 @@ gh pr create --base dev --head feature/<topic> \
 
 כיום PR מאותו מאגר מקבל גם תצוגה מקדימה מפורסמת תחת מקור הייצור.
 מרחב השמות הנפרד לאחסון אינו גבול אבטחה; ראו [פריסה](Deployment-he).
-לאחר המיזוג ל־`dev` השינוי מופיע ב־staging. קידום ל־`main` נעשה ב־PR נפרד.
+לאחר המיזוג ל־<bdi dir="ltr"><code>dev</code></bdi> השינוי מופיע ב־staging. קידום ל־<bdi dir="ltr"><code>main</code></bdi> נעשה ב־PR נפרד.
 
-הריצו `node --check` לכל JavaScript ששונה והוסיפו בדיקת `tests/*.spec.js`
+הריצו <bdi dir="ltr"><code>node --check</code></bdi> לכל JavaScript ששונה והוסיפו בדיקת <bdi dir="ltr"><code>tests/*.spec.js</code></bdi>
 לכל שינוי התנהגות.
 
 [פתיחת Issue](https://github.com/msupino/NavigationApp/issues)

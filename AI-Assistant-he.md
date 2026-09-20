@@ -6,7 +6,7 @@
 
 # עוזר AI
 
-> **כבוי באתר החי.** ברירת המחדל היא `featureAssistant: false` והתצורה שנפרסת אינה מדליקה אותה, ולכן
+> **כבוי באתר החי.** ברירת המחדל היא <bdi dir="ltr"><code>featureAssistant: false</code></bdi> והתצורה שנפרסת אינה מדליקה אותה, ולכן
 > אין כפתור 💬 ב-https://navaid.supino.org/ — שום דבר בדף הזה אינו נגיש עד שמפעילים אותו ידנית
 > (למטה). זו תכונה עובדת שאינה דלוקה, לא תוכנית לעתיד.
 
@@ -14,9 +14,9 @@
 (BYOK). הוא פועל כולו בדפדפן — NavAid נשאר אתר סטטי ללא שרת — כך שהמפתח והשיחה
 שלכם אינם מגיעים לשום שרת של NavAid.
 
-**איך מדליקים.** פתחו את האפליקציה עם `?tune=1`, מצאו את **Feature: AI assistant button**
-ב[פאנל הכוונון](Tuning-Panel-he) והדליקו. מי שמריץ עותק משלו יגדיר `featureAssistant: true`
-ב-gist כדי שיישאר דלוק. שינויי כוונון הם מקומיים לעמוד, ולכן טעינה מחדש בלי `?tune=1` מסתירה את
+**איך מדליקים.** פתחו את האפליקציה עם <bdi dir="ltr"><code>?tune=1</code></bdi>, מצאו את **Feature: AI assistant button**
+ב[פאנל הכוונון](Tuning-Panel-he) והדליקו. מי שמריץ עותק משלו יגדיר <bdi dir="ltr"><code>featureAssistant: true</code></bdi>
+ב-gist כדי שיישאר דלוק. שינויי כוונון הם מקומיים לעמוד, ולכן טעינה מחדש בלי <bdi dir="ltr"><code>?tune=1</code></bdi> מסתירה את
 הכפתור שוב.
 
 הוא כבוי כברירת מחדל כי רוב הטיסות אינן שואלות את המפה דבר, וכפתור צ'אט על לוח ברכיים הוא עוד
@@ -37,13 +37,13 @@
 
 | ספק | מודל ברירת מחדל | הערות |
 |-----|-----------------|-------|
-| **Google Gemini** | `gemini-2.5-flash` | שכבה חינמית; עובד ישירות מהדפדפן. [קבלת מפתח](https://aistudio.google.com/apikey) |
-| **Anthropic (Claude)** | `claude-sonnet-5` | עובד ישירות מהדפדפן. [קבלת מפתח](https://console.anthropic.com/settings/keys) |
-| **OpenRouter** | `openai/gpt-4o-mini` | מפתח אחד, מודלים רבים; עובד ישירות מהדפדפן. [קבלת מפתח](https://openrouter.ai/keys) |
-| **DeepSeek** | `deepseek-chat` | עשוי לחסום קריאות ישירות מהדפדפן (CORS) — במקרה כזה הגדירו **כתובת בסיס** תואמת OpenAI (פרוקסי) בהגדרות. [קבלת מפתח](https://platform.deepseek.com/api_keys) |
+| **Google Gemini** | <bdi dir="ltr"><code>gemini-2.5-flash</code></bdi> | שכבה חינמית; עובד ישירות מהדפדפן. [קבלת מפתח](https://aistudio.google.com/apikey) |
+| **Anthropic (Claude)** | <bdi dir="ltr"><code>claude-sonnet-5</code></bdi> | עובד ישירות מהדפדפן. [קבלת מפתח](https://console.anthropic.com/settings/keys) |
+| **OpenRouter** | <bdi dir="ltr"><code>openai/gpt-4o-mini</code></bdi> | מפתח אחד, מודלים רבים; עובד ישירות מהדפדפן. [קבלת מפתח](https://openrouter.ai/keys) |
+| **DeepSeek** | <bdi dir="ltr"><code>deepseek-chat</code></bdi> | עשוי לחסום קריאות ישירות מהדפדפן (CORS) — במקרה כזה הגדירו **כתובת בסיס** תואמת OpenAI (פרוקסי) בהגדרות. [קבלת מפתח](https://platform.deepseek.com/api_keys) |
 
 המפתח והמודל של כל ספק נשמרים בנפרד, כך שאפשר להחליף בלי להזין אותם מחדש.
-המפתחות נשמרים רק ב-`localStorage` של הדפדפן ונשלחים רק לספק שבחרתם.
+המפתחות נשמרים רק ב-<bdi dir="ltr"><code>localStorage</code></bdi> של הדפדפן ונשלחים רק לספק שבחרתם.
 
 ## מה הוא יכול לעשות
 
@@ -76,7 +76,7 @@
   מסנכרנת את בחירת הספק והמודל, אך לא את פרטי הגישה. סנכרון ההגדרות המוצלח הבא
   מסיר מ-Drive גם עותק ישן של מפתח.
 - אין מעורבות של שרת NavAid; אין תיעוד שרת של השיחות.
-- ראו [סכמת LocalStorage](LocalStorage-Schema-he) עבור מפתחות `navaid.ai.*`.
+- ראו [סכמת LocalStorage](LocalStorage-Schema-he) עבור מפתחות <bdi dir="ltr"><code>navaid.ai.*</code></bdi>.
 
 </div>
 

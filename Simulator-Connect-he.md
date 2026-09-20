@@ -12,7 +12,7 @@ NavAid יכול להציג את **מיקום המטוס בזמן אמת** על �
 |------|-------|
 | **סימולטור טיסה** | Microsoft Flight Simulator 2020/2024, X-Plane 11/12, או כל סימולטור הנתמך על ידי Little NavMap |
 | **גשר SimConnect** | [Little NavMap](https://albar965.github.io/littlenavmap.html) עם שילוב SimConnect מופעל, או גשר תואם על פורט 2020 |
-| **NavAid** | רץ מקומית (`http://localhost:8000`) או באינטרנט — כל מקור עובד כל עוד הגשר נגיש מהדפדפן |
+| **NavAid** | רץ מקומית (<bdi dir="ltr"><code>http://localhost:8000</code></bdi>) או באינטרנט — כל מקור עובד כל עוד הגשר נגיש מהדפדפן |
 
 ## הגדרה
 
@@ -24,7 +24,7 @@ NavAid יכול להציג את **מיקום המטוס בזמן אמת** על �
 2. הפעל **Fetch Aircraft Data**
 3. התחל את חיבור **SimConnect** (כפתור Connect בסרגל הכלים)
 
-הגשר חושף נקודת קצה JSON על `http://localhost:2020` כברירת מחדל.
+הגשר חושף נקודת קצה JSON על <bdi dir="ltr"><code>http://localhost:2020</code></bdi> כברירת מחדל.
 
 > **אין Little NavMap?** כל שרת HTTP המחזיר את ה-JSON הבא על בקשת GET עובד:
 > ```json
@@ -59,7 +59,7 @@ NavAid יכול להציג את **מיקום המטוס בזמן אמת** על �
 
 | פקד | תיאור |
 |-----|-------|
-| **כתובת גשר** | URL של נקודת הקצה HTTP של SimConnect. ברירת מחדל `http://localhost:2020`. שנה זאת אם הגשר שלך פועל על מכונה או פורט אחר. |
+| **כתובת גשר** | URL של נקודת הקצה HTTP של SimConnect. ברירת מחדל <bdi dir="ltr"><code>http://localhost:2020</code></bdi>. שנה זאת אם הגשר שלך פועל על מכונה או פורט אחר. |
 | **מעקב** | מתג המעקב של המפה עצמה, שעובד מול מיקום מהסימולטור בדיוק כמו מול קליטת GPS — כולל פרק החסד אחרי הזזה או זום לפני שהוא חוזר לעקוב. |
 
 ## שמירת הגדרות
@@ -68,9 +68,9 @@ NavAid יכול להציג את **מיקום המטוס בזמן אמת** על �
 
 | הגדרה | מפתח אחסון |
 |-------|------------|
-| כתובת גשר | `navaid.simUrl` |
-| מצב חיבור | `navaid.simOn` |
-| מעקב | `navaid.gpsFollow` — מתג המפה, משותף עם GPS |
+| כתובת גשר | <bdi dir="ltr"><code>navaid.simUrl</code></bdi> |
+| מצב חיבור | <bdi dir="ltr"><code>navaid.simOn</code></bdi> |
+| מעקב | <bdi dir="ltr"><code>navaid.gpsFollow</code></bdi> — מתג המפה, משותף עם GPS |
 
 כאשר **מחובר** היה מופעל לפני רענון העמוד, NavAid מתחבר מחדש אוטומטית בטעינה הבאה (פתח את פאנל ה-✈ בכותרת התחתונה כדי לראות את המצב).
 
@@ -86,14 +86,14 @@ NavAid יכול להציג את **מיקום המטוס בזמן אמת** על �
 | **⚠ אין נתונים** מיידית | הגשר לא פועל או URL שגוי | הפעל Little NavMap ובדוק את ה-URL |
 | **⚠ אין נתונים** לאחר מספר שניות | הסימולטור לא מחובר לגשר | לחץ Connect ב-Little NavMap |
 | האייקון קופץ | הגשר מחזיר נתונים מטמון/ישנים | הפעל מחדש את הגשר |
-| האייקון נראה אך הכיוון שגוי | שדה heading חסר ב-JSON של הגשר | ודא שהגשר מחזיר `heading` במעלות |
-| שגיאת CORS בקונסולת הדפדפן | הגשר חוסם בקשות cross-origin | השתמש ב-NavAid מקומית (`localhost:8000`) או הגדר CORS בגשר |
+| האייקון נראה אך הכיוון שגוי | שדה heading חסר ב-JSON של הגשר | ודא שהגשר מחזיר <bdi dir="ltr"><code>heading</code></bdi> במעלות |
+| שגיאת CORS בקונסולת הדפדפן | הגשר חוסם בקשות cross-origin | השתמש ב-NavAid מקומית (<bdi dir="ltr"><code>localhost:8000</code></bdi>) או הגדר CORS בגשר |
 
 ## גשרים תואמים
 
 - **[Little NavMap](https://albar965.github.io/littlenavmap.html)** (MSFS 2020/2024, X-Plane, P3D, FSX) — מומלץ
 - **[cvfr-bridge](https://github.com/msupino/cvfr-bridge)** — גשר X-Plane 12 (פלאגין C + Python UDP, מתוחזק עבור NavAid)
 - **[CVFR Map SimConnect](https://github.com/arielbider/cvfr-map)** — מימוש ייחוס
-- כל שרת HTTP המחזיר `{ latitude, longitude, altitude, heading, ias }`
+- כל שרת HTTP המחזיר <bdi dir="ltr"><code>{ latitude, longitude, altitude, heading, ias }</code></bdi>
 
 </div>

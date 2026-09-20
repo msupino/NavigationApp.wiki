@@ -54,11 +54,11 @@
 ### לתורמים / מפתחים
 
 - [ארכיטקטורה](Architecture-he) — מבנה המודולים, סדר הציור, צורת המצב
-- [מבנה התיקיות](Directory-Structure-he) — תיקיות `docs/` והיכן קבצים חדשים שייכים
-- [סכמת LocalStorage](LocalStorage-Schema-he) — כל מפתח `navaid.*`
+- [מבנה התיקיות](Directory-Structure-he) — תיקיות <bdi dir="ltr"><code>docs/</code></bdi> והיכן קבצים חדשים שייכים
+- [סכמת LocalStorage](LocalStorage-Schema-he) — כל מפתח <bdi dir="ltr"><code>navaid.*</code></bdi>
 - [מאגרי נקודות ניווט](Nav-Waypoints-Dataset-he) — מקורות, מבנים ותהליך עדכון
-- [מאגר שדות התעופה](Airfields-Dataset-he) — `airfields.json`, שמות דפיות, מקורות
-- [כלים נסתרים](Hidden-Tools-he) — `?tune=1`, `?editor=1`, `?graphlegs=1`, `?hotspots=1`
+- [מאגר שדות התעופה](Airfields-Dataset-he) — <bdi dir="ltr"><code>airfields.json</code></bdi>, שמות דפיות, מקורות
+- [כלים נסתרים](Hidden-Tools-he) — <bdi dir="ltr"><code>?tune=1</code></bdi>, <bdi dir="ltr"><code>?editor=1</code></bdi>, <bdi dir="ltr"><code>?graphlegs=1</code></bdi>, <bdi dir="ltr"><code>?hotspots=1</code></bdi>
 - [פאנל הכוונון](Tuning-Panel-he) — כל קבוע ציור כמחוון חי
 - [Service Worker](Service-Worker-he) — אסטרטגיית מטמון וגיזום גרסאות
 - [פריסה](Deployment-he) — תהליך GitHub Pages, main מול dev
@@ -103,7 +103,7 @@
 - תצלומי לוויין: © **Esri** (World Imagery).
 - נתוני מפה: © תורמי **OpenStreetMap**.
 - נקודות דיווח VFR: נתונים שנגזרו מה-AIP של רת״א.
-- שדות תעופה ושמות קובצי דפיות: תמונת מצב `02-25` של ה-AIP; יש להצליב תמיד מול ה-AIP
+- שדות תעופה ושמות קובצי דפיות: תמונת מצב <bdi dir="ltr"><code>02-25</code></bdi> של ה-AIP; יש להצליב תמיד מול ה-AIP
   הרשמי העדכני לשימוש מבצעי.
 
 קוד המקור של NavAid מתפרסם ב-GitHub לעיון. השימוש במפות התעופה ובמאגרי הנתונים כפוף
