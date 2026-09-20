@@ -6,6 +6,8 @@
 
 NavAid הוא אתר סטטי ללא build step.
 
+<div dir="ltr">
+
 ```text
 docs/
 ├── index.html, sw.js, manifest.json, robots.txt, sitemap.xml
@@ -18,6 +20,8 @@ docs/
 mobile/shell/  # stub קטן; אפליקציית Capacitor פותחת את האתר החי
 tests/         # בדיקות Playwright ובדיקות סטטיות
 ```
+
+</div>
 
 סדר הסקריפטים מוגדר ב־`docs/index.html`: ‏`core`, ‏`route-graph-shapes`, ‏`terrain`,
 ‏`draw`, ‏`interact`, ‏`io`, עזרי גובה, ‏`gdrive`, ‏`gps`, ‏`ui`, ‏`editor`, ‏`assistant`,

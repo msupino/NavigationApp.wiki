@@ -38,11 +38,15 @@
 מהדורת 2025). הגרף שומר 22 צמתי שדות מינימליים כדי לשמור על חיבורי הקטעים. נתוני ARP, מסלולים,
 הדפיות ותדרים מלאים נשמרים ב־`docs/data/airfields.json` ואינם נכללים בהיטל נקודות הציון.
 
+<div dir="ltr">
+
 ```bash
 node -e 'const g=JSON.parse(require("fs").readFileSync("docs/data/cvfr-route-graph.json","utf8"));
 const n=Object.values(g.nodes), c=n.filter(x=>x.kind==="waypoint"&&x.layers.includes("cvfr"));
 console.log("total",n.length,"| CVFR members",c.length,"| active",c.filter(x=>x.active!==false).length,"| airfields",n.filter(x=>x.kind==="airfield").length)'
 ```
+
+</div>
 
 עדכון נתונים נעשה דרך Issue ו־PR מענף תכונה אל `dev`, תוך שמירת המבנה, בדיקת
 שינויי קוד/קואורדינטות והרצת בדיקות הנתונים. תהליך הפריסה מחליף אוטומטית את

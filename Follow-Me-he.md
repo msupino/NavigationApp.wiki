@@ -232,6 +232,8 @@
 **הדפסת השידור כטקסט** — שימושי ליומן טיסה, או לבדיקה שהקישור באמת משדר לפני שמאשימים את
 הטלפון:
 
+<div dir="ltr">
+
 ```bash
 ./scripts/follow-me-tail.py 'https://navaid.supino.org/?follow=<id>#k=<key>'
 # 18:29:30  4X-TST   32.10000, 34.80000  2001 ft  95 kt  007°  age 2s
@@ -239,13 +241,19 @@
 ./scripts/follow-me-tail.py --once '<link>'
 ```
 
+</div>
+
 **הטסת מסלול מדומה** לתוך קישור, כדי לראות את הצופה עובד בלי מטוס:
+
+<div dir="ltr">
 
 ```bash
 python3 scripts/follow-me-simulator.py                        # תבנית LLHZ ← LLHA
 python3 scripts/follow-me-simulator.py route.json --speed-kt 120
 python3 scripts/follow-me-simulator.py --speed-factor 10
 ```
+
+</div>
 
 הסקריפט מדפיס את כתובת העוקב שאליה הוא משדר. שמרו אותה פרטית — הפרגמנט שלה נושא את המפתח,
 שמעניק גם שידור וגם צפייה.

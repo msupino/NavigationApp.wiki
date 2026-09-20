@@ -106,7 +106,8 @@ the way too.
 | **⚠ AIRMET** | Decoded list of active IMS AIRMETs for the Tel Aviv FIR — hazard, Zulu validity and raw text. Appears only when one is active; tapping an AIRMET area on the map opens the same list. See [Extra layers](Extra-Layers#airmet). |
 | **📋 NOTAM list** | Full active-NOTAM text list (decoded, with a Raw toggle). Appears once NOTAM data loads. |
 | **📋 LSA bubbles** | Lists the LSA airspace bubbles; click one to zoom to it. Only shown on the **Low Alt** layer while **Show LSA bubbles** is on. See [Extra layers](Extra-Layers#lsa-bubbles-low-alt-layer). |
-| **⬇ Download offline maps** | Pre-downloads the current chart layer's tiles (zoom 7–13) so the map works with no internet; tap again to cancel; shows progress + a stored-tile count. **🗑 Delete offline maps** removes the pack. Chart layers only (CVFR / Navigation / Low Alt, and Helicopters where it is enabled). See [Offline and PWA](Offline-and-PWA#offline-map-packs-pre-download-the-chart). |
+| **Offline CVFR** | Shows checking/progress/ready status and opens the offline sheet. Downloads only missing CVFR tiles (default zooms 7–13), prioritizing the route. Other base layers are online-only. See [Offline and PWA](Offline-and-PWA). |
+| **Route check** | Checks visible route legs for airspace, NOTAM and weather findings, with expandable categories and nearby weather reports. See [Route check](Route-Check). |
 
 ## Export/import
 

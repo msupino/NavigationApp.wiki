@@ -24,6 +24,7 @@
 - [VOR and Radial/DME](VOR-and-Radial-DME) - station overlay, reference selector, map/inspector/flight-plan readouts
 - [Map Layers](Map-Layers) - CVFR / Navigation / Low Alt / Satellite / OSM
 - [Flight Plan](Flight-Plan) - using the Plan modal, editable speeds and altitudes
+- [Route check](Route-Check) - route-specific findings, weather reports, and missing-data warnings
 - [Flight planning form](Planning-Form) - the wind triangle: CAS to compass heading, leg by leg
 - [Print and Export](Print-and-Export) - A3/A4 frames, PNG, JSON, Google Earth
 - [Google Earth](Google-Earth) - KML tour with per-leg altitudes, how to fly the route
@@ -60,11 +61,12 @@
 - High-resolution **PNG export** matching A3 / A4 print frames at 1:250 000.
 - **Google Earth** KML tour export with per-leg altitudes.
 - **GPS track recording** — record the flown path (with lock-screen recording on Android), saved as a track overlay and exportable as GPX.
-- **Offline map packs** — pre-download a chart layer so the map works with no internet at all.
+- **Offline CVFR** — automatically maintains the CVFR chart on suitable connections, prioritizing the route; other base layers remain online-only.
 - **Google Drive sync** — optional backup of saved routes to your own private Drive app-data area.
 - **Offline-capable PWA** - installable on iOS, Android, desktop; also a self-updating Android APK.
-- **No analytics runtime**; optional Drive, AI, filing, and live-data features
-  communicate only when invoked.
+- **Privacy:** the public production website loads Google Analytics. Native apps, staging,
+  previews and local runs are excluded. Live-data and remote-tuning requests also occur;
+  see [Privacy and external data flows](Offline-and-PWA#privacy-and-external-data-flows).
 
 ## Visual tour
 

@@ -84,6 +84,8 @@ NavAid משתמש ב-[Leaflet](https://leafletjs.com/) להצגת מפות אי�
 | `followZoomCtrCeiling` | 15 | הזום הרחב ביותר שנשמר בתוך CTR |
 | `followResumeMs` | 5000 | כמה זמן הזזה ידנית מחזיקה את המפה לפני שהמעקב חוזר |
 
+<div dir="ltr">
+
 ```json
 {
   "followZoomFloor": 10,
@@ -93,6 +95,8 @@ NavAid משתמש ב-[Leaflet](https://leafletjs.com/) להצגת מפות אי�
   "followResumeMs": 5000
 }
 ```
+
+</div>
 
 - כדי **לכבות את המסגור לגמרי**: `followZoomFloor: 6` ו-`followZoomCeiling: 18`, ואותו דבר
   לזוג של ה-CTR. כל זום נמצא בתוך התחום, ולכן שום דבר לא מוצמד.

@@ -41,11 +41,12 @@ All changes use an issue and feature branch from updated `dev`, then a PR to
 2. `build` checks out `main` and `dev`, assembles production/staging, and
    rewrites `?v=`, dataset URLs, `NavAid.version`, and the service-worker cache
    name to each branch's short SHA.
-3. On PRs, `build` adds only the current head to the run artifact for local
-   artifact E2E. Checkout credentials are not persisted and the test job has
-   read-only permissions.
-4. On trusted non-PR runs, `deploy` receives only `pages: write` and
-   `id-token: write` and publishes with `actions/deploy-pages`.
+3. The assembled artifact includes same-repository PR previews. Artifact E2E
+   checks the rewritten preview and verifies its commit SHA.
+4. The Pages deployment publishes production, staging and eligible previews.
+   PR deployment records and the bot comment identify the published preview SHA.
+   Fork PRs are not published. Consult the current workflow for job permissions
+   and event conditions; a published preview is not an isolated test origin.
 
 Pages publishes are serialized with `cancel-in-progress: false`.
 

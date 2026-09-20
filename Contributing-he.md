@@ -21,10 +21,13 @@ NavAid הוא יישום HTML/CSS/JavaScript ללא build step. התרומות �
 כל שינוי מתחיל ב־Issue, ממשיך בענף תכונה שנוצר מ־`dev` מעודכן, ונכנס דרך Pull
 Request אל `dev`. אין לבצע commit או push ישירות ל־`main` או ל־`dev`.
 
+<div dir="ltr">
+
 ```bash
 git fetch origin --prune
 git switch dev
 git pull --ff-only origin dev
+git merge-base --is-ancestor origin/main dev || exit 1
 git switch -c feature/<topic>
 # עריכה ובדיקות
 git push -u origin feature/<topic>
@@ -32,9 +35,15 @@ gh pr create --base dev --head feature/<topic> \
   --title "<title>" --body "Fixes #<issue>"
 ```
 
-קוד של PR נבנה ונבדק כ־artifact מקומי ב־Actions בלבד; הוא אינו מפורסם תחת
-ה־origin של אתר הייצור. לאחר המיזוג ל־`dev` השינוי מופיע ב־staging. קידום
-`dev` ל־`main` הוא תהליך שחרור נפרד של המתחזקים.
+</div>
+
+אם בדיקת ההיסטוריה נכשלת, יש להשתמש ב־PR תחזוקה שנבדק ולא לדחוף תיקון ישירות
+לענף מוגן. פתחו PR כטיוטה כברירת מחדל. הריצו בדיקות ממוקדות מקומית ואת הסוויטה
+המלאה ב־CI. לפני דחיפה נוספת ודאו שה־PR עדיין פתוח.
+
+כיום PR מאותו מאגר מקבל גם תצוגה מקדימה מפורסמת תחת מקור הייצור.
+מרחב השמות הנפרד לאחסון אינו גבול אבטחה; ראו [פריסה](Deployment-he).
+לאחר המיזוג ל־`dev` השינוי מופיע ב־staging. קידום ל־`main` נעשה ב־PR נפרד.
 
 הריצו `node --check` לכל JavaScript ששונה והוסיפו בדיקת `tests/*.spec.js`
 לכל שינוי התנהגות.

@@ -27,6 +27,7 @@ request targeting `dev`. Never commit or push directly to `main` or `dev`.
 git fetch origin --prune
 git switch dev
 git pull --ff-only origin dev
+git merge-base --is-ancestor origin/main dev || exit 1
 git switch -c feature/<topic>
 # edit and test
 git push -u origin feature/<topic>
@@ -34,10 +35,13 @@ gh pr create --base dev --head feature/<topic> \
   --title "<title>" --body "Fixes #<issue>"
 ```
 
-Pull-request code is assembled and tested as a local Actions artifact. It is
-not published as executable JavaScript under the production origin. Staging
-updates after the PR merges into `dev`; maintainers promote reviewed `dev` to
-`main` separately.
+If the ancestry check fails, use a reviewed maintenance PR; do not directly repair a
+protected branch. Open PRs as drafts by default. Run focused tests locally and let CI
+run the complete suite. Before another push, confirm the PR is still open.
+
+Same-repository PRs currently also receive a published preview on the production origin.
+Its storage namespace is not a security boundary; see [Deployment](Deployment).
+Staging updates after merging into `dev`; promotion to `main` is a separate PR.
 
 ## Checks
 

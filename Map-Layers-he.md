@@ -54,9 +54,13 @@ Web Mercator לא, והנחה כפי שמודפס מזיזה את הפינות �
 
 בנייה מחדש אחרי תיקון היא פקודה אחת:
 
+<div dir="ltr">
+
 ```bash
 python3 scripts/build-cvfr-tiles.py cvfr-north.pdf cvfr-south.pdf --out CVFR-AIP
 ```
+
+</div>
 
 תיבות הלוחות נמדדו מהנייר ויושבות בטבלת `PANELS` של הסקריפט; גיליון שיוצא מחדש ומזיז אותן
 מחייב מדידה חוזרת של הטבלה.

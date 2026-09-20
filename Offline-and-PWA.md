@@ -98,24 +98,14 @@ require a new APK.
 
 ## iPhone and iPad
 
-**Nothing is published yet** — no App Store listing and no TestFlight build — because a distributed
-iOS app needs a paid developer account (99 USD/year) and a signing identity, and a public beta needs
-testers invited through TestFlight.
+The repository supports both a remote development shell and an embedded iOS release build.
+Check the project's current distribution announcement for App Store or TestFlight access;
+repository build support alone does not establish availability.
 
-What the repository carries is no longer only a project that compiles. The iOS build is prepared for
-submission: the app is bundled inside it rather than loaded from the site (below), `PrivacyInfo.xcprivacy`
-declares the required-reason APIs, `mobile/appstore/` holds the listing metadata and the reviewer notes,
-`scripts/appstore-screenshots.mjs` renders the store screenshots, and `mobile/scripts/validate-capacitor.mjs`
-checks both shells in CI. What is missing is the account, not the work.
+Safari's **Add to Home Screen** remains an option. Keep the app in the foreground for
+location and alerts; do not rely on background or lock-screen tracking on iOS.
 
-On an iPhone or iPad, use the site in Safari and **Add to Home Screen** (the PWA above). That gives
-you the offline shell and the map packs. What it cannot give you is the background GPS the Android
-APK has: iOS stops a web app from tracking position with the screen off, so in-flight alerts need
-the app in the foreground.
-
-If you would use an iOS build — or would take a TestFlight seat when there is one — say so:
-[open an issue](https://github.com/msupino/NavigationApp/issues/new/choose) or write to
-<marco@supino.org>. It is a question of the account and of demand, not of work already refused.
+For distribution questions, contact <navaid@supino.org>.
 
 ## Privacy and external data flows
 
@@ -135,11 +125,9 @@ public files served from the stable root `docs/byop/` Pages URL space.
 
 ## The App Store build carries the app inside it
 
-The installed app normally loads the live site, so every web deploy reaches every phone the
-next time it starts. App Review treats an app whose entire content is a remote URL as a
-repackaged website (guidelines 4.2 and 2.5.2), so the **iOS** build bundles the app instead
-and fetches only *data* over the network — charts, the tuning gist, weather, NOTAM, traffic,
-the Follow me relay. Android keeps the self-updating shell.
+The remote development shell and Android app load the live site. The iOS release build
+bundles the app locally and fetches data and verified web updates over the network.
+Packaging code in the repository does not establish App Store or TestFlight availability.
 
 Two consequences worth knowing:
 
@@ -147,8 +135,7 @@ Two consequences worth knowing:
   own origin, so the downloaded CVFR tiles live in the app's container through the Filesystem
   plugin, and the map and the magnifier read them from there. Same chart, same download, no
   service worker involved.
-- **Web fixes still arrive without a submission.** Guideline 2.5.2 permits updating the
-  interpreted code a WebView runs, so the bundled app checks for a newer web bundle, verifies
+- **Web updates.** The bundled app checks for a newer web bundle, verifies
   it, and arms it for the **next cold start** — never mid-flight, never on a metered
   connection. A bundle that does not come up is rolled back to the one that did, ultimately to
   the bundle Apple reviewed. Native changes — plugins, permissions, an SDK bump — still need a

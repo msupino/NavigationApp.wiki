@@ -14,6 +14,8 @@ NavAid הוא HTML / CSS / JavaScript פשוט מעל Leaflet. **ללא שלב �
 
 תגי `<script>` ב-`index.html` נטענים בסדר המדויק הזה — אין `import`ים:
 
+<div dir="ltr">
+
 ```text
 i18n/<lang>/strings.js
   └── מגדיר window.S = { … } ל-i18n
@@ -45,11 +47,15 @@ app/offline-tiles.js
   └── חבילות מפה להורדה לשימוש לא־מקוון
 ```
 
+</div>
+
 כל מודול מצרף את הממשק הציבורי שלו ל-`window.NavAid` או נשען על פונקציה גלובלית ממודול קודם. אין מערכת מודולים.
 
 ## מצב (State)
 
 מרחב שמות גלובלי יחיד `window.NavAid` בתוספת מספר משתנים מקומיים למודול. צורת המצב המרכזית:
+
+<div dir="ltr">
 
 ```js
 {
@@ -59,6 +65,8 @@ app/offline-tiles.js
   notes:     [{ lat, lng, text, color, shape }]
 }
 ```
+
+</div>
 
 מספר ה-`legs` תמיד `max(0, waypoints.length - 1)`.
 
@@ -92,9 +100,13 @@ app/offline-tiles.js
 מנצח. קואורדינטות הלחיצה מומרות לפיקסלים במכל המפה; לכל סוג רכיב יש פונקציית
 `hit*`. הסדר המפושט של רכיבי המסלול המרכזיים הוא:
 
+<div dir="ltr">
+
 ```
 hitNote -> hitWaypoint -> hitLegLabel -> hitLeg -> hitPageFrame
 ```
+
+</div>
 
 זה תואם את סדר הציור כך שהערות חופפות נשארות ניתנות לבחירה מעל נקודות ציון.
 `interact.js` הוא המקור המוסמך גם לעדיפויות הנוספות של תוויות קשר, סמני שכבה,
