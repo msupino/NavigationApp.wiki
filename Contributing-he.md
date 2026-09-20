@@ -9,17 +9,17 @@ NavAid הוא יישום HTML/CSS/JavaScript ללא build step. התרומות �
 
 ## כללים
 
-- אין להוסיף תלויות runtime ללא אישור מפורש. הרשימה העדכנית נמצאת ב־<bdi dir="ltr"><code>docs/index.html</code></bdi>.
-- ברירות המחדל באנגלית נמצאות ב־<bdi dir="ltr"><code>docs/app/core.js</code></bdi>; הדריסות בעברית נמצאות
-  ב־<bdi dir="ltr"><code>docs/i18n/he/strings.js</code></bdi>. הקובץ האנגלי ב־<bdi dir="ltr"><code>docs/i18n/en/strings.js</code></bdi> ריק בכוונה.
-- שמירת מצב מותרת רק במפתחות <bdi dir="ltr"><code>navaid.*</code></bdi>; יש לעדכן את רישום הסנכרון/המכשיר
-  ב־<bdi dir="ltr"><code>tests/settings-sync-allowlist.spec.js</code></bdi> ואת התיעוד.
-- כל ערכי <bdi dir="ltr"><code>?v=</code></bdi> ב־<bdi dir="ltr"><code>docs/index.html</code></bdi> חייבים להיות זהים. תהליך הפריסה מחליף אותם ב־SHA.
+- אין להוסיף תלויות runtime ללא אישור מפורש. הרשימה העדכנית נמצאת ב־<span dir="ltr"><code>docs/index.html</code></span>.
+- ברירות המחדל באנגלית נמצאות ב־<span dir="ltr"><code>docs/app/core.js</code></span>; הדריסות בעברית נמצאות
+  ב־<span dir="ltr"><code>docs/i18n/he/strings.js</code></span>. הקובץ האנגלי ב־<span dir="ltr"><code>docs/i18n/en/strings.js</code></span> ריק בכוונה.
+- שמירת מצב מותרת רק במפתחות <span dir="ltr"><code>navaid.*</code></span>; יש לעדכן את רישום הסנכרון/המכשיר
+  ב־<span dir="ltr"><code>tests/settings-sync-allowlist.spec.js</code></span> ואת התיעוד.
+- כל ערכי <span dir="ltr"><code>?v=</code></span> ב־<span dir="ltr"><code>docs/index.html</code></span> חייבים להיות זהים. תהליך הפריסה מחליף אותם ב־SHA.
 
 ## תהליך עבודה מחייב
 
-כל שינוי מתחיל ב־Issue, ממשיך בענף תכונה שנוצר מ־<bdi dir="ltr"><code>dev</code></bdi> מעודכן, ונכנס דרך Pull
-Request אל <bdi dir="ltr"><code>dev</code></bdi>. אין לבצע commit או push ישירות ל־<bdi dir="ltr"><code>main</code></bdi> או ל־<bdi dir="ltr"><code>dev</code></bdi>.
+כל שינוי מתחיל ב־Issue, ממשיך בענף תכונה שנוצר מ־<span dir="ltr"><code>dev</code></span> מעודכן, ונכנס דרך Pull
+Request אל <span dir="ltr"><code>dev</code></span>. אין לבצע commit או push ישירות ל־<span dir="ltr"><code>main</code></span> או ל־<span dir="ltr"><code>dev</code></span>.
 
 <div dir="ltr">
 
@@ -43,9 +43,9 @@ gh pr create --base dev --head feature/<topic> \
 
 כיום PR מאותו מאגר מקבל גם תצוגה מקדימה מפורסמת תחת מקור הייצור.
 מרחב השמות הנפרד לאחסון אינו גבול אבטחה; ראו [פריסה](Deployment-he).
-לאחר המיזוג ל־<bdi dir="ltr"><code>dev</code></bdi> השינוי מופיע ב־staging. קידום ל־<bdi dir="ltr"><code>main</code></bdi> נעשה ב־PR נפרד.
+לאחר המיזוג ל־<span dir="ltr"><code>dev</code></span> השינוי מופיע ב־staging. קידום ל־<span dir="ltr"><code>main</code></span> נעשה ב־PR נפרד.
 
-הריצו <bdi dir="ltr"><code>node --check</code></bdi> לכל JavaScript ששונה והוסיפו בדיקת <bdi dir="ltr"><code>tests/*.spec.js</code></bdi>
+הריצו <span dir="ltr"><code>node --check</code></span> לכל JavaScript ששונה והוסיפו בדיקת <span dir="ltr"><code>tests/*.spec.js</code></span>
 לכל שינוי התנהגות.
 
 [פתיחת Issue](https://github.com/msupino/NavigationApp/issues)
