@@ -395,18 +395,20 @@ the list. A text page or a parking chart has nothing to draw, so it has no butto
 
 ## Controlled & restricted airspace
 
-**Extra layers → Controlled & restricted airspace** draws 46 areas from the AIP: the 15
-prohibited areas (`LLP*`) and 22 restricted areas (`LLR*`) of **ENR 5.1**, and the nine
-Ben-Gurion TMA sectors of **ENR 2.1**. Prohibited red, restricted amber, TMA blue, each
-labelled with its identifier and vertical limits from zoom 9 up.
+**Extra layers → Controlled & restricted airspace** draws 50 areas from the AIP: the 15
+prohibited areas (`LLP*`) and 22 restricted areas (`LLR*`) of **ENR 5.1**, the nine
+Ben-Gurion TMA sectors of **ENR 2.1**, and the four CTRs of **AD 2.17** — Haifa,
+Ben-Gurion, and Eilat Ramon north and south. Prohibited red, restricted amber, TMA blue,
+CTR teal, each labelled with its identifier and vertical limits from zoom 9 up.
 
-Three different things share the layer, which is why it is not called "blocked airspace":
+Four different things share the layer, which is why it is not called "blocked airspace":
 
 | | Means |
 |---|---|
 | `LLP12` | **Prohibited** — closed |
 | `LLR24` | **Restricted** — conditional: published hours, an activating NOTAM, or a live-fire / parachuting window |
 | `BG TMA W` | **Controlled** — Ben-Gurion's own airspace, entered with a clearance |
+| `LLHA CTR` | **Controlled** — the airspace around a field, entered with a clearance from its tower |
 
 **The outline is only half the answer.** These boundaries are lateral: a leg that crosses
 one on the map may be thousands of feet above or below it. That is why every area is

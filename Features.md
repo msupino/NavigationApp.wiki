@@ -275,7 +275,7 @@ bubbles** list button (Charts section) lists them; click one to zoom to it. See
 
 ## Controlled & restricted airspace
 
-**Extra layers → Controlled & restricted airspace** draws 46 areas from the AIP — 15
+**Extra layers → Controlled & restricted airspace** draws 50 areas from the AIP — 15
 prohibited (`LLP*`), 22 restricted (`LLR*`), the nine Ben-Gurion TMA sectors and the four
 CTRs — each labelled with its vertical limits. Tapping one opens a panel that answers what
 the outline cannot: whether it is closed, conditional or controlled; whether it is **active
