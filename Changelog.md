@@ -2,7 +2,14 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-09-20T07:15:32Z -->
+<!-- auto-changelog: last=2026-09-21T07:25:08Z -->
+
+## 2026-09-21 — merged this period _(auto-generated)_
+
+- Three from the review: an unreadable forecast, a leg with no altitude, and why the margin is asymmetric ([#2356](https://github.com/msupino/NavigationApp/pull/2356))
+- Adding to the route leaves the map, not another panel ([#2358](https://github.com/msupino/NavigationApp/pull/2358))
+- Keep the chart viewers' valid-time dropdowns current ([#2360](https://github.com/msupino/NavigationApp/pull/2360))
+- Propose an EOBT on the quarter hour, an hour out ([#2362](https://github.com/msupino/NavigationApp/pull/2362))
 
 ## 2026-09-20 — merged this period _(auto-generated)_
 
