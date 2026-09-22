@@ -2,7 +2,16 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-09-21T07:25:08Z -->
+<!-- auto-changelog: last=2026-09-22T07:02:51Z -->
+
+## 2026-09-22 — merged this period _(auto-generated)_
+
+- Now: reset every clock face, and be available whenever one is off live ([#2364](https://github.com/msupino/NavigationApp/pull/2364))
+- Move the bottom-edge popups clear of the phone deck ([#2366](https://github.com/msupino/NavigationApp/pull/2366))
+- Print SIGWX beside the chart it names, in both languages ([#2367](https://github.com/msupino/NavigationApp/pull/2367))
+- Let SIGWX claim a valid time it can actually draw ([#2369](https://github.com/msupino/NavigationApp/pull/2369))
+- Seed the shared valid time to an hour the enabled layers can draw ([#2370](https://github.com/msupino/NavigationApp/pull/2370))
+- Name the chart, the hour, and one rule for the clock ([#2372](https://github.com/msupino/NavigationApp/pull/2372))
 
 ## 2026-09-21 — merged this period _(auto-generated)_
 
