@@ -34,8 +34,8 @@ Three fields publish a comm-failure procedure: **Herzliya (LLHZ)**, **Haifa (LLH
   acknowledge them (by day rock the wings, not on base or final; at night flash the landing or
   navigation lights twice). The list is open on larger screens and folded on a phone, where
   open it would cover the map. One tap opens it.
-- *The published chart is on the map — fly it, not this line.* The route is a pointer to the
-  entry point. What happens after the entry point is on the chart.
+- *Fly the comm-failure chart shown on the map. The drawn line only leads to the entry point.*
+  What to fly after the entry point is on the chart.
 - Whether the route starts from your GPS position or from the map centre.
 - The other two fields, with their distances.
 - **Cancel comm failure.**
@@ -55,6 +55,13 @@ once you are on the entry leg, or when you edit the route. These moves are not U
   edited route is yours and stays, and a message says so;
 - turns the comm-failure chart off, if the button turned it on, and restores the plates filter;
 - turns Location off, if the button turned it on.
+
+## Across a reload
+
+Switching language reloads the page, and so does an app killed mid-flight. Comm failure comes
+back after either, with the card in the new language, the button lit, NOW following and Cancel
+still able to put back the route from before. If the route was changed in the meantime, it
+does not come back.
 
 ## Herzliya: training areas 3, 8 and 9
 
