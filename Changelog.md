@@ -2,7 +2,24 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-09-22T07:02:51Z -->
+<!-- auto-changelog: last=2026-09-23T06:58:51Z -->
+
+## 2026-09-23 — merged this period _(auto-generated)_
+
+- Keep the legend off the map clock's controls ([#2374](https://github.com/msupino/NavigationApp/pull/2374))
+- Merge main into dev after a squashed promotion ([#2376](https://github.com/msupino/NavigationApp/pull/2376))
+- Register the route-check feature flag, and let it reach the button ([#2379](https://github.com/msupino/NavigationApp/pull/2379))
+- Dispatch on a missing required context, not just a missing run ([#2378](https://github.com/msupino/NavigationApp/pull/2378))
+- Keep the clock and the search panel off the printed chart ([#2382](https://github.com/msupino/NavigationApp/pull/2382))
+- Let the planning form and the route check close what is already open ([#2384](https://github.com/msupino/NavigationApp/pull/2384))
+- Put three toolbar labels back into sentence case ([#2386](https://github.com/msupino/NavigationApp/pull/2386))
+- Let the offline-maps window open a second time ([#2387](https://github.com/msupino/NavigationApp/pull/2387))
+- Say what a chart window is, and what it is called ([#2388](https://github.com/msupino/NavigationApp/pull/2388))
+- Refuse a coordinate that is not a position ([#2389](https://github.com/msupino/NavigationApp/pull/2389))
+- Publish the commit the deploy run is actually for ([#2391](https://github.com/msupino/NavigationApp/pull/2391))
+- Stop an orphaned offline-maps listener eating every Escape ([#2393](https://github.com/msupino/NavigationApp/pull/2393))
+- Offer the tower's phone as a link that dials it ([#2395](https://github.com/msupino/NavigationApp/pull/2395))
+- Make the parking phone dial, and stop calling it a tower phone ([#2397](https://github.com/msupino/NavigationApp/pull/2397))
 
 ## 2026-09-22 — merged this period _(auto-generated)_
 
