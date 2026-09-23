@@ -76,7 +76,7 @@
 - [חיבור סימולטור](Simulator-Connect-he)
 - [Google Earth](Google-Earth-he)
 - [הקלטת מסלול GPS](GPS-Track-Recording-he)
-- [כשל קשר](Comm-Failure-he)
+- [תקלת קשר](Comm-Failure-he)
 - [עקבו אחריי](Follow-Me-he)
 - [ממשק דו-לשוני](Bilingual-UI-he)
 - [לא מקוון ו-PWA](Offline-and-PWA-he)
