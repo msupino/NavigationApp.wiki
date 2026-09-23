@@ -216,7 +216,8 @@ Times carry the clock they are on (`19:30 LT (16:30Z)`), since you type local an
 reads Zulu.
 
 **Open in mail** hands it to your mail app; **Copy** is there for a device with no mail app
-set up.
+set up. Where the field also publishes a phone, it appears beside the address as a link that
+dials it.
 
 The button is **always offered at an aerodrome**, including one this table does not list —
 its absence would read as *nothing to arrange here*, and that is not something the dataset can
@@ -224,7 +225,7 @@ promise (the first pass over the AIP missed five of the fields above). What it d
 what the AIP publishes:
 
 - **an address** — opens the dialog described here;
-- **a phone only** — says *No email defined in AIP for \<ICAO\>* and gives you the number;
+- **a phone only** — says *No email defined in AIP for \<ICAO\>* and gives you the number as a link that dials it;
 - **neither** — says *No parking contact on file for \<ICAO\> — check the AIP*.
 
 A destination that is **not an aerodrome** dims the button instead, so it keeps its place and

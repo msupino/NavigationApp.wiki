@@ -168,3 +168,4 @@ The footer also holds the **GPS** controls and the Simulator ✈ icon:
 |---|---|
 | **⏺ Record** | Records your flown path from the device GPS; the label becomes **⏹ Stop**, which stores it as a track overlay in Saved routes. A live readout shows points · elapsed · ground speed · altitude. Showing a track now shows only one at a time, fits the map to it, and glows it amber for 10 s. See [GPS track recording](GPS-Track-Recording). |
 | **📍 Location** | Shows your live own-ship on the map without recording; the label becomes **Hide**. |
+| **📵 Comm fail** | Lost radio: routes to the nearest field with a published comm-failure procedure, turns its chart on and shows squawk 7600, the tower's phone and the light signals. Lit while on; a second press ends it (the label becomes **End comm failure**). On a phone it is icon-only. See [Comm failure](Comm-Failure). |

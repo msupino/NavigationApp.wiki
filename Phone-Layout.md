@@ -4,7 +4,7 @@
 
 A narrow screen gets a different set of furniture from a desktop one. The chart is the thing
 being read, the two actions a pilot reaches for in the air are Record and Location, and a
-phone has one screen — so the layout is a **data strip** along the top, a **deck** of five
+phone has one screen — so the layout is a **data strip** along the top, a **deck** of six
 targets along the bottom, and one **sheet** for everything else.
 
 It is on by default on narrow screens and on touch devices. `?deck=0` in the address brings
@@ -36,8 +36,9 @@ time and the look-ahead hour.
 | 📋 **Plan** | The flight plan. Pressing it again closes it, and opening it puts the menu away |
 | ⏺ **Record** | Starts and stops the track recording |
 | 📍 **Location** | Shows and hides your position |
+| 📵 **Comm fail** | Routes to the nearest field with a published comm-failure procedure and shows the squawk, the tower's phone and the light signals. Pressing it again ends it. See [Comm failure](Comm-Failure) |
 
-Record and Location **light while they are running**, not when they were last tapped: the
+Record, Location and Comm fail **light while they are running**, not when they were last tapped: the
 whole cell takes a tinted ground and a bar along its top edge, and the pin pulses while a fix
 is coming in. Each keeps the colour it has elsewhere in the app — Record red, Location the
 green of a live fix.

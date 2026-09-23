@@ -115,6 +115,10 @@ Primary, Clearance and ATIS sit in their own titled frame. On a field with all t
 five rows of bare numbers otherwise, which reads as a list of settings rather than as the
 radios to set.
 
+After the frequencies, a **Phone** row gives the field's published number as a link that dials
+it (☎), for a clearance by phone, a closed field or a dead radio. It is labelled *Phone*, not
+*Tower*, because most fields have no tower. A field with no number on file gets no row.
+
 ## Airspace
 
 Tapping an area of [controlled or restricted airspace](Extra-Layers#controlled--restricted-airspace)

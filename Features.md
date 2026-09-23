@@ -245,6 +245,17 @@ for the next leg, the overhead call, altitude, drift and going off route. Below
 taxi speed the heading comes from the device compass, since a GPS course means
 nothing standing still. Full detail in [GPS track recording](GPS-Track-Recording).
 
+## Comm failure
+
+**📵 Comm fail** (footer, and the phone deck) is for a lost radio. It picks the nearest of
+Herzliya, Haifa and Rosh Pina by the whole distance through each published entry point. It
+routes you there at the entry's published altitude and turns on that field's comm-failure
+chart. The card shows **Squawk 7600**, the tower's phone as a link that dials it, and the tower
+light signals. It switches Location on and waits for a fix if nothing is giving a position, and
+**NOW** follows the aircraft. Inside Herzliya's training areas 3, 8 and 9 it returns via BAZRA
+at 1,200 ft. A second press, or **Cancel**, puts back the route and charts you had before. Full
+detail in [Comm failure](Comm-Failure).
+
 ## Follow me
 
 While Location or Record is on, **Follow me** shares a link that shows someone where you are,
@@ -260,8 +271,8 @@ flight first. Full detail in [Follow me](Follow-Me).
 
 ## On a phone
 
-A narrow screen gets a data strip along the top (flight, speed, altitude, track), a deck of five
-targets along the bottom (Map · Menu · Plan · Record · Location) and one sheet at three heights
+A narrow screen gets a data strip along the top (flight, speed, altitude, track), a deck of six
+targets along the bottom (Map · Menu · Plan · Record · Location · Comm fail) and one sheet at three heights
 for everything else — with press-and-hold on the chart for *what is here*, *Direct to* and *Add
 waypoint*. See [Phone layout](Phone-Layout).
 

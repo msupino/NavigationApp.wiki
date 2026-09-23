@@ -17,7 +17,10 @@ Yes for map display (you can pan anywhere; OSM / Esri cover the world). The **Na
 Most editing state lives in browser storage. Optional Drive sync, AI requests,
 flight-plan filing, and live aviation/weather requests send only the data needed
 for the invoked feature. The public web site also loads Google Analytics (GA4), which sees
-anonymous usage only — never a route, a position, a flight plan or a profile. It is not loaded
+anonymous usage only — never a route, a position, a flight plan or a profile. It counts three
+buttons by name, with nothing attached: opening the ICAO flight plan, the cross-country plan
+or a parking request in your mail app. That says how often the feature is used, not who used
+it or what was sent. It is not loaded
 in the Android/iOS app, on staging, PR-preview or branch builds, or locally.
 
 ### Can I use it offline?
