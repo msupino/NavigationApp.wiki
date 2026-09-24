@@ -2,7 +2,15 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-09-23T06:58:51Z -->
+<!-- auto-changelog: last=2026-09-24T06:56:24Z -->
+
+## 2026-09-24 — merged this period _(auto-generated)_
+
+- Count the mail hand-offs, anonymously ([#2399](https://github.com/msupino/NavigationApp/pull/2399))
+- Comm failure button: route to the nearest published comm-failure procedure ([#2402](https://github.com/msupino/NavigationApp/pull/2402))
+- Hebrew: comm failure is תקלת קשר ([#2404](https://github.com/msupino/NavigationApp/pull/2404))
+- Comm failure survives a language switch; clearer 'fly the chart' line ([#2406](https://github.com/msupino/NavigationApp/pull/2406))
+- Hide "Show plates for" while airfield charts are off ([#2401](https://github.com/msupino/NavigationApp/pull/2401))
 
 ## 2026-09-23 — merged this period _(auto-generated)_
 
