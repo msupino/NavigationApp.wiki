@@ -2,7 +2,11 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-09-24T06:56:24Z -->
+<!-- auto-changelog: last=2026-09-25T06:53:49Z -->
+
+## 2026-09-25 — merged this period _(auto-generated)_
+
+- Heading-up button reads magnetic; bearing dial needle points at north ([#2410](https://github.com/msupino/NavigationApp/pull/2410))
 
 ## 2026-09-24 — merged this period _(auto-generated)_
 
