@@ -20,7 +20,7 @@ Open it with the **📋 Flight Plan** button in the **Charts** menu.
 | **#** | Leg index. | No |
 | **From** | Source waypoint name. | Yes |
 | **To** | Destination waypoint name. | Yes |
-| **Hdg** | Magnetic heading (`°M`), derived from the leg geometry and the locked 5°E magnetic variation. | No |
+| **Hdg** | Magnetic heading (`°M`), derived from the leg geometry and the [magnetic variation](Features#display) in force (5°E over Israel). | No |
 | **Dist (NM)** | Leg great-circle distance in nautical miles. | No |
 | **Speed (kt)** | Cruise speed for the leg. | Yes |
 | **Alt (ft)** | Cruise altitude (MSL ft). | Yes |

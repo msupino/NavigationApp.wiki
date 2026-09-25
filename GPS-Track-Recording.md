@@ -179,7 +179,8 @@ entirely (`compassFallback`).
 The orientation control in the [bottom-right column](The-Map#the-control-column-bottom-right)
 switches between **north up** and **heading up**. Heading up rotates the chart so your track is
 always at the top; small heading changes are ignored (`headingUpMinDeltaDeg`) so the map does not
-twitch on every fix.
+twitch on every fix. The number under the button's needle is your heading **magnetic**, like the
+data strip; the needle itself is true — along your track when north up, at north when heading up.
 
 ### The route cannot be edited while it drives
 

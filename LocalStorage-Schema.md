@@ -33,6 +33,13 @@ human-readable map; the complete enforceable registry is
 - `navaid.gistCache` — the last remote config seen on this device, applied at boot
   so the first frame is already configured (see [Tuning Panel](Tuning-Panel)).
   Device-local: it is a copy of a remote file, refetched on every load.
+- `navaid.magVarAuto`, `navaid.magVarManual` — magnetic variation: automatic (World Magnetic
+  Model) or the manual value, signed as the app uses it (magnetic = true + value, so `-5` is 5°E).
+  They outrank the gist, like `navaid.defaultSpeed`, and sync with **Sync settings too**.
+- `navaid.offlinePacks` — which charts and OpenFlightMaps areas this device keeps offline.
+  Device-local: it describes storage on this device.
+- `navaid.commFail` — a [comm failure](Comm-Failure) in progress, with the route from before
+  it, so it survives a reload or language switch. Device-local, cleared when it ends.
 - `navaid.headingUp`, `navaid.gpsFollow` — the in-flight map controls
   (heading-up orientation, follow lock). Per device, like the rest of the map state.
 - `navaid.followMeSession`, `navaid.followMeCode` — the live-share session (topic, key,

@@ -40,7 +40,7 @@ Corridors the data marks as closed or time-gated are avoided when an open altern
 | --- | --- |
 | **Distance** | Great-circle, in nautical miles |
 | **True course** | Degrees from true north |
-| **Magnetic course** | True course plus `magneticVariationDeg` (default `-5`, i.e. 5°E) |
+| **Magnetic course** | True course corrected by the magnetic variation in force — automatic from the World Magnetic Model (5°E over Israel) or the manual value (View/Set) |
 | **ETE** | **distance ÷ speed** — nothing else |
 | **Fuel** | ETE × gallons-per-hour (see [Fuel](Fuel-Calculator)) |
 

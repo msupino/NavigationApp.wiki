@@ -163,7 +163,7 @@ The **🧭 Templates** button in the Charts section opens a list of ready-made r
 - **Leg arrow size** slider — size of each leg's info marker (heading / altitude / time).
 - **Leg line width** slider — route line thickness.
 - **Drift line width** slider — thickness of the 10° drift reference lines (when **Show drift lines** is on).
-- **Magnetic variation is not a control.** It is fixed at −5 in the **value-added-to-true** convention (the conventional `5°E`) for the whole coverage area; the toolbar input was removed (#306) and a stale `navaid.magVar` in storage does not override it.
+- **Magnetic variation** (View/Set, under the default speed): **Automatic** or **Manual**, on one row. Automatic uses the World Magnetic Model 2025 (NOAA/BGS, computed offline in the app) at the aircraft when a position is live, else the middle of the route, else the map centre — 5°E over Israel, the charts' value; about 10°W in Iceland. The fields show the value in force, in whole degrees, read-only in Automatic; switching to Manual starts from it. Every magnetic number in the app — the data strip, the heading-up button, the dial, the leg and plan headings, the nav log — uses it. Gist defaults: `magVarAuto`, `magneticVariationDeg`.
 - **Hidden tuning panel** — add `?tune=1` to preview every drawing constant. See [Tuning Panel](Tuning-Panel).
 
 ## Map rotation

@@ -47,14 +47,33 @@ against tiles needed, a progress bar, and two actions:
 Pressing the compact button while coverage is incomplete starts the download as well as
 opening the sheet.
 
-**Everything else is online only**: Navigation, Low Alt, Helicopters, ATS, Satellite and
-OpenStreetMap. One chart kept whole beats four kept partially, and CVFR is the one being
-flown.
+### Other charts, as many as you like
+
+Below the CVFR card the sheet lists every other chart that can be kept, and any number of them
+can be kept at once:
+
+| Chart | What is kept |
+| --- | --- |
+| **Navigation · Low Alt · Helicopters** | The whole chart, same zooms as CVFR. **⬇ Download**, then a progress bar, **Download missing tiles** and **Delete** |
+| **ATS routes** | One image, fetched into the app's own cache (inside the app in the App Store / APK builds) |
+| **OpenFlightMaps** | **The area on screen.** Choose a **Detail** level — up to zoom 8, 9, 10, 11 or 12 — each shown with its tile count and approximate size; levels over 80,000 tiles are dimmed. Most of Europe fits to zoom 10 in about 1 GB. Save as many areas as you like, each with its own progress and **Delete**. Dimmed, with the reason, over Israel (no data) or for an area already kept at that detail |
+
+Downloads run side by side. Deleting one pack never removes a tile another pack still uses,
+and clearing CVFR leaves the other packs alone. Packs you chose that were cut short finish on
+the next suitable connection, on the same terms as CVFR.
+
+**Online only: Satellite and OpenStreetMap.** Their providers do not allow downloading for
+offline use (OpenStreetMap's tile policy forbids it outright), and the sheet says so.
+
+**The world map needs no download.** Country outlines and names ship with the app and are
+always drawn under every chart — see [Map Layers](Map-Layers). With no connection and no pack,
+the map still shows where you are.
 
 Storage lives in the dedicated `navaid-tiles-v1` cache, filled by `offline-tiles.js` from the
 CORS tile mirror. The service worker serves a matching tile request cache-first when the pack
 has it and goes to the network on a miss. Packs survive app-shell service-worker upgrades and
-are removed only by **Clear offline CVFR** or by browser storage tools.
+are removed only by **Clear offline CVFR**, a pack's **Delete**, or by browser storage tools.
+Which packs you chose is kept per device in `navaid.offlinePacks`.
 
 | Key | Default | |
 | --- | --- | --- |
