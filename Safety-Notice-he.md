@@ -16,7 +16,7 @@
 > - האחריות לניהול בטוח של הטיסה מוטלת על הטייס המפקד.
 >
 > [תנאי שימוש](https://navaid.supino.org/terms.html) ·
-> [פרטיות](https://navaid.supino.org/privacy.html) — **הבנתי**
+> [פרטיות](https://navaid.supino.org/privacy.html) — **מסכים**
 
 ## בכל הפעלה, לא פעם אחת
 

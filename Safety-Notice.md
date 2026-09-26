@@ -14,7 +14,7 @@ Every launch opens with it, before the chart is usable:
 > - The pilot in command is responsible for the safe conduct of every flight.
 >
 > [Terms](https://navaid.supino.org/terms.html) · [Privacy](https://navaid.supino.org/privacy.html)
-> — **I understand**
+> — **Accept**
 
 ## Every launch, not once
 
