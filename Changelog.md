@@ -2,7 +2,14 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-09-25T06:53:49Z -->
+<!-- auto-changelog: last=2026-09-26T06:51:32Z -->
+
+## 2026-09-26 — merged this period _(auto-generated)_
+
+- open flightmaps layer, offline maps for any chart, and an always-offline world map ([#2409](https://github.com/msupino/NavigationApp/pull/2409))
+- Magnetic variation: automatic (WMM) or manual; the dial number reads magnetic ([#2414](https://github.com/msupino/NavigationApp/pull/2414))
+- Review fixes: export lists only drawable charts; variation row follows the gist ([#2416](https://github.com/msupino/NavigationApp/pull/2416))
+- Default speed ↻; variation row one line; disclaimer button Accept / מסכים ([#2418](https://github.com/msupino/NavigationApp/pull/2418))
 
 ## 2026-09-25 — merged this period _(auto-generated)_
 
