@@ -16,13 +16,18 @@ picked, and **Base map** (Display) chooses what shows through underneath.
 | **ATS routes (ENR 6.1)** | CAA AIP — **not** flight-maps.com | The enroute sheet: ATS routes, levels, designators, comm facilities. Amendment 2/25, eff. 02 OCT 25. |
 | **Satellite** | Esri World Imagery | Satellite imagery, no labels. |
 | **OpenStreetMap** | openstreetmap.org | OSM road / city base. |
-| **OpenFlightMaps** | open flightmaps association | Aeronautical chart for about twenty regions, mostly European (Greece, Italy, Austria, Croatia…). **No data over Israel**: while the map is over Israel the option is dimmed, with the reason. The tiles are transparent, so the base map fills in beneath them; published to zoom 12. On it the map zooms out to zoom 4. Gist: `layerEnabledOpenFlightMaps`. |
-| **World (offline)** | Natural Earth (public domain), shipped with the app | Country outlines and names (English/Hebrew), no tiles, works with no connection at all. On it the map zooms out to zoom 2 — the chart for a long flight. Gist: `layerEnabledWorld`. |
+| **OpenFlightMaps** | open flightmaps association | Aeronautical chart for about twenty regions, mostly European (Greece, Italy, Austria, Croatia…). **No data over Israel**: while the map is over Israel the option is dimmed, with the reason. The tiles are transparent, so the base map fills in beneath them; published to zoom 12. Gist: `layerEnabledOpenFlightMaps`. |
+| **World (offline)** | Natural Earth (public domain), shipped with the app | Country outlines and names (English/Hebrew), no tiles, works with no connection at all — the chart for a long flight. Gist: `layerEnabledWorld`. |
 
 **The world map is always underneath.** Whatever chart is chosen, the country outlines and
 names are drawn below it, so wherever a tile is missing — offline, on an airliner, outside a
 downloaded area, beyond a chart's edge — you see coastlines, borders and names instead of an
 empty map. A chart tile that fails to load is transparent, so the world map shows through it.
+
+**Zoom out to a continent, on any chart.** The map zooms out to zoom 2 — all of Europe in one
+screen — whichever chart is chosen. The Israeli charts are published from zoom 6, so further out
+they drop away and the countries show; OpenStreetMap and OpenFlightMaps fill in down to zoom 4.
+The gist can raise the limit (`mapMinZoom`, default 2; 8 was the old floor).
 
 > **Helicopters is not offered on the live site.** The layer is built and works, but it is switched off in the deployed configuration (`layerEnabledHelicopters`), so it does not appear in the Layer list. Anyone running their own copy can turn it back on from the tuning gist. The helicopter *route* overlays are a separate thing and still available — see [Extra Layers](Extra-Layers#helicopter-routes).
 
