@@ -56,8 +56,8 @@ the way too.
 | Control | What it does |
 |---|---|
 | **Layer** | Base map: CVFR / Navigation / Low Alt / Satellite / OpenStreetMap (Helicopters exists but is switched off on the live site — see [Map Layers](Map-Layers)). Persists to `navaid.layer`. See [Map Layers](Map-Layers). |
-| **Default speed (kt)** | Seed speed for a leg with no earlier leg to copy from — set it once for your aircraft. Drives the `defaultLegSpeedKt` tuning key and outranks the remote config, so it survives a reload. Accepts 20–400; anything else snaps back to the value in force. Persists to `navaid.defaultSpeed`. |
-| **Magnetic variation** | **Automatic** (World Magnetic Model at the aircraft / route / map centre, offline) or **Manual** (whole degrees, E or W). The fields always show the value in force — read-only in Automatic, with where it was taken in the tooltip. Persists to `navaid.magVarAuto` / `navaid.magVarManual`; outranks the gist. |
+| **Default speed (kt)** | Seed speed for a leg with no earlier leg to copy from — set it once for your aircraft. Drives the `defaultLegSpeedKt` tuning key and outranks the remote config, so it survives a reload. Accepts 20–400; anything else snaps back to the value in force. Persists to `navaid.defaultSpeed`. **↻** beside it returns to the default — the gist's speed if it sets one, else the built-in — and moves the legs that follow it; dimmed when the default is already in force. |
+| **Magnetic variation** | **Automatic** (World Magnetic Model at the aircraft / route / map centre, offline) or **Manual** (whole degrees, E or W, read as a chart writes it: `5 E`). The fields always show the value in force — read-only in Automatic, with where it was taken in the tooltip. Persists to `navaid.magVarAuto` / `navaid.magVarManual`; outranks the gist. |
 | **Show Waypoint Names** | Toggles waypoint name labels (off = empty circle). The `⟳` button rotates the labels around the waypoint. |
 | **Show / Pin Navigation Waypoints** | Overlays the 170 active Israeli VFR reporting points. |
 | **Show / Pin Airfields** | Overlays the 27 published Israeli airfields. |

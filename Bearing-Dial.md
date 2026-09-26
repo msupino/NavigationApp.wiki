@@ -6,7 +6,7 @@ The bearing dial rotates the map, so you can fly track-up instead of north-up.
 
 ## Where it is
 
-Bottom-right of the map, above the zoom buttons. The red needle is a **north arrow**: it points where north is on the turned chart. The number field beside it shows the heading at the top of the screen, **magnetic** like every other heading in the app, and a heading typed into it is read as magnetic. Dragging the dial moves the needle with your finger — north goes where you drop it.
+Bottom-right of the map, above the zoom buttons. The red needle is a **north arrow**: it points where north is on the turned chart. The number field beside it shows the map's rotation: **true** while planning (north up is 0), and while a position drives the map (location, recording, simulator) the heading at the top of the screen, **magnetic** like every other heading in flight. A value typed into it is read the same way. Dragging the dial moves the needle with your finger — north goes where you drop it.
 
 ## Using it
 
