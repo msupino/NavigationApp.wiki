@@ -46,7 +46,7 @@ Constants are grouped into collapsible sections. Each control edits one constant
   follow-resume delay, the live readout's font size, and the in-flight set below.
 - **NOTAMs** — area colour / fill alpha / line width, closed-route line width, diverted-route colour.
 - **Weather (IMS)** — PWX overlay opacity, lat/lng offset & scale, rotation, dark-mode footer backdrop.
-- **SIGWX overlay** — map-panel opacity, lat/lng offset & scale, rotation, white-knockout (lightness + saturation), and the table-panel offset / scale / opacity.
+- **SIGWX overlay** — map-panel opacity, lat/lng offset & scale, rotation, white-knockout (lightness + saturation), and the legend: top edge, west edge, width, the quarter-turn step, square or not, the cut gap, and opacity. See [Extra layers](Extra-Layers#sigwx-on-the-map).
 - **Graph legs review** — colours for the `?graphlegs=1` overlay (army airway, ATC-approval, hint-closed, one-way, ordinary), plus line width, arrowhead size and the zoom at which altitude labels appear.
 - **Follow me** — whether live-position sharing is offered (`featureFollowMe`), the public
   relay URL, publish interval, when a feed is called stale, the follower's aircraft symbol size
@@ -67,7 +67,9 @@ Constants are grouped into collapsible sections. Each control edits one constant
 - **Live heading predictor** — the curved-track predictor used in a turn: the turn rate it
   starts curving above and the maximum it believes, the longest arc it will draw, the
   groundspeed below which it stays straight, how long a measured turn rate is held, and its
-  smoothing.
+  smoothing; the gentle-turn floor and how clearly a gentle turn must stand out from GPS
+  scatter; and whether the phone's gyro helps (`livePredictorGyro`). See
+  [GPS track recording](GPS-Track-Recording#the-heading-line).
 - **Colors and fonts** — color pickers and font sizes for the various overlay elements.
 
 Each row offers a **number input** plus a **range slider** (or a color picker / text field / dropdown for non-numeric constants) and a **↻** button to reset that single value to its source default.

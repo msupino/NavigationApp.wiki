@@ -161,18 +161,28 @@ viewer by level + valid time).
 Toggle **Show SIGWX** to overlay the IMS low-level significant-weather
 prog-chart on the map by valid time (also auto-set to nearest now).
 
-- The chart is split into panels: the **map frame** is georeferenced over Israel
-  (aligned to the LLHA, LLBS and LLIB airfields), the **weather table** is parked
-  just east of Israel, and the **title/valid-time header** is shrunk to sit above
-  the table.
+- The chart is split into two: the **map frame** is georeferenced over Israel
+  (aligned to the LLHA, LLBS and LLIB airfields), and the **legend** — the
+  title/valid-time header over the weather table, blank paper cut out — is one
+  square image parked east of Israel, its top edge at `sigwxLegendTopLat` (33°N)
+  and its west edge at `sigwxLegendWestLng` (36°E), `sigwxLegendWidthDeg` (3.5°) wide.
+- **The legend stays readable on a turned map.** It does not turn with the map: it
+  turns back in quarter turns (`sigwxLegendStepDeg`, 90°), so it is always upright
+  or on its side, never at an odd angle. Being square, it covers the same patch of
+  map either way. 0 makes it turn with the map. `sigwxLegendSquare` off lets it be
+  as tall as its content; `sigwxLegendGapPct` is the gap left where paper was cut.
+- Tapping the overlay does nothing — no popup; the full chart is in **Charts**.
 - In dark mode the map panel's pale paper + terrain are knocked out so the base
   layer (CVFR, etc.) shows through — only the coloured hazard areas + labels
   overlay.
 - **Fine-tune** everything in [Tuning Panel](Tuning-Panel) → *SIGWX overlay*
-  (panel + table offset / scale / rotation / opacity / white-knockout).
+  (panel offset / scale / rotation / opacity / white-knockout, and the `sigwxLegend*`
+  settings). The old `sigwxTbl*` offset and scale no longer apply; `sigwxTblOpacity`
+  still sets the legend's opacity.
 
 The original full chart opens from **Charts → 🌐 SIGWX charts** (image viewer by
-valid time).
+valid time). **Pinch to zoom** in the viewer, drag to pan, double-tap to zoom in
+or back out.
 
 ## Terrain vs altitude
 

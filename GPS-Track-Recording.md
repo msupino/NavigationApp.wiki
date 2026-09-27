@@ -198,12 +198,29 @@ marks appear only while you are moving. Same line for a real fix and for a
 simulator feed.
 
 **In a turn the line curves.** A straight projection is a lie the moment you bank: it points
-where you were going, not where you will be. Above `livePredictorTurnMinDegSec` (0.25 °/s) and
+where you were going, not where you will be. Above `livePredictorTurnMinDegSec` (1 °/s) and
 `livePredictorTurnMinKt` (10 kt) NavAid measures the turn rate and draws the arc you are
 actually flying, up to `livePredictorTurnMaxArcDeg` (90°). A rate beyond
 `livePredictorTurnMaxDegSec` (4 °/s) is treated as noise rather than a turn; the measured rate
 is held for `livePredictorTurnHoldSec` (6 s) so the line does not snap straight between fixes,
 and `livePredictorTurnSmoothing` damps the rest.
+
+**Gentle turns count too.** The rate is a least-squares slope over the last few fixes, and each
+slope comes with its own standard error. A turn below 1 °/s — a lazy correction, a wide
+circuit — is still drawn when it stands out from the GPS scatter by
+`livePredictorTurnSignificance` (3) standard errors, down to `livePredictorTurnGentleDegSec`
+(0.25 °/s). When the line starts to bend it starts from the measured rate, not from zero, so
+smoothing does not delay the roll-in.
+
+**With the phone's gyro.** GPS only sees a turn after it has happened. On a phone, while
+Location is on, NavAid also listens to the gyro, which feels the roll-in and the roll-out the
+moment they happen, as an AHRS does in a glass cockpit. The gyro is fused, not trusted: it
+supplies only the *change* since the GPS window, so a steady turn is still measured by GPS and
+a constant gyro drift cancels out. It first learns how the gyro compares with GPS over four
+clear turns — which also takes care of how the phone sits in its mount and the bank angle —
+and does nothing until then. It works with the phone flat, upright or on a kneeboard. Not used
+with a simulator feed. Turn it off with `livePredictorGyro`. On iOS the motion permission is
+asked for when Location starts.
 
 ## Sharing where you are
 

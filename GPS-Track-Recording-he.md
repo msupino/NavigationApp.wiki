@@ -145,11 +145,25 @@ NavAid יכול להקליט את הנתיב שבאמת טסתם מה-GPS של �
 הזמן מופיעים רק בתנועה. אותו קו לפעימת GPS אמיתית ולהזנת סימולטור.
 
 **בפנייה הקו מתעקל.** הקרנה ישרה היא שקר ברגע שנוטים: היא מצביעה לאן טסתם, לא לאן תגיעו. מעל
-<span dir="ltr"><code>livePredictorTurnMinDegSec</code></span> (0.25 מעלות/שנייה) ומעל <span dir="ltr"><code>livePredictorTurnMinKt</code></span> (10 קשר) NavAid
+<span dir="ltr"><code>livePredictorTurnMinDegSec</code></span> (1 מעלה/שנייה) ומעל <span dir="ltr"><code>livePredictorTurnMinKt</code></span> (10 קשר) NavAid
 מודדת את קצב הפנייה ומציירת את הקשת שאתם באמת טסים, עד <span dir="ltr"><code>livePredictorTurnMaxArcDeg</code></span> (90°). קצב
 מעבר ל-<span dir="ltr"><code>livePredictorTurnMaxDegSec</code></span> (4 מעלות/שנייה) נחשב רעש ולא פנייה; הקצב שנמדד נשמר למשך
 <span dir="ltr"><code>livePredictorTurnHoldSec</code></span> (6 שניות) כדי שהקו לא יקפוץ ליישר בין פעימות, ו-
 <span dir="ltr"><code>livePredictorTurnSmoothing</code></span> מחליק את השאר.
+
+**גם פניות עדינות נספרות.** הקצב הוא שיפוע ריבועים פחותים על הפעימות האחרונות, ולכל שיפוע
+יש שגיאת תקן משלו. פנייה איטית מ-1 מעלה/שנייה — תיקון עצל, הקפה רחבה — עדיין מצוירת כשהיא
+בולטת מעל פיזור ה-GPS ב-<span dir="ltr"><code>livePredictorTurnSignificance</code></span> (3) שגיאות תקן, עד
+<span dir="ltr"><code>livePredictorTurnGentleDegSec</code></span> (0.25 מעלות/שנייה). כשהקו מתחיל להתעקל הוא מתחיל מהקצב שנמדד
+ולא מאפס, כך שההחלקה לא מעכבת את הכניסה לפנייה.
+
+**עם הג׳יירו של הטלפון.** GPS רואה פנייה רק אחרי שקרתה. בטלפון, כשמיקום פעיל, NavAid מאזינה
+גם לג׳יירו, שמרגיש את הכניסה לפנייה והיציאה ממנה ברגע שהן קורות, כמו AHRS בתא טייס
+דיגיטלי. הג׳יירו משולב ולא סומכים עליו לבד: הוא תורם רק את *השינוי* מאז חלון ה-GPS, כך
+שפנייה יציבה עדיין נמדדת ב-GPS וסחיפה קבועה של הג׳יירו מתקזזת. קודם הוא לומד איך הג׳יירו
+משתווה ל-GPS בארבע פניות ברורות — מה שמטפל גם באופן שבו הטלפון מונח בתושבת ובזווית
+ההטיה — ועד אז אינו עושה דבר. עובד כשהטלפון שוכב, עומד או על לוח ברך. לא בשימוש עם הזנת
+סימולטור. כיבוי ב-<span dir="ltr"><code>livePredictorGyro</code></span>. ב-iOS הרשאת התנועה מתבקשת כשמיקום מופעל.
 
 ### שיתוף המיקום שלכם
 
