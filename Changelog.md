@@ -2,7 +2,13 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-09-26T06:51:32Z -->
+<!-- auto-changelog: last=2026-09-27T07:20:02Z -->
+
+## 2026-09-27 — merged this period _(auto-generated)_
+
+- Dial number: true north while planning, magnetic heading in flight ([#2419](https://github.com/msupino/NavigationApp/pull/2419))
+- Zoom out to a continent on every chart ([#2421](https://github.com/msupino/NavigationApp/pull/2421))
+- Keep vector layers on their coordinates when zoomed out to a continent ([#2423](https://github.com/msupino/NavigationApp/pull/2423))
 
 ## 2026-09-26 — merged this period _(auto-generated)_
 
