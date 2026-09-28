@@ -2,7 +2,14 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-09-27T07:20:02Z -->
+<!-- auto-changelog: last=2026-09-28T07:58:03Z -->
+
+## 2026-09-28 — merged this period _(auto-generated)_
+
+- Review of main (5 passes): comm-failure fix wait, one store listing, level country names ([#2426](https://github.com/msupino/NavigationApp/pull/2426))
+- SIGWX legend: one square, turned in quarter steps; zoomable viewer ([#2425](https://github.com/msupino/NavigationApp/pull/2425))
+- Curve the heading predictor in gentle turns ([#2429](https://github.com/msupino/NavigationApp/pull/2429))
+- Heading predictor: the phone's gyro gives the turn a head start ([#2431](https://github.com/msupino/NavigationApp/pull/2431))
 
 ## 2026-09-27 — merged this period _(auto-generated)_
 
