@@ -36,6 +36,20 @@ tap on the map dismisses it — both the open section and the whole column colla
 ☰. Any map interaction counts, so starting a pan or dropping a waypoint clears the menu out of
 the way too.
 
+## Save / My routes
+
+Above the sections (on a phone, at the top of the menu sheet and of the **Plan** tab):
+
+- **💾 Save route** — names and saves the route. When the route came from your saved routes it
+  reads **Save** with that route's name underneath, and an **amber dot** means it has changed since.
+  Saving over it asks in the app: *Save over it*, *Save as a new route…*, or *Cancel*. Dimmed while
+  there is nothing to save; pressing it says why.
+- **📂 My routes** — opens the saved-routes library; the badge is how many there are.
+
+A route with unnamed end points (clicked on the map) is suggested a name from the nearest airfield
+or reporting point within 5 NM, or else "Route 28.09 11:52". On the desktop menubar the pair is
+compact — icon, dot and count, with words from 1440 px wide.
+
 ## Edit
 
 | Control | What it does |

@@ -17,12 +17,16 @@ picked, and **Base map** (Display) chooses what shows through underneath.
 | **Satellite** | Esri World Imagery | Satellite imagery, no labels. |
 | **OpenStreetMap** | openstreetmap.org | OSM road / city base. |
 | **OpenFlightMaps** | open flightmaps association | Aeronautical chart for about twenty regions, mostly European (Greece, Italy, Austria, Croatia…). **No data over Israel**: while the map is over Israel the option is dimmed, with the reason. The tiles are transparent, so the base map fills in beneath them; published to zoom 12. Gist: `layerEnabledOpenFlightMaps`. |
-| **World (offline)** | Natural Earth (public domain), shipped with the app | Country outlines and names (English/Hebrew), no tiles, works with no connection at all — the chart for a long flight. Gist: `layerEnabledWorld`. |
+| **World (offline)** | Natural Earth (public domain), shipped with the app | Country outlines and names, and about 600 major cities (every capital and every city of a million people or more), in English/Hebrew; no tiles, works with no connection at all — the chart for a long flight. Gist: `layerEnabledWorld`. |
 
 **The world map is always underneath.** Whatever chart is chosen, the country outlines and
 names are drawn below it, so wherever a tile is missing — offline, on an airliner, outside a
 downloaded area, beyond a chart's edge — you see coastlines, borders and names instead of an
 empty map. A chart tile that fails to load is transparent, so the world map shows through it.
+
+**Cities** are a dot and a name (a capital's dot is ringed), thinning out as you zoom out: the
+biggest (Cairo, London) from a continent away, all of them — Haifa, say — from a country's
+view. In Hebrew the name runs to the left of its dot.
 
 **Zoom out to a continent, on any chart.** The map zooms out to zoom 2 — all of Europe in one
 screen — whichever chart is chosen. The Israeli charts are published from zoom 6, so further out

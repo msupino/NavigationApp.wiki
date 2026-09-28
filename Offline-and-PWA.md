@@ -109,11 +109,37 @@ by `scripts/make-icons.mjs`, from one description, so they cannot drift apart.
 
 ## Mobile app (Android APK)
 
-The Android APK is a Capacitor shell whose `server.url` is the production
-site and whose packaged `webDir` is a small stub. It updates with web deploys,
-uses the production service worker for offline support, adds background GPS,
-and can use native Google sign-in for Drive. Native shell/plugin changes still
-require a new APK.
+**Installing.** The APK is on [GitHub Releases](https://github.com/msupino/NavigationApp/releases)
+(`android-v*`). Open it and allow *Install unknown apps*; a new APK installs over the old one,
+keeping your routes — **don't uninstall first**, that erases them. With
+[Obtainium](https://github.com/ImranR98/Obtainium) you are told of every new release: add
+`https://github.com/msupino/NavigationApp`, filter release titles by `NavAid Android APK` and
+APKs by `navaid-.*\.apk` (see the README).
+
+**It starts with no network at all.** Since 1.9 the whole app is inside the APK, together with:
+
+- **the CVFR chart at zooms 7–12** (about 1,500 tiles) — on first launch they are also copied
+  into the offline chart store; zoom 13 is still a Wi-Fi download;
+- **the settings of the day** — a copy of the live tuning gist taken when the APK was built,
+  so a phone that has never been online starts with them (then the copy the phone last
+  downloaded, then the live gist, each overriding the one before).
+
+It is served at `https://navaid.supino.org` inside the phone, so routes, recordings and settings
+saved by the older APK (which loaded the website) are the same ones. Approach plates come from
+GitHub; the old service worker is retired.
+
+**Updates without a new APK.** Every web deploy publishes an update bundle. The app downloads
+it by itself on Wi-Fi and switches to it the **next time it starts** — never mid-flight; one that
+does not start is rolled back. Updates wait until the built-in tiles have been copied (a copy
+that could not finish, e.g. storage full, stops holding them back). **Menu → App version**
+shows the build and one of *Up to date* (Check again), *Update available · 26 MB* (**Download
+now** — on mobile data too, after asking — with a progress bar), or *Update ready: installs the
+next time NavAid starts*. A new APK is needed only for native changes.
+
+**Font size.** The phone's font size (Settings → Display) scales all of the app's text by the
+same factor; the Save / My routes buttons stack one per row when their words no longer fit.
+
+Background GPS and native Google sign-in for Drive are part of the APK.
 
 ## iPhone and iPad
 
@@ -135,7 +161,7 @@ Editing is local by default, but NavAid is not an absolute local-only system:
 | Google Drive (opt-in) | Saved routes and, if enabled, allowlisted settings |
 | AI assistant (BYOK) | The prompt/context required for the request, to the chosen provider |
 | Flight-plan filing | Pilot, aircraft, route, and filing form fields to the configured filing service |
-| Remote tuning configuration | A small GitHub Gist JSON is requested automatically at startup unless `?nogist` or `?gist=0` is used; no route/profile payload is sent |
+| Remote tuning configuration | A small GitHub Gist JSON is requested automatically at startup unless `?nogist` or `?gist=0` is used; no route/profile payload is sent. A copy of it ships with the app (`data/gist-snapshot.js`) for a device that has never downloaded it |
 | Analytics | Google Analytics (GA4) on the public web site only — anonymous usage, no route, position or profile data. Not loaded in the Android/iOS app, on staging, PR-preview or branch builds, or locally. See [privacy](https://navaid.supino.org/privacy.html) |
 | Maps/assets and live aviation/weather | Ordinary asset/map requests plus requests needed to fetch selected live data |
 
@@ -144,8 +170,8 @@ public files served from the stable root `docs/byop/` Pages URL space.
 
 ## The App Store build carries the app inside it
 
-The remote development shell and Android app load the live site. The iOS release build
-bundles the app locally and fetches data and verified web updates over the network.
+The remote development shell loads the live site. The Android APK (above) and the iOS release
+build bundle the app locally and fetches data and verified web updates over the network.
 Packaging code in the repository does not establish App Store or TestFlight availability.
 
 Two consequences worth knowing:
