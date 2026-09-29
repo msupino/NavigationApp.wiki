@@ -58,6 +58,8 @@ Constants are grouped into collapsible sections. Each control edits one constant
   share while it is watching someone else (`featureFollowMeShareWhileViewing`, off), and the
   route channel: `featureFollowMeRoute` (on), `followMeRouteCompress` (gzip / deflate-raw /
   off), `followMeRouteMaxKb` (64) and `followMeRouteDebounceMs` (1500).
+  Public share: `featureFollowMePublic` (on), `publicPilotsViewHash` (the secret viewing link's
+  SHA-256), `followMePublicZoomGrow`, `followMePublicDimSec`, `followMePublicDropSec`.
   See [Follow me](Follow-Me).
 - **Phone layout** — `featureMobileDeck` (on) puts the data strip, the bottom deck and the sheet
   on narrow screens, and `hideMapClockWhileLive` (on) takes the look-ahead clock off the chart

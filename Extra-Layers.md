@@ -504,3 +504,9 @@ menu.
   confirm against an official briefing.
 - A scheduled monitor (`charts-monitor.yml`) checks each data feed's freshness
   and opens a tracking issue if a feed goes stale.
+
+## NavAid pilots
+
+**Show public NavAid pilots** draws everyone sharing their position publicly (Share → **Public**),
+from the NavAid relay — not ADS-B. Works while you share publicly yourself, or on the secret
+viewing link. See [Follow me → Public share](Follow-Me#public-share-see-and-be-seen-by-every-navaid-pilot).

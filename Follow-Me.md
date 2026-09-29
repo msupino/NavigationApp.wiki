@@ -189,6 +189,33 @@ worked before: a different name mints a different topic and key, so one aircraft
 can never be handed the next one's flight. Note what it does **not** do — one session is stored
 per device, so returning to an earlier name mints a third link rather than recovering the first.
 
+## Public share: see and be seen by every NavAid pilot
+
+The Share dialog has a **Public** checkbox, **off** unless you tick it (remembered on the device).
+
+- **Your link is unchanged.** It still shows only you, to whoever holds it.
+- **Public** also puts your aircraft on a public channel of the same relay: identifier, position,
+  altitude, speed and track. **Signed, not encrypted** — public means public: anyone on the relay
+  can read it. Stop clears it.
+- **Extra layers → NavAid pilots → Show public NavAid pilots** draws every public aircraft, with
+  its identifier and speed · altitude beside it (the icon points along its true track). They grow a
+  little as you zoom in. A silent aircraft fades after 2 minutes and says how long ago it was last
+  heard (`95 kt · 2500 ft · 4 min`); after 30 minutes it goes.
+- **Seeing others needs sharing publicly yourself.** Until you do, the switch is dimmed and says
+  so. The one exception is the **secret viewing link**, `https://navaid.supino.org/?pilots=<secret>`:
+  it shows everyone without sharing, and fits the map to them. The app holds only the secret's
+  SHA-256 (`publicPilotsViewHash`), so a new secret is a gist change.
+- **Nobody can move your aircraft.** Its public id is the fingerprint of its signing key, and a
+  packet under that id signed by anyone else is refused. Anyone can publish an aircraft of their own
+  — as on any public feed. At most 200 are drawn.
+
+This is a rule inside the app, not privacy: the public channel is readable on the public relay.
+A share that ends without its Stop (a crash, a flat phone) leaves its last position on the relay;
+viewers age it out.
+
+Tunables: `featureFollowMePublic` (on), `publicPilotsViewHash`, `followMePublicZoomGrow` (0.12),
+`followMePublicDimSec` (120), `followMePublicDropSec` (1800).
+
 ## Who can see what
 
 | | |
@@ -196,6 +223,7 @@ per device, so returning to an earlier name mints a third link rather than recov
 | **The relay** | Sees encrypted bytes on an unguessable topic. It cannot read your position or your aircraft code |
 | **Anyone with the link** | Sees everything the aeroplane sends. It cannot publish: the link carries the *verify* half of the signing key, never the signing half |
 | **Us** | Nothing. There is no NavAid server in this path |
+| **Everyone** (only with **Public** ticked) | Your identifier, position, altitude, speed and track, unencrypted, on the public channel — see [Public share](#public-share-see-and-be-seen-by-every-navaid-pilot) |
 
 The position is encrypted (AES-GCM) before it leaves the aircraft. The key travels in the
 link's **fragment** — the part after `#` — which browsers never send to any server. The topic
