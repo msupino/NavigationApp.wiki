@@ -2,7 +2,26 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-09-28T07:58:03Z -->
+<!-- auto-changelog: last=2026-09-29T07:40:20Z -->
+
+## 2026-09-29 — merged this period _(auto-generated)_
+
+- Heading line: turn predicted for at most 30 s and 60° ([#2433](https://github.com/msupino/NavigationApp/pull/2433))
+- APK starts offline: embedded app, CVFR z7-z12 inside, updates on next launch ([#2435](https://github.com/msupino/NavigationApp/pull/2435))
+- APK keeps the saved data (served at navaid.supino.org), review fixes, APK 1.10 ([#2437](https://github.com/msupino/NavigationApp/pull/2437))
+- Save / My routes: labeled buttons with state (menu, Plan tab, menubar) ([#2439](https://github.com/msupino/NavigationApp/pull/2439))
+- App version row: see the build, take an update now (mobile data too) ([#2441](https://github.com/msupino/NavigationApp/pull/2441))
+- README: install the Android app (direct or Obtainium) ([#2443](https://github.com/msupino/NavigationApp/pull/2443))
+- Built-in defaults match the live gist (offline first launch looks the same) ([#2445](https://github.com/msupino/NavigationApp/pull/2445))
+- Bundle the live gist as a snapshot (reverts #2445's default changes) ([#2447](https://github.com/msupino/NavigationApp/pull/2447))
+- CodeQL #161, #167: superfluous argument; gist snapshot writes plain settings only ([#2448](https://github.com/msupino/NavigationApp/pull/2448))
+- App version row: download progress ([#2450](https://github.com/msupino/NavigationApp/pull/2450))
+- Phone font size scales all text evenly (APK textZoom), buttons wrap ([#2451](https://github.com/msupino/NavigationApp/pull/2451))
+- APK 1.20 (versionCode 11) ([#2454](https://github.com/msupino/NavigationApp/pull/2454))
+- World map: major cities (capitals + 1M+), English and Hebrew ([#2455](https://github.com/msupino/NavigationApp/pull/2455))
+- Review fixes: failed chart copy never blocks updates, no double download, lighter Save row ([#2458](https://github.com/msupino/NavigationApp/pull/2458))
+- Text never clipped at a larger phone font (audited to 200%) ([#2461](https://github.com/msupino/NavigationApp/pull/2461))
+- Flight plan on a phone: legs always reachable, summary line readable ([#2463](https://github.com/msupino/NavigationApp/pull/2463))
 
 ## 2026-09-28 — merged this period _(auto-generated)_
 
