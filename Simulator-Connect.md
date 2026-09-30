@@ -40,7 +40,7 @@ The panel is the **Connect to simulator** button, the Bridge URL field and the
 status line. Connect shows a green active state.
 
 Following and centring are **not** in this panel: they are the map's own
-[follow switch and orientation compass](The-Map#map-controls), the same two
+[follow switch and orientation compass](The-Map#the-control-column-bottom-right), the same two
 controls a real fix uses. The panel used to carry its own copies, and requiring
 both meant the map's switch could do nothing while the panel's flag was off.
 

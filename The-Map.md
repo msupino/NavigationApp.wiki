@@ -36,16 +36,21 @@ A kite that is not drawn is never hit-testable either. That includes a leg flown
 
 ## The control column (bottom right)
 
-Stacked above the zoom buttons, each one a square the size of the rotation dial.
+Stacked above the zoom buttons. The in-flight buttons are **round dark buttons with white line
+icons**, one family; a button that is on fills with colour — **blue** = on, **green** = sharing
+(a green ring while connecting), **amber** = the route is locked or the chart turned by hand.
 
-**The first two appear only while ⏺ Record or 📍 Location is on** — they steer
+**The first four appear only while ⏺ Record or 📍 Location is on** — they steer
 your own-ship, and without one on the map there is nothing for them to steer. (A connected
 simulator drives the own-ship symbol but does not raise them; turn on Location for that.)
 
 | Control | What it does |
 | --- | --- |
-| **Orientation compass** *(while recording / showing location)* | A needle pointing at something real on the screen: your **track** while the chart is north-up, **north** itself while the chart is turned to your track. The track is written under it (`075°`) whenever a fix is driving the map, and the needle is redrawn on every fix. Tapping switches north up ↔ heading up; a third state (amber) says the map is turned by hand, and tapping straightens it. Remembered on the device (`navaid.headingUp`). |
-| **Follow switch** *(while recording / showing location)* | The VOR symbol the chart itself draws for a station — a ring, four ticks and a filled centre — because that is what the switch does: hold the map on one point. **Red and lit** while it is following, grey while the map is yours to move. Turning it off says *Not following — pan freely*, not "map stays put", which read as though the map were frozen. On by default; remembered per device (`navaid.gpsFollow`). |
+| **Voice alerts** *(while recording / showing location)* | A speaker: sound waves when the [in-flight alerts](GPS-Track-Recording#in-flight-alerts) are spoken (blue), a crossed speaker when they are silent. A toast says which way it went. Remembered on the device (`navaid.voiceAlerts`). |
+| **Orientation compass** *(while recording / showing location)* | A needle pointing at something real on the screen: your **track** while the chart is north-up, **north** itself while the chart is turned to your track. The track is written under it (`075°`) whenever a fix is driving the map, and the needle is redrawn on every fix. Tapping switches north up ↔ heading up (blue); a third state (amber) says the map is turned by hand, and tapping straightens it. Remembered on the device (`navaid.headingUp`). |
+| **Follow** *(while recording / showing location)* | A target — a ring with four ticks — because that is what it does: hold the map on one point. **Blue with a filled centre** while it is following, dark with a hollow centre while the map is yours to move. Turning it off says *Not following — pan freely*. On by default; remembered per device (`navaid.gpsFollow`). |
+| **Follow me** *(while recording / showing location)* | A dot with radio waves: the same action as **Follow me** in the toolbar ([Follow me](Follow-Me)). **Green** while your position is reaching the link, a green ring while it connects. |
+| **Edit lock** *(always)* | A padlock: shut (amber) = nothing on the route moves, open = points and labels can be dragged. It locks on its own while a position is showing; one tap unlocks for this flight only. Remembered on the device (`navaid.editLocked`). |
 | **💬 Assistant** | The [AI assistant](AI-Assistant) launcher — **off on the live site**, see that page. |
 | **↻ Bearing dial** | Rotate the map by hand — see [Bearing dial](Bearing-Dial). |
 

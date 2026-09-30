@@ -63,7 +63,7 @@ The selected layer is remembered across reloads. See [Map Layers](Map-Layers) fo
 - **Show Airfields** overlays 27 published Israeli airfields as the CVFR chart's legend draws them: a civil field is its **runways outlined in blue** (one outline per runway, along its designator) with the **ARP ⊕** at the centre, or the ⊕ alone where no runways are listed; a **military** field is **◎**. Runway lengths are not in the data, so the outlines are a fixed size.
 - **Show mandatory reports** puts a small ▲ beside each compulsory point that is otherwise hidden (a route waypoint on it, or the waypoint layer off).
 - **Show VOR stations** overlays Israeli VOR/DME stations. The adjacent **VOR ref** selector chooses the reference used for radial/DME readouts, and stays available even when station markers are hidden.
-- **Show/Add Freq Changes** overlays known ATC-change reporting points with red rings. Matching route waypoints get editable lightning callouts with call sign and frequency text.
+- **Show/Add Freq Changes** marks known ATC-change reporting points: matching route waypoints get editable lightning callouts with call sign and frequency text.
 - The **Legend** sits as a floating Leaflet control (bottom-left): airfield, military airfield, compulsory and on-request reporting points, hotspot and VOR station. Its swatches are drawn by the same code as the map symbols; in dark mode each sits on a light chip.
 - Labels appear at higher zoom; below that you see only the symbol.
 - A placed waypoint hides any nav-waypoint or airfield marker sharing its position (proximity-based, so it still works after rename).
@@ -327,7 +327,7 @@ browser the switch is shown dimmed with the reason. See
 Beyond the passive tile cache, **⬇ Download offline maps** (Charts section, chart
 layers only) pre-downloads the current chart layer so the map works with **no
 internet at all**, with a progress readout and a **🗑 Delete offline maps**
-counterpart. See [Offline and PWA](Offline-and-PWA#offline-map-packs-pre-download-the-chart).
+counterpart. See [Offline and PWA](Offline-and-PWA#the-cvfr-chart-is-kept-offline-for-you).
 
 ## Google Drive sync
 

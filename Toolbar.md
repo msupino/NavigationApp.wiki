@@ -79,7 +79,7 @@ compact — icon, dot and count, with words from 1440 px wide.
 | **VOR ref** | Selects the VOR used for map, inspector and Flight Plan radial/DME readouts. Stays visible even when VOR markers are hidden. |
 | **Show cumulative time** | A running total-flight-time kite after each leg. |
 | **Show drift lines** | 10° drift reference lines at each leg end (thickness from the Drift line width slider). |
-| **Show/Add Freq Changes** | Shows red rings on known ATC-change reporting points and creates / restores lightning callouts for matching route waypoints. Default: on. |
+| **Show/Add Freq Changes** | Creates / restores lightning callouts, with call sign and frequency, for route waypoints on known ATC-change reporting points. Default: on. |
 | **Snap to nearest point** (Force snap) | Every click snaps to the nearest airfield or nav-waypoint regardless of distance (otherwise an 18 px radius). |
 | **🧭 Route direction** | Which direction's leg kites to draw: both, outbound only, or return only. Filters the kites and their cumulative arrows — the route line, distance badges and drift lines always stay. Disabled until the route has a [turning point](Route-and-Legs#turning-point), since there is nothing to divide. |
 | ~~Show return path~~ | **Off by default and hidden.** It mirrored a one-way route to picture the way home; with a turning point the route already contains its return, so the mirror was redundant. The code is intact — set `featureShowReturn` in the tuning gist (or the `?tune=1` panel) to bring back the control, its **B** shortcut and the drawing. |
@@ -90,7 +90,7 @@ compact — icon, dot and count, with words from 1440 px wide.
 | **Show MSA** | Shows the minimum-safe-altitude row on each leg. |
 | **🔍 Magnifying glass** (M) | Opens a loupe at the cursor (opens at **1×** — detail only; raise its zoom slider to magnify). **+ / −** adjust the loupe zoom while it's on. See [Features](Features#magnifier). |
 
-> A floating **map legend** (airfield triangles, waypoint circles, ATC-change red rings) sits at the bottom-left of the map. It's UI-only and not exported to PNG.
+> A floating **map legend** (airfield, military airfield, compulsory and on-request reporting points, hotspot and VOR station) sits at the bottom-left of the map. It's UI-only and not exported to PNG.
 
 ## Display
 

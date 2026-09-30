@@ -9,8 +9,8 @@ NavAid can mark reporting points where an ATC frequency change is expected and c
 Use **View → Show/Add Freq Changes**.
 
 - The layer is **on by default**.
-- Published comm-change reporting points render with a red ring.
-- Turning the layer off hides the rings and linked callouts without deleting route data.
+- A frequency change is announced by its lightning callout, which carries the frequency. The red ring the points once wore is off (`commChangeRings`): a ringed circle now means a hotspot.
+- Turning the layer off hides the linked callouts without deleting route data.
 - Turning it back on restores existing callouts and seeds missing callouts for matching route waypoints.
 
 ## Lightning callouts
@@ -168,4 +168,4 @@ itself keeps it drawn, because that is the thing being aimed. It returns the mom
 
 ## Tuning
 
-Open the app with `?tune=1` to preview visual constants without saving them. The frequency-callout constants include the red ring size, lightning line width, lightning bend positions, lightning rotation, arrow/tail gap, text sizes, text gap, halo settings, and the callout angle above.
+Open the app with `?tune=1` to preview visual constants without saving them. The frequency-callout constants include the (off by default) ring size, lightning line width, lightning bend positions, lightning rotation, arrow/tail gap, text sizes, text gap, halo settings, and the callout angle above.

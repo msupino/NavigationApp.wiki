@@ -70,10 +70,10 @@ The chosen layer is persisted; previous keys (`Nav`, `Heli`, `OSM`) are migrated
 ## Navigation waypoints and airfields
 
 - Toggle **Show Navigation Waypoints** - overlay all 170 active Israeli VFR reporting points.
-- Toggle **Show Airfields** - overlay 27 published Israeli airfields as blue triangles.
+- Toggle **Show Airfields** - overlay 27 published Israeli airfields in the CVFR chart's symbols (blue runway outlines with the ARP ⊕; ◎ for military).
 - Toggle **Show VOR stations** - overlay Israeli VOR/DME stations. The nearby **VOR ref** selector drives radial/DME readouts even when the station markers are hidden.
-- Toggle **Show/Add Freq Changes** - overlay red ATC-change rings and create/restore editable lightning callouts for route waypoints that match known comm-change points. This toggle defaults on.
-- The **Legend** in the **View/Set** menu explains the airfield triangle, waypoint circle, and red ATC-change ring. It is not included in PNG export.
+- Toggle **Show/Add Freq Changes** - create/restore editable lightning callouts for route waypoints that match known comm-change points. This toggle defaults on.
+- The **Legend** in the **View/Set** menu explains the map symbols: airfield, military airfield, compulsory and on-request reporting points, hotspot and VOR station. It is not included in PNG export.
 - A placed waypoint at approximately the same coordinates hides the matching navigation waypoint or airfield marker by proximity, so renaming the placed waypoint still keeps the marker hidden.
 - The **search** box matches navigation-waypoint Hebrew / English names and airfield ICAO / English / Hebrew labels. The dropdown shows `primary / alt`; click an entry to centre on it.
 
@@ -187,7 +187,7 @@ layers) pre-downloads the current chart so it works with no internet. It confirm
 an approximate size, then shows progress and a stored-tile count while running;
 tap it again to cancel. **🗑 Delete offline maps** removes the pack. This is
 separate from the automatic PWA/app-shell caching. See
-[Offline and PWA](Offline-and-PWA#offline-map-packs-pre-download-the-chart).
+[Offline and PWA](Offline-and-PWA#the-cvfr-chart-is-kept-offline-for-you).
 
 ## Status footer
 
