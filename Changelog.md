@@ -2,7 +2,14 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-09-29T07:40:20Z -->
+<!-- auto-changelog: last=2026-09-30T07:42:17Z -->
+
+## 2026-09-30 — merged this period _(auto-generated)_
+
+- Clear offline CVFR keeps the APK's built-in chart (zooms 7–12) ([#2465](https://github.com/msupino/NavigationApp/pull/2465))
+- APK 1.21: put back built-in CVFR tiles a clear removed ([#2467](https://github.com/msupino/NavigationApp/pull/2467))
+- Public share: see and be seen by every NavAid pilot (private link unchanged) ([#2469](https://github.com/msupino/NavigationApp/pull/2469))
+- Public pilots review: secret out of the address, bounded keys, readable dark label ([#2471](https://github.com/msupino/NavigationApp/pull/2471))
 
 ## 2026-09-29 — merged this period _(auto-generated)_
 
