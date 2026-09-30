@@ -23,6 +23,18 @@ The two controls are intentionally separate:
 
 You can also click a VOR station marker and choose **Use as reference VOR** in the inspector.
 
+## Map Symbols
+
+Each station is drawn with the chart symbol for its type, as on the ICAO/IAA charts, with a dot at the antenna:
+
+| Type (from `vor.json`) | Symbol |
+| --- | --- |
+| **VOR** | Hexagon |
+| **VOR/DME**, **DVOR/DME** | Hexagon inside a square |
+| **DME** only (e.g. **LOT**) | Square |
+
+A DME-only station gives distance but no radial, so the readouts show DME alone for it. The **VOR station** legend swatch is drawn by the same code as the map symbol.
+
 ## Map Readout
 
 When a reference VOR is selected, the bottom-right readout area shows a separate VOR box, for example:
