@@ -59,12 +59,13 @@ The selected layer is remembered across reloads. See [Map Layers](Map-Layers) fo
 
 ## Navigation waypoints and airfields
 
-- **Show Navigation Waypoints** overlays 170 active Israeli VFR reporting points, each with Hebrew + English names.
-- **Show Airfields** overlays 27 published Israeli airfields as blue triangle markers.
+- **Show Navigation Waypoints** overlays 170 active Israeli VFR reporting points, each with Hebrew + English names, in the CVFR chart's symbols: **▲ filled = compulsory** reporting point, **△ open = on request**.
+- **Show Airfields** overlays 27 published Israeli airfields as the CVFR chart's legend draws them: a civil field is its **runways outlined in blue** (one outline per runway, along its designator) with the **ARP ⊕** at the centre, or the ⊕ alone where no runways are listed; a **military** field is **◎**. Runway lengths are not in the data, so the outlines are a fixed size.
+- **Show mandatory reports** puts a small ▲ beside each compulsory point that is otherwise hidden (a route waypoint on it, or the waypoint layer off).
 - **Show VOR stations** overlays Israeli VOR/DME stations. The adjacent **VOR ref** selector chooses the reference used for radial/DME readouts, and stays available even when station markers are hidden.
 - **Show/Add Freq Changes** overlays known ATC-change reporting points with red rings. Matching route waypoints get editable lightning callouts with call sign and frequency text.
-- The **Legend** sits as a floating Leaflet control (bottom-left) showing airfield triangles, waypoint circles, and freq-change red rings.
-- Labels appear at higher zoom; below that you see only the dot or triangle.
+- The **Legend** sits as a floating Leaflet control (bottom-left): airfield, military airfield, compulsory and on-request reporting points, hotspot and VOR station. Its swatches are drawn by the same code as the map symbols; in dark mode each sits on a light chip.
+- Labels appear at higher zoom; below that you see only the symbol.
 - A placed waypoint hides any nav-waypoint or airfield marker sharing its position (proximity-based, so it still works after rename).
 - The **search** opens as a floating overlay (top-center) — press **Ctrl-F / Cmd-F** anywhere, or click the **🔍 Find** button in the **Edit** menu. Matches nav-waypoint Hebrew / English names and airfield ICAO / English / Hebrew labels; the 12-result budget is split 6/6 between airfields and nav-WPs. Enter jumps to the first match; Escape closes.
 - The search also takes a **coordinate**, and opens the inspector on it: decimal (`32.5, 35.0`),
@@ -244,6 +245,13 @@ accidental drags, and NavAid raises [in-flight alerts](GPS-Track-Recording#in-fl
 for the next leg, the overhead call, altitude, drift and going off route. Below
 taxi speed the heading comes from the device compass, since a GPS course means
 nothing standing still. Full detail in [GPS track recording](GPS-Track-Recording).
+
+The in-flight buttons on the right of the map — **voice alerts**, **orientation** (compass,
+with the track under it), **follow**, **follow me** (share) and the **edit lock** — are round
+dark buttons with one set of line icons. A button that is on fills with colour: **blue** =
+on (voice, heading-up, following), **green** = sharing (a green ring while connecting),
+**amber** = the route is locked or the chart has been turned by hand. Your own aircraft is a
+blue high-wing silhouette with a white outline.
 
 ## Comm failure
 

@@ -16,7 +16,7 @@ Follow me is **on** in the live app.
 
 1. Press **Follow me** in the toolbar. You can do this **on the ground, before the flight** —
    the link copies straight away and you can send it ahead; the viewer shows "waiting for a
-   position" until you are moving. (The ⇪ button on the map is the same action, but it only
+   position" until you are moving. (The share button on the map — a dot with radio waves — is the same action, but it only
    appears once a fix is driving the map, so pre-flight sharing is the toolbar's job.)
 2. Type an **identifier** — an aircraft code (`4X-CDE`) is the obvious one, but a callsign or
    a name does just as well. Nothing verifies it, and it is **not** part of the link's address
