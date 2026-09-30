@@ -192,6 +192,9 @@ per device, so returning to an earlier name mints a third link rather than recov
 ## Public share: see and be seen by every NavAid pilot
 
 The Share dialog has a **Public** checkbox, **off** unless you tick it (remembered on the device).
+The same setting is a toggle under **Share** in the menu — **Public (every NavAid pilot sees me)** —
+which works during a share too: ticked, you appear publicly from your next position; unticked,
+you are taken off the public channel at once.
 
 - **Your link is unchanged.** It still shows only you, to whoever holds it.
 - **Public** also puts your aircraft on a public channel of the same relay: identifier, position,
@@ -205,6 +208,8 @@ The Share dialog has a **Public** checkbox, **off** unless you tick it (remember
   so. The one exception is the **secret viewing link**, `https://navaid.supino.org/?pilots=<secret>`:
   it shows everyone without sharing, and fits the map to them. The app holds only the secret's
   SHA-256 (`publicPilotsViewHash`), so a new secret is a gist change.
+- **Your own aircraft is never drawn as someone else** — not even an old one: the phone remembers
+  its last public ids, so a position left behind by an earlier link does not come back as a stranger.
 - **Nobody can move your aircraft.** Its public id is the fingerprint of its signing key, and a
   packet under that id signed by anyone else is refused. Anyone can publish an aircraft of their own
   — as on any public feed. At most 200 are drawn.
