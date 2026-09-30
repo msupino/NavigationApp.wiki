@@ -134,7 +134,7 @@ A frequency a NOTAM states outright is the value **in force**, and the table sho
 | LLBG Clearance | 121.55 | AIP | 121.55 |
 
 - **Default never moves.** A NOTAM is a change in force today, not a new published default — so the column keeps what the AIP or the catalog says, and you can see what the change replaced. Where a NOTAM created the row (Haifa publishes no clearance at all) the column is blank rather than echoing the NOTAM back as if the AIP had said it.
-- **Source** says where the value in force came from: `AIP` for anything published — the aerodrome packs, the call-sign catalog, ENR 4.1 for the VORs — or `NOTAM`, with the id in its tooltip. Unlike the red ring, it survives a print or an export. In Hebrew the AIP is **פמ״ת**.
+- **Source** says where the value in force came from: `AIP` for anything published — the aerodrome packs, the call-sign catalog, ENR 4.1 for the VORs — or `NOTAM`, with the id in its tooltip. It is text, so it survives a print or an export. In Hebrew the AIP is **פמ״ת**.
 - **Clicking `NOTAM` opens that NOTAM**, and only that one. The Freq table stays open behind it, so closing the NOTAM puts you back where you were.
 - **Reset undoes your edit, not the NOTAM.** ↻ returns the row to the frequency in force, which is the NOTAM's while one is in force.
 - Nothing is stored: when the NOTAM leaves the feed the row returns to the published value on its own, and a row a NOTAM created stops existing.
