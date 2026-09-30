@@ -192,15 +192,19 @@ against is not something to nudge in flight. See [Inspector](Inspector#while-a-f
 
 The own-ship draws a line out along its current track, marked at **2, 5 and
 10 nm** and — once there is a groundspeed to derive them from — at **2 and
-5 min**. The magnetic heading sits at the far end, padded to three digits like
-every other heading in the app. The distance marks are always there; the time
-marks appear only while you are moving. Same line for a real fix and for a
-simulator feed.
+5 min**. The distance marks are always there; the time marks appear only while you
+are moving. The magnetic heading is in the footer beside speed and altitude, not at
+the end of the line (`liveHeadingEndLabel` puts it back there). Same line for a real
+fix and for a simulator feed.
 
 **In a turn the line curves.** A straight projection is a lie the moment you bank: it points
 where you were going, not where you will be. Above `livePredictorTurnMinDegSec` (1 °/s) and
 `livePredictorTurnMinKt` (10 kt) NavAid measures the turn rate and draws the arc you are
-actually flying, up to `livePredictorTurnMaxArcDeg` (90°). A rate beyond
+actually flying. In a turn the line becomes a **trend vector**, as on a G1000: only
+`livePredictorTurnMaxArcSec` (60 s) of flying ahead, curving through at most
+`livePredictorTurnMaxArcDeg` (60°) and then straight to the end of the minute, with a
+**1 min** tick at its end and no 10 NM tail — a half-mile arc under a 10 NM line hides
+behind the aircraft symbol. Rolled out, the full straight line and its marks come back. A rate beyond
 `livePredictorTurnMaxDegSec` (4 °/s) is treated as noise rather than a turn; the measured rate
 is held for `livePredictorTurnHoldSec` (6 s) so the line does not snap straight between fixes,
 and `livePredictorTurnSmoothing` damps the rest.
