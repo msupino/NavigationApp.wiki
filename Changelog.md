@@ -2,7 +2,21 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-09-30T07:42:17Z -->
+<!-- auto-changelog: last=2026-10-01T08:01:13Z -->
+
+## 2026-10-01 — merged this period _(auto-generated)_
+
+- Public share review: size cap, key cache, Public toggle mid-share, own old ids; New link in-app ([#2473](https://github.com/msupino/NavigationApp/pull/2473))
+- VOR/DME and DME stations drawn with the chart symbols ([#2476](https://github.com/msupino/NavigationApp/pull/2476))
+- Public pilots: own public ids cached, not parsed per packet (review round, 0 open) ([#2475](https://github.com/msupino/NavigationApp/pull/2475))
+- Map buttons: round dark-glass style, one icon set ([#2480](https://github.com/msupino/NavigationApp/pull/2480))
+- CVFR-legend airfield and reporting-point symbols; new own-aircraft icon ([#2478](https://github.com/msupino/NavigationApp/pull/2478))
+- Heading line: G1000-style trend vector in a turn ([#2483](https://github.com/msupino/NavigationApp/pull/2483))
+- .ai docs: embedded APK, gist layers, public share, chart symbols, map buttons, trend vector ([#2485](https://github.com/msupino/NavigationApp/pull/2485))
+- Ask in the app, never with alert/confirm/prompt (silent in the APK) ([#2487](https://github.com/msupino/NavigationApp/pull/2487))
+- Dialogs: correct the "silent in the APK" claim ([#2488](https://github.com/msupino/NavigationApp/pull/2488))
+- Phone: edit column at the top left (Add waypoint, Add note, Undo, Clear map) ([#2490](https://github.com/msupino/NavigationApp/pull/2490))
+- Centred questions; toasts stacked at the bottom ([#2489](https://github.com/msupino/NavigationApp/pull/2489))
 
 ## 2026-09-30 — merged this period _(auto-generated)_
 
