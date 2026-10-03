@@ -64,6 +64,11 @@
   לו, הקשת המרבית שיצייר (<span dir="ltr"><code>livePredictorTurnMaxArcDeg</code></span>, 60°) וכמה רחוק וקטור המגמה מגיע בפנייה
   (<span dir="ltr"><code>livePredictorTurnMaxArcSec</code></span>, 60 שניות), המהירות הקרקעית שמתחתיה הוא נשאר ישר, כמה זמן נשמר קצב פנייה שנמדד,
   והחלקה.
+- **סמלי מפה לפי זום** — <span dir="ltr"><code>symbolScaleSmallest</code></span> (1 = תמיד בגודל מלא; 0.3–1), <span dir="ltr"><code>symbolScaleMinZoom</code></span> (8)
+  ו-<span dir="ltr"><code>symbolScaleFullZoom</code></span> (11) להתכווצות, וזומי ההסתרה לכל שכבה <span dir="ltr"><code>airfieldMinZoom</code></span>, <span dir="ltr"><code>navWpMinZoom</code></span>,
+  <span dir="ltr"><code>vorMinZoom</code></span>, <span dir="ltr"><code>commChangeMinZoom</code></span> (0 = לעולם לא מוסתר) ו-<span dir="ltr"><code>activityMinZoom</code></span> (9, אזורי צניחה ונקודות
+  המראה של LSA). ראו [המפה](The-Map-he#שכבות). דוגמה: <span dir="ltr"><code>symbolScaleSmallest: 0.5</code></span> לבדו הופך את זום 8 לקריא.
+- **נקודת שינוי תדר** — <span dir="ltr"><code>commChangeDot</code></span> ו-<span dir="ltr"><code>commChangeDotColor</code></span>: הנקודה הסגולה של המפה על נקודת שינוי תדר.
 - **צבעים וגופנים** — בוררי צבע וגדלי גופן לרכיבי השכבה השונים.
 
 כל שורה מציעה **שדה מספר** בתוספת **מחוון טווח** (או בורר צבע / שדה טקסט / תפריט נפתח לקבועים שאינם מספריים) וכפתור **↻** לאיפוס הערך הבודד לברירת המחדל במקור.

@@ -115,7 +115,7 @@ NavAid משתמש ב-[Leaflet](https://leafletjs.com/) להצגת מפות אי�
 
 ## שכבות
 
-המפה תומכת בשכבות הבסיס הבאות, הניתנות לבחירה בקטע **תצוגה/הגדרה** בסרגל הכלים:
+המפה תומכת בשכבות הבסיס הבאות, הניתנות לבחירה בקטע **מפה** בסרגל הכלים:
 
 - **CVFR** — מפת פנאי"ם ( Controlled VFR) ישראלית (ברירת מחדל)
 - **ניווט** — מפת ניווט ישראלית
@@ -132,6 +132,13 @@ NavAid משתמש ב-[Leaflet](https://leafletjs.com/) להצגת מפות אי�
 - **הצג שמות נקודות** — הצגת שמות נקודות ציון על המפה
 - **הצג מסלול חזור** — קו מקווקו מחזיר
 - **הצג מרחק קטע** — הצגת מרחק כל קטע על המפה
+
+**סמלי המפה הולכים לפי הזום.** שדות תעופה, נקודות דיווח, תחנות VOR וקריאות שינוי תדר יכולים
+להתכווץ כשמתרחקים (<span dir="ltr"><code>symbolScaleSmallest</code></span>, בין <span dir="ltr"><code>symbolScaleMinZoom</code></span> ל-<span dir="ltr"><code>symbolScaleFullZoom</code></span>), וכל סוג
+יכול להיות מוסתר מתחת לזום משלו (<span dir="ltr"><code>airfieldMinZoom</code></span>, <span dir="ltr"><code>navWpMinZoom</code></span>, <span dir="ltr"><code>vorMinZoom</code></span>,
+<span dir="ltr"><code>commChangeMinZoom</code></span>). מה שמצויר הוא מה שאפשר להקיש עליו: סמל קטן יותר מקבל אזור הקשה קטן יותר,
+וסמל מוסתר אינו ניתן להקשה. ברירות המחדל משאירות כל סמל בגודל מלא בכל זום; קבעו אותן ב-gist או
+ב[לוח הכוונון](Tuning-Panel-he).
 
 ## סימון המסלול
 
