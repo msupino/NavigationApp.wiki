@@ -2,7 +2,19 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-10-01T08:01:13Z -->
+<!-- auto-changelog: last=2026-10-03T07:18:04Z -->
+
+## 2026-10-03 — merged this period _(auto-generated)_
+
+- Menu and bottom bar: tall rows, one icon set, five tabs with Comm fail apart ([#2492](https://github.com/msupino/NavigationApp/pull/2492))
+- Phone strip in flight: language switch steps aside, readout fits its line ([#2494](https://github.com/msupino/NavigationApp/pull/2494))
+- Settings rows: one line, controls aligned, at any text size ([#2496](https://github.com/msupino/NavigationApp/pull/2496))
+- Chart symbols by zoom: shrink when zoomed out, per-layer hide below zoom ([#2499](https://github.com/msupino/NavigationApp/pull/2499))
+- LSA chart legend: frequency points, route types, field types, activity sites ([#2501](https://github.com/msupino/NavigationApp/pull/2501))
+- Inspector size per kind; NOTAMs in bubble/leg panels; SIGMET/AIRMET decoder and map focus ([#2504](https://github.com/msupino/NavigationApp/pull/2504))
+- Freq table and Alt pairs to Settings; NOTAM-closed bubble says so; 44px card buttons ([#2506](https://github.com/msupino/NavigationApp/pull/2506))
+- AIRMET/SIGMET lists as the NOTAM list, map taps and SIGMET layer; planning form needs a route ([#2508](https://github.com/msupino/NavigationApp/pull/2508))
+- Aerodrome chart (תרשים שדה) as a map overlay ([#2510](https://github.com/msupino/NavigationApp/pull/2510))
 
 ## 2026-10-01 — merged this period _(auto-generated)_
 
