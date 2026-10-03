@@ -2,8 +2,9 @@
 
 # Comm failure
 
-One button for a lost radio. **📵 Comm fail** is in the footer beside Record and Location, and
-on the phone [deck](Phone-Layout). It works like Location: it lights while comm failure is on,
+One button for a lost radio. **📵 Comm fail** is in the footer beside Record and Location, and on
+a phone it is the red button in the top [strip](Phone-Layout#the-strip), always in view and apart
+from the tabs. It works like Location: it lights while comm failure is on,
 and a second press ends it.
 
 Three fields publish a comm-failure procedure: **Herzliya (LLHZ)**, **Haifa (LLHA)** and

@@ -6,10 +6,12 @@ NavAid can mark reporting points where an ATC frequency change is expected and c
 
 ## View-layer toggle
 
-Use **View → Show/Add Freq Changes**.
+Use **Map → Show/Add Freq Changes**.
 
 - The layer is **on by default**.
 - A frequency change is announced by its lightning callout, which carries the frequency. The red ring the points once wore is off (`commChangeRings`): a ringed circle now means a hotspot.
+- A frequency-change point carries the chart's **magenta dot** (`commChangeDot`, `commChangeDotColor`), on the CVFR and Low Alt charts alike.
+- Zoomed out, the ring, arrow and text can shrink with the other chart symbols, and the layer can be hidden below a zoom of its own (`commChangeMinZoom`). See [The map](The-Map#overlays).
 - Turning the layer off hides the linked callouts without deleting route data.
 - Turning it back on restores existing callouts and seeds missing callouts for matching route waypoints.
 
@@ -111,7 +113,7 @@ remains.
 
 ## Frequency defaults table
 
-The **📡 Freq table** button in the toolbar **Charts** section opens a standalone editor for your *local* frequency defaults — handy when a station's published frequency differs from the shipped catalog.
+The **📡 Freq table** button in the toolbar **Settings** section opens a standalone editor for your *local* frequency defaults — handy when a station's published frequency differs from the shipped catalog.
 
 - One list, **grouped and sorted by ICAO**, and within a code by kind: the call sign first, then Clearance and ATIS. Each row is named for its field and its service — **Herzliya Tower**, **Herzliya Clearance** — with the ICAO underneath, the way the charts window names a field.
 - The table scrolls sideways on a narrow screen, and says so: a fade appears on whichever side still has more of it. A row with no aerodrome of its own — area control, a VOR — sorts after every airport rather than in among them.
@@ -148,7 +150,11 @@ consumes at run time. The graph contains:
 
 - A call-sign catalog with primary / secondary frequencies.
 - A per-waypoint list of allowed call signs.
-- 52 current comm-change points.
+- 52 current comm-change points on the CVFR graph.
+
+The **Low Alt (LSA)** graph has its own: 28 frequency-change points read off the LSA chart (the
+legend's black triangle with a magenta dot), with the call signs from the magenta labels at each,
+so frequencies resolve on Low Alt too. 19 of its points are also marked **compulsory**.
 
 The repo also keeps human-readable summaries:
 

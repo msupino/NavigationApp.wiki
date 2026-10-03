@@ -3,7 +3,7 @@
 # Map Layers
 
 NavAid ships ten base-map layers. Pick one with the **Layer** dropdown in the toolbar's
-**View/Set** section; the **Layer opacity** slider directly beneath it dims the one you
+**Map** section; the **Layer opacity** slider directly beneath it dims the one you
 picked, and **Base map** (Display) chooses what shows through underneath.
 
 | Layer | Source | Notes |
@@ -107,7 +107,7 @@ the FIR — but any chart can take that place, which is how two charts are read 
 - **ATS over the satellite image** — Layer: ATS, Base map: Satellite.
 - **ATS over CVFR** — Layer: ATS, Base map: CVFR.
 
-Dim the top one with **Layer opacity** (View/Set) to see through it; `baseLayerOpacity`
+Dim the top one with **Layer opacity** (Map) to see through it; `baseLayerOpacity`
 (default 0.7) sets how strongly the base map itself is drawn. A chart is never laid under
 itself, and only one base map is on at a time. Your choice is saved as `navaid.baseLayer`.
 

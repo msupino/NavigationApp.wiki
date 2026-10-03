@@ -14,6 +14,10 @@ The panel that opens when you select something on the map. What it shows depends
   stays open. The same rule covers waypoints, notes, nav and cumulative-time kites, and leg lines.
 - **Esc**, or the ✕ in its header — closes it.
 - Drag the header to move it; the position is remembered per language (`navaid.inspPos.<lang>`).
+- **Resize** from the bottom-right corner (desktop). The size is remembered **per kind of panel**
+  — waypoint, leg, airfield, VOR, bubble, airspace… — so a two-row bubble does not open in the
+  panel an airfield was stretched to. A kind you have never resized fits its content, at the
+  width you last used (`navaid.inspSize`).
 
 With no route on the map, clicking a chart point (nav waypoint, airfield, VOR) **inspects** it. On a first run, while the "click to start a route" hint is still up, that first click starts the route instead — see [Route and Legs](Route-and-Legs).
 
@@ -39,6 +43,7 @@ With no route on the map, clicking a chart point (nav waypoint, airfield, VOR) *
 | **Safe altitude (ft)** | Only with **Terrain vs altitude** on (Extra layers) and terrain data loaded: `ceil((highest terrain along the leg + msaBufferFt) / 100) × 100`, shown red if the planned altitude is below it. The map shading beside it uses the VFR clearance instead — see [Terrain vs altitude](Extra-Layers#terrain-vs-altitude) |
 | **↻ Reset marker position** | Returns the leg's labels to their default offsets |
 | **＋ Add identification point** | Anchors a reporting-point oval to this leg |
+| **NOTAMs** | The NOTAMs in force that cross this leg, by the same route test the plan uses. Each is a card with its number, an *until* time and its text; tap it to open it in the NOTAM list |
 
 > MSA here is a **planning aid built from an SRTM grid**, not a terrain-warning system.
 
@@ -141,6 +146,15 @@ opens a read-only panel:
 Where several areas overlap, the tap offers the smallest first — a sector inside a TMA
 inside a restricted area is usually the one you meant.
 
+## LSA bubble
+
+Tapping a bubble on the Low Alt chart opens its panel. Below its details come the **NOTAMs in force that name the bubble**, found by the same
+matcher that draws them on the chart. When one closes the bubble, the active row says so —
+**Closed — NOTAM C1833/26**, in the NOTAM amber — instead of "Open all day".
+
+**NOTAM cards follow the time slider**, here and on a leg: the panel lists what is in force at
+the time the slider shows, as the NOTAM layer does, and rebuilds as you move it.
+
 ## What the inspector does *not* show
 
 - No free-text note field on a waypoint — notes are separate objects you add to the map (see [Waypoints and Notes](Waypoints-and-Notes)).
@@ -168,7 +182,7 @@ overlap, or on a frequency-change arrow, the *chooser* that would ask which one 
 rather than opening a modal over the chart in flight.
 
 It says so once per tracking session rather than doing nothing, and it is a switch, not a rule:
-**View/Set → "Panel while showing position"** (off). Your choice is remembered and travels with
+**Map → "Panel while showing position"** (off). Your choice is remembered and travels with
 you; a device that has never touched it takes the gist's answer (`featureInspectorWhileTracking`).
 
 Aircraft are the exception either way: a tap on ADS-B traffic opens its panel while tracking,

@@ -12,15 +12,17 @@ The toolbar (top-left, draggable) is grouped into collapsible sections:
 
 | Section | Purpose |
 | --- | --- |
-| **Build** (✏️) | Add waypoint, add note, search, reverse, ~~**Show return path**~~ (off by default), **undo**, clear, fit, **reset all marker positions**, **reset all waypoint names** |
-| **View** (👁) | Base layer, Show Nav-WP / Show Airfields / Show VOR stations + VOR ref / Show/Add Freq Changes, **Show cumulative time**, **Show drift lines**, **Show mandatory reports**, **Force snap**, **magnifier**, legend, Show leg dist, Highlight diff |
-| **Charts** (📋) | **Route templates**, flight plan table (+ CSV export), frequency-defaults table, altitude-pairs table, airport approach charts viewer, **SIGWX charts**, **wind/temp charts**, **NOTAM list**, **📋 LSA bubbles** (Low Alt), **⬇ Download offline maps** (chart layers) |
-| **Export** (📤) | Export / import JSON / GPX / PLN, ✈️ Google Earth, 🔗 share link, **Saved routes** (+ **Google Drive sync**) |
-| **Extra layers** (🗂) | Show SIGMET, **Show NOTAMs** (areas/lines/badges, decoded text, timeline), Show wind effect + Fetch wind, **Show wind field** (live), **Show wind/temp** (PWX, FL030–FL180), **Show SIGWX**, **Show LSA bubbles** (Low Alt) — see [Extra layers](Extra-Layers) |
+| **Edit** | Add waypoint, add note, search, reverse, **undo**, clear, fit, **reset all marker positions**, **reset all waypoint names** |
+| **Map** | Base layer, Show Nav-WP / Show Airfields / Show VOR stations + VOR ref / Show/Add Freq Changes, **Show cumulative time**, **Show drift lines**, **Show mandatory reports**, hotspots, **Force snap**, **magnifier**, Show leg dist, Highlight diff |
+| **Display** | **Light mode (default)**, label transparency, map opacity, waypoint size, leg arrow size, **leg line width**, **drift line width** |
+| **Flight plan** | Opens the flight plan table (+ CSV export) — see [Flight Plan](Flight-Plan) |
+| **Charts** | **Route templates**, flight planning form, airport approach charts viewer, **SIGWX charts**, **wind/temp charts**, **SIGMET** and **AIRMET** lists, route check, **NOTAM list**, **LSA bubbles** (Low Alt), **offline CVFR** |
+| **Extra layers** | **Show NOTAMs** (areas/lines/badges, decoded text, timeline), **Show AIRMETs**, **Show SIGMETs**, wind effect + field, **Show wind/temp** (PWX, FL030–FL180), **Show SIGWX**, **airfield plates** (incl. the **aerodrome chart**), IFR chart, traffic, NavAid pilots, terrain, airspace, **Show LSA bubbles** (Low Alt) — see [Extra layers](Extra-Layers) |
+| **Export/import** | Export / import JSON / GPX / PLN, ✈️ Google Earth, 🔗 share link, **Saved routes** (+ **Google Drive sync**) |
+| **Print** | A3 / A4 page frame + ▭/▯ orientation toggle + Save PNG |
+| **Settings** | Language, default speed, magnetic variation, frequency-defaults table, altitude-pairs table, app version |
 | **Simulator** (✈) | Footer ✈ icon → panel: live aircraft from SimConnect bridge, heading-rotated icon, **Connect / Follow / Center** — see [Simulator Connect](Simulator-Connect) |
-| **GPS** (footer) | ⏺ **Record** / ⏹ Stop, 📍 **Location** — see [GPS track recording](GPS-Track-Recording) |
-| **Display** (👁) | **Light mode (default)**, waypoint name visibility, label transparency, map opacity, waypoint size, leg arrow size, **leg line width**, **drift line width** |
-| **Print** (🖨) | A3 / A4 page frame + ▭/▯ orientation toggle + Save PNG |
+| **GPS** | ⏺ **Record** / ⏹ Stop, 📍 **Location** (on a phone, tabs in the bottom bar) — see [GPS track recording](GPS-Track-Recording) |
 
 The language picker (🌐) sits above the sections; it's a quick toggle, not part of any section.
 
@@ -75,7 +77,7 @@ The selected layer is remembered across reloads. See [Map Layers](Map-Layers) fo
   shows where the point falls, the VOR radial it sits on, and the same **➕ Add to route** every
   chart point has. The whole box is read as one coordinate before the space-separated route
   syntax below, so `N32 30 E035 00` is a place rather than four waypoints.
-- Snap-on-drop and snap-on-drag use both datasets; airfields take priority when both are nearby. **Force snap** toggle (View/Set menu) makes every click snap to the absolute nearest known point regardless of distance.
+- Snap-on-drop and snap-on-drag use both datasets; airfields take priority when both are nearby. **Force snap** toggle (Map menu) makes every click snap to the absolute nearest known point regardless of distance.
 
 ![Floating search overlay](img/04-search.jpg)
 
@@ -98,7 +100,7 @@ Frequency changes use the active `docs/data/<prefix>-route-graph.json`: a
 call-sign catalog plus a per-waypoint list of allowed call signs. Deleted
 callouts survive reload through route-level suppression tracking.
 
-The frequency input is validated to the 118 – 136.975 MHz band, and the **📡 Freq table** button in the Charts section opens a searchable editor for *local* frequency defaults: override any call sign's frequency (persisted in `localStorage`, applied everywhere it is used), reset a single row, or **Restore originals** to clear all overrides.
+The frequency input is validated to the 118 – 136.975 MHz band, and the **📡 Freq table** button in the Settings section opens a searchable editor for *local* frequency defaults: override any call sign's frequency (persisted in `localStorage`, applied everywhere it is used), reset a single row, or **Restore originals** to clear all overrides.
 
 **Frequencies a NOTAM changed** are applied automatically. When the FIR feed carries a NOTAM that states a new tower or clearance frequency in so many words, that frequency becomes the one NavAid offers — in the waypoint's comm-change, the Freq column, the map callouts and the airfield panel alike — and the control is **ringed red**, with the NOTAM id and the published value in its tooltip. Reset returns to the NOTAM frequency, not the superseded one. Nothing is stored: when the NOTAM leaves the feed the frequency goes back to the AIP's on its own. A NOTAM that merely mentions a frequency without stating a new one is never parsed and still raises the ⚠ pointer badge instead.
 
@@ -164,7 +166,7 @@ The **🧭 Templates** button in the Charts section opens a list of ready-made r
 - **Leg arrow size** slider — size of each leg's info marker (heading / altitude / time).
 - **Leg line width** slider — route line thickness.
 - **Drift line width** slider — thickness of the 10° drift reference lines (when **Show drift lines** is on).
-- **Magnetic variation** (View/Set, under the default speed): **Automatic** or **Manual**, on one row. Automatic uses the World Magnetic Model 2025 (NOAA/BGS, computed offline in the app) at the aircraft when a position is live, else the middle of the route, else the map centre — 5°E over Israel, the charts' value; about 10°W in Iceland. The fields show the value in force, in whole degrees, read-only in Automatic; switching to Manual starts from it. Every magnetic number in the app — the data strip, the heading-up button, the dial, the leg and plan headings, the nav log — uses it. Gist defaults: `magVarAuto`, `magneticVariationDeg`.
+- **Magnetic variation** (Settings, under the default speed): **Automatic** or **Manual**, on one row. Automatic uses the World Magnetic Model 2025 (NOAA/BGS, computed offline in the app) at the aircraft when a position is live, else the middle of the route, else the map centre — 5°E over Israel, the charts' value; about 10°W in Iceland. The fields show the value in force, in whole degrees, read-only in Automatic; switching to Manual starts from it. Every magnetic number in the app — the data strip, the heading-up button, the dial, the leg and plan headings, the nav log — uses it. Gist defaults: `magVarAuto`, `magneticVariationDeg`.
 - **Hidden tuning panel** — add `?tune=1` to preview every drawing constant. See [Tuning Panel](Tuning-Panel).
 
 ## Map rotation
@@ -188,7 +190,7 @@ The same grid gives each **leg** inspector an **MSA (ft)** row = `ceil((max terr
 
 ### Satellite preview / expand
 
-A waypoint inspector shows a small satellite thumbnail. Clicking it (or **Expand**) opens a real Leaflet map centred on the point: **drag to pan**, a black-on-white **zoom control** bottom-right (matching the main map), a **layer dropdown** (the same base layers as the View/Set menu), and a **recentre** button (⌖) that snaps back to the waypoint. The four flight-maps.com charts are only selectable up to their tile range; past that zoom they're disabled and the view falls back to Satellite. See [Map Layers](Map-Layers) and [Inspector](Inspector-he).
+A waypoint inspector shows a small satellite thumbnail. Clicking it (or **Expand**) opens a real Leaflet map centred on the point: **drag to pan**, a black-on-white **zoom control** bottom-right (matching the main map), a **layer dropdown** (the same base layers as the Map menu), and a **recentre** button (⌖) that snaps back to the waypoint. The four flight-maps.com charts are only selectable up to their tile range; past that zoom they're disabled and the view falls back to Satellite. See [Map Layers](Map-Layers) and [Inspector](Inspector).
 
 ## Flight plan
 
@@ -316,7 +318,7 @@ See [Inspector](Inspector#airfield-density-altitude).
 
 ## Live traffic (APK)
 
-**View/Set → Traffic** draws the other aeroplanes heard on ADS-B: a top-down aircraft, nose
+**Extra layers → Traffic** draws the other aeroplanes heard on ADS-B: a top-down aircraft, nose
 along its track, with callsign and flight level beside it, and the full read-out on a tap.
 It exists in the Android app only — the public feeds refuse browser requests — so in a
 browser the switch is shown dimmed with the reason. See

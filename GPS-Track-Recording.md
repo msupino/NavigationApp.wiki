@@ -129,7 +129,7 @@ repeats only when that course has genuinely moved.
 
 ### Speaking them out loud
 
-**View/Set → 🔊 Speak alerts** reads the alerts aloud. Off by default — it talks
+The **Voice alerts** speaker in the map's control column ([The map](The-Map#the-control-column-bottom-right)) reads the alerts aloud. Off by default — it talks
 in the cockpit, so it is opt-in.
 
 In the [Android app](Offline-and-PWA#mobile-app-android-apk) this uses the device's
@@ -233,7 +233,7 @@ See [Follow me](Follow-Me).
 
 ## Traffic around you (ADS-B)
 
-**View/Set → Traffic → Show live traffic** draws the other aeroplanes being heard on
+**Extra layers → Traffic → Show live traffic** draws the other aeroplanes being heard on
 ADS-B: a top-down aircraft, nose along its track, with its callsign and altitude in
 hundreds of feet beside it. Tap one for the [Inspector](Inspector) — altitude, ground
 speed, track, aircraft type, squawk and position.

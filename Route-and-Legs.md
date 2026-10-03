@@ -33,6 +33,13 @@ Neither will be spliced in, even when it is the shortest way round — and neith
 
 Corridors the data marks as closed or time-gated are avoided when an open alternative exists, and used with a warning when none does — a hint never makes a published route unfileable.
 
+**Low Alt routes carry the chart's route types.** 55 of the 87 LSA legs are classified by their
+colour on the chart: **weekday** (green, 15), **weekend — Fri/Sat** (brown, 17) and **special**
+(magenta, 23). A weekday plan is not routed through a weekend leg; when there is no other way,
+the planner falls back to the full network and warns. The chart's dashed *by controller approval
+only* legs (5) are never filled in for you, like the ATC-approval corridors above. The other 32
+legs are not legible on the chart and carry no type.
+
 
 ## What NavAid computes per leg
 
@@ -40,7 +47,7 @@ Corridors the data marks as closed or time-gated are avoided when an open altern
 | --- | --- |
 | **Distance** | Great-circle, in nautical miles |
 | **True course** | Degrees from true north |
-| **Magnetic course** | True course corrected by the magnetic variation in force — automatic from the World Magnetic Model (5°E over Israel) or the manual value (View/Set) |
+| **Magnetic course** | True course corrected by the magnetic variation in force — automatic from the World Magnetic Model (5°E over Israel) or the manual value (Settings) |
 | **ETE** | **distance ÷ speed** — nothing else |
 | **Fuel** | ETE × gallons-per-hour (see [Fuel](Fuel-Calculator)) |
 
@@ -71,7 +78,7 @@ A leg with **no altitude** is flown level for timing, and drawn dashed on the pr
 - **Leg kite** — heading / time / altitude, per leg.
 - **Cumulative kite** — running time. Its tip points at the waypoint it counts to, and its default offset clears that waypoint's circle. A leg inside the departure field's CTR draws no cumulative kite: it is flown on the field's procedure, not the route's stopwatch.
 - **Minute ticks** along the leg, from the planned speed.
-- **Drift lines** and **distance badges** are toggles in View/Set.
+- **Drift lines** and **distance badges** are toggles in the Map menu.
 
 ## Turning point
 
@@ -120,7 +127,7 @@ rather than two:
 
 On an out-and-back sortie both directions draw their own kites, and near the far end they
 land on top of each other — readable on screen where you can zoom, unusable on a printed
-map. **🧭 Route direction** (View/Set) draws one direction at a time: both, outbound only, or
+map. **🧭 Route direction** (Map) draws one direction at a time: both, outbound only, or
 return only. Only the kites and their cumulative arrows are filtered; the route line,
 distance badges and drift lines always stay, so the printed track is whole.
 

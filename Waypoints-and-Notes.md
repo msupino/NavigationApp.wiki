@@ -25,7 +25,7 @@ towards it). A dataset entry may carry its own `hotspot: true` / `hotspot: false
 always wins — including `false`, so a point that measures as a junction but does not behave
 like one can be turned off.
 
-**Show hotspots** sits in **View/Set → Safety**, beside mandatory reporting points and
+**Show hotspots** sits in **Map → Safety**, beside mandatory reporting points and
 snap-to-nearest — a hotspot marks where a route puts you somewhere you would rather not be,
 which is a hazard, not route information. It turns the highlighting off and on without
 touching any waypoint's own setting (`navaid.showHotspots`). It is currently **off by

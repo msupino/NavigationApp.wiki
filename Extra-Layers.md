@@ -12,23 +12,41 @@ Every layer is a uniform card: a **Show …** toggle on top, its controls
 them. The cards render flat in dark mode and bordered in light, matching every
 other toolbar menu.
 
-> All map-layer toggles read consistently: **Show NOTAMs**, **Show AIRMETs**,
-> **Show wind effect**, **Show wind field**, **Show wind/temp**, **Show SIGWX**. (SIGMET is a
-> list button in **Charts**, not a map toggle.)
+> All map-layer toggles read consistently: **Show NOTAMs**, **Show AIRMETs**, **Show SIGMETs**,
+> **Show wind effect**, **Show wind field**, **Show wind/temp**, **Show SIGWX**.
 
 ![Extra layers menu](img/07-extra-layers.jpg)
 
 ## SIGMET
 
-A **⚠ SIGMET** button appears in the **Charts** section whenever an international SIGMET is
-active for the Israel region (turbulence, icing, mountain wave, volcanic ash, dust, tropical
-cyclone, thunderstorm). It is hidden when there are none — most days. Pressing it opens a
-modal listing each active SIGMET's decoded text. This is a **list, not a map overlay**: the
-areas are read in the dialog, not drawn on the chart. (Israeli **AIRMETs** — a different product, issued by the IMS and drawn on the map — are the [AIRMET layer](#airmet) below.)
+International SIGMETs (turbulence, icing, mountain wave, volcanic ash, dust, tropical cyclone,
+thunderstorm) for the Tel Aviv FIR and its neighbours: Nicosia, Beirut, Damascus, Amman, Cairo
+and Ankara. Most days there are none, and both the map toggle and the list button stay hidden.
 
+- **On the map** — toggle **Show SIGMETs** (next to Show AIRMETs) to draw every active SIGMET
+  that has a usable area. Off by default (`defaultShowSigmet`; your choice is
+  `navaid.showSigmet`, synced). **Tap an area** to open that SIGMET's card; the area flashes.
+- **The list** — a **⚠ SIGMET** button in **Charts**. It is built exactly like the
+  [NOTAM list](#notams): the title with the count, one **Raw / Decoded** switch for the whole
+  list, the **Updated** line (when the feed was fetched), and a card per warning. The card's
+  header reads `SIGMET 8 · LTAA · 03 14:25Z → 03 18:25Z`; below it the decoded headline
+  ("Embedded thunderstorms — observed") and one line with the rest: levels, area, movement,
+  change, FIR. **Click a card** with an area to close the list, turn the layer on and frame the
+  area on the map.
+- **Decoded** — the raw ICAO text is read into plain language in the UI's language (English or
+  Hebrew): validity, FIR, the hazard (qualifier and phenomenon), observed or forecast, the area
+  (inside the drawn polygon, one side of a line, or the whole FIR), levels, movement, change,
+  and cancellations. **Raw** shows the original text instead, one view at a time.
+- **The FIR name is not the place.** A SIGMET names the FIR that issued it: *LTAA ANKARA FIR*
+  covers almost all of Turkey, so an "Ankara" SIGMET can sit over Van or Batman. Read where it
+  is from its area, not its name. The same holds for *LLLL TEL AVIV FIR* over the Negev.
 - **Source:** NOAA Aviation Weather Center, refreshed ~every 20 min by
   `aviation-data.yml` to the `sigmet-data` branch. The app also re-fetches it every
-  ~10 min in-session, so a new or expired SIGMET updates without a page reload.
+  ~10 min in-session, so a new or expired SIGMET updates without a page reload. A warning
+  whose corner is mistyped in the feed (a live one gave E00356 for E03556, in the Atlantic) is
+  listed but not drawn or framed.
+
+(Israeli **AIRMETs** — a different product, issued by the IMS — are the [AIRMET layer](#airmet) below.)
 
 ## AIRMET
 
@@ -41,10 +59,12 @@ straight from the IMS.
   labelled with its hazard (e.g. `MT OBSC`), in one tunable colour (`airmetColor`). The
   toggle appears only while at least one AIRMET is active — most days there are none.
 - **Reading the text** — the hazard label is only the headline. For the validity (in Zulu),
-  the exact phenomenon and the movement (`STNR`, `WKN`, …), open the decoded text: a
-  **⚠ AIRMET** button in the **Charts** section, which appears while one is active, or a
-  **tap on the area** on the map. Both open a list of every active AIRMET's hazard, validity
-  and raw ICAO line.
+  the exact phenomenon and the movement (`STNR`, `WKN`, …), open the card: the **⚠ AIRMET**
+  button in **Charts** lists every active AIRMET, and a **tap on an area** opens just the ones
+  at that spot, flashing the area. The list is the same as the [SIGMET](#sigmet) list: a
+  **Raw / Decoded** switch, the **Updated** line, a card per warning (`AIRMET 23 · LLLL ·
+  02 19:00Z → 02 23:00Z`, then "Mountains obscured — forecast" and the rest), and a click on
+  a card frames it on the map.
 - **Source** — `ims.gov.il/he/aviation_data`. A browser cannot read the IMS cross-origin, so
   a scheduled Action (`aviation-data.yml`) fetches it, parses the phenomenon, the polygon
   (the `WI …` coordinates) and the UTC validity out of the raw ICAO text, and publishes
@@ -84,7 +104,9 @@ Toggle **Show NOTAMs** to overlay active NOTAMs for the Israel FIR (LLLL).
   inside each band. A **Sort** dropdown offers NOTAM number, start time and end time instead.
   Airfield names are shown beside the codes, the list includes NOTAMs that have not started
   yet, and the sheet remembers the size you drag it to (`navaid.notamModalSize`, device-local).
-  An airfield's own NOTAMs open the same sheet, filtered.
+  An airfield's own NOTAMs open the same sheet, filtered. Drag the sheet by its title to move
+  it; it opens again where you left it (`navaid.notamListPos`, per language). The SIGMET and
+  AIRMET lists move the same way.
 - **New since you last looked** — the list is identical every time it opens, which makes
   "what changed?" a re-read of the whole thing. Every NOTAM this device has already been
   shown is remembered, so anything else is badged **NEW** and counted in the title —
@@ -260,12 +282,19 @@ hidden. The toggle defaults **on** and its state is remembered.
   of the bubbles (weekend ones tagged); **click a row to zoom to that bubble**,
   which flashes amber briefly so you can spot it.
 
+- **Activity sites** — drawn with the bubbles (same toggle): 6 **parachute drop zones**
+  (Rosh Pina, Akko, Ramat David, Habonim, Masada, Teyman) and 24 **hang-glider / paraglider
+  launch** points, read off the LSA chart's legend. Hidden below zoom 9 (`activityMinZoom`).
+- **Legend** — on Low Alt the map legend adds the chart's own rows: frequency change, bubble
+  every day, bubble weekends only, parachute drop zone, hang-glider / paraglider launch.
+
 The bubble data comes from `data/lsa-areas.json`.
 
 ## Choosing which airfields show ("Show plates for")
 
-The five airfield-plate overlays below (circuit / training / CVFR / helicopter /
-comm-failure) share one **Plate opacity** slider and a **Show plates for**
+The airfield-plate overlays below (circuit / training / CVFR / helicopter /
+comm-failure / aerodrome chart) are one **Show airfield charts** toggle with a **Which chart**
+picker — one type at a time — and share one **Plate opacity** slider and a **Show plates for**
 picker at the top of the *Airfield plates* group. Because two nearby fields'
 full-page plates can overlap (e.g. LLKS and LLIB), the picker limits which
 airfields' plates are drawn:
@@ -275,7 +304,7 @@ airfields' plates are drawn:
   on your current route; updates live as you edit the route.
 - **A single airfield** — show only that field's plates.
 
-The choice applies across all five overlays and is remembered
+The choice applies across all the plate types and is remembered
 (`navaid.plateAirfield`).
 
 ## Circuit overlays
@@ -349,6 +378,23 @@ after a radio failure. Own **opacity** slider (default **60 %**, ↻ reset).
 
 Images live in `docs/commfail-img/`; bounds are the `commfail_overlay` field in
 `data/airfields.json`.
+
+## Aerodrome chart
+
+Pick **Aerodrome chart** (תרשים שדה) under **Which chart** to lay the AIP Annex A aerodrome
+chart on the map: runways, taxiways, aprons, holding points and the field's own notes.
+
+- **Coverage (11)** — LLAR, LLBS, LLEY, LLFK, LLHA, LLHZ, LLIB, LLKZ, LLMZ, LLRS, LLER.
+  LLBG and LLMG are left out: their charts could not be placed reliably.
+- **Placed on the airport the VFR chart draws** — the CVFR and Low Alt charts draw an airport
+  as a runway symbol larger than the real runway, and often 100–300 m from it. Each aerodrome
+  chart is scaled, moved and turned so its runway lands on that symbol, so it reads against the
+  chart you fly. Over Satellite or OpenStreetMap it is therefore larger than the real runway.
+- **Readable from about zoom 15.**
+
+Images live in `docs/adc-img/`; corners are the `adc_overlay` field in `data/airfields.json`,
+built by `scripts/georef-adc.py` and refitted to the chart symbol by
+`scripts/adc-vfr-capture.js` + `scripts/adc-fit-vfr.py`. `defaultShowAdc` / `navaid.showAdc`.
 
 ## Helicopter routes
 
@@ -461,7 +507,7 @@ Tunables: `defaultShowAirspace`, `airspaceProhibitedColor`, `airspaceRestrictedC
 
 Every overlay the map draws — a circuit, a CVFR sheet, an instrument chart, the ATS
 plate — carries a small **✕** at its top-left corner. It turns that layer off from the
-chart itself, without going back to View/Set to find which of several tick-boxes put it
+chart itself, without going back to the menu to find which of several tick-boxes put it
 there. It hides the whole family, not the one sheet: that is what "put this away" means
 when you are looking at it.
 

@@ -86,7 +86,7 @@ Filled in for you:
 | Date and estimated departure | carried over from the dialog |
 | Final landing time | your departure time plus the route's total |
 | כללי טיסה | `VFR` |
-| מהירות בקשר IAS | the **Default speed** under View/Set |
+| מהירות בקשר IAS | the **Default speed** under Settings |
 | פירוט הנתיבים — one row per point | the route: WGS-84 position, planned altitude, estimated time |
 
 The route rows are the part that is tedious to copy by hand.

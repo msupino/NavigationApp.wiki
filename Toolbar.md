@@ -2,7 +2,7 @@
 
 # Toolbar
 
-The toolbar sits at the top-left of the map. Drag it by the **⋯** handle, collapse it with the hamburger toggle, switch language with the 🌐 selector. Each control persists its state to `localStorage` (see [LocalStorage Schema](LocalStorage-Schema)).
+The toolbar sits at the top-left of the map. Drag it by the **⋯** handle and collapse it with the hamburger toggle. The language picker is in **Settings**. Each control persists its state to `localStorage` (see [LocalStorage Schema](LocalStorage-Schema)).
 
 ![The toolbar collapsed to its hamburger on a phone](img/07-toolbar-collapsed.jpg)
 
@@ -10,15 +10,21 @@ The toolbar sits at the top-left of the map. Drag it by the **⋯** handle, coll
 
 Sections collapse to a single header row when closed; opening one closes the others (accordion). Each section's open / closed state survives a reload under `navaid.sec.<name>`.
 
-| Order | Section | Contents |
-|---|---|---|
-| 1 | **Edit** (✏️) | Add waypoint, Add note, Find, Reverse route, Undo, Clear map, Fit to screen, Reset all marker positions, Reset all waypoint names, Clear local store |
-| 2 | **View/Set** (👁) | Base layer + overlay toggles (nav-WP, airfields, VOR + VOR ref, waypoint names, cumulative time, drift lines, freq changes, route direction, mid-leg distance, highlight diff, keep kites inside leg, MSA, mandatory reports, snap to nearest), magnifier |
-| 3 | **Display** (👁) | Light mode (default) + sliders: label opacity, map opacity, waypoint size, leg arrow size, leg line width, drift line width |
-| 4 | **Charts** (📋) | Templates, Flight plan, Freq table, Alt pairs, Airport charts, 🌐 SIGWX charts, 🌬 Wind/temp charts, ⚠ SIGMET, ⚠ AIRMET, 📋 NOTAM list, 📋 LSA bubbles (Low Alt only), ⬇ Download / 🗑 Delete offline maps (chart layers only) |
-| 5 | **Extra layers** (🗂) | Show NOTAMs (+ timeline), Show AIRMETs, Show wind effect + Fetch wind, Show wind field, Show wind/temp (PWX), Show SIGWX, Show LSA bubbles (Low Alt only) — see [Extra layers](Extra-Layers) |
-| 6 | **Export/import** (📤) | Export (JSON / GPX / PLN / FDR), Import (JSON / GPX / PLN), Saved routes (+ Sync with Google Drive), Share link, Open in Google Earth |
-| 7 | **Print** (🖨) | A3 / A4 page frame, Landscape / Portrait toggle, Save PNG |
+Each header is a full-height row (52 px on a phone): a drawn icon, the title, a one-line hint of what is inside, and a chevron. Every entry inside a section has its icon in a fixed column, so the labels line up. The menus, the bottom bar and the map buttons share one icon set; the menus no longer use emoji.
+
+| Order | Section | Hint | Contents |
+|---|---|---|---|
+| 1 | **Edit** | Add · undo · clear | Add waypoint, Add note, Find, Reverse route, Undo, Clear map, Fit to screen, Reset all marker positions, Reset all waypoint names, Clear local store |
+| 2 | **Map** | Chart, overlays, route info | Base layer + overlay toggles (nav-WP, airfields, VOR + VOR ref, freq changes, waypoint names, cumulative time, drift lines, route direction, mid-leg distance, highlight diff, keep kites inside leg, hotspots, mandatory reports, snap to nearest), magnifier |
+| 3 | **Display** | Labels, kites, opacity | Light mode (default) + sliders: label opacity, map opacity, waypoint size, leg arrow size, leg line width, drift line width |
+| 4 | **Flight plan** | — | One button: opens the [Flight Plan](Flight-Plan) |
+| 5 | **Charts** | Plates, routes, weather | Templates, Flight planning form, Airport charts, SIGWX charts, Wind/temp charts, SIGMET, AIRMET, Route check, NOTAM list, LSA bubbles (Low Alt only), Offline CVFR |
+| 6 | **Extra layers** | Weather, NOTAM, airspace | Show NOTAMs / AIRMETs / SIGMETs (+ time slider), wind, weather charts, airfield plates, IFR chart, traffic, NavAid pilots, terrain, airspace, LSA bubbles — see [Extra layers](Extra-Layers) |
+| 7 | **Export/import** | Files, share link | Export (JSON / GPX / PLN / FDR), Import (JSON / GPX / PLN), Saved routes (+ Sync with Google Drive), Share link, Open in Google Earth |
+| 8 | **Print** | Page, PNG, plan card | A3 / A4 page frame, Landscape / Portrait toggle, Save PNG |
+| 9 | **Settings** | Speed, variation, language, tables | Language, Default speed, Magnetic variation, then Freq table and Alt pairs, and the app version |
+
+**Map** and **Settings** used to be one section, *View/Set*. Settings now holds what you set once: the language, the default speed and the magnetic variation, followed by the two reference tables.
 
 The **Simulator** is a small ✈ icon in the toolbar footer (next to Terms /
 Privacy) that opens the [Simulator](Simulator-Connect) panel.
@@ -65,13 +71,11 @@ compact — icon, dot and count, with words from 1440 px wide.
 | **↺ Reset all waypoint names** | Sets each name to its nearest reference point, or clears it when off-grid. |
 | **🗑 Clear local store** (danger) | Wipes all NavAid data on this device — saved routes, the current route, and settings — after confirmation, then reloads clean. |
 
-## View/Set
+## Map
 
 | Control | What it does |
 |---|---|
 | **Layer** | Base map: CVFR / Navigation / Low Alt / Satellite / OpenStreetMap (Helicopters exists but is switched off on the live site — see [Map Layers](Map-Layers)). Persists to `navaid.layer`. See [Map Layers](Map-Layers). |
-| **Default speed (kt)** | Seed speed for a leg with no earlier leg to copy from — set it once for your aircraft. Drives the `defaultLegSpeedKt` tuning key and outranks the remote config, so it survives a reload. Accepts 20–400; anything else snaps back to the value in force. Persists to `navaid.defaultSpeed`. **↻** beside it returns to the default — the gist's speed if it sets one, else the built-in — and moves the legs that follow it; dimmed when the default is already in force. |
-| **Magnetic variation** | **Automatic** (World Magnetic Model at the aircraft / route / map centre, offline) or **Manual** (whole degrees, E or W, read as a chart writes it: `5 E`). The fields always show the value in force — read-only in Automatic, with where it was taken in the tooltip. Persists to `navaid.magVarAuto` / `navaid.magVarManual`; outranks the gist. |
 | **Show Waypoint Names** | Toggles waypoint name labels (off = empty circle). The `⟳` button rotates the labels around the waypoint. |
 | **Show / Pin Navigation Waypoints** | Overlays the 170 active Israeli VFR reporting points. |
 | **Show / Pin Airfields** | Overlays the 27 published Israeli airfields. |
@@ -112,17 +116,29 @@ compact — icon, dot and count, with words from 1440 px wide.
 |---|---|
 | **🧭 Templates** | Opens the route-templates picker: choose a ready-made route, set a cruise speed, **Build route** (replaces the current route after confirmation). |
 | **📋 Flight plan** | Opens the flight-plan modal: per-leg distance, heading, time, fuel, optional Radial/DME; aircraft inputs (Gallons per Hour, Taxi/T.O. gal). Toggles the return route, exports CSV, prints. See [Flight Plan](Flight-Plan). |
-| **📡 Freq table** | Searchable editor for local frequency defaults — override any call sign's frequency, reset a row, or restore originals. See [Frequency Changes](Frequency-Changes). |
-| **🧭 Alt pairs** | Searchable table of the learned CVFR altitude pairs; Copy JSON to clipboard. |
+| **📐 Flight planning form** | The paper flight-planning form, filled from the route. Like the flight plan, it needs legs: with none it says "No legs yet — drop at least two waypoints first" and opens nothing. See [Planning Form](Planning-Form). |
 | **🗺️ Airport charts** | Charts modal: accordion of airfields, each expands to plates grouped by category (Approach / SID / STAR / Ground / VFR / Other). Click a plate to open the in-app PDF viewer. |
 | **🌐 SIGWX charts** | In-app viewer for the IMS significant-weather chart by valid time. |
 | **🌬 Wind/temp charts** | In-app viewer for the IMS PWX wind/temp chart by flight level + valid time. |
-| **⚠ SIGMET** | Decoded list of active international SIGMETs for the Israel region (NOAA). Appears only when one is active. |
-| **⚠ AIRMET** | Decoded list of active IMS AIRMETs for the Tel Aviv FIR — hazard, Zulu validity and raw text. Appears only when one is active; tapping an AIRMET area on the map opens the same list. See [Extra layers](Extra-Layers#airmet). |
+| **⚠ SIGMET** | List of active international SIGMETs for this FIR and its neighbours (NOAA). Built like the NOTAM list: a **Raw / Decoded** switch, an **Updated** line and one card per warning. Appears only when one is active. See [Extra layers](Extra-Layers#sigmet). |
+| **⚠ AIRMET** | List of active IMS AIRMETs for the Tel Aviv FIR, built the same way. Appears only when one is active; tapping an AIRMET area on the map opens it. See [Extra layers](Extra-Layers#airmet). |
 | **📋 NOTAM list** | Full active-NOTAM text list (decoded, with a Raw toggle). Appears once NOTAM data loads. |
+
+The NOTAM, SIGMET and AIRMET lists move by their title bar and open again where you left them (remembered per language). The NOTAM list also resizes from its bottom-right corner. Clicking a card with an area closes the list, turns its map layer on and frames the area.
 | **📋 LSA bubbles** | Lists the LSA airspace bubbles; click one to zoom to it. Only shown on the **Low Alt** layer while **Show LSA bubbles** is on. See [Extra layers](Extra-Layers#lsa-bubbles-low-alt-layer). |
 | **Offline CVFR** | Shows checking/progress/ready status and opens the offline sheet. Downloads only missing CVFR tiles (default zooms 7–13), prioritizing the route. Other base layers are online-only. See [Offline and PWA](Offline-and-PWA). |
 | **Route check** | Checks visible route legs for airspace, NOTAM and weather findings, with expandable categories and nearby weather reports. See [Route check](Route-Check). |
+
+## Settings
+
+| Control | What it does |
+|---|---|
+| **Language** | English / עברית. Also offered at first start (the terms screen), so a pilot who reads neither menu can still switch. |
+| **Default speed (kt)** | Seed speed for a leg with no earlier leg to copy from — set it once for your aircraft. Drives the `defaultLegSpeedKt` tuning key and outranks the remote config, so it survives a reload. Accepts 20–400; anything else snaps back to the value in force. Persists to `navaid.defaultSpeed`. **↻** beside it returns to the default — the gist's speed if it sets one, else the built-in — and moves the legs that follow it; dimmed when the default is already in force. |
+| **Magnetic variation** | **Automatic** (World Magnetic Model at the aircraft / route / map centre, offline) or **Manual** (whole degrees, E or W, read as a chart writes it: `5 E`). The fields always show the value in force — read-only in Automatic, with where it was taken in the tooltip. Persists to `navaid.magVarAuto` / `navaid.magVarManual`; outranks the gist. |
+| **📡 Freq table** | Searchable editor for local frequency defaults — override any call sign's frequency, reset a row, or restore originals. See [Frequency Changes](Frequency-Changes). |
+| **🧭 Alt pairs** | Searchable table of the learned CVFR altitude pairs; Copy JSON to clipboard. |
+| **App version** | The installed version, and in the APK an update button when a newer one is ready. |
 
 ## Export/import
 
@@ -140,13 +156,15 @@ Planning aids, layered on the map. Full detail in [Extra layers](Extra-Layers).
 
 | Control | What it does |
 |---|---|
-| **Show AIRMETs** | Overlays active IMS AIRMET hazard areas (Tel Aviv FIR: mountain obscuration, IFR, surface wind) as dotted polygons labelled by hazard. Appears only when one is active. Source: ims.gov.il. *(SIGMET is a decoded-list button in **Charts**, not a map toggle.)* |
+| **Show AIRMETs** | Overlays active IMS AIRMET hazard areas (Tel Aviv FIR: mountain obscuration, IFR, surface wind) as dotted polygons labelled by hazard. Appears only when one is active. Tap an area to read it. Source: ims.gov.il. |
+| **Show SIGMETs** | Draws every active SIGMET with a usable area (this FIR and its neighbours). Tap an area to read it. Off by default (`defaultShowSigmet`). Source: NOAA. |
 | **Show NOTAMs** | Overlays active Israel-FIR NOTAMs (areas / lines / airport badges); click to read (decoded, with Raw toggle). Timeline slider scrubs by time; full list in **Charts**. Source: IAA Mobile AeroInfo. |
 | **Show wind effect** | Per-leg wind arrows, route-wide wind readout, wind-triangle row in the leg inspector. Default route wind is calm (`000/0`, tunable). |
 | **Fetch wind** | Pulls forecast winds aloft and sets a per-leg wind (midpoint + altitude). |
 | **Show wind field** | Animated live winds-aloft field (~3000 ft) with altitude / time / opacity. |
 | **Show wind/temp** | Overlays the IMS PWX chart — all flight levels (FL030–FL180, default FL030), valid time auto-set to nearest now, opacity slider. |
 | **Show SIGWX** | Overlays the IMS low-level significant-weather chart (map panel + table + header), base layer shows through in dark mode. |
+| **Airfield plates** | **Show airfield charts**, then **Which chart**: circuits, training areas, CVFR entry/exit, helicopter entry/exit, comm-failure joining, or **Aerodrome chart** (תרשים שדה, 11 airfields). One type at a time, with a shared opacity. See [Extra layers](Extra-Layers#aerodrome-chart). |
 | **Show LSA bubbles** | Overlays LSA airspace areas (bubbles) on the map. **Low Alt layer only** (hidden on other layers). Weekend / always types with distinct legend colours; the **📋 LSA bubbles** list (Charts section) zooms to any bubble. See [Extra layers](Extra-Layers#lsa-bubbles-low-alt-layer). |
 
 ## Simulator (footer ✈ icon)
@@ -175,7 +193,7 @@ Opened from the small plane icon in the toolbar footer — a vertical panel:
 
 ## Footer
 
-App version (commit short SHA appended at deploy time), **GitHub** link, **Wiki** link, **Issues / Requests** link, and a **Shortcuts** button (or the **?** key) that opens the keyboard-shortcuts cheat-sheet. The 🌐 language picker sits above the sections.
+App version (commit short SHA appended at deploy time), **GitHub** link, **Wiki** link, **Issues / Requests** link, and a **Shortcuts** button (or the **?** key) that opens the keyboard-shortcuts cheat-sheet. The language picker is in **Settings**.
 
 The footer also holds the **GPS** controls and the Simulator ✈ icon:
 

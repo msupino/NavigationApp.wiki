@@ -6,7 +6,8 @@ The wind-triangle sheet: calibrated airspeed in, compass heading out, one row pe
 the document an Israeli CVFR written exercise asks for, and the one a pilot works a real departure
 out on.
 
-Open it with **📐 Flight planning form** in the **Charts** menu.
+Open it with **📐 Flight planning form** in the **Charts** menu. Like the flight plan it needs a
+route: with no legs it says *No legs yet — drop at least two waypoints first* and opens nothing.
 
 ![The flight planning form](img/15-planning-form.jpg)
 

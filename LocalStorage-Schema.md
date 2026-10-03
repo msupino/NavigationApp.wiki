@@ -55,6 +55,12 @@ human-readable map; the complete enforceable registry is
   followed (up to 32), so a link with the verify key stripped out cannot downgrade a viewer
   that was already checking signatures. Never synced, for the same reason as the session below.
 - `navaid.notamModalSize` — the size the NOTAM sheet was dragged to. Device-local geometry.
+- `navaid.notamListPos`, `navaid.sigmetListPos`, `navaid.airmetListPos` (each `.en` / `.he`) —
+  where the NOTAM, SIGMET and AIRMET lists were dragged to. Device-local, like every `*Pos`.
+- `navaid.inspSize` — the inspector's size **per kind of panel** (waypoint, leg, airfield, bubble…).
+  Device-local.
+- `navaid.showSigmet`, `navaid.showAdc` — the SIGMET map layer and the aerodrome-chart plate type.
+  Synced with the other `navaid.show*` keys.
 - `navaid.notamSeen` — NOTAM ids this device has already been shown, with the time each was first seen, so the list can badge what is **new**. Marked on closing the sheet; entries older than `notamSeenDays` (90) are dropped. Device-local: it records what this pilot has read.
 - `navaid.routeLibraryFilter` — which half of the saved-route library is on screen
   (`all` / `route` / `gps`). A view choice made on this device while looking for something,

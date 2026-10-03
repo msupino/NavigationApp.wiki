@@ -4,8 +4,9 @@
 
 A narrow screen gets a different set of furniture from a desktop one. The chart is the thing
 being read, the two actions a pilot reaches for in the air are Record and Location, and a
-phone has one screen — so the layout is a **data strip** along the top, a **deck** of six
-targets along the bottom, and one **sheet** for everything else.
+phone has one screen — so the layout is a **data strip** along the top, a **deck** of five
+tabs along the bottom, and one **sheet** for everything else. **Comm fail**, the emergency
+action, sits apart from the tabs: a red button in the strip.
 
 It is on by default on narrow screens and on touch devices. `?deck=0` in the address brings
 back the floating menu card (which is also what a desktop gets), and the gist can withdraw it
@@ -24,6 +25,11 @@ time and the look-ahead hour.
   subscale setting, then the point count, then the elapsed clock. Speed, altitude and heading
   are the instrument and never go; the **flight name** gives way instead, because a shortened
   name still names the flight.
+- **Comm fail** is a red button at the strip's edge, always in view and lit while it is on.
+  Beside it is a quick **language switch** (English ⇄ עברית). While your position is live the
+  language switch steps aside so the readout keeps its line; **Settings** still has the picker.
+- The readout is measured against its own line, so a part that does not fit is dropped, never
+  drawn under the buttons.
 - In Hebrew each piece keeps its own direction. `+2ש 09:00Z` and `07:22Z` in one run reorder
   into nonsense; in their own isolates they read as written.
 
@@ -36,12 +42,33 @@ time and the look-ahead hour.
 | 📋 **Plan** | The flight plan. Pressing it again closes it, and opening it puts the menu away |
 | ⏺ **Record** | Starts and stops the track recording |
 | 📍 **Location** | Shows and hides your position |
-| 📵 **Comm fail** | Routes to the nearest field with a published comm-failure procedure and shows the squawk, the tower's phone and the light signals. Pressing it again ends it. See [Comm failure](Comm-Failure) |
+
+**Comm fail** is not a tab: it is the red button in the strip. It routes to the nearest field
+with a published comm-failure procedure and shows the squawk, the tower's phone and the light
+signals; pressing it again ends it. See [Comm failure](Comm-Failure).
 
 Record, Location and Comm fail **light while they are running**, not when they were last tapped: the
 whole cell takes a tinted ground and a bar along its top edge, and the pin pulses while a fix
 is coming in. Each keeps the colour it has elsewhere in the app — Record red, Location the
 green of a live fix.
+
+## The edit column
+
+Top left, below the strip: **Add waypoint**, **Add note**, **Undo** and **Clear map**, in the
+Edit menu's order, as round dark-glass buttons like the in-flight column on the right.
+
+- Each one presses the menu's own control, so the edit lock, the Clear question and the undo
+  history behave exactly as from the menu.
+- **Add** and **Add note** switch on and off: lit blue while armed, one at a time. While the
+  route is locked they dim rather than disappear.
+- **Undo** is dim when there is nothing to undo; **Undo** and **Clear map** act once.
+
+## Questions and messages
+
+- A question the app asks (Clear map?, Save over it?, a name to type) opens **in the middle of
+  the screen**, in the app's own theme and language — never the browser's dialog.
+- Messages (toasts) stack at the **bottom, above the deck**, newest lowest. Each has its own
+  line; the same message again refreshes rather than repeats; at most three show.
 
 ## The sheet
 

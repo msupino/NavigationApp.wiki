@@ -87,7 +87,14 @@ Switching the base chart also swaps the **data** behind the overlays (nav waypoi
 
 ## Overlays
 
-Toggled in **View/Set**: nav waypoints, airfields, VOR stations, waypoint names, cumulative time, drift lines, frequency changes, leg distance, highlight speed/altitude changes, keep kites inside the leg, mandatory reporting points, snap-to-nearest. Weather, NOTAMs and [Terrain vs altitude](Extra-Layers#terrain-vs-altitude) live in **Extra layers**.
+Toggled in **Map**: nav waypoints, airfields, VOR stations, waypoint names, cumulative time, drift lines, frequency changes, leg distance, highlight speed/altitude changes, keep kites inside the leg, mandatory reporting points, snap-to-nearest. Weather, NOTAMs and [Terrain vs altitude](Extra-Layers#terrain-vs-altitude) live in **Extra layers**.
+
+**Chart symbols follow the zoom.** Airfields, reporting points, VOR stations and frequency-change
+callouts can shrink as you zoom out (`symbolScaleSmallest`, between `symbolScaleMinZoom` and
+`symbolScaleFullZoom`), and each kind can be hidden below a zoom of its own (`airfieldMinZoom`,
+`navWpMinZoom`, `vorMinZoom`, `commChangeMinZoom`). What is drawn is what can be tapped: a smaller
+symbol has a smaller tap area, and a hidden one cannot be tapped. The defaults keep every symbol
+full size at every zoom; set them in the gist or the [Tuning Panel](Tuning-Panel).
 
 ## How the route is drawn
 

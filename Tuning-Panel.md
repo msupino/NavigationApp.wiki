@@ -74,6 +74,13 @@ Constants are grouped into collapsible sections. Each control edits one constant
   smoothing; the gentle-turn floor and how clearly a gentle turn must stand out from GPS
   scatter; and whether the phone's gyro helps (`livePredictorGyro`). See
   [GPS track recording](GPS-Track-Recording#the-heading-line).
+- **Chart symbols by zoom** — `symbolScaleSmallest` (1 = always full size; 0.3–1),
+  `symbolScaleMinZoom` (8) and `symbolScaleFullZoom` (11) for the shrink, and the per-layer
+  hide-below zooms `airfieldMinZoom`, `navWpMinZoom`, `vorMinZoom`, `commChangeMinZoom` (0 = never
+  hidden) and `activityMinZoom` (9, LSA drop zones and launch sites). See
+  [The map](The-Map#overlays). Example: `symbolScaleSmallest: 0.5` alone makes zoom 8 readable.
+- **Frequency-change dot** — `commChangeDot` and `commChangeDotColor`: the chart's magenta dot on
+  a frequency-change point.
 - **Colors and fonts** — color pickers and font sizes for the various overlay elements.
 
 Each row offers a **number input** plus a **range slider** (or a color picker / text field / dropdown for non-numeric constants) and a **↻** button to reset that single value to its source default.
