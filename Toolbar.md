@@ -124,7 +124,7 @@ compact — icon, dot and count, with words from 1440 px wide.
 | **⚠ AIRMET** | List of active IMS AIRMETs for the Tel Aviv FIR, built the same way. Appears only when one is active; tapping an AIRMET area on the map opens it. See [Extra layers](Extra-Layers#airmet). |
 | **📋 NOTAM list** | Full active-NOTAM text list (decoded, with a Raw toggle). Appears once NOTAM data loads. |
 
-The NOTAM, SIGMET and AIRMET lists move by their title bar and open again where you left them (remembered per language). The NOTAM list also resizes from its bottom-right corner. Clicking a card with an area closes the list, turns its map layer on and frames the area.
+The NOTAM, SIGMET and AIRMET lists move by their title bar and open again where you left them (remembered per language). All three also resize from their bottom-right corner, and remember that size. Clicking a card with an area closes the list, turns its map layer on and frames the area.
 | **📋 LSA bubbles** | Lists the LSA airspace bubbles; click one to zoom to it. Only shown on the **Low Alt** layer while **Show LSA bubbles** is on. See [Extra layers](Extra-Layers#lsa-bubbles-low-alt-layer). |
 | **Offline CVFR** | Shows checking/progress/ready status and opens the offline sheet. Downloads only missing CVFR tiles (default zooms 7–13), prioritizing the route. Other base layers are online-only. See [Offline and PWA](Offline-and-PWA). |
 | **Route check** | Checks visible route legs for airspace, NOTAM and weather findings, with expandable categories and nearby weather reports. See [Route check](Route-Check). |

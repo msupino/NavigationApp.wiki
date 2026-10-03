@@ -106,7 +106,8 @@ Toggle **Show NOTAMs** to overlay active NOTAMs for the Israel FIR (LLLL).
   yet, and the sheet remembers the size you drag it to (`navaid.notamModalSize`, device-local).
   An airfield's own NOTAMs open the same sheet, filtered. Drag the sheet by its title to move
   it; it opens again where you left it (`navaid.notamListPos`, per language). The SIGMET and
-  AIRMET lists move the same way.
+  AIRMET lists move the same way, and like the NOTAM list resize from their bottom-right corner
+  (`navaid.sigmetListSize` / `navaid.airmetListSize`).
 - **New since you last looked** — the list is identical every time it opens, which makes
   "what changed?" a re-read of the whole thing. Every NOTAM this device has already been
   shown is remembered, so anything else is badged **NEW** and counted in the title —
