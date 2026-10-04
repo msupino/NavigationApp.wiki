@@ -62,6 +62,10 @@ Edit menu's order, as round dark-glass buttons like the in-flight column on the 
 - **Add** and **Add note** switch on and off: lit blue while armed, one at a time. While the
   route is locked they dim rather than disappear.
 - **Undo** is dim when there is nothing to undo; **Undo** and **Clear map** act once.
+- The lit **Add** is the add-mode cue and the way out of it: there is no banner over the chart.
+- **On a desktop too** — under the search card, on its side of the screen: top left in English,
+  top right in Hebrew (opposite the inspector). A window too short for a column next to the map
+  buttons gets the four in a row.
 
 ## Questions and messages
 

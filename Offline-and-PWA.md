@@ -134,7 +134,15 @@ does not start is rolled back. Updates wait until the built-in tiles have been c
 that could not finish, e.g. storage full, stops holding them back). **Menu → App version**
 shows the build and one of *Up to date* (Check again), *Update available · 26 MB* (**Download
 now** — on mobile data too, after asking — with a progress bar), or *Update ready: installs the
-next time NavAid starts*. A new APK is needed only for native changes.
+next time NavAid starts* (**Restart now**). A new APK is needed only for native changes.
+
+**It asks.** Once an update has downloaded, the app asks once per version: *Update ready —
+Restart now / Later*. **Restart now** switches in a couple of seconds and keeps the route and
+settings; **Later** leaves it for the next start. From 1.23, a **new APK** is announced the same
+way, once: *NavAid 1.24 is available — Download / Later*; Download opens its release page, the
+browser downloads it, and Android's installer puts it over the app (its **Open** is the restart).
+Neither question is asked while recording, showing your location or connected to a simulator —
+it waits until that stops.
 
 **Font size.** The phone's font size (Settings → Display) scales all of the app's text by the
 same factor; the Save / My routes buttons stack one per row when their words no longer fit.
