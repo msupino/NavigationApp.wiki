@@ -2,7 +2,14 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-10-03T07:18:04Z -->
+<!-- auto-changelog: last=2026-10-04T07:34:28Z -->
+
+## 2026-10-04 — merged this period _(auto-generated)_
+
+- Aerodrome charts: fit to the airport symbol on the VFR chart ([#2513](https://github.com/msupino/NavigationApp/pull/2513))
+- APK 1.22 (versionCode 22) ([#2515](https://github.com/msupino/NavigationApp/pull/2515))
+- NOTAM, SIGMET and AIRMET lists move by their title ([#2517](https://github.com/msupino/NavigationApp/pull/2517))
+- One shared corner-grip resize; SIGMET/AIRMET lists resizable ([#2519](https://github.com/msupino/NavigationApp/pull/2519))
 
 ## 2026-10-03 — merged this period _(auto-generated)_
 
