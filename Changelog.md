@@ -2,7 +2,17 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-10-04T07:34:28Z -->
+<!-- auto-changelog: last=2026-10-05T07:56:03Z -->
+
+## 2026-10-05 — merged this period _(auto-generated)_
+
+- Edit column everywhere, no mode chip, loop tap without the panel, hazard controls dim on an empty 24 h ([#2520](https://github.com/msupino/NavigationApp/pull/2520))
+- APK: ask to restart onto an update; offer a newer APK ([#2522](https://github.com/msupino/NavigationApp/pull/2522))
+- Five review cycles over 1.22 → 1.23: grip frame, NOTAM list on All, desktop edit column placement ([#2524](https://github.com/msupino/NavigationApp/pull/2524))
+- Edit buttons work in Hebrew; dimmed buttons say why; strip keeps the speed; exit question; GPS glide ([#2526](https://github.com/msupino/NavigationApp/pull/2526))
+- World map: shaded relief background (Natural Earth, offline) ([#2528](https://github.com/msupino/NavigationApp/pull/2528))
+- Measure tool: distance, bearing and time to a point; zoom readout on two lines ([#2530](https://github.com/msupino/NavigationApp/pull/2530))
+- Dial tap in flight steps magnetic 0/90/180/270; world relief full to zoom 8 ([#2531](https://github.com/msupino/NavigationApp/pull/2531))
 
 ## 2026-10-04 — merged this period _(auto-generated)_
 
