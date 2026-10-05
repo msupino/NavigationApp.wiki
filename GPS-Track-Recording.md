@@ -195,7 +195,15 @@ The own-ship draws a line out along its current track, marked at **2, 5 and
 5 min**. The distance marks are always there; the time marks appear only while you
 are moving. The magnetic heading is in the footer beside speed and altitude, not at
 the end of the line (`liveHeadingEndLabel` puts it back there). Same line for a real
-fix and for a simulator feed.
+fix and for a simulator feed. A mark that would fall on the aircraft symbol itself — on the
+ground "2 min" is a few metres ahead — is not drawn.
+
+**Between fixes the aircraft glides.** The phone gives about one fix a second; at 500 km/h that is
+~140 m, and the symbol (and the map, while following) jumped by it. Between fixes it is now drawn
+where the aircraft is by now — the last fix carried along its track at the ground speed — and the
+next fix corrects it. The redraw rate follows the speed and the zoom (a ~2 px step): up to
+`gpsGlideMaxHz` (10) a second when fast and close, once per fix when slow or zoomed out, off below
+`gpsGlideMinKt` (30 kt). A late fix holds it after 2.5 s instead of flying on. `gpsGlide` turns it off.
 
 **In a turn the line curves.** A straight projection is a lie the moment you bank: it points
 where you were going, not where you will be. Above `livePredictorTurnMinDegSec` (1 °/s) and

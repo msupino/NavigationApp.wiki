@@ -81,6 +81,10 @@ Constants are grouped into collapsible sections. Each control edits one constant
   [The map](The-Map#overlays). Example: `symbolScaleSmallest: 0.5` alone makes zoom 8 readable.
 - **Frequency-change dot** — `commChangeDot` and `commChangeDotColor`: the chart's magenta dot on
   a frequency-change point.
+- **GPS glide** — `gpsGlide` (on), `gpsGlideMinKt` (30) and `gpsGlideMaxHz` (10): the aircraft
+  glides between fixes. See [GPS track recording](GPS-Track-Recording#the-heading-line).
+- **Measure** — `measureLineColor`, `measureDotFill`, `measureLabelBg`, `measureLabelText`.
+- **World relief** — `worldRelief` (Base layers, on): the shaded relief under the world map.
 - **Colors and fonts** — color pickers and font sizes for the various overlay elements.
 
 Each row offers a **number input** plus a **range slider** (or a color picker / text field / dropdown for non-numeric constants) and a **↻** button to reset that single value to its source default.

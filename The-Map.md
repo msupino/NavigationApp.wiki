@@ -50,6 +50,7 @@ simulator drives the own-ship symbol but does not raise them; turn on Location f
 | **Orientation compass** *(while recording / showing location)* | A needle pointing at something real on the screen: your **track** while the chart is north-up, **north** itself while the chart is turned to your track. The track is written under it (`075°`) whenever a fix is driving the map, and the needle is redrawn on every fix. Tapping switches north up ↔ heading up (blue); a third state (amber) says the map is turned by hand, and tapping straightens it. Remembered on the device (`navaid.headingUp`). |
 | **Follow** *(while recording / showing location)* | A target — a ring with four ticks — because that is what it does: hold the map on one point. **Blue with a filled centre** while it is following, dark with a hollow centre while the map is yours to move. Turning it off says *Not following — pan freely*. On by default; remembered per device (`navaid.gpsFollow`). |
 | **Follow me** *(while recording / showing location)* | A dot with radio waves: the same action as **Follow me** in the toolbar ([Follow me](Follow-Me)). **Green** while your position is reaching the link, a green ring while it connects. |
+| **Measure** *(always)* | A ruler. Pressed (blue), a tap on the map measures to that point. With a position showing (GPS or the simulator) the dashed line runs **from the aircraft** and follows it, and the label gives the **distance, the magnetic bearing and the time at the current ground speed**: *16 NM · 131° / 9 min at 110 kt* (no time below 20 kt). Without one, the first tap is the start and the second the end. A tap snaps to published points; a drag still pans; nothing is added to the route and the edit lock does not apply. Press it again to clear. Colours: `measureLineColor`, `measureDotFill`, `measureLabelBg`, `measureLabelText`. |
 | **Edit lock** *(always)* | A padlock: shut (amber) = nothing on the route moves, open = points and labels can be dragged. It locks on its own while a position is showing; one tap unlocks for this flight only. Remembered on the device (`navaid.editLocked`). |
 | **💬 Assistant** | The [AI assistant](AI-Assistant) launcher — **off on the live site**, see that page. |
 | **↻ Bearing dial** | Rotate the map by hand — see [Bearing dial](Bearing-Dial). |
@@ -145,7 +146,8 @@ would offer to change something you cannot see.
 
 - **Route summary** — legs, distance, ETE and fuel, in the legend card.
 - **Legend** — what the symbols mean; drag it anywhere.
-- **Coordinate readout** and **zoom readout**, bottom right — clear of the zoom buttons on a phone.
+- **Coordinate readout** and **zoom readout**, bottom right — clear of the zoom buttons on a phone. The zoom readout is two lines (zoom over scale, `z10` / `0.25×`) in a box the round buttons' width, so the column keeps one edge.
+- **Messages** (toasts) come in front: while one shows, the start-a-route hint and the coordinate readouts under it step back, and return when it goes.
 - **Zulu clock**, top right.
 - **Search panel** — a permanent panel on a desktop (left in English, right in Hebrew), a summoned overlay on a phone.
 

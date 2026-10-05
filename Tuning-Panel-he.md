@@ -69,6 +69,9 @@
   <span dir="ltr"><code>vorMinZoom</code></span>, <span dir="ltr"><code>commChangeMinZoom</code></span> (0 = לעולם לא מוסתר) ו-<span dir="ltr"><code>activityMinZoom</code></span> (9, אזורי צניחה ונקודות
   המראה של LSA). ראו [המפה](The-Map-he#שכבות). דוגמה: <span dir="ltr"><code>symbolScaleSmallest: 0.5</code></span> לבדו הופך את זום 8 לקריא.
 - **נקודת שינוי תדר** — <span dir="ltr"><code>commChangeDot</code></span> ו-<span dir="ltr"><code>commChangeDotColor</code></span>: הנקודה הסגולה של המפה על נקודת שינוי תדר.
+- **גלישת GPS** — <span dir="ltr"><code>gpsGlide</code></span> (פועל), <span dir="ltr"><code>gpsGlideMinKt</code></span> (30) ו-<span dir="ltr"><code>gpsGlideMaxHz</code></span> (10): המטוס גולש בין קליטות.
+- **מדידה** — <span dir="ltr"><code>measureLineColor</code></span>, <span dir="ltr"><code>measureDotFill</code></span>, <span dir="ltr"><code>measureLabelBg</code></span>, <span dir="ltr"><code>measureLabelText</code></span>.
+- **תבליט העולם** — <span dir="ltr"><code>worldRelief</code></span> (שכבות בסיס, פועל): התבליט המוצל מתחת למפת העולם.
 - **צבעים וגופנים** — בוררי צבע וגדלי גופן לרכיבי השכבה השונים.
 
 כל שורה מציעה **שדה מספר** בתוספת **מחוון טווח** (או בורר צבע / שדה טקסט / תפריט נפתח לקבועים שאינם מספריים) וכפתור **↻** לאיפוס הערך הבודד לברירת המחדל במקור.

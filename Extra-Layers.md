@@ -12,6 +12,11 @@ Every layer is a uniform card: a **Show …** toggle on top, its controls
 them. The cards render flat in dark mode and bordered in light, matching every
 other toolbar menu.
 
+> **Nothing in the next 24 hours?** The NOTAM, AIRMET and SIGMET toggles here and their list
+> buttons in **Charts** dim when nothing is in force at any time across the time slider's range
+> (24 h) — and stay lit for something that starts later in it (a list opened then shows those).
+> A dimmed toggle still works; a dimmed list button says why when tapped.
+>
 > All map-layer toggles read consistently: **Show NOTAMs**, **Show AIRMETs**, **Show SIGMETs**,
 > **Show wind effect**, **Show wind field**, **Show wind/temp**, **Show SIGWX**.
 

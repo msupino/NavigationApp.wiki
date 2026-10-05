@@ -24,7 +24,10 @@ time and the look-ahead hour.
 - When the line does not fit, the strip drops in the readout's own order of importance — the
   subscale setting, then the point count, then the elapsed clock. Speed, altitude and heading
   are the instrument and never go; the **flight name** gives way instead, because a shortened
-  name still names the flight.
+  name still names the flight. If speed, altitude and heading alone are still too wide — a
+  five-digit altitude with a large phone font — their text shrinks to fit (not below 70 %)
+  rather than being cut: at 34,000 ft it reads `495 kt · 34878 ft · 133°` in full. The elapsed
+  clock gives way on a long flight too (`125:30`).
 - **Comm fail** is a red button at the strip's edge, always in view and lit while it is on.
   Beside it is a quick **language switch** (English ⇄ עברית). While your position is live the
   language switch steps aside so the readout keeps its line; **Settings** still has the picker.
@@ -61,18 +64,25 @@ Edit menu's order, as round dark-glass buttons like the in-flight column on the 
   history behave exactly as from the menu.
 - **Add** and **Add note** switch on and off: lit blue while armed, one at a time. While the
   route is locked they dim rather than disappear.
-- **Undo** is dim when there is nothing to undo; **Undo** and **Clear map** act once.
+- **Undo** and **Clear map** act once.
+- A button that cannot act is **dimmed but still answers** with why: *Nothing to undo*, *The map
+  is already empty* — and while the route is **locked** (the padlock, or a live position) all four
+  say *Route is locked — unlock it to edit*.
 - The lit **Add** is the add-mode cue and the way out of it: there is no banner over the chart.
-- **On a desktop too** — under the search card, on its side of the screen: top left in English,
-  top right in Hebrew (opposite the inspector). A window too short for a column next to the map
-  buttons gets the four in a row.
+- In add mode, tapping a waypoint already on the route adds it again (closing a loop) without
+  opening the panel.
+- **On a desktop too**, top left in **both languages**, under the search card; in Hebrew the
+  inspector opens beside the column rather than over it.
 
 ## Questions and messages
 
 - A question the app asks (Clear map?, Save over it?, a name to type) opens **in the middle of
   the screen**, in the app's own theme and language — never the browser's dialog.
 - Messages (toasts) stack at the **bottom, above the deck**, newest lowest. Each has its own
-  line; the same message again refreshes rather than repeats; at most three show.
+  line; the same message again refreshes rather than repeats; at most three show. While one
+  shows, the chips that share that band (the start-a-route hint, the coordinate readout) step back.
+- **Back** at the top level asks *Close NavAid?* — *Your route, recordings and settings are
+  kept*; a recording in progress is saved first, as if Stop had been pressed.
 
 ## The sheet
 

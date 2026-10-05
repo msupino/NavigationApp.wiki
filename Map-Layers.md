@@ -24,6 +24,14 @@ names are drawn below it, so wherever a tile is missing — offline, on an airli
 downloaded area, beyond a chart's edge — you see coastlines, borders and names instead of an
 empty map. A chart tile that fails to load is transparent, so the world map shows through it.
 
+**Under the outlines is shaded relief** — land colour, mountains, desert and sea, from Natural
+Earth (public domain) — shipped with the app as three packed files (11.6 MB), so it works offline
+too. It is a world-scale picture, about 2.5 km a pixel, so it shows **fully to zoom 8** and fades
+into a plain land colour by zoom 9; closer in, the clean map with its borders and names is
+easier to read than an enlarged blur, and over Israel the offline CVFR chart covers it anyway.
+Choose **World (offline)** as the map *under* the chart to see it around the charts online as well.
+`worldRelief` (tuning → Base layers) turns it off. The packs are built by `scripts/build-relief-tiles.py`.
+
 **Cities** are a dot and a name (a capital's dot is ringed), thinning out as you zoom out: the
 biggest (Cairo, London) from a continent away, all of them — Haifa, say — from a country's
 view. In Hebrew the name runs to the left of its dot.

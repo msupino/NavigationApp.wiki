@@ -13,7 +13,7 @@ Bottom-right of the map, above the zoom buttons. The red needle is a **north arr
 | Action | Result |
 | --- | --- |
 | **Drag the dial** | Rotate continuously to any bearing |
-| **Click the dial** | Step 90° per click: 0° → 90° → 180° → 270° → 0° |
+| **Click the dial** | Step 90° per click: 0° → 90° → 180° → 270° → 0°. In flight the steps are **magnetic**, like the number beside the dial, so it reads exactly 0 / 90 / 180 / 270 (the chart turns by the variation); while planning they are true. |
 | **Type in the heading field** | Jump straight to that bearing |
 | **Two-finger twist** | Rotate on a touch screen — off by default, enable with the `touchRotateGesture` tuning key |
 
