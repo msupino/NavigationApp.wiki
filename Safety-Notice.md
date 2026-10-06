@@ -42,6 +42,10 @@ chart tiles paint — so a notice shown at `load` sat *behind* it: invisible, an
 straight through it once the splash stopped taking taps. An acknowledgement that can be
 recorded by a tap on a screen which never showed the words is worth nothing.
 
+## The new-user intro comes after it
+
+The [map tour](Quick-Start#the-map-tour) and the *Click the map to add your first waypoint* hint wait until **Accept** is pressed. Started during boot they sat under the notice, hidden, and the hint was marked seen there, so a new user never saw either. (The first-route hint is off by default, `featureRouteIntro`.)
+
 ## Reading it in the other language
 
 The notice carries its own language control — a dropdown listing **HE** and **EN** — because

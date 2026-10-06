@@ -6,14 +6,14 @@ The bearing dial rotates the map, so you can fly track-up instead of north-up.
 
 ## Where it is
 
-Bottom-right of the map, above the zoom buttons. The red needle is a **north arrow**: it points where north is on the turned chart. The number field beside it shows the map's rotation: **true** while planning (north up is 0), and while a position drives the map (location, recording, simulator) the heading at the top of the screen, **magnetic** like every other heading in flight. A value typed into it is read the same way. Dragging the dial moves the needle with your finger — north goes where you drop it.
+Bottom-right of the map, above the zoom buttons. The red needle is a **north arrow**: it points where north is on the turned chart. The number field beside it shows the map's rotation, **true**: north up is 0, in flight too. Only while **heading-up** turns the chart with a live position (location, recording, simulator) does it show the heading at the top of the screen, **magnetic** like the strip. A value typed into it is read the way the number was shown. Dragging the dial moves the needle with your finger — north goes where you drop it.
 
 ## Using it
 
 | Action | Result |
 | --- | --- |
 | **Drag the dial** | Rotate continuously to any bearing |
-| **Click the dial** | Step 90° per click: 0° → 90° → 180° → 270° → 0°. In flight the steps are **magnetic**, like the number beside the dial, so it reads exactly 0 / 90 / 180 / 270 (the chart turns by the variation); while planning they are true. |
+| **Click the dial** | Step 90° per click: 0° → 90° → 180° → 270° → 0°, always **true**: 0 is the chart square with real north up, in flight too. From an off-axis angle the first click goes to 0. A click ends heading-up. |
 | **Type in the heading field** | Jump straight to that bearing |
 | **Two-finger twist** | Rotate on a touch screen — off by default, enable with the `touchRotateGesture` tuning key |
 

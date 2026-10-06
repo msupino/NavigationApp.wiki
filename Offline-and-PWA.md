@@ -10,6 +10,8 @@ downloaded, the route, the navigation log, the plates you have opened. What need
 is anything published by somebody else while you fly: weather, NOTAM, traffic, the satellite
 and street-map layers, and airfield plates you have not opened before. The pages used to say
 *runs fully offline once loaded*, which was more than the product does.
+**When the connection comes back** NavAid catches up at once instead of at its next poll: chart tiles that failed while offline reload, NOTAM / SIGMET / AIRMET and the weather are fetched again, and a message says *Back online: map, NOTAMs and weather updated*. It goes by the phone's own online signal, so on Wi-Fi without internet it can come early; the regular 10-minute poll still follows.
+
 The active navigation dataset is layer-specific (`cvfr-route-graph.json`,
 `lsa-route-graph.json`, or `heli-route-graph.json`). The app projects it into
 reporting points, leg altitudes, and comm-change points. Airfields and other

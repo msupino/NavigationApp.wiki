@@ -45,6 +45,8 @@ NAT R-263° / 12.4 NM
 
 This is separate from the coordinate readout so coordinates remain readable. The value follows the mouse position; when the mouse is not over the map, it follows the map centre.
 
+It is the **current** VOR: the chosen reference while the point is within 200 NM of it (`vorReadoutMaxNm`), otherwise the nearest VOR within that range, otherwise nothing. A radial from Ben Gurion over Milan is a number no one can fly; the ident in the box says which station is speaking. On a phone the box sits **above** the coordinates.
+
 ## Inspector Rows
 
 Selecting a route waypoint, navigation waypoint or airfield shows a radial/DME row when a reference VOR is active:
