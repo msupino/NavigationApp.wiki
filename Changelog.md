@@ -2,7 +2,17 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-10-05T07:56:03Z -->
+<!-- auto-changelog: last=2026-10-06T08:18:54Z -->
+
+## 2026-10-06 — merged this period _(auto-generated)_
+
+- VOR readout: the current VOR, stacked clear of the coordinates on a phone ([#2534](https://github.com/msupino/NavigationApp/pull/2534))
+- Dial: true north on tap; refresh when the connection comes back ([#2538](https://github.com/msupino/NavigationApp/pull/2538))
+- Map tour: first-launch walk round the controls ([#2537](https://github.com/msupino/NavigationApp/pull/2537))
+- Measure label stays readable zoomed out ([#2542](https://github.com/msupino/NavigationApp/pull/2542))
+- Map buttons no longer drop a measure point ([#2541](https://github.com/msupino/NavigationApp/pull/2541))
+- New-user route intro off by default in code (as in the gist) ([#2535](https://github.com/msupino/NavigationApp/pull/2535))
+- CodeQL #173: declare sigmetMeta beside its loader ([#2546](https://github.com/msupino/NavigationApp/pull/2546))
 
 ## 2026-10-05 — merged this period _(auto-generated)_
 
