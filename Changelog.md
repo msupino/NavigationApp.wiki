@@ -2,7 +2,19 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-10-06T08:18:54Z -->
+<!-- auto-changelog: last=2026-10-07T07:55:25Z -->
+
+## 2026-10-07 — merged this period _(auto-generated)_
+
+- Measure label, measurement kept on reload, quiet reconnect, phone touch targets ([#2548](https://github.com/msupino/NavigationApp/pull/2548))
+- Measure: only from the aircraft, exclusive with Add/Note, cleared by Clear map ([#2553](https://github.com/msupino/NavigationApp/pull/2553))
+- Dimmed means not usable: ruler, hazard rows, every unusable button ([#2555](https://github.com/msupino/NavigationApp/pull/2555))
+- GPS status line + device extras: barometer, keep-awake, haptics, brightness (+ battery, full screen, GDL90, Bluetooth GPS, off) ([#2556](https://github.com/msupino/NavigationApp/pull/2556))
+- Settings: pressure unit + altitude from; security: Capacitor 8.4.3, APK 1.25 ([#2559](https://github.com/msupino/NavigationApp/pull/2559))
+- Dev dependency: smol-toml 1.9.0 (Dependabot #16) ([#2562](https://github.com/msupino/NavigationApp/pull/2562))
+- Panels stay below the strip; in-flight alerts also show as a bubble ([#2564](https://github.com/msupino/NavigationApp/pull/2564))
+- App updates say what they are waiting for; look again when Wi-Fi returns ([#2565](https://github.com/msupino/NavigationApp/pull/2565))
+- GPS details fit a phone: related numbers share a row ([#2567](https://github.com/msupino/NavigationApp/pull/2567))
 
 ## 2026-10-06 — merged this period _(auto-generated)_
 
