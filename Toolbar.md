@@ -116,8 +116,8 @@ compact — icon, dot and count, with words from 1440 px wide.
 |---|---|
 | **🧭 Templates** | Opens the route-templates picker: choose a ready-made route, set a cruise speed, **Build route** (replaces the current route after confirmation). |
 | **📋 NOTAM list** | Full active-NOTAM text list (decoded, with a Raw toggle). Appears once NOTAM data loads. |
-| **⚠ AIRMET** | List of active IMS AIRMETs for the Tel Aviv FIR, built the same way. Appears only when one is active; tapping an AIRMET area on the map opens it. See [Extra layers](Extra-Layers#airmet). |
-| **⚠ SIGMET** | List of active international SIGMETs for this FIR and its neighbours (NOAA). Built like the NOTAM list: a **Raw / Decoded** switch, an **Updated** line and one card per warning. Appears only when one is active. See [Extra layers](Extra-Layers#sigmet). |
+| **⚠ AIRMET** | List of active IMS AIRMETs for the Tel Aviv FIR, built the same way. Dimmed, saying why when tapped, while none is active; tapping an AIRMET area on the map opens it. See [Extra layers](Extra-Layers#airmet). |
+| **⚠ SIGMET** | List of active international SIGMETs for this FIR and its neighbours (NOAA). Built like the NOTAM list: a **Raw / Decoded** switch, an **Updated** line and one card per warning. Dimmed, saying why when tapped, while none is active. See [Extra layers](Extra-Layers#sigmet). |
 | **🌬 Wind/temp charts** | In-app viewer for the IMS PWX wind/temp chart by flight level + valid time. |
 | **🌐 SIGWX charts** | In-app viewer for the IMS significant-weather chart by valid time. |
 | **Route check** | Checks visible route legs for airspace, NOTAM and weather findings, with expandable categories and nearby weather reports. See [Route check](Route-Check). |
@@ -162,7 +162,7 @@ Planning aids, layered on the map. Full detail in [Extra layers](Extra-Layers).
 
 | Control | What it does |
 |---|---|
-| **Show AIRMETs** | Overlays active IMS AIRMET hazard areas (Tel Aviv FIR: mountain obscuration, IFR, surface wind) as dotted polygons labelled by hazard. Appears only when one is active. Tap an area to read it. Source: ims.gov.il. |
+| **Show AIRMETs** | Overlays active IMS AIRMET hazard areas (Tel Aviv FIR: mountain obscuration, IFR, surface wind) as dotted polygons labelled by hazard. Dimmed while none is active. Tap an area to read it. Source: ims.gov.il. |
 | **Show SIGMETs** | Draws every active SIGMET with a usable area (this FIR and its neighbours). Tap an area to read it. Off by default (`defaultShowSigmet`). Source: NOAA. |
 | **Show NOTAMs** | Overlays active Israel-FIR NOTAMs (areas / lines / airport badges); click to read (decoded, with Raw toggle). Timeline slider scrubs by time; full list in **Charts**. Source: IAA Mobile AeroInfo. |
 | **Show wind effect** | Per-leg wind arrows, route-wide wind readout, wind-triangle row in the leg inspector. Default route wind is calm (`000/0`, tunable). |

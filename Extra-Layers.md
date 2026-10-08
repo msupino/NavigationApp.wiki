@@ -28,7 +28,7 @@ other toolbar menu.
 
 International SIGMETs (turbulence, icing, mountain wave, volcanic ash, dust, tropical cyclone,
 thunderstorm) for the Tel Aviv FIR and its neighbours: Nicosia, Beirut, Damascus, Amman, Cairo
-and Ankara. Most days there are none, and both the map toggle and the list button stay hidden.
+and Ankara. Most days there are none; then the map toggle and the list button are dimmed, and a tap says why.
 
 - **On the map** — toggle **Show SIGMETs** (next to Show AIRMETs) to draw every active SIGMET
   that has a usable area — valid coordinates with at least part of the area in the region, so a
@@ -66,7 +66,7 @@ straight from the IMS.
 
 - **On the map** — each AIRMET is a **dotted** polygon (distinct from the SIGMET dash),
   labelled with its hazard (e.g. `MT OBSC`), in one tunable colour (`airmetColor`). The
-  toggle appears only while at least one AIRMET is active — most days there are none.
+  toggle is dimmed while no AIRMET is active — most days there are none — and a tap says why.
 - **Reading the text** — the hazard label is only the headline. For the validity (in Zulu),
   the exact phenomenon and the movement (`STNR`, `WKN`, …), open the card: the **⚠ AIRMET**
   button in **Charts** lists every active AIRMET, and a **tap on an area** opens just the ones
