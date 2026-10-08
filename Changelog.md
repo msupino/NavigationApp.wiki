@@ -2,7 +2,17 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-10-07T07:55:25Z -->
+<!-- auto-changelog: last=2026-10-08T08:10:26Z -->
+
+## 2026-10-08 — merged this period _(auto-generated)_
+
+- GPS details: in the app, say why there is no satellite data ([#2569](https://github.com/msupino/NavigationApp/pull/2569))
+- CI: Review runs from push and dispatch stop cancelling each other ([#2571](https://github.com/msupino/NavigationApp/pull/2571))
+- Default base map: OpenFlightMaps ([#2573](https://github.com/msupino/NavigationApp/pull/2573))
+- OpenFlightMaps base map sits on top of OpenStreetMap ([#2575](https://github.com/msupino/NavigationApp/pull/2575))
+- Updates: Wi-Fi joined soon after start now triggers the download ([#2577](https://github.com/msupino/NavigationApp/pull/2577))
+- SIGMET counts agree; Charts menu in Extra layers order; route direction 'Not relevant' ([#2579](https://github.com/msupino/NavigationApp/pull/2579))
+- Wind field anywhere: the grid follows the map ([#2581](https://github.com/msupino/NavigationApp/pull/2581))
 
 ## 2026-10-07 — merged this period _(auto-generated)_
 
