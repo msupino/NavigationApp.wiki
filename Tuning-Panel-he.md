@@ -58,6 +58,13 @@
 - **פריסת הטלפון** — <span dir="ltr"><code>featureMobileDeck</code></span> (דלוק) מציב את רצועת הנתונים, הסרגל התחתון והמגירה
   במסכים צרים, ו-<span dir="ltr"><code>hideMapClockWhileLive</code></span> (דלוק) מסלק את שעון ההיערכות מהמפה כשמיקום חי מניע
   אותה. ראו [פריסת הטלפון](Phone-Layout-he).
+- **GPS ומכשיר** — [שורת ה-GPS](GPS-Track-Recording-he#שורת-ה-gps) (<span dir="ltr"><code>featureGpsStatus</code></span>, דלוק)
+  ותוספות האנדרואיד: <span dir="ltr"><code>featureKeepAwake</code></span>, <span dir="ltr"><code>featureHaptics</code></span>, <span dir="ltr"><code>featureBrightness</code></span>,
+  <span dir="ltr"><code>featureBarometer</code></span> (דלוקים); <span dir="ltr"><code>featureBatteryWarn</code></span>, <span dir="ltr"><code>featureFullscreenFlight</code></span>, <span dir="ltr"><code>featureGdl90</code></span>,
+  <span dir="ltr"><code>featureBleGps</code></span> (כבויים). ברירות מחדל לטייס: <span dir="ltr"><code>defaultPressureUnit</code></span> (inHg), <span dir="ltr"><code>defaultAltSource</code></span> (gps).
+- **שדה רוח** — <span dir="ltr"><code>windFieldFollowMap</code></span> (דלוק: הרשת עוקבת אחרי המפה בכל העולם; כבוי: התיבה הקבועה מעל
+  ישראל) ו-<span dir="ltr"><code>windFieldMaxPoints</code></span> (200), עם <span dir="ltr"><code>windFieldGridDeg</code></span> כמרווח הצפוף ביותר. ראו
+  [שכבות נוספות](Extra-Layers-he#שדה-רוח-חי).
 - **CVFR לא מקוון** — <span dir="ltr"><code>offlineAutoCvfr</code></span> (שמירת כל מפת ה-CVFR במכשיר),
   <span dir="ltr"><code>offlineCvfrUnmeteredOnly</code></span>, וטווח הזומים שנשמר (7–13). ראו [לא מקוון ו-PWA](Offline-and-PWA-he).
 - **חזאי כיוון חי** — החזאי המעוקל בפנייה: קצב הפנייה שמעליו הוא מתעקל והקצב המרבי שהוא מאמין

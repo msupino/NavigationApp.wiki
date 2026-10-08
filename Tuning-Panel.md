@@ -64,6 +64,13 @@ Constants are grouped into collapsible sections. Each control edits one constant
 - **Phone layout** — `featureMobileDeck` (on) puts the data strip, the bottom deck and the sheet
   on narrow screens, and `hideMapClockWhileLive` (on) takes the look-ahead clock off the chart
   while a position is driving the map. See [Phone layout](Phone-Layout).
+- **GPS and device** — the [GPS line](GPS-Track-Recording#the-gps-line) (`featureGpsStatus`, on)
+  and the Android extras: `featureKeepAwake`, `featureHaptics`, `featureBrightness`,
+  `featureBarometer` (on); `featureBatteryWarn`, `featureFullscreenFlight`, `featureGdl90`,
+  `featureBleGps` (off). Pilot defaults: `defaultPressureUnit` (`inHg`), `defaultAltSource` (`gps`).
+- **Wind field** — `windFieldFollowMap` (on: the grid follows the map anywhere in the world; off:
+  the fixed Israel box) and `windFieldMaxPoints` (200), with `windFieldGridDeg` as the finest
+  spacing. See [Extra layers](Extra-Layers#wind-field-live).
 - **Offline CVFR** — `offlineAutoCvfr` (keep the whole CVFR chart on the device),
   `offlineCvfrUnmeteredOnly`, and the zoom span stored (7–13). See [Offline and PWA](Offline-and-PWA).
 - **Live heading predictor** — the curved-track predictor used in a turn: the turn rate it

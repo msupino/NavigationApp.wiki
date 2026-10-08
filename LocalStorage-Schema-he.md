@@ -21,6 +21,9 @@
   שקישור שממנו הוסר מפתח האימות אינו יכול להוריד צופה שכבר בדק חתימות. לעולם אינו מסונכרן.
 - <span dir="ltr"><code>navaid.show*</code></span>, מפתחות צבע/גודל/שקיפות, <span dir="ltr"><code>navaid.navDataPrefix</code></span>,
   <span dir="ltr"><code>navaid.imsPwx</code></span>, <span dir="ltr"><code>navaid.sigwxOv</code></span>, <span dir="ltr"><code>navaid.wxTime</code></span> ומפתחות שדה הרוח — תצוגה ושכבות.
+- <span dir="ltr"><code>navaid.pressureUnit</code></span> — inHg או hPa. מסונכרן עם שאר הגדרות הטייס.
+- <span dir="ltr"><code>navaid.altSource</code></span>, <span dir="ltr"><code>navaid.brightness</code></span> — גובה לפי GPS או ברומטר, ובהירות המסך. מקומיים למכשיר:
+  אם יש לטלפון ברומטר שמיש, וכמה בהיר צריך להיות המסך שלו בתא הזה, הן עובדות על הטלפון הזה.
 - <span dir="ltr"><code>navaid.fpl.&lt;field&gt;</code></span>, <span dir="ltr"><code>navaid.aircraft</code></span>, <span dir="ltr"><code>navaid.profileVS</code></span> — פרופיל ותכנית טיסה.
   <span dir="ltr"><code>aisEmail</code></span> נשאר במכשיר כי הוא קובע את יעד ההגשה; <span dir="ltr"><code>replyTo</code></span> יכול להסתנכרן.
   התיבה אומרת זאת במקום: סימון **סנכרן גם הגדרות** מפרט את פרטי הטייס

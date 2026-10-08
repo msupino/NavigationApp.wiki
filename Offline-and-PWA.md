@@ -133,10 +133,20 @@ GitHub; the old service worker is retired.
 **Updates without a new APK.** Every web deploy publishes an update bundle. The app downloads
 it by itself on Wi-Fi and switches to it the **next time it starts** — never mid-flight; one that
 does not start is rolled back. Updates wait until the built-in tiles have been copied (a copy
-that could not finish, e.g. storage full, stops holding them back). **Menu → App version**
-shows the build and one of *Up to date* (Check again), *Update available · 26 MB* (**Download
-now** — on mobile data too, after asking — with a progress bar), or *Update ready: installs the
-next time NavAid starts* (**Restart now**). A new APK is needed only for native changes.
+that could not finish, e.g. storage full, stops holding them back). **Settings → App version**
+shows the build and says what the update is waiting for:
+
+- *Up to date* (Check again);
+- *Update available · 40 MB — downloads by itself on Wi-Fi*, or *… after the charts finish
+  copying* right after a new APK (**Download now** takes it at once — on mobile data too, after
+  asking — with a progress bar);
+- *Update ready: restart is offered when your position stops showing, or at the next start*
+  (**Restart now**).
+
+It looks again **whenever Wi-Fi arrives** — including just after start, before a flight — and
+when the app comes back to the screen after 30 minutes, not only once at start; the row
+refreshes on every network change, so it says what is true now. A new APK is needed only for
+native changes.
 
 **It asks.** Once an update has downloaded, the app asks once per version: *Update ready —
 Restart now / Later*. **Restart now** switches in a couple of seconds and keeps the route and

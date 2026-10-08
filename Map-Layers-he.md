@@ -107,15 +107,21 @@ python3 scripts/build-cvfr-tiles.py cvfr-north.pdf cvfr-south.pdf --out CVFR-AIP
 ## מפת בסיס: מה נמצא מתחת
 
 **תצוגה → מפת בסיס** בוחרת את המפה שמצוירת *מתחת* לתרשים. ברירת המחדל היא
-**OpenStreetMap** (<span dir="ltr"><code>defaultBaseLayer</code></span>), וזו שממלאת את השטח סביב תרשים שמכסה רק את ה-FIR —
+**OpenFlightMaps** (<span dir="ltr"><code>defaultBaseLayer</code></span>; עד אוקטובר 2026 — OpenStreetMap), וזו שממלאת את השטח סביב תרשים שמכסה רק את ה-FIR —
 אבל כל תרשים יכול לתפוס את המקום הזה, וכך קוראים שני תרשימים יחד:
 
 - **ATS מעל תצלום הלוויין** — שכבה: ATS, מפת בסיס: לוויין.
 - **ATS מעל CVFR** — שכבה: ATS, מפת בסיס: CVFR.
 
 עמעמו את העליון ב**בהירות השכבה** (מפה) כדי לראות דרכו; <span dir="ltr"><code>baseLayerOpacity</code></span>
-(ברירת מחדל 0.7) קובע כמה חזק מצוירת מפת הבסיס עצמה. תרשים לעולם אינו מונח מתחת לעצמו,
-ורק מפת בסיס אחת פעילה בכל רגע. הבחירה נשמרת ב-<span dir="ltr"><code>navaid.baseLayer</code></span>.
+(ברירת מחדל 0.7) קובע כמה חזק מצוירת מפת הבסיס עצמה. תרשים לעולם אינו מונח מתחת לעצמו.
+הבחירה נשמרת ב-<span dir="ltr"><code>navaid.baseLayer</code></span>, והיא גוברת על ברירת המחדל.
+
+**מתחת ל-OpenFlightMaps יש OpenStreetMap.** OpenFlightMaps הוא מידע אווירונאוטי (מרחבים, שדות,
+VOR, תוויות) על רקע שקוף בלי פני שטח, כך שלבדו הוא קווים על מפת העולם הריקה. כשהוא נבחר כמפת
+הבסיס, זו ערימה: **OpenStreetMap למטה, OpenFlightMaps מעליו, והתרשים למעלה**, והקרדיטים מציינים את
+שניהם. כל מפת בסיס אחרת היא שכבה אחת. אם OpenStreetMap או OpenFlightMaps הוא עצמו התרשים, רק השני
+נשאר מתחת. ל-OpenFlightMaps אין מידע מעל ישראל וקפריסין, ולכן שם מתחת לתרשים יש רק OpenStreetMap.
 
 ## מסלול מצויר מקבע את המפה שלו
 

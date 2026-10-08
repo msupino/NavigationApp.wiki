@@ -109,15 +109,24 @@ designators, levels, one-way segments — is not extracted, so there is no auto-
 ## Base map: what sits underneath
 
 **Display → Base map** chooses the map drawn *below* the chart. It defaults to
-**OpenStreetMap** (`defaultBaseLayer`), which is what fills in around a chart that covers only
-the FIR — but any chart can take that place, which is how two charts are read together:
+**OpenFlightMaps** (`defaultBaseLayer`; OpenStreetMap until October 2026), which is what fills
+in around a chart that covers only the FIR — but any chart can take that place, which is how two
+charts are read together:
 
 - **ATS over the satellite image** — Layer: ATS, Base map: Satellite.
 - **ATS over CVFR** — Layer: ATS, Base map: CVFR.
 
 Dim the top one with **Layer opacity** (Map) to see through it; `baseLayerOpacity`
 (default 0.7) sets how strongly the base map itself is drawn. A chart is never laid under
-itself, and only one base map is on at a time. Your choice is saved as `navaid.baseLayer`.
+itself. Your choice is saved as `navaid.baseLayer`, and it wins over the default.
+
+**OpenFlightMaps comes with OpenStreetMap beneath it.** OpenFlightMaps is aeronautical data
+(airspace, airports, VORs, labels) on a transparent ground with no terrain, so on its own it is
+lines on the plain world map. Chosen as the base map, it is a stack: **OpenStreetMap at the
+bottom, OpenFlightMaps above it, the chart on top**, and the credits name both. Every other base
+map is a single layer. If OpenStreetMap or OpenFlightMaps is itself the chart, only the other one
+stays underneath. OpenFlightMaps has no data over Israel or Cyprus, so there it is OpenStreetMap
+under the chart.
 
 ## A drawn route pins its chart
 

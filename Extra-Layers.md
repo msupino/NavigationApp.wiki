@@ -15,7 +15,9 @@ other toolbar menu.
 > **Nothing in the next 24 hours?** The NOTAM, AIRMET and SIGMET toggles here and their list
 > buttons in **Charts** dim when nothing is in force at any time across the time slider's range
 > (24 h) — and stay lit for something that starts later in it (a list opened then shows those).
-> A dimmed toggle still works; a dimmed list button says why when tapped.
+> Dimmed means not usable: a dimmed toggle does not switch, and a tap on it (or on a dimmed list
+> button) says why. Your on/off choice is kept, so the layer shows by itself once something comes
+> into force.
 >
 > All map-layer toggles read consistently: **Show NOTAMs**, **Show AIRMETs**, **Show SIGMETs**,
 > **Show wind effect**, **Show wind field**, **Show wind/temp**, **Show SIGWX**.
@@ -29,7 +31,9 @@ thunderstorm) for the Tel Aviv FIR and its neighbours: Nicosia, Beirut, Damascus
 and Ankara. Most days there are none, and both the map toggle and the list button stay hidden.
 
 - **On the map** — toggle **Show SIGMETs** (next to Show AIRMETs) to draw every active SIGMET
-  that has a usable area. Off by default (`defaultShowSigmet`; your choice is
+  that has a usable area — valid coordinates with at least part of the area in the region, so a
+  neighbouring FIR's SIGMET that reaches well beyond it (Jeddah's, say) is drawn and counted
+  like any other, and the count here always matches the list in **Charts**. Off by default (`defaultShowSigmet`; your choice is
   `navaid.showSigmet`, synced). **Tap an area** to open that SIGMET's card; the area flashes.
 - **The list** — a **⚠ SIGMET** button in **Charts**. It is built exactly like the
   [NOTAM list](#notams): the title with the count, one **Raw / Decoded** switch for the whole
@@ -161,7 +165,20 @@ ground speed).
 ## Wind field (live)
 
 Toggle **Show wind field** for an animated winds-aloft field (~3000 ft) from a
-live Open-Meteo grid, with altitude / time / opacity controls.
+live Open-Meteo grid, with altitude / time / opacity controls. It works **anywhere in the world**:
+
+- **The grid follows the map** — the area in view plus a 30% margin.
+- **Its spacing follows the zoom**, keeping about 200 points (`windFieldMaxPoints`): 0.25° close
+  in, then 0.5 / 1 / 2 / 5° over a region or a continent, up to 20° for the whole world. It is
+  snapped to that spacing, so a small pan asks for the same points.
+- **It reloads once the view settles** (0.7 s) when you pan outside the fetched area or zoom in
+  well below its spacing; zooming out redraws over the whole new view.
+- **It stops at the world's edge**: zoomed far out, nothing is drawn over the grey beyond 180° E/W.
+- **It turns with the map**: on a rotated or heading-up map the particles still flow the way the
+  wind blows over the ground, including a field switched on, or reloaded, while the map is turned.
+
+The gist switch `windFieldFollowMap` (default on) set to off brings back the fixed box over Israel
+(`windFieldWest/East/North/South`).
 
 ## Wind/temp (IMS PWX) overlay
 

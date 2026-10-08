@@ -66,6 +66,49 @@ marker — nothing is recorded and nothing is saved. The map recenters on your
 first fix and, while following, keeps you in view. Tap **Hide** to
 turn it off. (If a recording is running, the recording drives the own-ship.)
 
+## The GPS line
+
+While the phone's own position is showing (Location or a recording), one short line sits under
+the top strip on a phone, or under the menubar on a computer:
+
+`🛰 ±6 m · 1 Hz · 14/27`
+
+- **Accuracy and fix rate**, on every platform. They come from the fixes themselves, before the
+  app's accuracy filter, so a coarse fix shows as coarse instead of as silence.
+- **Satellites used / in view**, in the Android app.
+- **A quality colour** on the line's edge: green at 20 m or better, amber, red when coarser than
+  the map accepts or stale. The numbers say it too, so colour is never the only signal.
+- **"Searching for satellites…"** until the first fix; **"no fix for N s"** when fixes stop.
+- **BT** in place of the satellite icon while a [Bluetooth GPS](Toolbar#settings) delivers.
+
+It always reads left to right, in Hebrew too, and is not shown for the simulator, which is not a
+GPS. Gist switch: `featureGpsStatus` (default on).
+
+**Tap it for the details** — at most seven rows, so it fits a phone without scrolling:
+
+| Row | Shows |
+| --- | --- |
+| Accuracy | `±6 m` `alt ±9 m` |
+| Last fix | `now` `1.0 Hz` `first fix 12.3 s` |
+| Source *(Bluetooth GPS only)* | the device's name, satellites used |
+| Satellites | `18 of 31 used` `34 dB-Hz` |
+| Systems | `GPS 7/11` `Galileo 5/8` `GLONASS 4/7` `BeiDou 2/5` |
+| Altitude from | `GPS`, or `Barometer + QNH 29.91″` — see [Settings](Toolbar#settings) |
+| Barometer | `28.64″` `1,240 ft` `+600 fpm` — pressure, pressure altitude (ISA), vertical speed |
+
+Each value is its own small pill, so a wrapped row never strands a separator.
+
+**No satellites?** Browsers and iPhones do not expose satellite data, and the details say so.
+In the Android app, satellites are reported only while the phone's **GPS receiver** runs, and
+indoors or on a Wi-Fi or cell fix it may not; the details then say which it is — *waiting for
+satellite data*, *receiver on, no satellites in view yet*, *precise location not granted* (with
+where to turn it on), or *this phone does not report satellite data*.
+
+**The barometer** is the phone's own pressure sensor (Android app, `featureBarometer`, on). In an
+unpressurised aircraft it reads cabin pressure, which is close to static. Its pressure follows
+**Settings → Pressure unit**; with **Altitude from → Barometer + QNH** it drives the in-flight
+altitude.
+
 ## On Android (the APK)
 
 Inside the [Android app](Offline-and-PWA#mobile-app-android-apk):
@@ -75,6 +118,22 @@ Inside the [Android app](Offline-and-PWA#mobile-app-android-apk):
 - runs an Android **foreground service** (with a persistent notification) via the
   background-geolocation plugin, so fixes **keep flowing while the phone is
   locked**.
+
+Device extras, each with its own gist switch:
+
+| | Default | |
+| --- | --- | --- |
+| **Keep the screen on** (`featureKeepAwake`) | on | While a position shows. Browsers use the web Wake Lock. |
+| **Vibrate with every alert** (`featureHaptics`) | on | A warning vibration with each [in-flight alert](#in-flight-alerts), for a phone on the kneeboard under a headset. |
+| **Screen brightness** (`featureBrightness`) | on | **Settings → Screen brightness** — see [Toolbar](Toolbar#settings). |
+| **Barometer** (`featureBarometer`) | on | Pressure, pressure altitude and vertical speed in [the GPS details](#the-gps-line). |
+| **Battery warning** (`featureBatteryWarn`) | off | In flight and not charging: a warning and a vibration at 20 % and 10 %. |
+| **Full screen in flight** (`featureFullscreenFlight`) | off | Hides the status bar while a position shows. |
+| **ADS-B receiver** (`featureGdl90`) | off | Traffic from a cockpit receiver (Stratux, SkyEcho, Sentry) over Wi-Fi, GDL90 on UDP 4000. Its targets join the [traffic layer](Features#live-traffic-apk), and win over the internet feed for the same aircraft; a target unheard for 20 s is dropped. |
+| **Bluetooth GPS** (`featureBleGps`) | off | **Settings → Connect Bluetooth GPS** — see [Toolbar](Toolbar#settings). |
+
+The ADS-B receiver and Bluetooth GPS paths are tested with synthetic data, not yet with real
+hardware.
 
 In a plain browser / PWA there's no background plugin, so recording falls back to
 the standard geolocation watch, which the browser pauses when the tab is hidden
@@ -88,6 +147,11 @@ connected, NavAid watches your position against the plan and raises alerts. They
 arrive as ordinary device notifications, so anything already mirroring your phone shows them —
 a paired smartwatch or fitness band (for example Garmin's Smart Notifications, or an Apple Watch),
 a car head unit, or the phone's own lock screen. There is no NavAid watch app, and none is needed.
+
+**On the screen too.** While the app is in view, each alert also shows its text in a bubble at the
+bottom — *Next leg: BAZRA 095° 2500 ft* — and in the Android app the phone vibrates
+(`featureHaptics`). The notification still goes out, because it is what the lock screen and a
+watch show.
 
 | Alert | When |
 | --- | --- |

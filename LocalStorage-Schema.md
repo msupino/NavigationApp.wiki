@@ -36,6 +36,10 @@ human-readable map; the complete enforceable registry is
 - `navaid.magVarAuto`, `navaid.magVarManual` — magnetic variation: automatic (World Magnetic
   Model) or the manual value, signed as the app uses it (magnetic = true + value, so `-5` is 5°E).
   They outrank the gist, like `navaid.defaultSpeed`, and sync with **Sync settings too**.
+- `navaid.pressureUnit` — inHg or hPa. Synced with the other pilot settings.
+- `navaid.altSource`, `navaid.brightness` — altitude from GPS or barometer, and screen brightness.
+  Device-local: whether a phone has a usable barometer, and how bright its screen should be in this
+  cockpit, are facts about that phone.
 - `navaid.offlinePacks` — which charts and OpenFlightMaps areas this device keeps offline.
   Device-local: it describes storage on this device.
 - `navaid.commFail` — a [comm failure](Comm-Failure) in progress, with the route from before

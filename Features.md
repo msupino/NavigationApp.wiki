@@ -20,7 +20,7 @@ The toolbar (top-left, draggable) is grouped into collapsible sections:
 | **Extra layers** | **Show NOTAMs** (areas/lines/badges, decoded text, timeline), **Show AIRMETs**, **Show SIGMETs**, wind effect + field, **Show wind/temp** (PWX, FL030–FL180), **Show SIGWX**, **airfield plates** (incl. the **aerodrome chart**), IFR chart, traffic, NavAid pilots, terrain, airspace, **Show LSA bubbles** (Low Alt) — see [Extra layers](Extra-Layers) |
 | **Export/import** | Export / import JSON / GPX / PLN, ✈️ Google Earth, 🔗 share link, **Saved routes** (+ **Google Drive sync**) |
 | **Print** | A3 / A4 page frame + ▭/▯ orientation toggle + Save PNG |
-| **Settings** | Language, default speed, magnetic variation, frequency-defaults table, altitude-pairs table, app version |
+| **Settings** | Language, default speed, magnetic variation, pressure unit, altitude from (GPS / barometer + QNH), frequency-defaults table, altitude-pairs table, the tour, screen brightness and Bluetooth GPS (APK), app version |
 | **Simulator** (✈) | Footer ✈ icon → panel: live aircraft from SimConnect bridge, heading-rotated icon, **Connect / Follow / Center** — see [Simulator Connect](Simulator-Connect) |
 | **GPS** | ⏺ **Record** / ⏹ Stop, 📍 **Location** (on a phone, tabs in the bottom bar) — see [GPS track recording](GPS-Track-Recording) |
 
@@ -167,6 +167,7 @@ The **🧭 Templates** button in the Charts section opens a list of ready-made r
 - **Leg line width** slider — route line thickness.
 - **Drift line width** slider — thickness of the 10° drift reference lines (when **Show drift lines** is on).
 - **Magnetic variation** (Settings, under the default speed): **Automatic** or **Manual**, on one row. Automatic uses the World Magnetic Model 2025 (NOAA/BGS, computed offline in the app) at the aircraft when a position is live, else the middle of the route, else the map centre — 5°E over Israel, the charts' value; about 10°W in Iceland. The fields show the value in force, in whole degrees, read-only in Automatic; switching to Manual starts from it. Every magnetic number in the app — the data strip, the heading-up button, the dial, the leg and plan headings, the nav log — uses it. Gist defaults: `magVarAuto`, `magneticVariationDeg`.
+- **Pressure unit** (Settings): **inHg** or **hPa** for the QNH on the strip, the first of the two scales on METAR and airfield lines, and the cabin pressure. **Altitude from**: **GPS** or **Barometer + QNH** (Android app; reads what the altimeter reads, falls back to GPS). See [Toolbar](Toolbar#settings).
 - **Hidden tuning panel** — add `?tune=1` to preview every drawing constant. See [Tuning Panel](Tuning-Panel).
 
 ## Map rotation
@@ -255,6 +256,12 @@ on (voice, heading-up, following), **green** = sharing (a green ring while conne
 **amber** = the route is locked or the chart has been turned by hand. Your own aircraft is a
 blue high-wing silhouette with a white outline.
 
+A short **GPS line** under the strip shows accuracy, fix rate and (Android) satellites, coloured by
+quality; tap it for the details, with the barometer. Each alert also shows as a bubble at the bottom
+of the screen and, in the app, vibrates. The Android app keeps the screen on in flight and offers
+screen brightness, a battery warning, a cockpit ADS-B receiver and a Bluetooth GPS — see
+[GPS track recording](GPS-Track-Recording#the-gps-line).
+
 ## Comm failure
 
 **📵 Comm fail** (footer, and the phone deck) is for a lost radio. It picks the nearest of
@@ -322,7 +329,8 @@ See [Inspector](Inspector#airfield-density-altitude).
 along its track, with callsign and flight level beside it, and the full read-out on a tap.
 It exists in the Android app only — the public feeds refuse browser requests — so in a
 browser the switch is shown dimmed with the reason. See
-[GPS Track Recording](GPS-Track-Recording#traffic-around-you-ads-b).
+[GPS Track Recording](GPS-Track-Recording#traffic-around-you-ads-b). A cockpit ADS-B receiver
+(Stratux, SkyEcho, Sentry) can feed it too, over Wi-Fi (`featureGdl90`, off by default).
 
 ## Offline map packs
 

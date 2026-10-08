@@ -106,7 +106,9 @@ a chart, the route templates, the NOTAM list — has finished being a menu, so t
 behind it.
 
 Modals open **between** the strip and the deck rather than centred in a window two bars are
-covering.
+covering. They hang from the strip's actual **bottom edge**, so in the app, where the status bar
+can push the strip down, a panel's title and close button are never under it — and a panel you
+drag stays between the strip and the deck as well.
 
 ## Press and hold the chart
 
