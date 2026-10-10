@@ -53,7 +53,10 @@ Pages publishes are serialized with `cancel-in-progress: false`.
 ## CI and rollback
 
 `.github/workflows/ci.yml` runs the complete Playwright suite against a local
-server. The Deploy PR job separately tests the rewritten artifact subset.
+server, split across **six** shards (`e2e-shard (1..6)`, gated by the required `e2e` check); the
+Deploy job runs the rewritten artifact the same way (`e2e-deployed-shard`, gated by
+`e2e-deployed`). Six, not four: at four each shard ran 16-19 min against its 20 min cap, and a
+slow runner day cut every shard off mid-run.
 
 Rollback production by opening an issue and a revert/repair PR through the
 same reviewed branch path. Do not bypass review with a direct `main` push.

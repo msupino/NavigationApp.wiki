@@ -24,6 +24,25 @@ object: `rule` (`over1h`, `always`, `heli` or `landing`), and the published `ema
 [Submit a flight plan](Submit-Flight-Plan#requesting-parking-at-the-destination). Fields that
 ask nothing carry no `parking` key at all.
 
+## Published operating hours
+
+`docs/data/airfield-hours.json` holds the **published hours** for the 15 fields whose AIP pages
+give them, keyed by ICAO code: the AIP wording in Hebrew and English, the rules in a form
+`docs/app/airfield-hours.js` evaluates (clock times, sunrise/sunset/civil twilight, weekdays,
+holidays and their eves, summer time), and the source — the AIP page's title, amendment, date
+and SHA-512. It is read by hand from section 6 of each field's domestic text pages, or AD 2.3 for
+the international airports. The inspector shows it — see [Inspector](Inspector#airfield-hours).
+
+**Keeping it current:**
+
+- `scripts/aip-drift.py` (daily, in the *AIP plate designations* workflow) also reports an hours
+  page whose hash has left the CAA's index — the page was amended and the hours need re-reading.
+- The **AIP updates** workflow (`aip-updates.yml`, daily 04:41 UTC) compares the whole AIP index
+  with the previous day's and, when a page is added, amended or withdrawn, opens a new issue
+  **assigned to the repository owner**, grouped as *airfield hours pages*, *charts we ship*,
+  *CVFR sheets* and *everything else*. A first run, or an unreachable index, records or keeps
+  the baseline and opens nothing.
+
 ## BYOP plates
 
 `docs/byop/` is a stable public Pages URL space. Deploy keeps one copy at the

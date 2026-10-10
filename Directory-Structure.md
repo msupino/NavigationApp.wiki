@@ -27,7 +27,7 @@ Layer-specific datasets use `cvfr-`, `lsa-`, or `heli-` prefixes. Reporting
 points, leg altitudes and comm-change points all come from one file per layer,
 `*-route-graph.json`, and `docs/app/route-graph-shapes.js` projects each of those
 three shapes out of it at run time.
-Shared data includes `airfields.json`, `route-templates.json`, `vor.json`,
+Shared data includes `airfields.json`, `airfield-hours.json` (published hours), `route-templates.json`, `vor.json`,
 terrain, weather, and NOTAM fallbacks. Deploy rewrites their `?v=` markers.
 
 English defaults live in `docs/app/core.js`; `docs/i18n/en/strings.js` is an
