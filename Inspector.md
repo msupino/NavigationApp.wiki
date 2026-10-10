@@ -114,6 +114,37 @@ period that changes only wind or cloud omits an empty visibility rather than pri
 same-origin `data/wx.json` offline fallback. A field with no ICAO code — and so no METAR —
 still shows its density altitude.
 
+## Airfield: Hours
+
+An **Hours** frame, before Communication, gives the field's **published operating hours** from the
+CAA AIP: the AIP wording (Hebrew as published, English translated) and a source line —
+*AIP, amendment 1/26 (2026-08-06) · Israel local time · check NOTAMs*. Fifteen fields publish
+hours: Ben Gurion, Haifa, Ramon (LLER), Herzliya, Rosh Pina, Rishon, Masada, Ktziot, Ein Yahav,
+Habonim, Megiddo, Ein Shemer, Fiq, Kiryat Shmona and Beer Sheva. The others (the military bases,
+Arad, Gvulot, Kedem, Ein Vered) say *No hours published in the AIP* — never an empty frame, which
+would read as "no restriction". The text starts **folded**, so the frame is title and verdict; **Show the published hours ▾** opens it.
+
+Beside the title, a verdict for **right now**: *Within published hours · until 14:00*, or
+*Outside published hours · opens 16:00*, with *prior coordination required* where the AIP says
+so. It refreshes every minute while the panel is open, and follows the panel's **time slider**: slid
+ahead it answers for that hour — *At 15:00 local · Outside published hours · opens 16:00*. It says *published* hours, never
+"open/closed", and a *within* verdict always carries, unfolded, *Published hours only: weather,
+security, NOTAMs or the operator may still close the field.*
+
+- **Israel local time**, including summer time (Rosh Pina's Saturdays depend on it).
+- **The sun** — sunrise, sunset and civil twilight are computed for the field (to within about two
+  minutes), so Herzliya's *10 minutes before the end of evening civil twilight or 19:30, whichever
+  is earlier* is decided — read from Ben Gurion's twilight, as the AIP says.
+- **Holidays** come from the device's Hebrew calendar: Rosh Hashana, Yom Kippur, Sukkot, Shemini
+  Atzeret, Pesach (first and seventh days) and Shavuot, each with its eve — so Haifa, Herzliya and
+  Rosh Pina close early on the eve and stay closed on Yom Kippur.
+- **No verdict** where the rules do not decide it: civil twilight at a daytime-only field, three
+  minutes either side of a sun-based edge, Yom HaAtzmaut's week (2–6 Iyar) and Purim, and the
+  evening after Yom Kippur. The text is still there; only the verdict is withheld.
+
+The hours live in `docs/data/airfield-hours.json`, read by hand from each field's AIP page, with
+that page's amendment and hash; `scripts/aip-drift.py` reports a page the CAA has since amended.
+
 ## Airfield: Communication
 
 Primary, Clearance and ATIS sit in their own titled frame. On a field with all three this is
