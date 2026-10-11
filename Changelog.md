@@ -2,7 +2,13 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-10-08T08:10:26Z -->
+<!-- auto-changelog: last=2026-10-11T08:01:07Z -->
+
+## 2026-10-11 — merged this period _(auto-generated)_
+
+- CI: notify the owner when the CAA updates the AIP ([#2584](https://github.com/msupino/NavigationApp/pull/2584))
+- Airfield panel: published operating hours, within / outside now ([#2583](https://github.com/msupino/NavigationApp/pull/2583))
+- What-is-here sheet: 'Start route here' on an empty map, 'Add to route' after ([#2586](https://github.com/msupino/NavigationApp/pull/2586))
 
 ## 2026-10-08 — merged this period _(auto-generated)_
 
