@@ -28,6 +28,15 @@ When a route waypoint is snapped to, or within about 18 px of, a known comm-chan
 
 These callouts are saved inside `navaid.route` as note entries tagged with `cc`, plus editable `freqName` and `freq` fields.
 
+### Which station: by the leg actually flown
+
+A point served by two stations names the one for the direction flown, from the waypoint drawn
+next (its `routeHints`). That holds even when the published corridor to that waypoint crosses
+another comm-change point on the way — NMASD southbound (next NITZA, via ZDAFA) is **Hagav North
+128.35**, northbound (next ZASHD) **Palmachim 135.55**. Before October 2026 the corridor's
+in-between point cut the look-ahead short, and southbound fell to Palmachim, the frequency already
+in use since TYONA.
+
 ### When no callout is seeded
 
 A callout marks a radio call you actually make, so two cases stay silent:
