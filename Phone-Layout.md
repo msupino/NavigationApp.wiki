@@ -112,18 +112,26 @@ drag stays between the strip and the deck as well.
 
 ## Press and hold the chart
 
-Half a second anywhere on the chart and the sheet answers what is there:
+Half a second on a spot that is not an airfield or a waypoint (those open their own panel) and
+the app answers what is there. **On the ground** it opens the same **inspector** a known point
+gets, titled *What is here*:
 
 - the position, in the coordinate format the readout uses;
-- the nearest published field, with bearing and distance;
-- the highest terrain in that square.
+- the nearest published field, with distance and magnetic bearing;
+- the highest terrain in that square;
+- the satellite view and the VOR radial, as for any point.
 
-And two things to do with the point:
+And two things to do with it:
 
-- **Add waypoint** — onto the end of the plan, through the same nav snap the Add tool uses, so
-  a held point and a tapped one make the same waypoint and one undo step.
+- **Start route here** on an empty map, **Add to route** once there is one — the same words as
+  a known point's panel. Onto the end of the plan, through the same nav snap the Add tool uses,
+  so a held point and a tapped one make the same waypoint and one undo step; from then on it is
+  an ordinary waypoint with the waypoint panel.
 - **Direct to** — replaces the route with a leg from where the aeroplane actually is to that
   point. It asks first when a plan is already drawn.
+
+**In flight** the inspector stays off the chart, so the hold opens a compact sheet instead —
+position, nearest field, terrain, Direct to and Add to route — keeping Direct to one hold away.
 
 A pan is not a press (10 px cancels it) and neither is a tap. Both actions dim rather than
 vanish and say why: Direct to needs a position. A **deliberate** edit lock refuses them; the
