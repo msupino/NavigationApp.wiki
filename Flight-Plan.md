@@ -39,6 +39,11 @@ Above the table:
 
 - **Gallons per Hour** — defaults to `8`; persisted to `localStorage['navaid.aircraft']`.
 - **Taxi and Takeoff (gal)** — startup + taxi + takeoff allowance; defaults to `1.1`. Only added to the total when the origin waypoint matches an entry in `airfields.json` (by name OR by coordinates within ~100 m).
+- The same two figures are in **Settings** (*Gallons per hour*, *Taxi and takeoff (gal)*): one
+  profile, so a change in either place shows in the other at once.
+- **V/S (ft/min)** above the vertical profile — shapes the **departure climb** on the profile and
+  the **TOC** marker on the map; it does **not** change leg times or fuel (those are distance and
+  speed only), and a line under it says so. Also in Settings, the same value.
 - **VOR** — optional reference VOR for Radial/DME columns. It syncs with the toolbar's **VOR ref** selector and persists to `navaid.vorRef`.
 
 ## Radial / DME

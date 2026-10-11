@@ -28,7 +28,7 @@ Your route is auto-saved in the browser. Reload the page and it's still there.
 
 On the first launch, after the [safety notice](Safety-Notice), a short tour walks round the map's controls one at a time: everything else dims, a blue ring marks the control, a bubble says what it does and a blue arrow points at it. **Next**, **Back** and **Skip**, a step counter, Escape and the arrow keys (mirrored in Hebrew).
 
-- Steps: the edit buttons, Measure, the edit lock, the dial, your position, Record, Comm fail, the menu, then Find (computer) or press-and-hold (phone). A control not on screen is left out.
+- Steps: Route check, the edit buttons (the ring covers Add, Note, Undo and Clear only), Measure, the edit lock, the dial, your position, Record, Comm fail, the menu, then Find (computer) or press-and-hold (phone). A control not on screen is left out.
 - It plays once per device. **Settings → Show the tour** plays it again.
 - Gist switch `featureTour` (default on). Reduced motion stops the arrow's nudge.
 

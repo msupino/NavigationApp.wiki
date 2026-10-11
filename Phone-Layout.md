@@ -57,8 +57,13 @@ green of a live fix.
 
 ## The edit column
 
-Top left, below the strip: **Add waypoint**, **Add note**, **Undo** and **Clear map**, in the
-Edit menu's order, as round dark-glass buttons like the in-flight column on the right.
+Top left, below the strip: **Route check** (a tick), then **Add waypoint**, **Add note**, **Undo**
+and **Clear map**, in the Edit menu's order, as round dark-glass buttons like the in-flight column
+on the right.
+
+- **Route check** opens the [route check](Route-Check) for the plan. It reads the route rather
+  than editing it, so the lock leaves it alone; it is **dimmed without a route** (fewer than two
+  points) and says *Draw a route first*.
 
 - Each one presses the menu's own control, so the edit lock, the Clear question and the undo
   history behave exactly as from the menu.
