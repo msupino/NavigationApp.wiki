@@ -28,11 +28,29 @@ When a route waypoint is snapped to, or within about 18 px of, a known comm-chan
 
 These callouts are saved inside `navaid.route` as note entries tagged with `cc`, plus editable `freqName` and `freq` fields.
 
+### Which station: by the leg actually flown
+
+A point served by two stations names the one for the direction flown, from the waypoint drawn
+next (its `routeHints`). That holds even when the published corridor to that waypoint crosses
+another comm-change point on the way — NMASD southbound (next NITZA, via ZDAFA) is **Hagav North
+128.35**, northbound (next ZASHD) **Palmachim 135.55**. Before October 2026 the corridor's
+in-between point cut the look-ahead short, and southbound fell to Palmachim, the frequency already
+in use since TYONA.
+
+### Reversing a route
+
+**Reverse** works every callout out again for the new direction, because the station a point calls
+depends on which way it is flown (reversing LLIB → LLHZ gives ZMGID **Pluto East**, not the
+southbound Pluto West). A station you picked by hand stays exactly as you chose it.
+
 ### When no callout is seeded
 
 A callout marks a radio call you actually make, so two cases stay silent:
 
 - **The frequency is already in effect** from an earlier point on the route — however many waypoints back that was. Crossing another point served by the same station calls for nothing on the radio. A callout you hand-edited counts as what is in effect, exactly as it reads on screen; suppressing one by hand hides the note, not the frequency, so later points still compare against it.
+  This applies where the station at the point is certain: a direction hint matches the leg flown, or
+  the point publishes only one station. At a point with several stations and no matching hint the
+  app's pick is a guess, and it is shown rather than hidden.
 - **The [turning point](Route-and-Legs#turning-point)** — you leave on the frequency you arrived on, so none is seeded and none can be added there: **Add frequency change** is dimmed with that reason on it, and `Z` does nothing.
 
 ## Inspector
