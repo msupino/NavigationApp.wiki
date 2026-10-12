@@ -27,11 +27,16 @@ With no route on the map, clicking a chart point (nav waypoint, airfield, VOR) *
 | --- | --- |
 | **Waypoint name** | Editable. Defaults to `WP 1`, `WP 2`, … or the snapped point's name |
 | **Latitude** / **Longitude** | Read-only, in degrees + decimal minutes (`32°18.0'N`) |
+| **Nearest field** | The closest published airfield, its distance and magnetic bearing |
+| **Highest terrain** | The highest terrain in the ~1.2 × 1 NM grid square holding the point (the MSA grid) |
 | **Satellite** | A thumbnail of the point, with **Expand** for a larger view |
 | **VOR ref** | Optional per-waypoint VOR; overrides the global reference for this point's radial/DME |
 | **Add freq change (Z)** | Drops a frequency-change callout at this waypoint |
 | **🗑 Delete waypoint (D)** | Removes it, re-syncing the legs |
 | **↻ Reset waypoint name** | Back to the automatic name |
+| **Direct to** | Replace the route with a direct leg from the aircraft to this point (asks first; dimmed without a position) |
+
+Every button in the inspector carries an icon. A chart point, a VOR station and a spot held on the map show the same *Nearest field* and *Highest terrain* rows under the position. A right-click on the map offers these same buttons as a menu — see [Keyboard and Touch](Keyboard-and-Touch#right-click-menu).
 
 ## Leg
 

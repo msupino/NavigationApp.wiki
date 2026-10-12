@@ -13,12 +13,30 @@ NavAid is primarily a **map** app — most interaction is mouse / touch on the c
 | Drag waypoint / note | Move it. Drag a waypoint near a published navigation waypoint or airfield to snap it. |
 | Drag map (no element under cursor) | Pan. |
 | Wheel | Zoom. |
+| Right-click | Quick actions for whatever is under the pointer — see [Right-click menu](#right-click-menu). **Shift** + right-click opens the browser's own menu. |
 | Click in **Add Waypoint** mode | Drop a new waypoint. |
 | Click in **Add Note** mode | Drop a new note. |
 | Drag the toolbar handle (⋯) | Move the toolbar. |
 | Click the hamburger (☰) | Collapse / expand the toolbar. |
 | Drag the rotate dial | Rotate the map. |
 | Tap the rotate dial | Cycle bearing 0° / 90° / 180° / 270°. |
+
+### Right-click menu
+
+On a computer with a mouse, a right-click on the map opens a small menu at the pointer for what is under it:
+
+| Under the pointer | Menu |
+| --- | --- |
+| Open map | Add to route (*Start route here* on an empty route) · Direct to · Add note here · Point details · Distance from the aircraft |
+| Route waypoint | Insert waypoint after · Rename · then the waypoint panel's own buttons: reset name, add / delete frequency change, hotspot, turning point, Direct to, start the clock, Delete |
+| Leg | Insert waypoint here (where you clicked) · then the leg's own buttons |
+| Chart point, airfield, VOR | Its panel's buttons: Direct to, Add to route, … |
+| Note | Edit text · Delete note |
+
+- Right-clicking an item **selects it**, as a click does, so its [inspector](Inspector) opens beside the menu. The menu carries that panel's own buttons with the same icons, the same pressed look (red with a white ring) and the same dimming, so the two always agree.
+- **Dimmed, never hidden:** a dimmed item says why when pressed — the route is locked, the last point has no leg after it, no position for *Direct to* or the distance.
+- **Keyboard:** ↑ / ↓, Home / End, Enter. **Esc**, a click elsewhere, a pan or a zoom closes it.
+- Mouse only. On a touch screen a long press opens *Point details* ([Phone Layout](Phone-Layout#press-and-hold-the-chart)).
 
 ## Touch
 
