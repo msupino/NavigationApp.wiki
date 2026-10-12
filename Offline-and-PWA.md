@@ -140,6 +140,9 @@ shows the build and says what the update is waiting for:
 - *Update available · 40 MB — downloads by itself on Wi-Fi*, or *… after the charts finish
   copying* right after a new APK (**Download now** takes it at once — on mobile data too, after
   asking — with a progress bar);
+- *Downloading… 45%*, with its progress bar and nothing to press — whether you pressed
+  **Download now** or the app started it by itself on Wi-Fi; asking again meanwhile joins that
+  download instead of fetching the same bundle twice;
 - *Update ready: restart is offered when your position stops showing, or at the next start*
   (**Restart now**).
 

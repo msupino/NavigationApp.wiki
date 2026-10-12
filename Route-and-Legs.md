@@ -16,6 +16,8 @@ A route is **waypoints** plus the **legs** between them. There is always exactly
 
 Extending a route continues at the speed already being flown, rather than resetting to the default.
 
+**Every way of adding a point builds the same route.** A click in Add mode, the search box, an inspector's **Add to route** (on a chart point, an airfield or a spot held on the map), the right-click menu, the phone's long-press **Add** and **Direct to** all go through one add: a spot without a name snaps to the published point under it, a zero-length leg or a third pass over the same leg is refused, the frequency changes are added and the published corridor is filled in. `LLHZ BAZRA DEROR SHARO` comes out the same — with the Pluto West change at DEROR — whichever way it is built.
+
 ### Following the published corridors
 
 On the CVFR layer, adding a reporting point can extend the route **along the published corridor** from the previous point instead of drawing a straight line. The corridor's points are spliced in as ordinary waypoints — delete one and only that point goes, exactly like any other.

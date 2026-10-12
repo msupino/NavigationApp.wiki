@@ -65,6 +65,7 @@ same scale** (A3 is exactly two A4s):
 - Output is 2x device pixel ratio by default.
 - The export preserves the on-screen map bearing and restores interaction when done.
 - The **Map opacity** slider is applied to the exported base map; route labels, notes, Navigation Waypoints, and Airfields remain full opacity.
+- **Optimized for a black-and-white printer** (a checkbox in the dialog, remembered on this device): the chart is printed in pale grey and the route in black on white — white kites, labels, waypoints and notes with black text and borders; black waypoint rings, airfields, VORs and frequency callouts; the way home in light grey so it stays told apart from the way out. On a mono printer the colours of the normal print turn into similar greys that sink into the chart; this keeps the route standing out. It applies to the saved PNG and to **Print** alike; the map on screen stays in colour.
 - Enabled **Show Navigation Waypoints**, **Show Airfields**, and route frequency callouts are included in the PNG overlay.
 - The View-section **Legend** is interface chrome and is not included in PNG export.
 - flight-maps.com tile requests are clipped to the published chart bounds. HTTP 404 tiles outside coverage are skipped silently as blank chart area; real failures still trigger a warning.
