@@ -2,7 +2,28 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-10-11T08:01:07Z -->
+<!-- auto-changelog: last=2026-10-12T08:17:19Z -->
+
+## 2026-10-12 — merged this period _(auto-generated)_
+
+- Edit column: Route check at the top, tick icon, dimmed without a route ([#2588](https://github.com/msupino/NavigationApp/pull/2588))
+- Settings: aircraft gal/h and taxi/takeoff gal, shared with the flight plan ([#2590](https://github.com/msupino/NavigationApp/pull/2590))
+- Tour: the Edit step lights the edit buttons, not Route check ([#2593](https://github.com/msupino/NavigationApp/pull/2593))
+- Tests: stub OpenFlightMaps tiles (why every PR's e2e has been failing) ([#2592](https://github.com/msupino/NavigationApp/pull/2592))
+- Route templates: frequency changes from the chart; NMASD by direction - DONT MERGE ([#2589](https://github.com/msupino/NavigationApp/pull/2589))
+- Revert #2589 (was titled DONT MERGE; merged by auto-merge) ([#2597](https://github.com/msupino/NavigationApp/pull/2597))
+- Tests never load third parties: stub Esri imagery and live data feeds, with a guard ([#2594](https://github.com/msupino/NavigationApp/pull/2594))
+- Analytics: production host only, never an automated browser ([#2600](https://github.com/msupino/NavigationApp/pull/2600))
+- Tour: comm-fail step says 'a squawk reminder', not 'with squawk 7600' ([#2595](https://github.com/msupino/NavigationApp/pull/2595))
+- Auto-merge respects a DONT MERGE title ([#2599](https://github.com/msupino/NavigationApp/pull/2599))
+- Comm change: AFULA towards ZMGID/EITAN stays on Pluto East; Pluto West at ZMGID, not Megiddo ([#2601](https://github.com/msupino/NavigationApp/pull/2601))
+- Reverse route re-derives frequency changes (ZMGID Pluto East on LLHZ→LLIB) ([#2602](https://github.com/msupino/NavigationApp/pull/2602))
+- Waypoint panel toggles: same place, same shape, one pressed look (UI/UX pass) ([#2604](https://github.com/msupino/NavigationApp/pull/2604))
+- Remove a scratch script committed by accident (zz-t.js) ([#2609](https://github.com/msupino/NavigationApp/pull/2609))
+- Route templates: frequency changes from the chart; NMASD by direction; ZASHD not a change point ([#2598](https://github.com/msupino/NavigationApp/pull/2598))
+- Inspector: chart point shows mandatory / on-request reporting ([#2613](https://github.com/msupino/NavigationApp/pull/2613))
+- Hebrew numbers read in order; nearest field on known points; terrain row after language switch ([#2615](https://github.com/msupino/NavigationApp/pull/2615))
+- Inspector: every kind of point reads alike (place rows, Direct to, VOR rows, 3-across actions on a phone) ([#2617](https://github.com/msupino/NavigationApp/pull/2617))
 
 ## 2026-10-11 — merged this period _(auto-generated)_
 
