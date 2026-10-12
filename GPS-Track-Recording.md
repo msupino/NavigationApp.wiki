@@ -173,7 +173,16 @@ counts as movement, and how old a fix may be). See [Tuning Panel](Tuning-Panel#i
 Alerts are moments, not messages: "next leg" matters for the minute before the turn and is noise
 afterwards. Each one withdraws itself after **15 seconds** (`alertNotifyTtlSec`), so an hour's flight
 does not leave an hour of stale notifications to clear off the phone. Set it to 0 to keep them until
-dismissed.
+dismissed. (The app's default is 60 s; the gist sets 15.) Withdrawing an alert on the phone also
+removes it from a paired watch.
+
+### On a watch
+
+In the app (APK) the alerts are ordinary Android notifications, so a paired watch (Wear OS, e.g. a
+Pixel Watch) shows them and buzzes. They go to their own **Flight alerts** channel at high importance —
+in Android's settings it can be tuned or silenced apart from anything else — under NavAid's own aircraft
+icon (`alertIconColor`; needs an APK built with it, older ones show Android's default icon), grouped so
+a burst of alerts stacks. The spoken alert plays on the phone, not the watch.
 
 ### Which leg you are on
 
