@@ -52,17 +52,34 @@ same scale** (A3 is exactly two A4s):
 - Files: `navigation-A4x2-p1of2-<timestamp>.png` and `…p2of2…`.
 - Print both, trim/overlap at the dashed edge, tape → a true A3 chart at
   1:250 000.
+- **Print** with A4×2 opens one print window with both pages, page 1 then page 2, each sized
+  to A4; **Save PNG** downloads the two files.
 
 ### Saving
 
 - Click **⬇ Save PNG**.
 - The chart + your route is composited at the chosen layer's **maximum practical native tile zoom** (e.g. z13 for CVFR), not the on-screen zoom - so the export is print-sharp even if your map view is zoomed out.
 - Export pulls each layer's CORS-enabled export tiles from `navaid-tiles.supino.org`; OSM and Esri tiles support CORS directly.
-- A `Saving...` indicator shows while tiles are being fetched and composited. Map interaction is locked during this async export so tiles and overlays stay aligned.
+- **Print** makes the very same image and opens it in a print window sized to the paper, so it comes out at 1:250 000 — the PNG and the print are the same.
+- A **progress panel** at the foot of the screen shows the tiles fetched (*Fetching the map: 464 / 494 tiles · 2 s*, with a bar) and then *Composing the page…*, until the file is saved. Map interaction is locked during the export so tiles and overlays stay aligned. Tiles are fetched 16 at a time, each tried once more if it fails.
+
+### Image quality
+
+A three-step **Image quality** slider in the dialog — **Low · Medium · High**, **Medium** by default, remembered on this device:
+
+| Page (1:250 000) | Low | Medium | High |
+|---|---|---|---|
+| A4 | ~197 dpi | ~295 dpi | ~394 dpi |
+| A3 | ~197 dpi | ~295 dpi | ~394 dpi |
+| No page chosen | 1× the screen (96 dpi) | 1.5× (144 dpi) | 2× (192 dpi) |
+
+- **High** draws from the chart's sharpest tiles (z13 for CVFR and Navigation), **Medium** at three quarters of that, **Low** at half — from a level coarser, a quarter of the tiles, so it is quick.
+- The limit is the largest image the browser can hold: Safari (iPhone / Mac) about 16.7 M pixels, the APK / Android 32 M (a phone's memory), a computer 48 M. A page larger than that is scaled down smoothly, never a whole level coarser. So on Safari an A3 at High is about 288 dpi.
+- **A rotated map** is cut from an upright square of map that contains the page — largest around 45°, back to the page itself at 90° — so where that square meets the limit, quality drops a little: on a computer only an A3 at High (394 at 0° and 90°, ~347 at 45°); on Safari more.
+- A High A3 takes about 15 s and the PNG is about 37 MB.
 
 ### Quality notes
 
-- Output is 2x device pixel ratio by default.
 - The export preserves the on-screen map bearing and restores interaction when done.
 - The **Map opacity** slider is applied to the exported base map; route labels, notes, Navigation Waypoints, and Airfields remain full opacity.
 - **Optimized for a black-and-white printer** (a checkbox in the dialog, remembered on this device): the chart is printed in pale grey and the route in black on white — white kites, labels, waypoints and notes with black text and borders; black waypoint rings, airfields, VORs and frequency callouts; the way home in light grey so it stays told apart from the way out. On a mono printer the colours of the normal print turn into similar greys that sink into the chart; this keeps the route standing out. It applies to the saved PNG and to **Print** alike; the map on screen stays in colour.
