@@ -16,7 +16,7 @@ picked, and **Base map** (Display) chooses what shows through underneath.
 | **ATS routes (ENR 6.1)** | CAA AIP — **not** flight-maps.com | The enroute sheet: ATS routes, levels, designators, comm facilities. Amendment 2/25, eff. 02 OCT 25. |
 | **Satellite** | Esri World Imagery | Satellite imagery, no labels. |
 | **OpenStreetMap** | openstreetmap.org | OSM road / city base. |
-| **OpenFlightMaps** | open flightmaps association | Aeronautical chart for about twenty regions, mostly European (Greece, Italy, Austria, Croatia…). **No data over Israel**: while the map is over Israel the option is dimmed, with the reason. The tiles are transparent, so the base map fills in beneath them; published to zoom 12. Gist: `layerEnabledOpenFlightMaps`. |
+| **OpenFlightMaps** | open flightmaps association | Aeronautical chart for about twenty regions, mostly European (Greece, Italy, Austria, Croatia…). **No data over Israel** (nor Spain, the UK…): it is always offered, and where the view is empty the map says so — see *No data here* below. The tiles are transparent, so the base map fills in beneath them; published to zoom 12. Gist: `layerEnabledOpenFlightMaps`. |
 | **World (offline)** | Natural Earth (public domain), shipped with the app | Country outlines and names, and about 600 major cities (every capital and every city of a million people or more), in English/Hebrew; no tiles, works with no connection at all — the chart for a long flight. Gist: `layerEnabledWorld`. |
 
 **The world map is always underneath.** Whatever chart is chosen, the country outlines and
@@ -40,6 +40,10 @@ view. In Hebrew the name runs to the left of its dot.
 screen — whichever chart is chosen. The Israeli charts are published from zoom 6, so further out
 they drop away and the countries show; OpenStreetMap and OpenFlightMaps fill in down to zoom 4.
 The gist can raise the limit (`mapMinZoom`, default 2; 8 was the old floor).
+
+**Zoom in to z18 (64×), on any chart.** Every chart goes to the same zoom 18 (`MAP_MAX_ZOOM`); it stopped at z15 (8× on the zoom readout) before. Satellite and OpenStreetMap have real detail all the way in. Past a chart's sharpest tiles it is drawn from them, enlarged: CVFR, Navigation and Low Alt from z13, Helicopters and OpenFlightMaps from z12.
+
+**No data here.** A chart with nothing to draw where the map is says so, once per arrival in an empty area: *"CVFR has no data here: it covers Israel."*, *"OpenFlightMaps has no data here: it covers about twenty regions, mostly in Europe."* It is read from the chart itself, not a list of regions: the Israeli charts by their own frame (offline too) or a missing tile on our mirror; OpenFlightMaps by its empty (fully transparent) tiles; ATS by the sheet's frame. OpenStreetMap, Satellite and World cover the world and never say it. A tile that failed for want of a signal is not "no data", so nothing is said then.
 
 > **Helicopters is not offered on the live site.** The layer is built and works, but it is switched off in the deployed configuration (`layerEnabledHelicopters`), so it does not appear in the Layer list. Anyone running their own copy can turn it back on from the tuning gist. The helicopter *route* overlays are a separate thing and still available — see [Extra Layers](Extra-Layers#helicopter-routes).
 
