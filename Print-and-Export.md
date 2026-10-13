@@ -31,6 +31,9 @@ for a size to be chosen by hand — choosing the size is what it does. It stays
 disabled only when there is no route, or when no sheet is big enough (the panel
 says which).
 
+**📍 Location** and a **recording** take the frame off too (a short message says so): a position
+on the map is flying, not printing. Pick A4 / A3 again to print.
+
 **🗑 Clear map** takes the frame with the route: the sheet was chosen to hold
 *that* route, so the next flight does not begin inside paper picked for a
 different one.

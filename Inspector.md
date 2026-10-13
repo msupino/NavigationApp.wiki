@@ -36,7 +36,9 @@ With no route on the map, clicking a chart point (nav waypoint, airfield, VOR) *
 | **↻ Reset waypoint name** | Back to the automatic name |
 | **Direct to** | Replace the route with a direct leg from the aircraft to this point (asks first; dimmed without a position) |
 
-Every button in the inspector carries an icon. A chart point, a VOR station and a spot held on the map show the same *Nearest field* and *Highest terrain* rows under the position. A right-click on the map offers these same buttons as a menu — see [Keyboard and Touch](Keyboard-and-Touch#right-click-menu).
+Every point you can fly to — a map point, a reporting point, an **airfield** and a **VOR** — carries the same pair, **Direct to** and **Add to route** (a VOR then *Use as reference VOR*). A note's panel is titled *Note* (or *Identification point*).
+
+Every button in the inspector carries an icon, beside its text on the same line. A chart point, a VOR station and a spot held on the map show the same *Nearest field* and *Highest terrain* rows under the position. A right-click on the map offers these same buttons as a menu — see [Keyboard and Touch](Keyboard-and-Touch#right-click-menu).
 
 ## Leg
 

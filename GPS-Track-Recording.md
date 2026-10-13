@@ -65,6 +65,8 @@ Use **Hide** to remove it. The shown track survives a reload.
 marker — nothing is recorded and nothing is saved. The map recenters on your
 first fix and, while following, keeps you in view. Tap **Hide** to
 turn it off. (If a recording is running, the recording drives the own-ship.)
+Starting Location or a recording removes an A4 / A3 print frame from the map, with a short
+message — pick the page again to print.
 
 ## The GPS line
 

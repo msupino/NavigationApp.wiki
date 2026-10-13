@@ -58,8 +58,11 @@ green of a live fix.
 ## The edit column
 
 Top left, below the strip: **Route check** (a tick), then **Add waypoint**, **Add note**, **Undo**
-and **Clear map**, in the Edit menu's order, as round dark-glass buttons like the in-flight column
-on the right.
+and **Clear map**, in the Edit menu's order, then **Fit** (a "[ ]" frame), as round dark-glass
+buttons like the in-flight column on the right.
+
+- **Fit** does what the **F** key does on a keyboard: it brings the selected A4 / A3 page frame
+  to the screen, or the whole route when no page is selected. It is never dimmed.
 
 - **Route check** opens the [route check](Route-Check) for the plan. It reads the route rather
   than editing it, so the lock leaves it alone; it is **dimmed without a route** (fewer than two
