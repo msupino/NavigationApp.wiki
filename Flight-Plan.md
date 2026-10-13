@@ -28,10 +28,38 @@ Open it with the **📋 Flight Plan** button in the **Charts** menu.
 | **Fuel (gal)** | Leg fuel burn = `Time × GPH`. The first-leg cell adds the Taxi/T.O. allowance and is marked with `*` when the departure waypoint is a known airfield. | No |
 | **Cum. time** | Running elapsed time from the beginning of the route. | No |
 | **Cum. fuel** | Running fuel total. | No |
+| **ETA** | Clock time over the leg's **To** point: the [departure time](#departure-time-eta-and-last-light) plus the time of every leg so far — legs inside the departure CTR included (the *Cum. time* column starts at the boundary; a clock does not). `--` until a departure time is set. | No |
 | **Radial** | Magnetic radial from the selected VOR to the leg's **From** point. Includes a per-leg VOR override dropdown. | Selector only |
 | **DME** | DME from the selected VOR to the leg's **From** point, in nautical miles. | No |
 
-A **Total** row sums distance, time and fuel.
+A **Total** row sums distance, time and fuel; its ETA cell is the **arrival**.
+
+## Departure time, ETA and last light
+
+Beside **Columns** is the departure button — **ETD 10:00 ▾** (or **ETD --:--** when none is
+set) — and, always in view, **Last light 20:21** for the destination.
+
+- **ETD** opens the departure: a date and a time in **quarter hours** (hour and 00 / 15 / 30 /
+  45), with the other clock beside it. It is the **same departure the
+  [filing dialog](Submit-Flight-Plan) uses**: set it here and the dialog starts from it (when it is
+  still ahead of the filing lead); change it there and the plan follows.
+- **Times in UTC** switches every clock — the departure you type, the ETAs, last light — to UTC
+  (`07:00Z`). The departure is stored in local time either way.
+- **Last light** is the end of evening civil twilight (sun 6° below the horizon) at the
+  destination, on the departure date, computed offline from the sun; the full line in the popover
+  also gives sunset.
+
+Two findings, kept apart:
+
+| Mark | Meaning |
+| --- | --- |
+| ⚠ red | A field is **outside its published operating hours** — the departure field at the ETD, or the destination at the arrival. Same AIP hours as the [inspector's Hours section](Inspector) (15 fields; e.g. Herzliya closes to fixed wing 14:00–16:00 and at the earlier of twilight − 10 min or 19:30). |
+| ☾ amber | The ETA is **after last light** — a night landing. A caution, not a ban: night VFR is legal for some pilots, and some fields are open after dark. |
+
+Times use the **planned speeds**, like the rest of the plan — the forecast wind is not
+in it (it is in the inspector and the in-flight alerts). On a phone the ETA column starts
+hidden (the **Columns** menu brings it back) and the arrival is added to the summary line
+above the table. The return-route table has no ETAs: it is a separate flight.
 
 ## Aircraft inputs
 
@@ -78,6 +106,8 @@ The return table also shows Radial/DME when a VOR is active, calculated to the s
 
 - Click **Print** to invoke the OS print dialog. The modal switches to a clean print-only layout (no app chrome). Save as PDF or send to paper.
 - The flight-plan print view targets A4 landscape with compact columns so the Radial/DME table fits the page. You can still choose another paper size in the printer dialog.
+- Only the plan prints — never the app around it (the phone's top strip, the Comm fail button, the tab bar), on a phone or a desktop. The last-light and opening-hours lines print with it.
+- **Nav log (PDF)** goes straight to the print dialog too; it no longer opens a tab of its own.
 
 ## Closing
 

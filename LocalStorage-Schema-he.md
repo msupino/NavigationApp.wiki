@@ -24,6 +24,7 @@
 - <span dir="ltr"><code>navaid.pressureUnit</code></span> — inHg או hPa. מסונכרן עם שאר הגדרות הטייס.
 - <span dir="ltr"><code>navaid.altSource</code></span>, <span dir="ltr"><code>navaid.brightness</code></span> — גובה לפי GPS או ברומטר, ובהירות המסך. מקומיים למכשיר:
   אם יש לטלפון ברומטר שמיש, וכמה בהיר צריך להיות המסך שלו בתא הזה, הן עובדות על הטלפון הזה.
+- <span dir="ltr"><code>navaid.etd</code></span> — שעת ההמראה המתוכננת <span dir="ltr">{date, time}</span>, מקומית, משותפת לתכנית הטיסה ולטופס ההגשה. נשארת במכשיר: עובדה על טיסה אחת, לא הגדרה. <span dir="ltr"><code>navaid.etaZulu</code></span> — הצגת שעות ב-UTC (מסתנכרן).
 - <span dir="ltr"><code>navaid.fpl.&lt;field&gt;</code></span>, <span dir="ltr"><code>navaid.aircraft</code></span>, <span dir="ltr"><code>navaid.profileVS</code></span> — פרופיל ותכנית טיסה.
   <span dir="ltr"><code>aisEmail</code></span> נשאר במכשיר כי הוא קובע את יעד ההגשה; <span dir="ltr"><code>replyTo</code></span> יכול להסתנכרן.
   התיבה אומרת זאת במקום: סימון **סנכרן גם הגדרות** מפרט את פרטי הטייס

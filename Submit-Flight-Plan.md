@@ -22,7 +22,7 @@ You do not retype the route. These fields are read from the plan you just looked
 
 **Speed and total time are shown, not editable.** They belong to the route — editing them here would file a plan that disagrees with your map. Change the legs instead.
 
-The **departure time is entered in local time** and the message carries UTC; the dialog shows the UTC value it will file (`1740Z`) next to the field. An evening departure whose UTC time falls on the previous day gets the correct DOF automatically.
+The **departure time is entered in local time, in quarter hours** (an hour list and 00 / 15 / 30 / 45), and the message carries UTC. It is the same departure as the [flight plan's ETD](Flight-Plan#departure-time-eta-and-last-light): the dialog starts from it while it is still ahead of the filing lead, and a time chosen here becomes the plan's ETD; the dialog shows the UTC value it will file (`1740Z`) next to the field. An evening departure whose UTC time falls on the previous day gets the correct DOF automatically.
 
 The **total time is filed rounded up to the next 5 minutes** — nobody files `00:33`, and rounding up never understates how long the plan is held open.
 

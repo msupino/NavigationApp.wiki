@@ -160,6 +160,8 @@ watch show.
 | **Altitude** | Once you leave the current leg's planned altitude by more than 100 ft (`altToleranceFt`). Fires once per excursion, again only after you return inside tolerance — and **at most twice on any one leg** (`altMaxAlertsPerLeg`), so a leg flown slightly off plan reports the fact instead of nagging the whole way. |
 | **Off course** | Track-angle error past 10°, on its own two-minute timer. Before the leg's midpoint it gives the classic double-the-error intercept; past it, the correction direct to the waypoint. Stays quiet for 30 s after a TOP, while the turn onto the new leg settles. |
 | **Off route** | You are outside every leg (see below) for 15 s. Names the nearest waypoint still ahead and the course to it. |
+| **Destination hours** | The planned arrival falls **outside the destination's published operating hours** (the same AIP hours the inspector shows). Once per flight. |
+| **Last light** | The planned arrival is **after, or within 15 minutes of, last light** at the destination (`lastLightMarginMin`) — said while turning back is still by day. A caution: night VFR is not always forbidden. Once per flight. |
 
 All of them come from the **plan**, not from live GPS speed: flying faster or
 slower than planned still gets the alert relative to what you filed.

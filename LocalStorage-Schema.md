@@ -15,6 +15,9 @@ human-readable map; the complete enforceable registry is
 - `navaid.show*`, opacity/size/color keys, `navaid.navDataPrefix`,
   `navaid.imsPwx`, `navaid.sigwxOv`, `navaid.wxTime`, and wind-field keys —
   active layer/display choices.
+- `navaid.etd` — the planned departure `{date, time}`, local, shared by the flight plan and the
+  filing dialog. Device-local: a fact about one flight, not a setting. `navaid.etaZulu` — show
+  times in UTC (synced).
 - `navaid.fpl.<field>`, `navaid.aircraft`, `navaid.profileVS` — flight-plan and
   aircraft profile values. `aisEmail` is device-local because it controls the
   filing destination; the user's `replyTo` may sync.

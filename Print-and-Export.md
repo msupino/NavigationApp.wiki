@@ -89,7 +89,9 @@ A three-step **Image quality** slider in the dialog — **Low · Medium · High*
 
 ## 2. Flight plan print
 
-See [Flight Plan](Flight-Plan). The **Print** button on the modal sends the table to your printer / OS print-to-PDF.
+See [Flight Plan](Flight-Plan). The **Print** button on the modal sends the table to your printer / OS print-to-PDF. Only the plan prints — not the app around it — with its ETA column and the last-light / opening-hours lines.
+
+**Nav log (PDF)** opens the print dialog directly (in the Android app, Android's own print); it no longer opens a separate tab.
 
 ### CSV export
 
