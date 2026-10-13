@@ -18,6 +18,7 @@
 ### For pilots / users
 
 - [Quick Start](Quick-Start) - fly your first route in 60 seconds
+- [Video tutorials](Video-Tutorials) - the map's buttons, and planning a flight, in two short videos
 - [Features](Features) - full feature tour
 - [User Guide](User-Guide) - every button, every dialog, what each setting does
 - [Frequency Changes](Frequency-Changes) - ATC-change rings, lightning callouts, call-sign dropdowns

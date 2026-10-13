@@ -2,6 +2,7 @@
 
 **For pilots**
 - [Quick Start](Quick-Start)
+- [Video tutorials](Video-Tutorials) · [סרטונים](Video-Tutorials-he)
 - [Features](Features)
 - [The Map](The-Map)
 - [Auto zoom](Auto-Zoom)

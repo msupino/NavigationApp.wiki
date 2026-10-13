@@ -2,6 +2,8 @@
 
 # Quick Start
 
+> 🎬 Prefer to watch? Two short [video tutorials](Video-Tutorials): the map's buttons, and planning a flight.
+
 NavAid is a website: open the link and start planning — nothing has to be installed. Two optional
 installs exist, and both are covered in [Offline and PWA](Offline-and-PWA):
 
