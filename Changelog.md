@@ -2,7 +2,26 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-10-12T08:17:19Z -->
+<!-- auto-changelog: last=2026-10-13T08:42:37Z -->
+
+## 2026-10-13 — merged this period _(auto-generated)_
+
+- Alerts on a paired watch: Flight alerts channel, NavAid icon, one group, longer life ([#2619](https://github.com/msupino/NavigationApp/pull/2619))
+- Charts: never dimmed; every chart says when it has no data where the map is ([#2620](https://github.com/msupino/NavigationApp/pull/2620))
+- Review of today's main: no-data probes, nearest field on a field, Direct to keeps names, focus, Hebrew ([#2623](https://github.com/msupino/NavigationApp/pull/2623))
+- Magnifier: imagery under the points after a pan (map-pane offset); centred on the cursor ([#2625](https://github.com/msupino/NavigationApp/pull/2625))
+- Map zooms to z18 (64×) on every chart, one shared limit ([#2626](https://github.com/msupino/NavigationApp/pull/2626))
+- Right-click quick actions on the map (desktop) ([#2629](https://github.com/msupino/NavigationApp/pull/2629))
+- App update: the automatic Wi-Fi download shows its progress, and Download joins it ([#2631](https://github.com/msupino/NavigationApp/pull/2631))
+- Every way of adding a point builds the same route (frequency changes, snap, guards) ([#2632](https://github.com/msupino/NavigationApp/pull/2632))
+- Print: optimized for a black-and-white printer ([#2634](https://github.com/msupino/NavigationApp/pull/2634))
+- Tests: createImageBitmap stub takes its parameter (CodeQL on dev→main) ([#2636](https://github.com/msupino/NavigationApp/pull/2636))
+- Print/PNG: Image-quality slider, progress panel, every page sharp (A3 197 → 394 dpi at High) ([#2637](https://github.com/msupino/NavigationApp/pull/2637))
+- Print: only the print dialog (hidden frame); printing in the Android app (APK 1.26); B&W memory; comm-failure fit ([#2639](https://github.com/msupino/NavigationApp/pull/2639))
+- Route templates: From and To in separate lists (Via where a pair has two) ([#2640](https://github.com/msupino/NavigationApp/pull/2640))
+- Flight plan: ETD, ETAs, last light + airfield hours; in-flight alerts; prints without a tab (#667) ([#2643](https://github.com/msupino/NavigationApp/pull/2643))
+- Map: Fit button under Clear map; Location takes the A3/A4 frame off ([#2646](https://github.com/msupino/NavigationApp/pull/2646))
+- Inspector UI/UX pass: same actions on every point to fly to; note title; 24px targets; contrast ([#2645](https://github.com/msupino/NavigationApp/pull/2645))
 
 ## 2026-10-12 — merged this period _(auto-generated)_
 
