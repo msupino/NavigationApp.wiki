@@ -2,7 +2,7 @@
 
 # Video tutorials
 
-Two short screen recordings of NavAid on a desktop, in Hebrew, with captions (no sound). Click a picture to play the video.
+Two short screen recordings of NavAid on a desktop, in Hebrew, with captions (no sound). Click a picture to download the video (MP4, about 12 MB); it plays in any browser or video player.
 
 ## The buttons on the map (1:29)
 
