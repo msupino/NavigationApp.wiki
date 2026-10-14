@@ -2,7 +2,13 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-10-13T08:42:37Z -->
+<!-- auto-changelog: last=2026-10-14T06:53:40Z -->
+
+## 2026-10-14 — merged this period _(auto-generated)_
+
+- Tour: new and uncovered buttons join existing steps (no new steps) ([#2648](https://github.com/msupino/NavigationApp/pull/2648))
+- Perf: map turn stops repainting every renderer per frame (JS 4.3 s → 1.5 s on a phone budget) ([#2650](https://github.com/msupino/NavigationApp/pull/2650))
+- Filing: the flight plan's departure is the one filed; ask when it has passed, with an override ([#2652](https://github.com/msupino/NavigationApp/pull/2652))
 
 ## 2026-10-13 — merged this period _(auto-generated)_
 
