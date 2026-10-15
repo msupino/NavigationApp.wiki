@@ -66,12 +66,15 @@
 <div dir="ltr">
 
 ```
-PA  = גובה השדה + 30 × (1013 − QNH)
+PA  = ELEV + 30 × (1013 − QNH)
 ISA = 15 − 1.98 × (PA / 1000)
-DA  = PA + 120 × (טמפרטורה − ISA)
+DA  = PA + 120 × (T − ISA)
 ```
 
 </div>
+
+כאשר <span dir="ltr"><code>ELEV</code></span> הוא גובה השדה (רגל), <span dir="ltr"><code>PA</code></span> גובה הלחץ, <span dir="ltr"><code>T</code></span> הטמפרטורה (°C),
+<span dir="ltr"><code>ISA</code></span> הטמפרטורה התקנית באותו גובה, ו-<span dir="ltr"><code>DA</code></span> גובה הצפיפות.
 
 מתחת לזה: הטמפרטורה וה־QNH ששימשו לחישוב, **בשתי הסקאלות** (`33 °C · 1009 hPa · 29.80״`),
 ומהיכן הגיעו. בשעה אפס מועדף ה־METAR של השדה עצמו — נמדד שם — ובשדות שאינם מפרסמים תצפית,
