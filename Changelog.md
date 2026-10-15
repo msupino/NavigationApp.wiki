@@ -2,7 +2,15 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-10-14T06:53:40Z -->
+<!-- auto-changelog: last=2026-10-15T06:44:38Z -->
+
+## 2026-10-15 — merged this period _(auto-generated)_
+
+- Leg inspector: true track, leg length, time and fuel; one plus on a plus button ([#2654](https://github.com/msupino/NavigationApp/pull/2654))
+- Route graph: SHARO ↔ PELEG, 2000 to PELEG / 1500 back ([#2657](https://github.com/msupino/NavigationApp/pull/2657))
+- AIP drift: an unreachable index is not drift ([#2659](https://github.com/msupino/NavigationApp/pull/2659))
+- Wiki patches workflow; fix garbled Hebrew formula blocks ([#2661](https://github.com/msupino/NavigationApp/pull/2661))
+- Saved routes carry their planning form through the library and Drive ([#2663](https://github.com/msupino/NavigationApp/pull/2663))
 
 ## 2026-10-14 — merged this period _(auto-generated)_
 
