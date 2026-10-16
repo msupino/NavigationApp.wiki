@@ -2,7 +2,16 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-10-15T06:44:38Z -->
+<!-- auto-changelog: last=2026-10-16T06:34:04Z -->
+
+## 2026-10-16 — merged this period _(auto-generated)_
+
+- Phones: Saved routes and the assistant open without raising the keyboard ([#2665](https://github.com/msupino/NavigationApp/pull/2665))
+- Tour: build the route before checking it ([#2666](https://github.com/msupino/NavigationApp/pull/2666))
+- Search: "?" examples that submit; a found point opens its inspector; Enter on a coordinate goes there; the go-to dot blinks ([#2669](https://github.com/msupino/NavigationApp/pull/2669))
+- Leg inspector: ↻ on speed; speed and altitude fields aligned and sized to five digits ([#2671](https://github.com/msupino/NavigationApp/pull/2671))
+- Airfield inspector: an Airfield layer choice with the plates that field publishes; no duplicate VORs from IFR sheets ([#2673](https://github.com/msupino/NavigationApp/pull/2673))
+- Airfield inspector: NOTAMs, charts and layers share one layout ([#2675](https://github.com/msupino/NavigationApp/pull/2675))
 
 ## 2026-10-15 — merged this period _(auto-generated)_
 
