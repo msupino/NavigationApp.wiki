@@ -57,7 +57,7 @@ Notes are free-standing map objects — text you place anywhere, independent of 
 
 **Adding** — note mode from the Edit menu, then click where it should go.
 
-**Shapes** — rectangle (the default) or oval.
+**Shapes** — rectangle (the default), oval or arrow. Choose **Arrow** in the note inspector for the same pointed outline as a cumulative-time marker. Use the existing **Rotation** control to aim it; text, size and colour remain editable. The shape and direction are saved with the route and included in print/export.
 
 **Editing** — select it and type; drag to move it. Fill colour and opacity come from the Display menu and the tuning keys.
 
