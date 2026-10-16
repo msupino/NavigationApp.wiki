@@ -50,9 +50,11 @@ Touch parity matches mouse for selection, dragging, pan, zoom, and toolbar contr
 
 ## Keyboard
 
+Closing an inspector during a trackpad scroll keeps the remaining scroll samples from zooming the map exposed beneath it. Map wheel zoom resumes after the gesture pauses or you deliberately move the pointer or press on the map.
+
 | Key | Action |
 | --- | --- |
-| **Ctrl-F / Cmd-F** | Reveal the nav-WP search and put the caret in it. Hijacks the browser's native find-in-page — the map has no text to find anyway. On a desktop the search is a **permanent panel** under the menu bar (left in English, right in Hebrew) that you can drag anywhere; Ctrl-F never dismisses it, since pressing it while already in the box means "search". Dismiss with the ✕, or Escape twice — the first Escape clears the query, and only a press with nothing left to clear puts the panel away. The choice is remembered (`navaid.searchShown`). On a phone there is no room for a standing panel, so it stays the centred overlay Ctrl-F / the 🔍 button summons. |
+| **Ctrl-F / Cmd-F** | Reveal the nav-WP search and put the caret in it. On a desktop the search is a draggable panel under the menu bar (left in English, right in Hebrew); on a phone it is a summoned overlay. Escape clears the query, results and examples but keeps the search bar visible, even when already empty. Only ✕ dismisses the bar. If Enter opened a point's inspector, Escape also closes that inspector, even after scrolling it while focus remains in search. |
 | **?** | Open the in-app **keyboard-shortcuts cheat-sheet** (also reachable via the **Shortcuts** button in the toolbar footer). |
 | **Ctrl-Z / Cmd-Z** | Undo the last edit, move, or delete. |
 | **M** | Toggle the magnifying-glass loupe (zoomed view at the cursor). |
@@ -63,7 +65,7 @@ Touch parity matches mouse for selection, dragging, pan, zoom, and toolbar contr
 | **C** | Clear the map (all waypoints and notes). |
 | **R** | Reverse route direction. |
 | **B** | Toggle show return path (both directions). **Off by default** — the feature ships disabled, so this key does nothing and is not listed in the in-app cheat-sheet until `featureShowReturn` is turned on. |
-| **Esc** | Close the search overlay / modal; clear current selection / inspector; leave **Add** modes. |
+| **Esc** | Clear search without hiding its bar; close a modal or the current selection's inspector; leave **Add** modes. |
 | **D** | Delete the selected waypoint or note (never deletes a frequency-change callout alone). |
 | **X** | Delete the frequency-change callout on the selected waypoint. |
 | **Z** | Add a frequency-change callout to the selected comm-change waypoint. |
