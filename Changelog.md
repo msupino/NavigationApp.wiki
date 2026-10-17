@@ -2,7 +2,14 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-10-16T06:34:04Z -->
+<!-- auto-changelog: last=2026-10-17T06:23:13Z -->
+
+## 2026-10-17 — merged this period _(auto-generated)_
+
+- Fix Haifa CVFR chart overlay ([#2678](https://github.com/msupino/NavigationApp/pull/2678))
+- Keep search open after desktop route creation and Escape ([#2680](https://github.com/msupino/NavigationApp/pull/2680))
+- Add arrow-shaped map notes ([#2683](https://github.com/msupino/NavigationApp/pull/2683))
+- Restore Escape dismissal of search-opened inspectors ([#2686](https://github.com/msupino/NavigationApp/pull/2686))
 
 ## 2026-10-16 — merged this period _(auto-generated)_
 
