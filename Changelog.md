@@ -2,7 +2,25 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-10-17T06:23:13Z -->
+<!-- auto-changelog: last=2026-10-19T07:06:27Z -->
+
+## 2026-10-19 — merged this period _(auto-generated)_
+
+- Android Back: the phone Menu closes, not the app ([#2690](https://github.com/msupino/NavigationApp/pull/2690))
+- iOS: TestFlight upload from GitHub Actions ([#2691](https://github.com/msupino/NavigationApp/pull/2691))
+- Right-click on leg kites; VOR ref row RTL/LTR alignment ([#2693](https://github.com/msupino/NavigationApp/pull/2693))
+- Airfield plates on their CVFR waypoints; VOR Reference label ([#2695](https://github.com/msupino/NavigationApp/pull/2695))
+- iOS web app: ask once before the automatic CVFR download ([#2533](https://github.com/msupino/NavigationApp/pull/2533))
+- iOS: App Review readiness (no Android mentions, version match, review notes) ([#2698](https://github.com/msupino/NavigationApp/pull/2698))
+- iOS: match the Android app (background location, traffic, print, Bluetooth GPS, device plugins) ([#2700](https://github.com/msupino/NavigationApp/pull/2700))
+- Quick layers button above Route check ([#2702](https://github.com/msupino/NavigationApp/pull/2702))
+- Quick layers: AIRMET listed; idle layers dimmed, never hidden ([#2704](https://github.com/msupino/NavigationApp/pull/2704))
+- Double-click zooms without opening the inspector ([#2707](https://github.com/msupino/NavigationApp/pull/2707))
+- Surface weather layer: dew point, temperature, MSL isobars, cloud base (now + forecast) ([#2706](https://github.com/msupino/NavigationApp/pull/2706))
+- Modal titles keep clear of the close X ([#2710](https://github.com/msupino/NavigationApp/pull/2710))
+- Surface weather: H / L only at real pressure centres ([#2712](https://github.com/msupino/NavigationApp/pull/2712))
+- Quick layers: choosing a chart closes it; overlay switches keep it open ([#2713](https://github.com/msupino/NavigationApp/pull/2713))
+- Surface weather: cloud base above sea level in the inspector ([#2716](https://github.com/msupino/NavigationApp/pull/2716))
 
 ## 2026-10-17 — merged this period _(auto-generated)_
 
