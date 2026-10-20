@@ -2,7 +2,13 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-10-19T07:06:27Z -->
+<!-- auto-changelog: last=2026-10-20T06:51:14Z -->
+
+## 2026-10-20 — merged this period _(auto-generated)_
+
+- Review pass: surface weather refresh, inspector rows, quick layers gist rows ([#2718](https://github.com/msupino/NavigationApp/pull/2718))
+- iOS build: survive the tile mirror's rate limit; cache tiles between runs ([#2720](https://github.com/msupino/NavigationApp/pull/2720))
+- Perf: remove two forced layouts per pan frame ([#2722](https://github.com/msupino/NavigationApp/pull/2722))
 
 ## 2026-10-19 — merged this period _(auto-generated)_
 
