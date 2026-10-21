@@ -2,7 +2,20 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-10-20T06:51:14Z -->
+<!-- auto-changelog: last=2026-10-21T06:47:30Z -->
+
+## 2026-10-21 — merged this period _(auto-generated)_
+
+- Airfields: runway drawn to scale when zoomed in ([#2724](https://github.com/msupino/NavigationApp/pull/2724))
+- Chart runway bars for 10 more airfields (magenta bars too) ([#2727](https://github.com/msupino/NavigationApp/pull/2727))
+- Surface weather: station plots on isobars ([#2725](https://github.com/msupino/NavigationApp/pull/2725))
+- Display: minute markers by direction (size, to/from colours), return arrow colour; (B) on Show return path ([#2730](https://github.com/msupino/NavigationApp/pull/2730))
+- Aircraft type in Settings: figures, overrides, restore; filed type follows (#671) ([#2729](https://github.com/msupino/NavigationApp/pull/2729))
+- Return path: the way back gets its own frequency-change callouts ([#2731](https://github.com/msupino/NavigationApp/pull/2731))
+- Tuning: every drawing value is a tunable, and a test keeps it that way ([#2735](https://github.com/msupino/NavigationApp/pull/2735))
+- CI: re-run failed jobs once automatically; Semgrep retries its download ([#2736](https://github.com/msupino/NavigationApp/pull/2736))
+- Return path: freq arrow and cumulative kite swap sides only with the return path shown ([#2734](https://github.com/msupino/NavigationApp/pull/2734))
+- Wiki: sweep for 16–20 Oct; Hebrew video page reads right-to-left; sidebar video links ([#2740](https://github.com/msupino/NavigationApp/pull/2740))
 
 ## 2026-10-20 — merged this period _(auto-generated)_
 
