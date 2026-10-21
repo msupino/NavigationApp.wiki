@@ -30,9 +30,12 @@ The **total time is filed rounded up to the next 5 minutes** — nobody files `0
 
 Aircraft and pilot details persist on the device. They sync through Google Drive only when you separately enable **Sync settings too**, so this is usually a one-time setup. The same details serve **both** plan types — the ICAO message and the cross-country form:
 
-- **Call sign** — three letters is enough; `4X-` is printed beside the field, not typed.
-- **Aircraft type** — ICAO designator (`C172`, `PA28`, `ULAC`…). Common ones are offered. It comes from **Settings → Aircraft type**, and
-  choosing a listed type here sets it there too; **Other…** files anything else.
+- **Call sign** — three letters is enough; `4X-` is printed beside the field, not typed. Once the
+  [aircraft](Flight-Plan#aircraft-inputs) in use has a call sign, it is that one, read-only here.
+- **Aircraft type** — the ICAO type of the flight plan's aircraft, **read-only**: chosen in the
+  plan's **Aircraft** row (the type selected for the aircraft), with a line
+  under it saying so. One place to choose it, and a filed type that cannot disagree with the
+  figures the plan was worked out with.
 - **Fuel endurance** — in hours: the aircraft's usable fuel less the taxi allowance, over its
   burn, rounded down to the half hour (see [Fuel](Fuel-Calculator)).
 - **Persons on board** — as "pilot + n".

@@ -25,7 +25,7 @@
 - <span dir="ltr"><code>navaid.altSource</code></span>, <span dir="ltr"><code>navaid.brightness</code></span> — גובה לפי GPS או ברומטר, ובהירות המסך. מקומיים למכשיר:
   אם יש לטלפון ברומטר שמיש, וכמה בהיר צריך להיות המסך שלו בתא הזה, הן עובדות על הטלפון הזה.
 - <span dir="ltr"><code>navaid.etd</code></span> — שעת ההמראה המתוכננת <span dir="ltr">{date, time}</span>, מקומית, משותפת לתכנית הטיסה ולטופס ההגשה. נשארת במכשיר: עובדה על טיסה אחת, לא הגדרה. <span dir="ltr"><code>navaid.etaZulu</code></span> — הצגת שעות ב-UTC (מסתנכרן).
-- <span dir="ltr"><code>navaid.fpl.&lt;field&gt;</code></span>, <span dir="ltr"><code>navaid.aircraft</code></span>, <span dir="ltr"><code>navaid.profileVS</code></span> — פרופיל ותכנית טיסה.
+- <span dir="ltr"><code>navaid.fpl.&lt;field&gt;</code></span>, <span dir="ltr"><code>navaid.aircraft</code></span>, <span dir="ltr"><code>navaid.aircraftProfiles</code></span>, <span dir="ltr"><code>navaid.profileVS</code></span> — פרופיל ותכנית טיסה (<span dir="ltr"><code>aircraftProfiles</code></span>: המטוסים שלכם, כל אחד אות קריאה, סוג והנתונים שלו).
   <span dir="ltr"><code>aisEmail</code></span> נשאר במכשיר כי הוא קובע את יעד ההגשה; <span dir="ltr"><code>replyTo</code></span> יכול להסתנכרן.
   התיבה אומרת זאת במקום: סימון **סנכרן גם הגדרות** מפרט את פרטי הטייס
   (שם, רישיון, טלפון) ואת פרופיל המטוס שמועלים, מפני ש"הגדרות" נקרא אחרת

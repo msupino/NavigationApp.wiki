@@ -18,8 +18,9 @@ human-readable map; the complete enforceable registry is
 - `navaid.etd` — the planned departure `{date, time}`, local, shared by the flight plan and the
   filing dialog. Device-local: a fact about one flight, not a setting. `navaid.etaZulu` — show
   times in UTC (synced).
-- `navaid.fpl.<field>`, `navaid.aircraft`, `navaid.profileVS` — flight-plan and
-  aircraft profile values. `aisEmail` is device-local because it controls the
+- `navaid.fpl.<field>`, `navaid.aircraft`, `navaid.aircraftProfiles`, `navaid.profileVS` —
+  flight-plan and aircraft values (`aircraftProfiles`: your own aircraft, each a call sign, a type
+  and its figures). `aisEmail` is device-local because it controls the
   filing destination; the user's `replyTo` may sync.
   The checkbox says so in place: ticking **Sync settings too** names the pilot
   details (name, licence, phone) and aircraft profile it uploads, since "settings"

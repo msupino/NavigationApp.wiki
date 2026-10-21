@@ -6,13 +6,12 @@ NavAid's fuel figures are part of the **Flight Plan** — there is no separate f
 
 ## What you set
 
-Choose the **Aircraft type** in **Settings** (C172 by default; C152, C172, PA28, DA40, SR22, AT3,
-C42, EV97, ULAC). It fills the two figures below, the usable fuel the flight plan form uses for
-endurance, and the climb rate and speed the vertical profile uses. They sit in **Custom figures**:
-change any of them and a dot marks it, its tooltip gives the type's value, and **Restore C172
-figures** puts them all back. Leg speed is not part of the aircraft; it keeps its own setting.
+Choose the aircraft in the **Aircraft** row at the top of **📋 Flight plan**: the aircraft (by its call sign)
+and the type selected for it (C172 by default) — see [Flight Plan](Flight-Plan#aircraft-inputs). It fills
+the two figures below, the usable fuel the flight plan form uses for endurance, and the climb and
+descent figures. Leg speed is not part of the aircraft; it keeps its own setting.
 
-The two fuel figures are also in the **Aircraft** row at the top of **📋 Flight plan**:
+The two fuel figures sit in that row as **Gal/h** and **Taxi + T/O (gal)**:
 
 | Field | Meaning |
 | --- | --- |
