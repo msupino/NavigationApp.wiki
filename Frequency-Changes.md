@@ -43,6 +43,21 @@ in use since TYONA.
 depends on which way it is flown (reversing LLIB → LLHZ gives ZMGID **Pluto East**, not the
 southbound Pluto West). A station you picked by hand stays exactly as you chose it.
 
+### On the way back
+
+With **Show return path** on, the way home gets its own callouts: at each change point, the
+station flown *into* coming back, worked out on the route reversed. On LLHA → LLIB, GILAM is
+Pluto East going and Haifa coming back; DESHE is Rosh Pina going and Pluto East coming back.
+
+- They are ordinary callouts: drag, re-tune, reset or delete them. Tapping one opens the waypoint
+  panel marked *On the way back (return path)*. The way out's callout at the same point is never
+  touched.
+- They sit on the way back's side of the track (see
+  [Route and Legs](Route-and-Legs#with-the-return-path-shown)), their text turned to read on a
+  chart turned round. Colour: `commChangeReturnArrowColor` (black, like the way out).
+- Kept, but hidden, while the return path is off. **Reverse** with it on swaps the two sets.
+- The flight plan, the share link and the voice alerts use the way out's callouts only.
+
 ### When no callout is seeded
 
 A callout marks a radio call you actually make, so two cases stay silent:
@@ -184,7 +199,10 @@ The repo also keeps human-readable summaries:
 The callout's label sits away from its waypoint at a fixed angle from the leg's track —
 **-230°** by default (`commCalloutAngleDeg`, positive is left of track): behind and to the left,
 clear of the quarter the cumulative-time kite occupies and of the nav kite ahead. Drag a callout and
-it stays where you put it; the angle only decides where an untouched one starts.
+it stays where you put it; the angle only decides where an untouched one starts. With the return
+path shown it is **-130°** (`commCalloutAngleReturnDeg`): behind and to the right, the nav kites'
+side, so each direction's arrow sits on its own side. Switching the return path on or off moves
+a callout still at its default spot; a dragged one stays.
 
 While the **waypoint** it points at is being dragged, the callout is hidden — its arrow otherwise
 sweeps a heavy line across the very ground the point is being dragged towards. Dragging the label

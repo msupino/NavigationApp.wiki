@@ -27,6 +27,13 @@ start and fetches only what is missing.
 - **It waits for a suitable connection.** With `offlineCvfrUnmeteredOnly` on (default), the
   automatic transfer holds off on cellular, on a connection reporting 2G/3G, and when the
   browser's data-saver is on. The status then reads *waiting for connection*.
+- **An iPhone or iPad in the browser asks first.** Safari does not tell a web app whether it is
+  on Wi-Fi, so on a touch device that does not report its connection the first automatic download
+  asks once: **Keep the CVFR chart offline?**, with the size still to fetch, and **Download now**
+  or later. Yes is remembered, and from then on the chart is kept as above. Later leaves the
+  status line as the manual *Download CVFR offline* button and asks again on a later start. The
+  Offline CVFR button is never asked about (it is your own request), and neither is the APK nor a
+  browser that reports its connection.
 - **The route goes first.** Tiles within about 1.5 tiles of the planned route are fetched
   before the rest of the country, keeping the low-to-high zoom order inside each group. Change
   the route and the queue is re-prioritised around the new one — so the corridor you are about

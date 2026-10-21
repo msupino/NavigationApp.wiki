@@ -33,8 +33,9 @@ Constants are grouped into collapsible sections. Each control edits one constant
   the nav kite's side towards the direction of flight, so 0 stacks the two together, 90 puts the
   cumulative kite ahead along the leg and 180 opposite. The distance is the same at every angle, so
   the kite clears the waypoint disc whichever way it is pointed, and the return route's kite mirrors
-  it.
-- **Minute markers** — label font, even/odd tick length & width, label offset.
+  it. With the return path shown it uses `cumKiteAngleReturnDeg` (0: on the nav kite's side).
+- **Minute markers** — label font, even/odd tick length & width (the 1-minute tick is 6 px, so it
+  clears the route line), label offset, and the to / from colours.
 - **Distance badge** — radius, border width, text size.
 - **Waypoints** — base radius, text size, text-pad factor, min-zoom scale, selected radius add, stroke width, and the [hotspot](Waypoints-and-Notes#hotspots) ring colour / width / gap and fill (used by `?hotspots=1` too).
 - **Airfields** — symbol size, runway / ARP line width, runway colour, inside / halo colour, label font / offset / halo.
@@ -95,6 +96,14 @@ Constants are grouped into collapsible sections. Each control edits one constant
 - **Colors and fonts** — color pickers and font sizes for the various overlay elements.
 
 Each row offers a **number input** plus a **range slider** (or a color picker / text field / dropdown for non-numeric constants) and a **↻** button to reset that single value to its source default.
+
+### Every drawing value is here
+
+Every colour, line width, dash, opacity, font size and label offset the map and its panels draw
+with is a constant in this panel; none is written into the drawing code. A gist that does not set
+one draws the shipped look, because each default is the value the app has always used. A test,
+`no-static-draw-values.spec.js`, fails on a drawing value written as a literal, and on a key the
+code reads that is not registered.
 
 ## In-flight constants
 

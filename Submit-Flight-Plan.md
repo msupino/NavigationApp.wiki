@@ -31,8 +31,10 @@ The **total time is filed rounded up to the next 5 minutes** — nobody files `0
 Aircraft and pilot details persist on the device. They sync through Google Drive only when you separately enable **Sync settings too**, so this is usually a one-time setup. The same details serve **both** plan types — the ICAO message and the cross-country form:
 
 - **Call sign** — three letters is enough; `4X-` is printed beside the field, not typed.
-- **Aircraft type** — ICAO designator (`C172`, `PA28`, `ULAC`…). Common ones are offered.
-- **Fuel endurance** — in hours (default 5).
+- **Aircraft type** — ICAO designator (`C172`, `PA28`, `ULAC`…). Common ones are offered. It comes from **Settings → Aircraft type**, and
+  choosing a listed type here sets it there too; **Other…** files anything else.
+- **Fuel endurance** — in hours: the aircraft's usable fuel less the taxi allowance, over its
+  burn, rounded down to the half hour (see [Fuel](Fuel-Calculator)).
 - **Persons on board** — as "pilot + n".
 - **Pilot in command, licence number, mobile** — in **Latin letters**. The message is an ASCII telex; Hebrew would arrive as mojibake. The licence and mobile fields ask for digits, so a phone offers its keypad rather than the full keyboard.
 - **Your email** — required, for **both** plan types. The approval comes back by mail, and if you are filing from a machine whose mail account is not yours it would otherwise reach that machine's owner. Your address is copied (CC) on the message — on the ICAO plan, and on the mail the cross-country form opens to the FPL desk.

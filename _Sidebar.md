@@ -2,7 +2,7 @@
 
 **For pilots**
 - [Quick Start](Quick-Start)
-- [Video tutorials](Video-Tutorials) · [סרטונים](Video-Tutorials-he)
+- [Video tutorials](Video-Tutorials) (in Hebrew)
 - [Features](Features)
 - [The Map](The-Map)
 - [Auto zoom](Auto-Zoom)
@@ -58,6 +58,7 @@
 
 **לטייסים**
 - [התחלה מהירה](Quick-Start-he)
+- [סרטוני הדרכה](Video-Tutorials-he)
 - [תכונות](Features-he)
 - [עוזר AI](AI-Assistant-he)
 - [מדריך למשתמש](User-Guide-he)

@@ -79,8 +79,30 @@ A leg with **no altitude** is flown level for timing, and drawn dashed on the pr
   tuning panel's **Route line** group.
 - **Leg kite** — heading / time / altitude, per leg.
 - **Cumulative kite** — running time. Its tip points at the waypoint it counts to, and its default offset clears that waypoint's circle. A leg inside the departure field's CTR draws no cumulative kite: it is flown on the field's procedure, not the route's stopwatch.
-- **Minute ticks** along the leg, from the planned speed.
+- **Minute ticks** along the leg, from the planned speed: a tick every minute, every second one
+  longer and numbered. **Display → Minute markers** sets their **Size** and colours (**To color**
+  blue, **From color** red for the way back).
+- **Altitude / speed change outline**: with **Highlight alt/speed diff** on, a kite whose altitude
+  or speed differs from the nearest drawn kite before it is outlined. A kite not drawn (inside a
+  CTR, or hidden by hand) is not compared with, so the first kite on the chart is never outlined.
 - **Drift lines** and **distance badges** are toggles in the Map menu.
+
+### With the return path shown
+
+**Show return path (B)** draws a one-way route's way home beside it (a gist feature, off by
+default: see [Toolbar](Toolbar)). With it on, each direction keeps all its marks on its own side,
+the right of the way it is flown: the nav kite, the cumulative-time kite, the minute ticks and the
+[frequency-change arrow](Frequency-Changes#on-the-way-back). The way out's sit on one side of the
+track and the way back's on the other.
+
+- The way back's text (kites, cumulative times, minute numbers, callouts) is turned 180°, so it
+  reads upright on a chart turned round to fly home.
+- Its minute ticks are counted from the far end, in **From color**; its arrows take **Return arrow
+  color** (Display).
+- Inside a CTR neither direction draws a kite.
+- With the return path off, the frequency arrow and the cumulative kite stay where they always
+  were, opposite the nav kite. The two sides are separate tunables: `commCalloutAngleDeg` /
+  `commCalloutAngleReturnDeg` and `cumKiteAngleDeg` / `cumKiteAngleReturnDeg`.
 
 ## Turning point
 

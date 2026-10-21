@@ -12,6 +12,12 @@ It is on by default on narrow screens and on touch devices. `?deck=0` in the add
 back the floating menu card (which is also what a desktop gets), and the gist can withdraw it
 for everyone with `featureMobileDeck`.
 
+With the deck on, the floating menu is off entirely: the menu is only in the deck's sheet. That
+includes a touch screen of any width, so an iPad gets the deck and never both menus. A search
+typed in the **Menu** sheet puts the sheet away once it has done its job (a route built with
+Return, or a result picked), keyboard and all. In the Android app, **Back** with the Menu open
+closes the Menu, not the app.
+
 ## The strip
 
 `LLBS → LLHZ` and then the numbers: `104 kt · 2450 ft · 075°`. A second line carries the Zulu

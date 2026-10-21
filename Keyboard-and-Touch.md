@@ -10,14 +10,15 @@ NavAid is primarily a **map** app — most interaction is mouse / touch on the c
 | --- | --- |
 | Click waypoint / note / kite / leg line | Selects on the press; the inspector opens **on the release**, and only if the pointer never moved. See [Inspector](Inspector#opening-and-closing). |
 | Double-click route leg | Split the leg at the clicked map coordinate and select the inserted `WP #` waypoint. |
+| Double-click the map, a waypoint or a chart point | Zoom in. It does not open the inspector, and a panel already open stays. |
 | Drag waypoint / note | Move it. Drag a waypoint near a published navigation waypoint or airfield to snap it. |
 | Drag map (no element under cursor) | Pan. |
 | Wheel | Zoom. |
 | Right-click | Quick actions for whatever is under the pointer — see [Right-click menu](#right-click-menu). **Shift** + right-click opens the browser's own menu. |
 | Click in **Add Waypoint** mode | Drop a new waypoint. |
 | Click in **Add Note** mode | Drop a new note. |
-| Drag the toolbar handle (⋯) | Move the toolbar. |
-| Click the hamburger (☰) | Collapse / expand the toolbar. |
+| Drag the toolbar handle (⋯) | Move the toolbar. (The floating menu; with the [phone deck](Phone-Layout) on, the menu is in the deck's sheet.) |
+| Click the hamburger (☰) | Collapse / expand the toolbar (floating menu only). |
 | Drag the rotate dial | Rotate the map. |
 | Tap the rotate dial | Cycle bearing 0° / 90° / 180° / 270°. |
 
@@ -30,6 +31,7 @@ On a computer with a mouse, a right-click on the map opens a small menu at the p
 | Open map | Add to route (*Start route here* on an empty route) · Direct to · Add note here · Point details · Distance from the aircraft |
 | Route waypoint | Insert waypoint after · Rename · then the waypoint panel's own buttons: reset name, add / delete frequency change, hotspot, turning point, Direct to, start the clock, Delete |
 | Leg | Insert waypoint here (where you clicked) · then the leg's own buttons |
+| Leg kite (heading / time box) | The leg's menu, as on the leg line |
 | Chart point, airfield, VOR | Its panel's buttons: Direct to, Add to route, … |
 | Note | Edit text · Delete note |
 
