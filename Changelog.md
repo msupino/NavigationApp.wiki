@@ -2,7 +2,20 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-10-21T06:47:30Z -->
+<!-- auto-changelog: last=2026-10-22T06:49:21Z -->
+
+## 2026-10-22 — merged this period _(auto-generated)_
+
+- CI: run Semgrep on Python 3.14 (3.x moved to 3.15, which Semgrep has no build for) ([#2743](https://github.com/msupino/NavigationApp/pull/2743))
+- Aircraft: the C172 burns 8 gal/h, not 8.5 ([#2745](https://github.com/msupino/NavigationApp/pull/2745))
+- Aircraft profiles: your aircraft by call sign, its type, figures popover, descent rate (#671) ([#2742](https://github.com/msupino/NavigationApp/pull/2742))
+- Submit flight plan: default endurance five hours again, capped by the tanks ([#2746](https://github.com/msupino/NavigationApp/pull/2746))
+- Wiki patches: follow main; applied = its subject is in the wiki's history; one bad patch no longer blocks the push ([#2748](https://github.com/msupino/NavigationApp/pull/2748))
+- Wiki patches: read the wiki's subjects once; git log | grep -q raced under pipefail ([#2752](https://github.com/msupino/NavigationApp/pull/2752))
+- Parking request dialog: aligned layout, app buttons, readable preview ([#2753](https://github.com/msupino/NavigationApp/pull/2753))
+- Call sign: upper-case English only; flight plan resizable ([#2755](https://github.com/msupino/NavigationApp/pull/2755))
+- Flight plan: resizable by its corner, size kept ([#2757](https://github.com/msupino/NavigationApp/pull/2757))
+- Resize grip: save only when the gesture changed the size ([#2759](https://github.com/msupino/NavigationApp/pull/2759))
 
 ## 2026-10-21 — merged this period _(auto-generated)_
 
