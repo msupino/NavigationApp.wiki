@@ -15,7 +15,7 @@ The two fuel figures sit in that row as **Gal/h** and **Taxi + T/O (gal)**:
 
 | Field | Meaning |
 | --- | --- |
-| **Gallons per hour** | Cruise burn. From the aircraft type (C172: 8.5). |
+| **Gallons per hour** | Cruise burn. From the aircraft type (C172: 8). |
 | **Taxi and Takeoff (gal)** | A flat allowance added once, and only when the leg actually starts at an airfield. From the aircraft type (C172: 1.1). |
 
 Both persist per device under `navaid.aircraft` (`{ gph, taxiGal }`) and sync across your devices if Drive settings sync is on — see [Settings and Persistence](Settings-and-Persistence).

@@ -118,6 +118,9 @@ The return table also shows Radial/DME when a VOR is active, calculated to the s
 
 ## Drag and persistence
 
+- **Resize** it by its bottom-right corner (desktop; on a phone the plan is the whole screen).
+  The size you give it is kept for next time, clamped to the window, and changing inputs does
+  not resize it. **Double-click** the corner to fit it back to the plan.
 - Drag the modal by its title bar. Position persists per language, to `navaid.fpPos.en` or `navaid.fpPos.he` — the RTL layout mirrors the LTR one, so a spot dragged in one language would be wrong in the other. The bare `navaid.fpPos` is only read once, to adopt a position stored before the split.
 - The modal stays open across a language switch (`sessionStorage['navaid.fpOpen']`).
 - Adding / removing a waypoint while the modal is open rebuilds the table in place — no need to reopen.
