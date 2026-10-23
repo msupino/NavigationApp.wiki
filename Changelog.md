@@ -2,7 +2,11 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-10-22T06:49:21Z -->
+<!-- auto-changelog: last=2026-10-23T06:44:16Z -->
+
+## 2026-10-23 — merged this period _(auto-generated)_
+
+- Wiki sweep: what reached main on 2026-10-21 ([#2762](https://github.com/msupino/NavigationApp/pull/2762))
 
 ## 2026-10-22 — merged this period _(auto-generated)_
 
