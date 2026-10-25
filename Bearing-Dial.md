@@ -60,7 +60,10 @@ remembered on the device.
 A second switch sets where the number comes from: **Magnetic** (the phone's sensor), **True**
 (the same sensor corrected with the app's magnetic variation), or **GPS track** — the direction
 of movement from the GPS fixes, which metal and radios cannot bend, shown magnetic. GPS track
-needs Location on and the aircraft moving (5 kt or more, `compassGpsMinKt`).
+needs Location on and the aircraft moving (5 kt or more, `compassGpsMinKt`). Until it has one,
+the GPS button is dimmed and the compass shows the magnetic sensor, saying so; it goes back to
+the GPS track by itself when there is one. While it reads magnetic, the **variation** in force
+is written under the number (e.g. *VAR 5°E*).
 
 - **The iPhone and Android apps** start it at once, with no question. In a browser on an
   iPhone, iOS asks once to allow *Motion & Orientation*.
