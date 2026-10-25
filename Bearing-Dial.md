@@ -14,6 +14,7 @@ Bottom-right of the map, above the zoom buttons. The red needle is a **north arr
 | --- | --- |
 | **Drag the dial** | Rotate continuously to any bearing |
 | **Click the dial** | Step 90° per click: 0° → 90° → 180° → 270° → 0°, always **true**: 0 is the chart square with real north up, in flight too. From an off-axis angle the first click goes to 0. A click ends heading-up. |
+| **Press and hold the dial** | Opens the **compass** (below). A hold never steps the chart. On a computer, right-click the dial |
 | **Type in the heading field** | Jump straight to that bearing |
 | **Two-finger twist** | Rotate on a touch screen — off by default, enable with the `touchRotateGesture` tuning key |
 
@@ -46,6 +47,28 @@ A drag has to travel past a small threshold (`rotDragPx`, 8 px by default) befor
 - **PNG and print export match the screen**, bearing included — tiles are fetched north-up and re-composited with the rotation applied, so what you print is what you saw.
 - The **wind field** overlay hides itself while the map is rotated and shows a north-up note; it returns at 0°.
 - The bearing persists across reloads (`navaid.bearing`).
+
+## Compass
+
+Hold the dial (about half a second) and a large compass opens over the map, turning with the
+phone: the number is where the **top of the screen** points, **magnetic** like the headings on
+the leg kites, in three digits (north reads 360). The card shows the main and in-between
+directions with their headings and names. **Heading up** (the card turns under the aircraft) or
+**North up** (N stays at the top and the aircraft turns to the heading): a switch in the window,
+remembered on the device.
+
+A second switch sets where the number comes from: **Magnetic** (the phone's sensor), **True**
+(the same sensor corrected with the app's magnetic variation), or **GPS track** — the direction
+of movement from the GPS fixes, which metal and radios cannot bend, shown magnetic. GPS track
+needs Location on and the aircraft moving (5 kt or more, `compassGpsMinKt`).
+
+- **The iPhone and Android apps** start it at once, with no question. In a browser on an
+  iPhone, iOS asks once to allow *Motion & Orientation*.
+- A device with no compass (a computer) says so, rather than showing a card that does not move.
+- It is the phone's own sensor: the airframe, the radios and a magnet in the phone's case throw
+  it off. Use it to cross-check, not as a heading to fly.
+- The gist can switch it off (`featureCompass`); the hold time and smoothing are tunable
+  (`compassHoldMs`, `compassSmoothing`).
 
 ## See also
 
