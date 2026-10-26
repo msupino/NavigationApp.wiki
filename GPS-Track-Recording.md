@@ -131,7 +131,7 @@ Device extras, each with its own gist switch:
 | **Barometer** (`featureBarometer`) | on | Pressure, pressure altitude and vertical speed in [the GPS details](#the-gps-line). |
 | **Battery warning** (`featureBatteryWarn`) | off | In flight and not charging: a warning and a vibration at 20 % and 10 %. |
 | **Full screen in flight** (`featureFullscreenFlight`) | off | Hides the status bar while a position shows. |
-| **ADS-B receiver** (`featureGdl90`) | off | Traffic from a cockpit receiver (Stratux, SkyEcho, Sentry) over Wi-Fi, GDL90 on UDP 4000. Its targets join the [traffic layer](Features#live-traffic-apk), and win over the internet feed for the same aircraft; a target unheard for 20 s is dropped. |
+| **ADS-B receiver** (`featureGdl90`) | off | Traffic from a cockpit receiver (Stratux, SkyEcho, Sentry) over Wi-Fi, GDL90 on UDP 4000. Its targets join the [traffic layer](Features#live-traffic-app), and win over the internet feed for the same aircraft; a target unheard for 20 s is dropped. |
 | **Bluetooth GPS** (`featureBleGps`) | off | **Settings → Connect Bluetooth GPS** — see [Toolbar](Toolbar#settings). |
 
 The ADS-B receiver and Bluetooth GPS paths are tested with synthetic data, not yet with real
@@ -332,7 +332,7 @@ looking current.
 
 The switch is remembered per device and syncs like the other layer toggles.
 
-### APK only
+### In the app only
 
 The public ADS-B aggregators serve data to anyone and CORS headers to nobody: adsb.lol
 and adsb.fi answer a command-line request and fail in a browser, airplanes.live and
@@ -340,14 +340,14 @@ adsb.one answer 403, OpenSky allows only its own origin, and the public CORS pro
 either time out or rate-limit long before an 8-second poll. A static site has nothing to
 call.
 
-The APK is not a browser. Capacitor's native HTTP makes the request in Java, where the
-same-origin rule does not apply, so the app calls the feed directly — no proxy, nothing
+The Android and iPhone/iPad apps are not browsers. Capacitor's native HTTP makes the request
+in native code (Java on Android, Swift on iOS), where the same-origin rule does not apply, so the app calls the feed directly — no proxy, nothing
 hosted. **In a browser the Traffic box is still there but dimmed**, with the reason on it:
 a control that vanishes between the phone and the desktop makes you wonder what else moved.
 Only `featureLiveTraffic` removes it.
 
 `featureLiveTraffic` in the tuning gist decides whether the feature exists. It is **on** in
-the live app — the Traffic box is there, dimmed in a browser and live in the APK.
+the live app — the Traffic box is there, dimmed in a browser and live in the apps.
 
 ### Tuning
 

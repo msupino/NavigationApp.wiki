@@ -328,11 +328,11 @@ it now* but *what time can I get out of here*. Hour zero prefers the field's own
 the panel names which source it used. Pressure is shown in both scales (1009 hPa · 29.80″).
 See [Inspector](Inspector#airfield-density-altitude).
 
-## Live traffic (APK)
+## Live traffic (app)
 
 **Extra layers → Traffic** draws the other aeroplanes heard on ADS-B: a top-down aircraft, nose
 along its track, with callsign and flight level beside it, and the full read-out on a tap.
-It exists in the Android app only — the public feeds refuse browser requests — so in a
+It exists in the Android and iPhone/iPad apps only — the public feeds refuse browser requests — so in a
 browser the switch is shown dimmed with the reason. See
 [GPS Track Recording](GPS-Track-Recording#traffic-around-you-ads-b). A cockpit ADS-B receiver
 (Stratux, SkyEcho, Sentry) can feed it too, over Wi-Fi (`featureGdl90`, off by default).
