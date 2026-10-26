@@ -6,10 +6,9 @@ A reference for every interactive element. For a quick tour see [Features](Featu
 
 ## The toolbar
 
-The toolbar (top-left) is a vertical column with collapsible sections (Edit, Map, Display, Flight plan, Charts, Extra layers, Export/import, Print, Settings) — see [Toolbar](Toolbar). Behaviour:
+The toolbar has sections (Edit, Map, Display, Flight plan, Charts, Extra layers, Export/import, Print, Settings) — see [Toolbar](Toolbar). On a computer it is a menu bar along the top; on a phone or a tablet it is the bottom deck's **Menu** sheet ([Phone Layout](Phone-Layout)). Behaviour:
 
-- **Drag handle (⋯)** — drag the toolbar anywhere on the screen. Position is persisted.
-- **Hamburger toggle (☰)** — collapse / expand the whole toolbar. State is persisted across reloads and language switches; default is **collapsed** on phones.
+- **Drag handle (⋯)** — on a computer, when the gist's `featureMenubarDrag` allows it, drag the menu bar anywhere on the screen. Position is persisted.
 - **Section headers** — click a section header to expand or collapse just that section.
 
 ## Add modes
@@ -198,5 +197,5 @@ Below the toolbar sections you'll see live totals - **Waypoints**, **Legs**, **D
 - **Long-press a waypoint** on touch devices selects it without adding a new one (when in Add mode, briefly leave the mode by pressing Esc).
 - **Esc** clears the current selection / inspector.
 - **Map rotation dial** — drag for any bearing; tap to cycle 0° / 90° / 180° / 270°.
-- The toolbar collapse state is shared across languages; only *positions* of draggable panels are remembered per language.
+- *Positions* of draggable panels are remembered per language.
 - The flight plan modal uses `change` (not `input`) for editable cells, so you can type freely; commit on blur or Tab.

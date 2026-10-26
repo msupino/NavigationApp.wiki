@@ -64,7 +64,7 @@ navaid.supino.org" הפכה לשאלה שאי אפשר לענות עליה — �
 ## טיפול ב-RTL
 
 - <span dir="ltr"><code>&lt;html dir="rtl"&gt;</code></span> מוגדר כשהעברית פעילה.
-- סרגל הכלים מחליף את הידית ואת אייקון הכיווץ באמצעות תכונות CSS לוגיות
+- סרגל הכלים ממקם את הידית באמצעות תכונות CSS לוגיות
   (<span dir="ltr"><code>inline-start</code></span> / <span dir="ltr"><code>inline-end</code></span>).
 - לעברית יש עמוד כניסה ב-<span dir="ltr"><code>docs/he/index.html</code></span> שמפנה ל-<span dir="ltr"><code>/?lang=he</code></span>, כדי לשמור כתובת עברית
   יציבה שניתנת לאינדוקס.

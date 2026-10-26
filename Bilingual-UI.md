@@ -57,7 +57,7 @@ Adding a new translated string requires:
 ## RTL handling
 
 - `<html dir="rtl">` is set when Hebrew is active.
-- The toolbar swaps its handle / collapse icons via CSS logical properties (`inline-start` / `inline-end`).
+- The toolbar places its handle via CSS logical properties (`inline-start` / `inline-end`).
 - The Hebrew page uses an entry-point HTML at `docs/he/index.html` that redirects to `/?lang=he` to preserve a stable, indexable Hebrew URL.
 
 ## Dataset names

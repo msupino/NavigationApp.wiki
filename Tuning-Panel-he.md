@@ -56,8 +56,9 @@
   <span dir="ltr"><code>featureFollowMeRoute</code></span> (דלוק), <span dir="ltr"><code>followMeRouteCompress</code></span> (gzip / deflate-raw / off),
   <span dir="ltr"><code>followMeRouteMaxKb</code></span> (64) ו-<span dir="ltr"><code>followMeRouteDebounceMs</code></span> (1500).
   ראו [עקבו אחריי](Follow-Me-he).
-- **פריסת הטלפון** — <span dir="ltr"><code>featureMobileDeck</code></span> (דלוק) מציב את רצועת הנתונים, הסרגל התחתון והמגירה
-  במסכים צרים, ו-<span dir="ltr"><code>hideMapClockWhileLive</code></span> (דלוק) מסלק את שעון ההיערכות מהמפה כשמיקום חי מניע
+- **פריסת הטלפון** — רצועת הנתונים, הסרגל התחתון והמגירה הם מה שכל טלפון וטאבלט מקבל.
+  <span dir="ltr"><code>featureTabletDesktop</code></span> (כבוי) נותן לטאבלט את שורת התפריט של המחשב במקום,
+  <span dir="ltr"><code>featureMenubarDrag</code></span> (כבוי: שורת התפריט קבועה; דלוק מוסיף לה ידית גרירה), ו-<span dir="ltr"><code>hideMapClockWhileLive</code></span> (דלוק) מסלק את שעון ההיערכות מהמפה כשמיקום חי מניע
   אותה. ראו [פריסת הטלפון](Phone-Layout-he).
 - **GPS ומכשיר** — [שורת ה-GPS](GPS-Track-Recording-he#שורת-ה-gps) (<span dir="ltr"><code>featureGpsStatus</code></span>, דלוק)
   ותוספות האנדרואיד: <span dir="ltr"><code>featureKeepAwake</code></span>, <span dir="ltr"><code>featureHaptics</code></span>, <span dir="ltr"><code>featureBrightness</code></span>,

@@ -17,8 +17,7 @@ NavAid is primarily a **map** app — most interaction is mouse / touch on the c
 | Right-click | Quick actions for whatever is under the pointer — see [Right-click menu](#right-click-menu). **Shift** + right-click opens the browser's own menu. |
 | Click in **Add Waypoint** mode | Drop a new waypoint. |
 | Click in **Add Note** mode | Drop a new note. |
-| Drag the toolbar handle (⋯) | Move the toolbar. (The floating menu; with the [phone deck](Phone-Layout) on, the menu is in the deck's sheet.) |
-| Click the hamburger (☰) | Collapse / expand the toolbar (floating menu only). |
+| Drag the toolbar handle (⋯) | Move the menu bar (computer, when `featureMenubarDrag` is on). On a phone the menu is in the [deck's](Phone-Layout) sheet. |
 | Drag the rotate dial | Rotate the map. |
 | Tap the rotate dial | Cycle bearing 0° / 90° / 180° / 270°. |
 

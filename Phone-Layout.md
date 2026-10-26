@@ -8,12 +8,10 @@ phone has one screen — so the layout is a **data strip** along the top, a **de
 tabs along the bottom, and one **sheet** for everything else. **Comm fail**, the emergency
 action, sits apart from the tabs: a red button in the strip.
 
-It is on by default on narrow screens and on touch devices. `?deck=0` in the address brings
-back the floating menu card (which is also what a desktop gets), and the gist can withdraw it
-for everyone with `featureMobileDeck`.
-
-With the deck on, the floating menu is off entirely: the menu is only in the deck's sheet. That
-includes a touch screen of any width, so an iPad gets the deck and never both menus. A search
+It is what every narrow screen and every touch device gets; the floating menu card it replaced
+is gone. A computer gets the menu bar along the top ([Toolbar](Toolbar)). A touch screen of any
+width counts, so an iPad gets the deck too — unless the gist's `featureTabletDesktop` gives it the
+menu bar instead. `?deck=1` in the address shows the deck on a wide screen, to look at it. A search
 typed in the **Menu** sheet puts the sheet away once it has done its job (a route built with
 Return, or a result picked), keyboard and all. In the Android app, **Back** with the Menu open
 closes the Menu, not the app.
@@ -114,8 +112,8 @@ the same from a keyboard.
 
 **Menu opens the menu itself inside the sheet** — the same element, moved in and put back on
 close, so every section, every handler and every remembered choice is the one that already
-works. While it is hosted it gives up only what made it a floating card: its corner, its width
-cap, its own scroll, its drag handle and the hamburger. And a menu item that opens something —
+works. While it is hosted it gives up the menu bar's drag handle; the Record, Location and Comm
+fail buttons are on the deck and the strip, so the sheet leaves them out (the Simulator stays). And a menu item that opens something —
 a chart, the route templates, the NOTAM list — has finished being a menu, so the sheet closes
 behind it.
 
@@ -162,7 +160,7 @@ and sides, the deck at the bottom and sides, the map controls in their corners.
 
 | Key | Live value | What it does |
 | --- | --- | --- |
-| `featureMobileDeck` | `true` | The strip, the deck and the sheet on narrow screens |
+| `featureTabletDesktop` | `false` | A tablet (the iPad) gets the desktop menu bar instead of the deck |
 | `hideMapClockWhileLive` | `true` | Put the look-ahead clock away while a position is driving the map |
 
 Related: [Toolbar](Toolbar) · [Inspector](Inspector) · [GPS Track Recording](GPS-Track-Recording) · [Follow me](Follow-Me)

@@ -8,7 +8,7 @@ A guided tour of what NavAid can do, organised by toolbar section.
 
 ![NavAid in English](img/01-overview-en.jpg)
 
-The toolbar (top-left, draggable) is grouped into collapsible sections:
+The toolbar (a menu bar on a computer, the deck's Menu sheet on a phone) is grouped into sections:
 
 | Section | Purpose |
 | --- | --- |
