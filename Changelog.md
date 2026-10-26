@@ -2,7 +2,21 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-10-23T06:44:16Z -->
+<!-- auto-changelog: last=2026-10-26T07:13:11Z -->
+
+## 2026-10-26 — merged this period _(auto-generated)_
+
+- iPhone brightness fix, brightness switch, review fixes, README App Store link ([#2765](https://github.com/msupino/NavigationApp/pull/2765))
+- Version 1.27 for Android and iOS; versions always match ([#2769](https://github.com/msupino/NavigationApp/pull/2769))
+- Digital compass: hold the rotation dial (heading/north up, magnetic/true/GPS, native iOS heading) ([#2771](https://github.com/msupino/NavigationApp/pull/2771))
+- App Store listing name: NavAid Israel ([#2770](https://github.com/msupino/NavigationApp/pull/2770))
+- Compass: Android long press no longer turns the map 90° ([#2774](https://github.com/msupino/NavigationApp/pull/2774))
+- Compass: variation when magnetic; GPS falls back to magnetic without a track ([#2776](https://github.com/msupino/NavigationApp/pull/2776))
+- Compass: upright iPad read 90° off (use iOS window.orientation) ([#2777](https://github.com/msupino/NavigationApp/pull/2777))
+- Compass note in natural Hebrew ([#2780](https://github.com/msupino/NavigationApp/pull/2780))
+- Full-codebase review fixes (64 findings) ([#2783](https://github.com/msupino/NavigationApp/pull/2783))
+- Compass: yellow heading bug back in North up ([#2786](https://github.com/msupino/NavigationApp/pull/2786))
+- iOS: update downloads no longer time out after 20 s ([#2788](https://github.com/msupino/NavigationApp/pull/2788))
 
 ## 2026-10-23 — merged this period _(auto-generated)_
 
