@@ -2,7 +2,14 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-10-26T07:13:11Z -->
+<!-- auto-changelog: last=2026-10-27T07:02:20Z -->
+
+## 2026-10-27 — merged this period _(auto-generated)_
+
+- Blocked legs you can't miss: route-check verdict + NOTAM-closed legs on the map ([#2790](https://github.com/msupino/NavigationApp/pull/2790))
+- OTA delta updates (fetch only changed files) ([#2794](https://github.com/msupino/NavigationApp/pull/2794))
+- OTA: no stuck 0% on iOS (indeterminate until real progress) ([#2793](https://github.com/msupino/NavigationApp/pull/2793))
+- iPad desktop menubar switch, pinnable menubar, remove the floating menu card on touch ([#2797](https://github.com/msupino/NavigationApp/pull/2797))
 
 ## 2026-10-26 — merged this period _(auto-generated)_
 
