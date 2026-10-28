@@ -342,12 +342,19 @@ call.
 
 The Android and iPhone/iPad apps are not browsers. Capacitor's native HTTP makes the request
 in native code (Java on Android, Swift on iOS), where the same-origin rule does not apply, so the app calls the feed directly — no proxy, nothing
-hosted. **In a browser the Traffic box is still there but dimmed**, with the reason on it:
-a control that vanishes between the phone and the desktop makes you wonder what else moved.
-Only `featureLiveTraffic` removes it.
+hosted.
+
+**In a browser** the request goes through NavAid's own relay: a small Cloudflare Worker
+(`relay/traffic` in the repository) that asks adsb.lol and adds the CORS header, for NavAid's
+pages only. It snaps each request to a 0.1° grid and caches it for 8 seconds, so pilots near one
+spot share one call to the feed. The gist's `trafficWebApiUrl` names it; while that is empty the
+Traffic box is still there in a browser but dimmed, with the reason on it — a control that
+vanishes between the phone and the desktop makes you wonder what else moved. Only
+`featureLiveTraffic` removes it.
 
 `featureLiveTraffic` in the tuning gist decides whether the feature exists. It is **on** in
-the live app — the Traffic box is there, dimmed in a browser and live in the apps.
+the live app — the Traffic box is there, live in the apps, and live in a browser when
+`trafficWebApiUrl` names the relay.
 
 ### Tuning
 
