@@ -146,7 +146,9 @@ shows the build and says what the update is waiting for:
 - *Up to date* (Check again);
 - *Update available · 40 MB — downloads by itself on Wi-Fi*, or *… after the charts finish
   copying* right after a new APK (**Download now** takes it at once — on mobile data too, after
-  asking — with a progress bar);
+  asking — with a progress bar). The size is what will actually be downloaded: an update that
+  changed a few scripts costs those scripts, not the full bundle, because the phone already
+  holds the rest (it compares the update's files with its own by content);
 - *Downloading… 45%*, with its progress bar and nothing to press — whether you pressed
   **Download now** or the app started it by itself on Wi-Fi; asking again meanwhile joins that
   download instead of fetching the same bundle twice;
