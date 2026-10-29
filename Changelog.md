@@ -2,7 +2,14 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-10-27T07:02:20Z -->
+<!-- auto-changelog: last=2026-10-29T07:48:50Z -->
+
+## 2026-10-29 — merged this period _(auto-generated)_
+
+- Hazard counts: SIGMET layer count re-polls and follows the time slider; AIRMET layer counts what it draws ([#2800](https://github.com/msupino/NavigationApp/pull/2800))
+- NavAid pilots: one control, Off / See others / Share & see ([#2802](https://github.com/msupino/NavigationApp/pull/2802))
+- App update: show the size of what will be downloaded, not the full zip ([#2804](https://github.com/msupino/NavigationApp/pull/2804))
+- Live traffic in the web app, through NavAid's own CORS relay (Cloudflare Worker) ([#2806](https://github.com/msupino/NavigationApp/pull/2806))
 
 ## 2026-10-27 — merged this period _(auto-generated)_
 
