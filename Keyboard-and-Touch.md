@@ -55,7 +55,7 @@ Closing an inspector during a trackpad scroll keeps the remaining scroll samples
 
 | Key | Action |
 | --- | --- |
-| **Ctrl-F / Cmd-F** | Reveal the nav-WP search and put the caret in it. On a desktop the search is a draggable panel under the menu bar (left in English, right in Hebrew); on a phone it is a summoned overlay. Escape clears the query, results and examples but keeps the search bar visible, even when already empty. Only ✕ dismisses the bar. If Enter opened a point's inspector, Escape also closes that inspector, even after scrolling it while focus remains in search. |
+| **Ctrl-F / Cmd-F** | Reveal the nav-WP search and put the caret in it. On a desktop the search is a draggable panel under the menu bar (left in English, right in Hebrew); on a phone it is a summoned overlay. Escape clears the query, results and examples but keeps the search bar visible, even when already empty. On a desktop the panel stays: it has no ✕ unless the gist's `featureSearchClose` gives it one, and then only ✕ dismisses it. A summoned search always has its ✕. If Enter opened a point's inspector, Escape also closes that inspector, even after scrolling it while focus remains in search. |
 | **?** | Open the in-app **keyboard-shortcuts cheat-sheet** (also reachable via the **Shortcuts** button in the toolbar footer). |
 | **Ctrl-Z / Cmd-Z** | Undo the last edit, move, or delete. |
 | **M** | Toggle the magnifying-glass loupe (zoomed view at the cursor). |
