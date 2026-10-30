@@ -2,7 +2,11 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-10-29T07:48:50Z -->
+<!-- auto-changelog: last=2026-10-30T07:53:32Z -->
+
+## 2026-10-30 — merged this period _(auto-generated)_
+
+- Gist featureSearchClose: the docked search's X, hidden by default ([#2809](https://github.com/msupino/NavigationApp/pull/2809))
 
 ## 2026-10-29 — merged this period _(auto-generated)_
 
