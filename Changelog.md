@@ -2,7 +2,11 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-10-30T07:53:32Z -->
+<!-- auto-changelog: last=2026-10-31T07:44:11Z -->
+
+## 2026-10-31 — merged this period _(auto-generated)_
+
+- Keep Clear Map active when extra layers are shown ([#2812](https://github.com/msupino/NavigationApp/pull/2812))
 
 ## 2026-10-30 — merged this period _(auto-generated)_
 
