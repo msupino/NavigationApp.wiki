@@ -95,6 +95,10 @@ the right of the way it is flown: the nav kite, the cumulative-time kite, the mi
 [frequency-change arrow](Frequency-Changes#on-the-way-back). The way out's sit on one side of the
 track and the way back's on the other.
 
+A route with a **turning point**, whether marked with **Mark as turning point** or found because the
+route doubles back, already flies its way home. There, Show return path is dimmed and switches
+off, and a tap says why. Removing the turning point leaves it off; switch it back on if you want it.
+
 - The way back's text (kites, cumulative times, minute numbers, callouts) is turned 180°, so it
   reads upright on a chart turned round to fly home.
 - Its minute ticks are counted from the far end, in **From color**; its arrows take **Return arrow
