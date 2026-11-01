@@ -15,7 +15,7 @@ Simulator ✈ icon), so they're reachable no matter which section is open.
 | Button | What it does |
 |---|---|
 | **⏺ Record** | Starts recording your flown path from the device GPS. While recording the label changes to **⏹ Stop**. |
-| **📍 Location** | Shows your live own-ship on the map **without** recording. While active the label changes to **Hide**. |
+| **📍 Location** | Shows your live own-ship on the map, and records the flight too unless *Record automatically with location* is off (see below). While active the label changes to **Hide**. |
 
 A small live **readout** next to the buttons shows, while recording: number of
 points, elapsed time (`MM:SS`), and — when the fix provides them — ground speed
@@ -59,14 +59,32 @@ right after a recording stops — NavAid now:
 Tapping **Show** again on a track that's already shown re-zooms and re-glows it.
 Use **Hide** to remove it. The shown track survives a reload.
 
-## Location (live, no recording)
+## Location (live position)
 
-**📍 Location** just puts your live position on the map as an own-ship
-marker — nothing is recorded and nothing is saved. The map recenters on your
+**📍 Location** puts your live position on the map as an own-ship
+marker. The map recenters on your
 first fix and, while following, keeps you in view. Tap **Hide** to
 turn it off. (If a recording is running, the recording drives the own-ship.)
 Starting Location or a recording removes an A4 / A3 print frame from the map, with a short
 message — pick the page again to print.
+
+### Recording automatically with Location
+
+Showing your location starts a recording as well, so a flight is recorded even if you forget
+**⏺ Record**. When you hide Location, that recording stops with it:
+
+- a recording that became a flight — at least **5 minutes** long and **1 nm** flown — is saved
+  under *Recordings* like any other;
+- a shorter one (the phone on the desk, a walk to the hangar) is not kept, and a short message
+  says so.
+
+To turn it off, clear **Settings → Record automatically with location** (on by default). Location then
+only shows your position, and nothing is recorded unless you tap **⏺ Record**. A recording you start
+yourself with **⏺ Record** is always saved, however short.
+
+A recording in progress survives a reload or a restart of the app: if its last fix is less than
+30 minutes old it carries on where it was; if it is older, it is saved as it stands and the next
+one starts fresh.
 
 ## The GPS line
 
