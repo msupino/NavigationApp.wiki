@@ -24,6 +24,9 @@ NavAid **keeps the whole CVFR chart on the device automatically** — zooms 7–
 sheet, not just the part you happened to look at. It audits what is already stored on each
 start and fetches only what is missing.
 
+- **It starts once you use the app.** The transfer begins after your first tap or key press,
+  or after a minute on screen (`offlineCvfrStartSec`), not the moment the page opens — so a
+  visit that only looks does not pull the whole chart. The Android app starts it at once.
 - **It waits for a suitable connection.** With `offlineCvfrUnmeteredOnly` on (default), the
   automatic transfer holds off on cellular, on a connection reporting 2G/3G, and when the
   browser's data-saver is on. The status then reads *waiting for connection*.
