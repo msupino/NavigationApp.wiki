@@ -45,7 +45,7 @@ app/offline-tiles.js
 
 Each module attaches its public surface to `window.NavAid` or relies on a globally-defined function from a previous module. There is no module system.
 
-The loader runs in **two phases**. The first, ending with `app/world-offline.js` and the disclaimer, is everything the first chart needs. The second (live traffic, Follow me, the assistant, the nav log, the flight-deck extras, the tour, and `app/ota.js` last) is appended once the visible chart tiles have loaded, or after 4 s (`LATER_MAX_MS`), whichever comes first. It is still in order and still before the page's load event, so nothing in the first phase may call into the second while it boots.
+The loader runs in **two phases**. The first, ending with `app/world-offline.js`, the disclaimer and the phone layout (`app/deck.js`), is everything the first chart needs. The second (live traffic, Follow me, the assistant, the nav log, the flight-deck extras, the tour, and `app/ota.js` last) is appended once the visible chart tiles have loaded, or after 4 s (`LATER_MAX_MS`), whichever comes first. It is still in order and still before the page's load event, so nothing in the first phase may call into the second while it boots.
 
 ## State
 
