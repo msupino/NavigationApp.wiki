@@ -220,7 +220,7 @@ overlap, or on a frequency-change arrow, the *chooser* that would ask which one 
 rather than opening a modal over the chart in flight.
 
 It says so once per tracking session rather than doing nothing, and it is a switch, not a rule:
-**Map → "Panel while showing position"** (off). Your choice is remembered and travels with
+**Settings → "Panel while showing position"** (off). Your choice is remembered and travels with
 you; a device that has never touched it takes the gist's answer (`featureInspectorWhileTracking`).
 
 Aircraft are the exception either way: a tap on ADS-B traffic opens its panel while tracking,

@@ -12,15 +12,15 @@ The toolbar (a menu bar on a computer, the deck's Menu sheet on a phone) is grou
 
 | Section | Purpose |
 | --- | --- |
-| **Edit** | Add waypoint, add note, search, reverse, **undo**, clear, fit, **reset all marker positions**, **reset all waypoint names** |
-| **Map** | Base layer, Show Nav-WP / Show Airfields / Show VOR stations + VOR ref / Show/Add Freq Changes, **Show cumulative time**, **Show drift lines**, **Show mandatory reports**, hotspots, **Force snap**, **magnifier**, Show leg dist, Highlight diff |
+| **Edit** | Add waypoint, add note, search, reverse, **undo**, clear, fit, **reset all marker positions**, **reset all waypoint names**, **auto-route through waypoints**, **snap to nearest point** |
+| **Map** | Base layer, Show Nav-WP / Show Airfields / Show VOR stations + VOR ref / Show/Add Freq Changes, **Show cumulative time**, **Show drift lines**, **Show mandatory reports**, hotspots, **magnifier**, Show leg dist, Highlight diff |
 | **Display** | **Light mode (default)**, label transparency, map opacity, waypoint size, leg arrow size, **leg line width**, **drift line width** |
 | **Flight plan** | Opens the flight plan table (+ CSV export) — see [Flight Plan](Flight-Plan) |
 | **Charts** | **Route templates**, flight planning form, airport approach charts viewer, **SIGWX charts**, **wind/temp charts**, **SIGMET** and **AIRMET** lists, route check, **NOTAM list**, **LSA bubbles** (Low Alt), **offline CVFR** |
 | **Extra layers** | **Show NOTAMs** (areas/lines/badges, decoded text, timeline), **Show AIRMETs**, **Show SIGMETs**, wind effect + field, **Show wind/temp** (PWX, FL030–FL180), **Show SIGWX**, **airfield plates** (incl. the **aerodrome chart**), IFR chart, traffic, NavAid pilots, terrain, airspace, **Show LSA bubbles** (Low Alt) — see [Extra layers](Extra-Layers) |
 | **Export/import** | Export / import JSON / GPX / PLN, ✈️ Google Earth, 🔗 share link, **Saved routes** (+ **Google Drive sync**) |
 | **Print** | A3 / A4 page frame + ▭/▯ orientation toggle + Save PNG |
-| **Settings** | Language, default speed, magnetic variation, pressure unit, altitude from (GPS / barometer + QNH), frequency-defaults table, altitude-pairs table, the tour, screen brightness and Bluetooth GPS (APK), app version |
+| **Settings** | Language, default speed, magnetic variation, pressure unit, altitude from (GPS / barometer + QNH), record automatically with location, panel while showing position, frequency-defaults table, altitude-pairs table, the tour, screen brightness and Bluetooth GPS (APK), app version |
 | **Simulator** (✈) | Footer ✈ icon → panel: live aircraft from SimConnect bridge, heading-rotated icon, **Connect / Follow / Center** — see [Simulator Connect](Simulator-Connect) |
 | **GPS** | ⏺ **Record** / ⏹ Stop, 📍 **Location** (on a phone, tabs in the bottom bar) — see [GPS track recording](GPS-Track-Recording) |
 
@@ -77,7 +77,7 @@ The selected layer is remembered across reloads. See [Map Layers](Map-Layers) fo
   shows where the point falls, the VOR radial it sits on, and the same **➕ Add to route** every
   chart point has. The whole box is read as one coordinate before the space-separated route
   syntax below, so `N32 30 E035 00` is a place rather than four waypoints.
-- Snap-on-drop and snap-on-drag use both datasets; airfields take priority when both are nearby. **Force snap** toggle (Map menu) makes every click snap to the absolute nearest known point regardless of distance.
+- Snap-on-drop and snap-on-drag use both datasets; airfields take priority when both are nearby. **Snap to nearest point** toggle (Edit menu) makes every click snap to the absolute nearest known point regardless of distance.
 
 ![Floating search overlay](img/04-search.jpg)
 
