@@ -14,7 +14,7 @@ Simulator ✈ icon), so they're reachable no matter which section is open.
 
 | Button | What it does |
 |---|---|
-| **⏺ Record** | Starts recording your flown path from the device GPS. While recording the label changes to **⏹ Stop**. |
+| **⏺ Record** | Starts recording your flown path from the device GPS, and turns **Location** on for it if it is off (its button lights up too). While recording the label changes to **⏹ Stop**. Stopping the recording turns Location off again if Record turned it on. |
 | **📍 Location** | Shows your live own-ship on the map, and records the flight too unless *Record automatically with location* is off (see below). While active the label changes to **Hide**. |
 
 A small live **readout** next to the buttons shows, while recording: number of
@@ -81,6 +81,9 @@ Showing your location starts a recording as well, so a flight is recorded even i
 To turn it off, clear **Settings → Record automatically with location** (on by default). Location then
 only shows your position, and nothing is recorded unless you tap **⏺ Record**. A recording you start
 yourself with **⏺ Record** is always saved, however short.
+
+Every recording rides on Location's position, so **hiding Location stops any recording**, one you
+started with **⏺ Record** included: that one is saved.
 
 A recording in progress survives a reload or a restart of the app: if its last fix is less than
 30 minutes old it carries on where it was; if it is older, it is saved as it stands and the next
