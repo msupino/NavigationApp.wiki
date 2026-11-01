@@ -76,9 +76,8 @@ Constants are grouped into collapsible sections. Each control edits one constant
 - **Offline CVFR** — `offlineAutoCvfr` (keep the whole CVFR chart on the device),
   `offlineCvfrUnmeteredOnly`, and the zoom span stored (7–13). See [Offline and PWA](Offline-and-PWA).
 - **Live heading predictor** — the curved-track predictor used in a turn: the turn rate it
-  starts curving above and the maximum it believes, the longest arc it will draw
-  (`livePredictorTurnMaxArcDeg`, 60°) and how far ahead the trend vector reaches in a turn
-  (`livePredictorTurnMaxArcSec`, 60 s), the
+  starts curving above and the maximum it believes, how far the whole line bends in a turn
+  (`livePredictorTurnLineDeg`, 90° — a quarter circle), the
   groundspeed below which it stays straight, how long a measured turn rate is held, and its
   smoothing; the gentle-turn floor and how clearly a gentle turn must stand out from GPS
   scatter; and whether the phone's gyro helps (`livePredictorGyro`). See

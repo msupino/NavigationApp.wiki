@@ -303,11 +303,11 @@ next fix corrects it. The redraw rate follows the speed and the zoom (a ~2 px st
 **In a turn the line curves.** A straight projection is a lie the moment you bank: it points
 where you were going, not where you will be. Above `livePredictorTurnMinDegSec` (1 °/s) and
 `livePredictorTurnMinKt` (10 kt) NavAid measures the turn rate and draws the arc you are
-actually flying. In a turn the line becomes a **trend vector**, as on a G1000: only
-`livePredictorTurnMaxArcSec` (60 s) of flying ahead, curving through at most
-`livePredictorTurnMaxArcDeg` (60°) and then straight to the end of the minute, with a
-**1 min** tick at its end and no 10 NM tail — a half-mile arc under a 10 NM line hides
-behind the aircraft symbol. Rolled out, the full straight line and its marks come back. A rate beyond
+actually flying. In a turn the whole line becomes **a quarter circle** bending the way you
+turn: as long as the straight line (10 NM, or 5 minutes ahead if that is farther), with the
+**2 / 5 / 10 nm** marks along it and no minute marks. The bend shows which way you are turning,
+not where the turn rate puts you in 2 or 5 minutes; `livePredictorTurnLineDeg` (90°) sets how far
+it bends. A rate beyond
 `livePredictorTurnMaxDegSec` (4 °/s) is treated as noise rather than a turn; the measured rate
 is held for `livePredictorTurnHoldSec` (6 s) so the line does not snap straight between fixes,
 and `livePredictorTurnSmoothing` damps the rest.

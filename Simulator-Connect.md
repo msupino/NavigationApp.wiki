@@ -48,7 +48,7 @@ both meant the map's switch could do nothing while the panel's flag was off.
 
 Your aircraft appears on the map as a **blue top-down high-wing airplane** with a white outline, rotating with your heading. If the map is rotated (via the bearing dial), the icon compensates so it always points in the correct screen direction.
 
-A **heading line** runs ahead of the icon, marked at 2 / 5 / 10 nm and at 2 / 5 min; in a turn it becomes a one-minute curved trend vector (see [The heading line](GPS-Track-Recording#the-heading-line)). The footer shows ground speed, altitude and magnetic heading from the sim feed, and the [in-flight alerts](GPS-Track-Recording#in-flight-alerts) — next leg, TOP, altitude, drift, off route — run off a simulator position exactly as they do off a GPS fix, which is the easiest way to try them on the ground.
+A **heading line** runs ahead of the icon, marked at 2 / 5 / 10 nm and at 2 / 5 min; in a turn it becomes a quarter circle bending the way you turn, with the distance marks only (see [The heading line](GPS-Track-Recording#the-heading-line)). The footer shows ground speed, altitude and magnetic heading from the sim feed, and the [in-flight alerts](GPS-Track-Recording#in-flight-alerts) — next leg, TOP, altitude, drift, off route — run off a simulator position exactly as they do off a GPS fix, which is the easiest way to try them on the ground.
 
 ## Options
 

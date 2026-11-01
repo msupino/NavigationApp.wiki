@@ -70,8 +70,8 @@
 - **CVFR לא מקוון** — <span dir="ltr"><code>offlineAutoCvfr</code></span> (שמירת כל מפת ה-CVFR במכשיר),
   <span dir="ltr"><code>offlineCvfrUnmeteredOnly</code></span>, וטווח הזומים שנשמר (7–13). ראו [לא מקוון ו-PWA](Offline-and-PWA-he).
 - **חזאי כיוון חי** — החזאי המעוקל בפנייה: קצב הפנייה שמעליו הוא מתעקל והקצב המרבי שהוא מאמין
-  לו, הקשת המרבית שיצייר (<span dir="ltr"><code>livePredictorTurnMaxArcDeg</code></span>, 60°) וכמה רחוק וקטור המגמה מגיע בפנייה
-  (<span dir="ltr"><code>livePredictorTurnMaxArcSec</code></span>, 60 שניות), המהירות הקרקעית שמתחתיה הוא נשאר ישר, כמה זמן נשמר קצב פנייה שנמדד,
+  לו, כמה הקו כולו מתעקל בפנייה
+  (<span dir="ltr"><code>livePredictorTurnLineDeg</code></span>, 90° — רבע מעגל), המהירות הקרקעית שמתחתיה הוא נשאר ישר, כמה זמן נשמר קצב פנייה שנמדד,
   והחלקה.
 - **סמלי מפה לפי זום** — <span dir="ltr"><code>symbolScaleSmallest</code></span> (1 = תמיד בגודל מלא; 0.3–1), <span dir="ltr"><code>symbolScaleMinZoom</code></span> (8)
   ו-<span dir="ltr"><code>symbolScaleFullZoom</code></span> (11) להתכווצות, וזומי ההסתרה לכל שכבה <span dir="ltr"><code>airfieldMinZoom</code></span>, <span dir="ltr"><code>navWpMinZoom</code></span>,

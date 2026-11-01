@@ -236,11 +236,10 @@ NavAid יכול להקליט את הנתיב שבאמת טסתם מה-GPS של �
 
 **בפנייה הקו מתעקל.** הקרנה ישרה היא שקר ברגע שנוטים: היא מצביעה לאן טסתם, לא לאן תגיעו. מעל
 <span dir="ltr"><code>livePredictorTurnMinDegSec</code></span> (1 מעלה/שנייה) ומעל <span dir="ltr"><code>livePredictorTurnMinKt</code></span> (10 קשר) NavAid
-מודדת את קצב הפנייה ומציירת את הקשת שאתם באמת טסים. בפנייה הקו הופך ל**וקטור מגמה**, כמו ב־G1000:
-רק <span dir="ltr"><code>livePredictorTurnMaxArcSec</code></span> (60 שניות) של טיסה קדימה, מתעקל לכל היותר
-<span dir="ltr"><code>livePredictorTurnMaxArcDeg</code></span> (60°) ואחר כך ישר עד סוף הדקה, עם סימון **1 min** בקצהו ובלי זנב של 10 מ״י —
-קשת של חצי מייל מתחת לקו של 10 מ״י מסתתרת מאחורי סמל המטוס. ביציאה מהפנייה חוזר הקו הישר המלא
-עם הסימונים שלו. קצב
+מודדת את קצב הפנייה. בפנייה הקו כולו הופך ל**רבע מעגל** שמתעקל לכיוון הפנייה: באורך הקו הישר (10 מ״י,
+או 5 דקות קדימה אם זה רחוק יותר), עם סימוני **2 / 5 / 10 nm** לאורכו ובלי סימוני הדקות. העיקול מראה
+לאיזה צד אתם פונים, לא היכן קצב הפנייה ישים אתכם בעוד 2 או 5 דקות;
+<span dir="ltr"><code>livePredictorTurnLineDeg</code></span> (90°) קובע כמה הוא מתעקל. קצב
 מעבר ל-<span dir="ltr"><code>livePredictorTurnMaxDegSec</code></span> (4 מעלות/שנייה) נחשב רעש ולא פנייה; הקצב שנמדד נשמר למשך
 <span dir="ltr"><code>livePredictorTurnHoldSec</code></span> (6 שניות) כדי שהקו לא יקפוץ ליישר בין פעימות, ו-
 <span dir="ltr"><code>livePredictorTurnSmoothing</code></span> מחליק את השאר.
