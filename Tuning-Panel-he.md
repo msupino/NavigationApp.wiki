@@ -58,7 +58,8 @@
   ראו [עקבו אחריי](Follow-Me-he).
 - **פריסת הטלפון** — רצועת הנתונים, הסרגל התחתון והמגירה הם מה שכל טלפון וטאבלט מקבל.
   <span dir="ltr"><code>featureTabletDesktop</code></span> (כבוי) נותן לטאבלט את שורת התפריט של המחשב במקום,
-  <span dir="ltr"><code>featureMenubarDrag</code></span> (כבוי: שורת התפריט קבועה; דלוק מוסיף לה ידית גרירה), ו-<span dir="ltr"><code>hideMapClockWhileLive</code></span> (דלוק) מסלק את שעון ההיערכות מהמפה כשמיקום חי מניע
+  <span dir="ltr"><code>featureMenubarDrag</code></span> (כבוי: שורת התפריט קבועה; דלוק מוסיף לה ידית גרירה),
+  <span dir="ltr"><code>featureSearchDrag</code></span> (כבוי, ריק או חסר: כרטיס החיפוש במחשב קבוע מתחת לתפריט; רק <span dir="ltr"><code>true</code></span> מאפשר לגרור אותו, ורק אז משמש מיקום שנשמר), ו-<span dir="ltr"><code>hideMapClockWhileLive</code></span> (דלוק) מסלק את שעון ההיערכות מהמפה כשמיקום חי מניע
   אותה. ראו [פריסת הטלפון](Phone-Layout-he).
 - **GPS ומכשיר** — [שורת ה-GPS](GPS-Track-Recording-he#שורת-ה-gps) (<span dir="ltr"><code>featureGpsStatus</code></span>, דלוק)
   ותוספות האנדרואיד: <span dir="ltr"><code>featureKeepAwake</code></span>, <span dir="ltr"><code>featureHaptics</code></span>, <span dir="ltr"><code>featureBrightness</code></span>,

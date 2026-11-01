@@ -63,6 +63,7 @@ human-readable map; the complete enforceable registry is
   followed (up to 32), so a link with the verify key stripped out cannot downgrade a viewer
   that was already checking signatures. Never synced, for the same reason as the session below.
 - `navaid.tourSeen` — the map tour has played on this device. Device-local: a new phone gets the tour too.
+- `navaid.liveTourSeen` — the in-flight tour (the controls shown while the position is live) has played on this device. Device-local, like `navaid.tourSeen`.
 - `navaid.notamModalSize` — the size the NOTAM sheet was dragged to. Device-local geometry.
 - `navaid.notamListPos`, `navaid.sigmetListPos`, `navaid.airmetListPos` (each `.en` / `.he`) —
   where the NOTAM, SIGMET and AIRMET lists were dragged to. Device-local, like every `*Pos`.

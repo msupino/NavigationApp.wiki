@@ -45,6 +45,7 @@
   העדפה, וסנכרון שלה היה מעמיד שני מכשירים על אותו נושא ומעביר את המפתח לכל מכשיר בחשבון. ראו
   [עקבו אחריי](Follow-Me-he).
 - <span dir="ltr"><code>navaid.tourSeen</code></span> — סיור המפה כבר הוצג במכשיר הזה. מקומי למכשיר: טלפון חדש מקבל את הסיור גם הוא.
+- <span dir="ltr"><code>navaid.liveTourSeen</code></span> — סיור הטיסה (הכפתורים שמוצגים כשהמיקום חי) כבר הוצג במכשיר הזה. מקומי למכשיר, כמו <span dir="ltr"><code>navaid.tourSeen</code></span>.
 - <span dir="ltr"><code>navaid.notamModalSize</code></span> — הגודל שאליו נגרר חלון ה-NOTAM. גאומטריה מקומית למכשיר.
 - <span dir="ltr"><code>navaid.notamListPos</code></span>, <span dir="ltr"><code>navaid.sigmetListPos</code></span>, <span dir="ltr"><code>navaid.airmetListPos</code></span> (כל אחד <span dir="ltr"><code>.en</code></span> / <span dir="ltr"><code>.he</code></span>) — היכן
   נגררו רשימות ה-NOTAM, ה-SIGMET וה-AIRMET. מקומי למכשיר, כמו כל <span dir="ltr"><code>*Pos</code></span>.

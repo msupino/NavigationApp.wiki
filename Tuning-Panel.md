@@ -64,7 +64,9 @@ Constants are grouped into collapsible sections. Each control edits one constant
   See [Follow me](Follow-Me).
 - **Phone layout** — the data strip, the bottom deck and the sheet are what every phone and
   tablet gets. `featureTabletDesktop` (off) gives a tablet the desktop menu bar instead,
-  `featureMenubarDrag` (off: the desktop menu bar is pinned; on gives it a drag handle), and `hideMapClockWhileLive` (on) takes the look-ahead clock off the chart
+  `featureMenubarDrag` (off: the desktop menu bar is pinned; on gives it a drag handle),
+  `featureSearchDrag` (off, empty or missing: the desktop search card is pinned under the menu;
+  only `true` lets it be dragged, and a saved position is used only then), and `hideMapClockWhileLive` (on) takes the look-ahead clock off the chart
   while a position is driving the map. See [Phone layout](Phone-Layout).
 - **GPS and device** — the [GPS line](GPS-Track-Recording#the-gps-line) (`featureGpsStatus`, on)
   and the Android extras: `featureKeepAwake`, `featureHaptics`, `featureBrightness`,

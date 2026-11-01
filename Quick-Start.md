@@ -34,6 +34,14 @@ On the first launch, after the [safety notice](Safety-Notice), a short tour walk
 - It plays once per device. **Settings → Show the tour** plays it again.
 - Gist switch `featureTour` (default on). Reduced motion stops the arrow's nudge.
 
+**The in-flight tour.** The first time your position is live, a second tour walks round the
+controls that only appear then: the red **REC** sign, speed / altitude / track, GPS quality,
+Follow, north up or heading up, spoken alerts, Follow me (when it is on), and the heading line
+(its 2 / 5 / 10 nm and 2 / 5 min marks, and the quarter circle in a turn). It plays once; **Show
+the tour** plays both tours, one after the other. With Location off, the in-flight buttons and
+the REC sign are shown for the tour and put away after it (the readout and the GPS chip, which
+need a fix, are left out then).
+
 ## First flight plan
 
 1. Build a route as above.

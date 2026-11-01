@@ -39,6 +39,10 @@ The bridge exposes a JSON endpoint on `http://localhost:2020` by default.
 The panel is the **Connect to simulator** button, the Bridge URL field and the
 status line. Connect shows a green active state.
 
+While connected, the plane icon is lit like Location and Record beside it, and it is a switch:
+pressing it **disconnects** (a toast says *Simulator disconnected*) instead of opening the panel.
+Disconnected, it opens the panel again.
+
 Following and centring are **not** in this panel: they are the map's own
 [follow switch and orientation compass](The-Map#the-control-column-bottom-right), the same two
 controls a real fix uses. The panel used to carry its own copies, and requiring
