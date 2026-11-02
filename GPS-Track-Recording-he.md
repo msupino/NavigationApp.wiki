@@ -134,7 +134,7 @@ NavAid יכול להקליט את הנתיב שבאמת טסתם מה-GPS של �
 
 | | ברירת מחדל | |
 | --- | --- | --- |
-| **מסך דולק** (<span dir="ltr"><code>featureKeepAwake</code></span>) | פעיל | כל עוד מיקום מוצג. בדפדפן — Wake Lock של הדפדפן. |
+| **מסך דולק** (<span dir="ltr"><code>featureKeepAwake</code></span>) | פעיל | כל עוד מיקום מוצג: מיקום, הקלטה, או סימולטור מחובר (מקור מיקום כמו ה-GPS). בדפדפן — Wake Lock של הדפדפן. |
 | **רטט עם כל התראה** (<span dir="ltr"><code>featureHaptics</code></span>) | פעיל | רטט אזהרה עם כל [התראה בטיסה](#התראות-בטיסה), לטלפון על הברך מתחת לאוזניות. |
 | **בהירות מסך** (<span dir="ltr"><code>featureBrightness</code></span>) | פעיל | **הגדרות ← בהירות מסך** — ראו [סרגל הכלים](Toolbar-he#הגדרות). |
 | **ברומטר** (<span dir="ltr"><code>featureBarometer</code></span>) | פעיל | לחץ, גובה לחץ ומהירות אנכית ב[פרטי ה-GPS](#שורת-ה-gps). |

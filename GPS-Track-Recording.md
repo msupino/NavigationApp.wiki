@@ -146,7 +146,7 @@ Device extras, each with its own gist switch:
 
 | | Default | |
 | --- | --- | --- |
-| **Keep the screen on** (`featureKeepAwake`) | on | While a position shows. Browsers use the web Wake Lock. |
+| **Keep the screen on** (`featureKeepAwake`) | on | While a position shows: Location, a recording, or a connected simulator (a position source like the GPS). Browsers use the web Wake Lock. |
 | **Vibrate with every alert** (`featureHaptics`) | on | A warning vibration with each [in-flight alert](#in-flight-alerts), for a phone on the kneeboard under a headset. |
 | **Screen brightness** (`featureBrightness`) | on | **Settings → Screen brightness** — see [Toolbar](Toolbar#settings). |
 | **Barometer** (`featureBarometer`) | on | Pressure, pressure altitude and vertical speed in [the GPS details](#the-gps-line). |
