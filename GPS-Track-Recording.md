@@ -14,7 +14,7 @@ Simulator ✈ icon), so they're reachable no matter which section is open.
 
 | Button | What it does |
 |---|---|
-| **⏺ Record** | Starts recording your flown path from the device GPS, and turns **Location** on for it if it is off (its button lights up too). While recording the label changes to **⏹ Stop**. Stopping the recording turns Location off again if Record turned it on. |
+| **⏺ Record** | Starts recording your flown path from the device GPS, and turns **Location** on for it if it is off (its button lights up too). While recording the label changes to **⏹ Stop**. Stopping the recording turns Location off again if Record turned it on. With a [simulator](Simulator-Connect) connected (and Location off), Record records the **simulator's flight** instead, without the device GPS. |
 | **📍 Location** | Shows your live own-ship on the map, and records the flight too unless *Record automatically with location* is off (see below). While active the label changes to **Hide**. |
 
 A small live **readout** next to the buttons shows, while recording: number of
