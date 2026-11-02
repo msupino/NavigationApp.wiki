@@ -2,7 +2,25 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-10-31T07:44:11Z -->
+<!-- auto-changelog: last=2026-11-02T08:37:39Z -->
+
+## 2026-11-02 — merged this period _(auto-generated)_
+
+- Location records the flight automatically; short recordings are dropped ([#2814](https://github.com/msupino/NavigationApp/pull/2814))
+- Dim route actions while there is no route for them ([#2815](https://github.com/msupino/NavigationApp/pull/2815))
+- A turning point switches Show return path off ([#2818](https://github.com/msupino/NavigationApp/pull/2818))
+- Hebrew strings that said something other than the English ([#2820](https://github.com/msupino/NavigationApp/pull/2820))
+- Clear map stays lit while a recorded flight is shown ([#2822](https://github.com/msupino/NavigationApp/pull/2822))
+- Faster first load: offline download waits for use, minified site, later analytics ([#2824](https://github.com/msupino/NavigationApp/pull/2824))
+- Load the modules the first chart doesn't need after its tiles ([#2825](https://github.com/msupino/NavigationApp/pull/2825))
+- Phone layout loads with the first chart again (no layout shift on boot) ([#2828](https://github.com/msupino/NavigationApp/pull/2828))
+- Speed budget: fail a PR that adds weight, keeps the network busy or shifts the layout ([#2830](https://github.com/msupino/NavigationApp/pull/2830))
+- Turn predictor: the whole line is a quarter circle, distance marks only ([#2831](https://github.com/msupino/NavigationApp/pull/2831))
+- glob 14 for the Capacitor CLI's rimraf (minimatch 11.0.3, Dependabot #27) ([#2833](https://github.com/msupino/NavigationApp/pull/2833))
+- In-flight tour, a visible REC sign, pinned desktop search, System brightness ([#2835](https://github.com/msupino/NavigationApp/pull/2835))
+- Record turns Location on; hiding Location stops any recording ([#2837](https://github.com/msupino/NavigationApp/pull/2837))
+- Simulator window, fake bridge, simulator recording; no tour on shared links ([#2839](https://github.com/msupino/NavigationApp/pull/2839))
+- Wiki: simulator CORS limits are a browser's, not the apps' ([#2842](https://github.com/msupino/NavigationApp/pull/2842))
 
 ## 2026-10-31 — merged this period _(auto-generated)_
 
