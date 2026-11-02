@@ -93,7 +93,29 @@ glance at the bar reads all three sources alike. Its tooltip and accessible name
 | **⚠ No data** after a few seconds | Simulator not connected to bridge | Click Connect in Little NavMap |
 | Aircraft icon jumps | Bridge returning stale/cached data | Restart the bridge |
 | Icon visible but wrong heading | Heading field missing from bridge JSON | Ensure bridge returns `heading` in degrees true |
-| CORS error in browser console | Bridge blocks cross-origin requests | Use NavAid locally (`localhost:8000`) or configure CORS on the bridge |
+| CORS error in browser console | Bridge blocks cross-origin requests | Use the NavAid **Android or iOS app** with an `http://` bridge address (no CORS there, see below), use NavAid locally (`localhost:8000`), or configure CORS on the bridge |
+
+### In a browser vs in the app
+
+**In a browser** two web rules can stop the connection, both before NavAid sees any data:
+
+- **CORS:** the bridge must answer with `Access-Control-Allow-Origin` (the fake bridge below
+  does; some bridges do not), or the browser hides its reply.
+- **HTTPS page → HTTP bridge:** the live site is `https://`, and a browser will not let it fetch
+  an `http://` address on the network ("mixed content"). The exception is the same computer:
+  `http://localhost` and `http://127.0.0.1` work in Chrome, Edge and Firefox (not Safari).
+
+**In the Android and iOS apps neither applies** to an `http://` bridge address: the app fetches
+it through the phone's own network stack, not the web page, so there is no CORS check and no
+mixed-content block. Enter the simulator computer's LAN address, for example
+`http://192.168.1.20:2020`, or use **Find X-Plane**.
+
+- **Android:** plain HTTP is allowed to any address.
+- **iOS:** plain HTTP is allowed to **local** addresses only (the LAN, `.local`, localhost). The
+  first connection asks for **Local Network** permission; if it was declined, turn it on in
+  Settings → NavAid → Local Network.
+- An `https://` bridge address in the app goes through the web view like a browser, so CORS does
+  apply to it.
 
 ## Testing without a simulator
 
