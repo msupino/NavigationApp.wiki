@@ -33,11 +33,13 @@ The bridge exposes a JSON endpoint on `http://localhost:2020` by default.
 
 1. Click the small **✈ plane icon** in the toolbar footer (next to Terms /
    Privacy) — it opens the Simulator panel.
-2. Click **Connect to simulator** — NavAid starts polling every second.
-3. The status indicator shows **✅ Connected** when data arrives, **⚠ No data** if the bridge is unreachable.
+2. Check the **Bridge URL**, then click **Connect to simulator** — NavAid starts polling every
+   second and the window closes; the plane icon lights up.
+3. A short message says **Simulator connected** when data arrives, or that there is **no data**
+   from the bridge (check that it is running and the URL is right).
 
-The panel is the **Connect to simulator** button, the Bridge URL field and the
-status line. Connect shows a green active state.
+The panel is the Bridge URL field (with a line on what to enter there), **Find X-Plane** in the
+apps, and the **Connect to simulator** button.
 
 While connected, the plane icon is lit like Location and Record beside it, and it is a switch:
 pressing it **disconnects** (a toast says *Simulator disconnected*) instead of opening the panel.
@@ -92,6 +94,22 @@ glance at the bar reads all three sources alike. Its tooltip and accessible name
 | Aircraft icon jumps | Bridge returning stale/cached data | Restart the bridge |
 | Icon visible but wrong heading | Heading field missing from bridge JSON | Ensure bridge returns `heading` in degrees true |
 | CORS error in browser console | Bridge blocks cross-origin requests | Use NavAid locally (`localhost:8000`) or configure CORS on the bridge |
+
+## Testing without a simulator
+
+`scripts/fake-sim-bridge.py` (in the NavigationApp repo: a fake simulator bridge, copied from the cvfr-bridge repo) serves the
+bridge's JSON on port 2020 with a synthetic aircraft, so the connection and the in-flight features
+can be tried without X-Plane. Standard library Python only:
+
+```bash
+python3 scripts/fake-sim-bridge.py                       # flies scripts/routes/LLHZ-to-LLHA.json, looping
+python3 scripts/fake-sim-bridge.py --route my-route.json # an exported NavAid route
+python3 scripts/fake-sim-bridge.py --figure-eight        # rate-1 figure-8 over LLBG
+python3 scripts/fake-sim-bridge.py --speed-factor 10 --wind-dir 270 --wind-speed 20
+```
+
+Then connect to `http://localhost:2020` (or the computer's LAN address from the phone app).
+`--reverse` flies the route back again; a crosswind really drifts the aircraft, for the drift alert.
 
 ## Compatible bridges
 
