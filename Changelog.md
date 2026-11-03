@@ -2,7 +2,12 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-11-02T08:37:39Z -->
+<!-- auto-changelog: last=2026-11-03T08:49:58Z -->
+
+## 2026-11-03 — merged this period _(auto-generated)_
+
+- A connected simulator keeps the screen on, like the GPS ([#2844](https://github.com/msupino/NavigationApp/pull/2844))
+- Clear map removes the A3/A4 page frame on an empty map ([#2848](https://github.com/msupino/NavigationApp/pull/2848))
 
 ## 2026-11-02 — merged this period _(auto-generated)_
 
