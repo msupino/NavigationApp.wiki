@@ -2,7 +2,14 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-11-03T08:49:58Z -->
+<!-- auto-changelog: last=2026-11-04T08:18:35Z -->
+
+## 2026-11-04 — merged this period _(auto-generated)_
+
+- Live ATC radio for Herzliya and Haifa, in each airfield's window ([#2850](https://github.com/msupino/NavigationApp/pull/2850))
+- ATC radio: reserve the launcher slot (fix CLS when the gist enables it) ([#2852](https://github.com/msupino/NavigationApp/pull/2852))
+- Mac app: update row in the Settings menu, trackpad pinch zoom ([#2853](https://github.com/msupino/NavigationApp/pull/2853))
+- ATC radio: play buttons on frequency change points' call signs ([#2856](https://github.com/msupino/NavigationApp/pull/2856))
 
 ## 2026-11-03 — merged this period _(auto-generated)_
 
