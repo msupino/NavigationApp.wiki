@@ -14,13 +14,13 @@ The toolbar (a menu bar on a computer, the deck's Menu sheet on a phone) is grou
 | --- | --- |
 | **Edit** | Add waypoint, add note, search, reverse, **undo**, clear, fit, **reset all marker positions**, **reset all waypoint names**, **auto-route through waypoints**, **snap to nearest point** |
 | **Map** | Base layer, Show Nav-WP / Show Airfields / Show VOR stations + VOR ref / Show/Add Freq Changes, **Show cumulative time**, **Show drift lines**, **Show mandatory reports**, hotspots, **magnifier**, Show leg dist, Highlight diff |
-| **Display** | **Light mode (default)**, label transparency, map opacity, waypoint size, leg arrow size, **leg line width**, **drift line width** |
+| **Display** | Label transparency, map opacity, waypoint size, leg arrow size, **leg line width**, **drift line width** |
 | **Flight plan** | Opens the flight plan table (+ CSV export) — see [Flight Plan](Flight-Plan) |
 | **Charts** | **Route templates**, flight planning form, airport approach charts viewer, **SIGWX charts**, **wind/temp charts**, **SIGMET** and **AIRMET** lists, route check, **NOTAM list**, **LSA bubbles** (Low Alt), **offline CVFR** |
 | **Extra layers** | **Show NOTAMs** (areas/lines/badges, decoded text, timeline), **Show AIRMETs**, **Show SIGMETs**, wind effect + field, **Show wind/temp** (PWX, FL030–FL180), **Show SIGWX**, **airfield plates** (incl. the **aerodrome chart**), IFR chart, traffic, NavAid pilots, terrain, airspace, **Show LSA bubbles** (Low Alt) — see [Extra layers](Extra-Layers) |
 | **Export/import** | Export / import JSON / GPX / PLN, ✈️ Google Earth, 🔗 share link, **Saved routes** (+ **Google Drive sync**) |
 | **Print** | A3 / A4 page frame + ▭/▯ orientation toggle + Save PNG |
-| **Settings** | Language, default speed, magnetic variation, pressure unit, altitude from (GPS / barometer + QNH), record automatically with location, panel while showing position, frequency-defaults table, altitude-pairs table, the tour, screen brightness and Bluetooth GPS (APK), app version |
+| **Settings** | Language, **theme (light by default, or dark)**, default speed, magnetic variation, pressure unit, altitude from (GPS / barometer + QNH), record automatically with location, panel while showing position, frequency-defaults table, altitude-pairs table, the tour, screen brightness and Bluetooth GPS (APK), app version |
 | **Simulator** (✈) | Footer ✈ icon → panel: live aircraft from SimConnect bridge, heading-rotated icon, **Connect / Follow / Center** — see [Simulator Connect](Simulator-Connect) |
 | **GPS** | ⏺ **Record** / ⏹ Stop, 📍 **Location** (on a phone, tabs in the bottom bar) — see [GPS track recording](GPS-Track-Recording) |
 
@@ -162,7 +162,6 @@ passes without calling (`commChangeSuppressions`).
 
 ## Display
 
-- **Light mode** — switch the toolbar and panels to a light theme (persisted).
 - **Show Waypoint names** — when off, waypoints render as plain numbered circles. When on, the name (or the sequence number if no name set) is drawn inside the circle. Snapped nav waypoints carry their published name automatically.
 - **⟳** — rotate all waypoint name labels 90° (useful if you want labels reading along the route).
 - **Label Transparency** slider - opacity of every label background.

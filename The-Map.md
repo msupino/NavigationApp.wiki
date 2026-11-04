@@ -170,10 +170,10 @@ would offer to change something you cannot see.
 - **Legend** — what the symbols mean; drag it anywhere.
 - **Coordinate readout** and **zoom readout**, bottom right — clear of the zoom buttons on a phone. The zoom readout is two lines (zoom over scale, `z10` / `0.25×`) in a box the round buttons' width, so the column keeps one edge.
 - **Messages** (toasts) come in front: while one shows, the start-a-route hint and the coordinate readouts under it step back, and return when it goes.
-- **Zulu clock**, top right.
+- **Zulu clock**, bottom right — left of the zoom buttons, always just above the VOR line's place over the coordinate readout; it stays put when that line comes and goes, and the wind and SIGMET lines sit above it. Fixed in place; the gist's `zuluClockMovable` makes it draggable again.
 - **Search panel** — a permanent panel on a desktop (left in English, right in Hebrew), a summoned overlay on a phone.
 
-Every one of those panels is draggable, and each remembers its place **per language**, because the RTL and LTR layouts mirror.
+Every one of those panels except the Zulu clock is draggable, and each remembers its place **per language**, because the RTL and LTR layouts mirror.
 
 ## See also
 
