@@ -75,6 +75,8 @@ Closing an inspector during a trackpad scroll keeps the remaining scroll samples
 | **Enter** | Commit an inspector / plan field; jump to the first search result. |
 | **Arrow keys** | Move focus inside the toolbar where it's a `role=button`. With the rotate dial focused they turn the map instead — see below. |
 
+A key does what its button does — and says no the same way. When the button is dimmed (nothing to fit yet, nothing to undo, the route locked), the key shows the button's reason and does nothing; **D**, **Delete**, **X** and **Z** refuse on a locked route, like the panel's buttons.
+
 ### The rotate dial
 
 Tab to the dial and it answers the keys a slider answers: **↑ / →** and **↓ / ←** turn 1°,
