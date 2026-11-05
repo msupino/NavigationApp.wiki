@@ -385,12 +385,21 @@ the live app — the Traffic box is there, live in the apps, and live in a brows
 | `trafficRadiusNm` | How far around you to ask for (40 nm). |
 | `trafficRefreshSec` | How often (8 s). |
 | `trafficFailsBeforeWarn` | Failed requests in a row before saying so (3). |
+| `trafficTimeoutSec` | Give up on a request after this long, so the next refresh asks again (10 s). |
+| `trafficStaleSec` | No answer for this long: the aircraft fade (30 s). |
+| `trafficDropSec` | No answer for this long: the aircraft go, with a message (60 s). |
 | `trafficIconPx` | Aircraft size (22 px). |
 | `trafficArrowColor` / `trafficLabelColor` | Aircraft and label colour. Magenta, not red: red on an aviation display means resolve it now, and this is information. |
 
 A single dropped request says nothing and leaves what is on the map alone. Only after
 several failures in a row, *and* with nothing on the map to look at, does it say *Live
 traffic unavailable* — with the reason in brackets.
+
+Every request has a deadline (`trafficTimeoutSec`): one that hangs fails like any other, and the
+next refresh tries again. While the feed stays silent its aircraft **fade** after `trafficStaleSec`
+— their positions are getting old — and after `trafficDropSec` they **go**, with *Live traffic
+lost — no update for N s*: a frozen aeroplane on the map reads as current. The next answer brings
+them back. Aircraft from a connected Bluetooth receiver are live and never fade.
 
 ## The profile of a recording
 

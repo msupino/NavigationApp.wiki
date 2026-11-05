@@ -328,11 +328,20 @@ adsb.lol ומוסיף את כותרת ה־CORS, לדפי NavAid בלבד. הוא
 | <span dir="ltr"><code>trafficRadiusNm</code></span> | מרחק הבקשה סביבכם (40 נ״מ). |
 | <span dir="ltr"><code>trafficRefreshSec</code></span> | תדירות הרענון (8 שניות). |
 | <span dir="ltr"><code>trafficFailsBeforeWarn</code></span> | כמה כשלונות רצופים לפני הודעה (3). |
+| <span dir="ltr"><code>trafficTimeoutSec</code></span> | אחרי כמה זמן בקשה ננטשת, כדי שהרענון הבא ינסה שוב (10 שניות). |
+| <span dir="ltr"><code>trafficStaleSec</code></span> | אין תשובה זמן כזה: המטוסים מתעמעמים (30 שניות). |
+| <span dir="ltr"><code>trafficDropSec</code></span> | אין תשובה זמן כזה: המטוסים יורדים מהמפה, עם הודעה (60 שניות). |
 | <span dir="ltr"><code>trafficIconPx</code></span> | גודל סמל המטוס (22 פיקסלים). |
 | <span dir="ltr"><code>trafficArrowColor</code></span> / <span dir="ltr"><code>trafficLabelColor</code></span> | צבע המטוס והתווית. מג׳נטה ולא אדום: אדום בתצוגה תעופתית פירושו לפעול עכשיו, וכאן מדובר במידע. |
 
 בקשה בודדת שנכשלה אינה אומרת דבר ואינה מסירה את מה שכבר על המפה. רק אחרי כמה כשלונות
 רצופים, וכשאין דבר על המפה, מוצגת ההודעה ״תעבורה חיה אינה זמינה״ — עם הסיבה בסוגריים.
+
+לכל בקשה יש זמן קצוב (<span dir="ltr"><code>trafficTimeoutSec</code></span>): בקשה שנתקעה נכשלת כמו כל אחרת,
+והרענון הבא מנסה שוב. כל עוד המקור שותק, המטוסים שלו **מתעמעמים** אחרי <span dir="ltr"><code>trafficStaleSec</code></span>
+— המיקומים מתיישנים — ואחרי <span dir="ltr"><code>trafficDropSec</code></span> הם **יורדים מהמפה**, עם ההודעה
+״התעבורה החיה אבדה — אין עדכון N שניות״: מטוס קפוא על המפה נראה עדכני. התשובה הבאה מחזירה אותם.
+מטוסים ממקלט בלוטות׳ מחובר הם חיים ואינם מתעמעמים.
 
 ## הפרופיל של הקלטה
 
