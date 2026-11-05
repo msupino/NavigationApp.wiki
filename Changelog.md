@@ -2,7 +2,15 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-11-04T08:18:35Z -->
+<!-- auto-changelog: last=2026-11-05T08:45:31Z -->
+
+## 2026-11-05 — merged this period _(auto-generated)_
+
+- Zulu clock fixed above the coordinates; Light/Dark mode in Settings ([#2858](https://github.com/msupino/NavigationApp/pull/2858))
+- ATC radio: the green map button stops the channel playing ([#2860](https://github.com/msupino/NavigationApp/pull/2860))
+- Keyboard: a shortcut refuses like its dimmed button ([#2862](https://github.com/msupino/NavigationApp/pull/2862))
+- ATC radio: no frequencies in the channel list ([#2864](https://github.com/msupino/NavigationApp/pull/2864))
+- ATC radio: the green map button names the channel playing ([#2865](https://github.com/msupino/NavigationApp/pull/2865))
 
 ## 2026-11-04 — merged this period _(auto-generated)_
 
