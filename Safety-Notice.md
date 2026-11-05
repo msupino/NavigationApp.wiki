@@ -18,7 +18,7 @@ Every launch opens with it, before the chart is usable:
 
 ## Every launch, not once
 
-The same way airmap-israel opens. A pilot starting the app is about to fly, and *"you agreed
+A pilot starting the app is about to fly, and *"you agreed
 to this in March"* is not what a notice about not navigating by it is for: it is read at the
 top of the session, like a briefing, or it is decoration.
 
