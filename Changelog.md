@@ -2,7 +2,12 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-11-05T08:45:31Z -->
+<!-- auto-changelog: last=2026-11-06T08:45:25Z -->
+
+## 2026-11-06 — merged this period _(auto-generated)_
+
+- Wiki: Pluto West also plays from a frequency change point ([#2868](https://github.com/msupino/NavigationApp/pull/2868))
+- Live traffic: requests time out; a silent feed's aircraft fade, then go ([#2870](https://github.com/msupino/NavigationApp/pull/2870))
 
 ## 2026-11-05 — merged this period _(auto-generated)_
 
