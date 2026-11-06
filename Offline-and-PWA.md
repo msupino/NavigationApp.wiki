@@ -178,9 +178,8 @@ Background GPS and native Google sign-in for Drive are part of the APK.
 
 ## iPhone and iPad
 
-The repository supports both a remote development shell and an embedded iOS release build.
-Check the project's current distribution announcement for App Store or TestFlight access;
-repository build support alone does not establish availability.
+The **NavAid iPhone and iPad app is available on the [App Store](https://apps.apple.com/app/id6824476911)**.
+It includes the app and CVFR chart tiles, so it opens without a connection.
 
 Safari's **Add to Home Screen** remains an option. Keep the app in the foreground for
 location and alerts; do not rely on background or lock-screen tracking on iOS.
@@ -205,9 +204,8 @@ public files served from the stable root `docs/byop/` Pages URL space.
 
 ## The App Store build carries the app inside it
 
-The remote development shell loads the live site. The Android APK (above) and the iOS release
-build bundle the app locally and fetches data and verified web updates over the network.
-Packaging code in the repository does not establish App Store or TestFlight availability.
+The remote development shell loads the live site. The Android APK (above) and the iOS App Store
+build bundle the app locally and fetch data and verified web updates over the network.
 
 Two consequences worth knowing:
 

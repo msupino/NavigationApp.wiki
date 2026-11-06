@@ -12,8 +12,9 @@ installs exist, and both are covered in [Offline and PWA](Offline-and-PWA):
   keeps the GPS and the in-flight alerts running with the phone locked and the screen off; a plain
   browser tab is paused by the system when you put the phone down.
 
-There is **no iOS package** — on an iPhone or iPad, use Add to Home Screen and keep the app in the
-foreground in flight. See [iPhone and iPad](Offline-and-PWA#iphone-and-ipad).
+The NavAid **iPhone and iPad app is available on the App Store** ([install NavAid](https://apps.apple.com/app/id6824476911)).
+You can also use Safari's **Add to Home Screen** option; keep NavAid in the foreground in flight.
+See [iPhone and iPad](Offline-and-PWA#iphone-and-ipad).
 
 1. Open https://navaid.supino.org/.
 2. Open the **✏️ Edit** menu and click **Add waypoint**.
