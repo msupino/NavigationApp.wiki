@@ -2,7 +2,21 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-11-06T08:45:25Z -->
+<!-- auto-changelog: last=2026-11-07T08:00:05Z -->
+
+## 2026-11-07 — merged this period _(auto-generated)_
+
+**Features**
+- add tablet layout choice and fix UI review findings ([#2873](https://github.com/msupino/NavigationApp/pull/2873))
+
+**Fixes**
+- refresh ADS-B inspector as traffic updates ([#2880](https://github.com/msupino/NavigationApp/pull/2880))
+
+**Other**
+- sync dev with latest main promotion ([#2878](https://github.com/msupino/NavigationApp/pull/2878))
+- Follow ADS-B aircraft from inspector ([#2883](https://github.com/msupino/NavigationApp/pull/2883))
+- Clear ADS-B follow when traffic turns off ([#2886](https://github.com/msupino/NavigationApp/pull/2886))
+- Clarify live traffic flight level labels ([#2889](https://github.com/msupino/NavigationApp/pull/2889))
 
 ## 2026-11-06 — merged this period _(auto-generated)_
 
