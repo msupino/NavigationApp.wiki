@@ -2,7 +2,11 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-11-07T08:00:05Z -->
+<!-- auto-changelog: last=2026-11-08T08:18:21Z -->
+
+## 2026-11-08 — merged this period _(auto-generated)_
+
+- iPad with the desktop menubar: windows open below the bar, not under it ([#2891](https://github.com/msupino/NavigationApp/pull/2891))
 
 ## 2026-11-07 — merged this period _(auto-generated)_
 
