@@ -179,7 +179,7 @@ watch show.
 | Alert | When |
 | --- | --- |
 | **Next leg** | About two minutes out from the next waypoint (half that on a short leg). It is the **clock to map to ground** cue — the notification is titled *Clock to map to ground* and the spoken call opens with it: check the clock, find the point on the map, then look for it outside. Names the point and the leg **after** it — altitude, heading and time — so it doubles as prep for the turn. |
-| **TOP** | Overhead the waypoint, the moment of the CVFR "TOP" radio call. If that waypoint changes frequency, the alert carries the station and frequency too. |
+| **TOP** | Overhead the waypoint, the moment of the CVFR "TOP" radio call. Then the leg-entry checks with the new leg's figures — **FREDA**: fuel, radio (with the new frequency if this waypoint changes it), engine, direction (the new heading), altimeter (the planned altitude) — shown and spoken. At the last waypoint it is a plain TOP. |
 | **Altitude** | Once you leave the current leg's planned altitude by more than 100 ft (`altToleranceFt`). Fires once per excursion, again only after you return inside tolerance — and **at most twice on any one leg** (`altMaxAlertsPerLeg`), so a leg flown slightly off plan reports the fact instead of nagging the whole way. |
 | **Off course** | Track-angle error past 10°, on its own two-minute timer. Before the leg's midpoint it gives the classic double-the-error intercept; past it, the correction direct to the waypoint. Stays quiet for 30 s after a TOP, while the turn onto the new leg settles. |
 | **Off route** | You are outside every leg (see below) for 15 s. Names the nearest waypoint still ahead and the course to it. |
