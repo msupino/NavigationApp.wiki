@@ -3,7 +3,7 @@
 # Map Layers
 
 NavAid ships ten base-map layers. Pick one with the **Layer** dropdown in the toolbar's
-**Map** section; the **Layer opacity** slider directly beneath it dims the one you
+**Chart** section; the **Layer opacity** slider directly beneath it dims the one you
 picked, and **Base map** (Display) chooses what shows through underneath.
 
 | Layer | Source | Notes |

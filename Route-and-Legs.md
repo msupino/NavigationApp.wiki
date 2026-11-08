@@ -85,7 +85,7 @@ A leg with **no altitude** is flown level for timing, and drawn dashed on the pr
 - **Altitude / speed change outline**: with **Highlight alt/speed diff** on, a kite whose altitude
   or speed differs from the nearest drawn kite before it is outlined. A kite not drawn (inside a
   CTR, or hidden by hand) is not compared with, so the first kite on the chart is never outlined.
-- **Drift lines** and **distance badges** are toggles in the Map menu.
+- **Drift lines** and **distance badges** are toggles in the Chart menu.
 
 ### With the return path shown
 

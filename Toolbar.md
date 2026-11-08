@@ -13,7 +13,7 @@ Each header is a full-height row (52 px on a phone): a drawn icon, the title, a 
 | Order | Section | Hint | Contents |
 |---|---|---|---|
 | 1 | **Edit** | Add · undo · clear | Add waypoint, Add note, Find, Reverse route, Undo, Clear map, Fit to screen, Reset all marker positions, Reset all waypoint names, Auto-route through waypoints, Snap to nearest point, Clear local store |
-| 2 | **Map** | Chart, overlays, route info | Base layer + overlay toggles (nav-WP, airfields, VOR + VOR ref, freq changes, waypoint names, cumulative time, drift lines, route direction, mid-leg distance, highlight diff, keep kites inside leg, hotspots, mandatory reports), magnifier |
+| 2 | **Chart** | Base chart, overlays, route info | Base layer + overlay toggles (nav-WP, airfields, VOR + VOR ref, freq changes, waypoint names, cumulative time, drift lines, route direction, mid-leg distance, highlight diff, keep kites inside leg, hotspots, mandatory reports), magnifier |
 | 3 | **Display** | Labels, kites, opacity | Sliders: label opacity, map opacity, waypoint size, leg arrow size, leg line width, drift line width |
 | 4 | **Flight plan** | — | One button: opens the [Flight Plan](Flight-Plan) |
 | 5 | **Charts** | Plates, routes, weather | Templates, Flight planning form, Airport charts, SIGWX charts, Wind/temp charts, SIGMET, AIRMET, Route check, NOTAM list, LSA bubbles (Low Alt only), Offline CVFR |
@@ -22,7 +22,7 @@ Each header is a full-height row (52 px on a phone): a drawn icon, the title, a 
 | 8 | **Print** | Page, PNG, plan card | A3 / A4 page frame, Landscape / Portrait toggle, Save PNG |
 | 9 | **Settings** | Speed, variation, language, tables | Language, Theme, Default speed, Magnetic variation, Record automatically with location, Panel while showing position, then Freq table and Alt pairs, and the app version |
 
-**Map** and **Settings** used to be one section, *View/Set*. Settings now holds what you set once: the language, the default speed and the magnetic variation, followed by the two reference tables.
+**Chart** (once named Map) and **Settings** used to be one section, *View/Set*. Settings now holds what you set once: the language, the default speed and the magnetic variation, followed by the two reference tables.
 
 The **Simulator** is a small ✈ icon in the toolbar footer (next to Terms /
 Privacy) that opens the [Simulator](Simulator-Connect) panel.

@@ -87,7 +87,7 @@ See [Frequency Changes](Frequency-Changes).
 
 ## VOR and radial/DME
 
-- Select **VOR ref** in the **Map** menu, or click a VOR station marker and choose **Use as reference VOR**.
+- Select **VOR ref** in the **Chart** menu, or click a VOR station marker and choose **Use as reference VOR**.
 - The selected VOR drives the separate bottom readout, inspector radial/DME rows and Flight Plan Radial/DME columns.
 - The Flight Plan calculates Radial/DME to each leg's start point and allows a per-leg VOR override in the Radial cell.
 

@@ -88,7 +88,7 @@ Switching the base chart also swaps the **data** behind the overlays (nav waypoi
 
 ## Overlays
 
-Toggled in **Map**: nav waypoints, airfields, VOR stations, waypoint names, cumulative time, drift lines, frequency changes, leg distance, highlight speed/altitude changes, keep kites inside the leg, mandatory reporting points, snap-to-nearest. Weather, NOTAMs and [Terrain vs altitude](Extra-Layers#terrain-vs-altitude) live in **Extra layers**.
+Toggled in **Chart**: nav waypoints, airfields, VOR stations, waypoint names, cumulative time, drift lines, frequency changes, leg distance, highlight speed/altitude changes, keep kites inside the leg, mandatory reporting points, snap-to-nearest. Weather, NOTAMs and [Terrain vs altitude](Extra-Layers#terrain-vs-altitude) live in **Extra layers**.
 
 **Chart symbols follow the zoom.** Airfields, reporting points, VOR stations and frequency-change
 callouts can shrink as you zoom out (`symbolScaleSmallest`, between `symbolScaleMinZoom` and
