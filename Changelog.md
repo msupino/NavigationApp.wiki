@@ -2,7 +2,22 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-11-08T08:18:21Z -->
+<!-- auto-changelog: last=2026-11-09T08:52:08Z -->
+
+## 2026-11-09 — merged this period _(auto-generated)_
+
+- Follow aircraft: keep it above the inspector on phones ([#2893](https://github.com/msupino/NavigationApp/pull/2893))
+- Waypoint inspector: same layout from map and route; frequency rows never wrap ([#2894](https://github.com/msupino/NavigationApp/pull/2894))
+- Phone menu: update download asks once, menu stays open ([#2897](https://github.com/msupino/NavigationApp/pull/2897))
+- UI review fixes ([#2898](https://github.com/msupino/NavigationApp/pull/2898))
+- Desktop legend: a map button that opens the key above it ([#2901](https://github.com/msupino/NavigationApp/pull/2901))
+- Next-leg alert: the clock-to-map-to-ground cue (ש.מ.ש) ([#2902](https://github.com/msupino/NavigationApp/pull/2902))
+- After-TOP checks (FREDA / כז״גמ״ד), legend button on phones, About in the app, tour heading line ([#2905](https://github.com/msupino/NavigationApp/pull/2905))
+- UI review decisions: selected is blue everywhere, the Chart section, כיוון in traffic ([#2907](https://github.com/msupino/NavigationApp/pull/2907))
+- Phone: route totals on their own row above the Legend button ([#2909](https://github.com/msupino/NavigationApp/pull/2909))
+- Gist: route totals text size (routeSummaryFontPx) ([#2911](https://github.com/msupino/NavigationApp/pull/2911))
+- iOS app: no keyboard bars under a focused text field ([#2913](https://github.com/msupino/NavigationApp/pull/2913))
+- Live traffic: helicopters drawn as helicopters; the aircraft type, not the source tag ([#2915](https://github.com/msupino/NavigationApp/pull/2915))
 
 ## 2026-11-08 — merged this period _(auto-generated)_
 
