@@ -330,7 +330,7 @@ See [Inspector](Inspector#airfield-density-altitude).
 ## Live traffic (app)
 
 **Extra layers → Traffic** draws the other aeroplanes heard on ADS-B: a top-down aircraft, nose
-along its track, with callsign and flight level beside it, and the full read-out on a tap.
+along its track, with callsign and flight level beside it, and the full read-out on a tap. A helicopter is drawn as one — rotor, cabin and tail — by its emitter category (rotorcraft) or its type code, and the read-out names it (*R44 · Helicopter*).
 It exists in the Android and iPhone/iPad apps only — the public feeds refuse browser requests — so in a
 browser the switch is shown dimmed with the reason. See
 [GPS Track Recording](GPS-Track-Recording#traffic-around-you-ads-b). A cockpit ADS-B receiver
