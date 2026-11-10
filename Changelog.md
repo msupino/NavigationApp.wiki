@@ -2,7 +2,18 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-11-09T08:52:08Z -->
+<!-- auto-changelog: last=2026-11-10T08:57:46Z -->
+
+## 2026-11-10 — merged this period _(auto-generated)_
+
+- Live traffic: ground traffic quiet (callsigns at airport zoom), overlapping labels decluttered ([#2917](https://github.com/msupino/NavigationApp/pull/2917))
+- Live traffic: drawn above the runways; a negative altitude reads FL-003 ([#2919](https://github.com/msupino/NavigationApp/pull/2919))
+- Live traffic: Open on adsb.lol (the feed's own map) in the traffic inspector ([#2921](https://github.com/msupino/NavigationApp/pull/2921))
+- Live ATC radio on by default (as the gist already has it) ([#2924](https://github.com/msupino/NavigationApp/pull/2924))
+- Phone map buttons: the right-hand column on the screen edge; both edge gaps in the gist ([#2923](https://github.com/msupino/NavigationApp/pull/2923))
+- Deploy: a Pages deployment stuck on one commit is cleared by a new commit (unblocks dev -> main) ([#2927](https://github.com/msupino/NavigationApp/pull/2927))
+- ATC radio: the playing channel's label shrinks to an airfield badge on the button ([#2928](https://github.com/msupino/NavigationApp/pull/2928))
+- Inspector: frequency rows line up in Hebrew ([#2929](https://github.com/msupino/NavigationApp/pull/2929))
 
 ## 2026-11-09 — merged this period _(auto-generated)_
 
