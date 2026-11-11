@@ -2,7 +2,17 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-11-10T08:57:46Z -->
+<!-- auto-changelog: last=2026-11-11T08:38:20Z -->
+
+## 2026-11-11 — merged this period _(auto-generated)_
+
+- Phone map buttons stay on the right: Record button is the recording sign (no REC pill); a wrapped column starts at the top ([#2932](https://github.com/msupino/NavigationApp/pull/2932))
+- Never hide a button: map buttons, LSA bubbles, follow-me New link, app update and Finish dim with a reason ([#2934](https://github.com/msupino/NavigationApp/pull/2934))
+- Labels on a leg turn with its nav kite (Display: Turn labels with the kites, on by default) ([#2935](https://github.com/msupino/NavigationApp/pull/2935))
+- Voice button: dimmed without a position too ([#2938](https://github.com/msupino/NavigationApp/pull/2938))
+- Settings: Aircraft without a route; Drive backup; runway sizes ([#2941](https://github.com/msupino/NavigationApp/pull/2941))
+- Drive sync note: AI keys only when the assistant is offered ([#2943](https://github.com/msupino/NavigationApp/pull/2943))
+- Live traffic: a followed aircraft stays put when the map zooms ([#2945](https://github.com/msupino/NavigationApp/pull/2945))
 
 ## 2026-11-10 — merged this period _(auto-generated)_
 
