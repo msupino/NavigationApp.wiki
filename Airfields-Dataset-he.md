@@ -43,6 +43,10 @@
 את <span dir="ltr"><code>airfields.json?v=</code></span>.
 
 
+## אורך ורוחב המסלול
+
+<span dir="ltr"><code>runwayDims</code></span> מפרט כל מסלול כפי שמפת הפמ״ת שלו מפרסמת: <span dir="ltr"><code>rwy</code></span> (<span dir="ltr"><code>15/33</code></span>, או כיוון אחד כששני הכיוונים שונים, כמו בראש פינה), <span dir="ltr"><code>lengthM</code></span> ו‑<span dir="ltr"><code>widthM</code></span>. הם נקראו ידנית מסעיף 9 (*נתוני המסלול*) בחוברת של כל שדה, או מ‑AD 2.12 לבן גוריון, רמון וחיפה; של ערד מתרשים השדה. חלונית השדה מציגה כל מסלול ברגל ובסוגריים במטרים, אורך × רוחב, למשל *מסלול 15/33 · <span dir="ltr">4,324 ft (1,318 m) × 98 ft (30 m)</span>*. הרגל מחושבת מהמטרים ותואמת את הרגל שבמפות. לשדות בלי מפת פמ״ת (שדות צבאיים, גבולות, קדם, עין ורד) אין נתון.
+
 ## תיאום חנייה מראש
 
 שדה שהפמ״ת דורש לתאם בו חנייה **לפני ההמראה** נושא אובייקט <span dir="ltr"><code>parking</code></span>: <span dir="ltr"><code>rule</code></span> (<span dir="ltr"><code>over1h</code></span>,

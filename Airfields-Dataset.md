@@ -16,6 +16,16 @@ The source and validation contract is encoded in the file metadata and
 `tests/airfields-dataset.spec.js`. After a coordinate update, run
 `node scripts/sync-airfield-test-arps.js` and the airfield dataset/ARP suites.
 
+## Runway length and width
+
+`runwayDims` lists each runway as its AIP chart publishes it: `rwy` (`15/33`, or one direction
+when the two differ, as at Rosh Pina), `lengthM` and `widthM`. They are read by hand from
+section 9 of each field's domestic pack (*נתוני המסלול*), or AD 2.12 for Ben Gurion, Ramon and
+Haifa; Arad's from its aerodrome chart. The airfield panel shows each one in feet with metres in
+brackets, length × width, e.g. *Runway 15/33 · 4,324 ft (1,318 m) × 98 ft (30 m)*. The feet
+are computed from the metres and match the feet the charts print. Fields without an AIP chart
+(the military fields, Gvulot, Kedem, Ein Vered) carry none.
+
 ## Prior parking coordination
 
 A field the AIP requires parking to be arranged with **before departure** carries a `parking`
