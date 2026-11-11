@@ -154,9 +154,12 @@ that page's amendment and hash; `scripts/aip-drift.py` reports a page the CAA ha
 
 ## Airfield: Communication
 
-Primary, Clearance and ATIS sit in their own titled frame. On a field with all three this is
-five rows of bare numbers otherwise, which reads as a list of settings rather than as the
-radios to set.
+Primary sits in its own titled frame, and after it every other frequency the field publishes:
+a **Secondary** tower frequency (most controlled fields — Haifa 127.80, Herzliya 129.40, …), and
+where the field has them its **Ground**, **Approach** and **TMA** frequencies (Ben Gurion), then
+**Clearance** and **ATIS**. The secondary and area frequencies are read-only reference; the primary
+is the editable one a NOTAM can change. The frame groups them so they read as the radios to set,
+not a list of settings.
 
 After the frequencies, a **Phone** row gives the field's published number as a link that dials
 it (☎), for a clearance by phone, a closed field or a dead radio. It is labelled *Phone*, not
