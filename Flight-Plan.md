@@ -65,6 +65,10 @@ above the table. The return-route table has no ETAs: it is a separate flight.
 
 Above the table, the **Aircraft** row:
 
+The same aircraft is also in **Settings → Route → Aircraft**, which needs no route: there you can
+add, pick and change your aircraft (call sign, type, every figure, Gal/h and Taxi) before there is a
+plan. It is one aircraft, so a change in either place shows in the other.
+
 - **The aircraft** — keyed by its **call sign**: the code the [flight plan form](Submit-Flight-Plan)
   files after `4X-` (e.g. `CRW`), listed as `4X-CRW (C172)`. The same call sign twice is the same
   aircraft. Until you give it one it is **No call sign (C172)** — C172 by default.
