@@ -16,7 +16,7 @@ families and sync protocol.
 Drive is opt-in: nothing goes to Drive until you press **Sync with Google Drive** in
 **Saved routes**. On every Sync:
 
-| What | Box unticked | **Use settings from Drive on this device** ticked |
+| What | Box unticked | **Match display settings across my devices** ticked |
 |---|---|---|
 | Saved routes (and saved GPS tracks) | synced both ways | synced both ways |
 | Your aircraft and its figures, default speed, climb rate, the flight plan form's pilot details, your frequency and chart-placement corrections | synced both ways | synced both ways |
@@ -27,7 +27,7 @@ Drive is opt-in: nothing goes to Drive until you press **Sync with Google Drive*
   tombstones, conflict handling, monotonic timestamps and a local baseline snapshot. Unticked,
   a device leaves the other devices' display settings in that file untouched.
 - **Backup:** every Sync also writes all of this device's settings to
-  `navaid-settings-backup.json`, ticked or not. **Restore settings from Drive** brings them back
+  `navaid-settings-backup.json`, ticked or not. **Restore this device from backup** brings them back
   on this device, once, and reloads. A device that has never backed up is asked first
   (*Restore it on this device?*, then *Replace the backup?*), so a new phone's first Sync
   never overwrites the real backup unasked.
