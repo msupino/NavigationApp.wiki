@@ -57,7 +57,7 @@ Yes. Click a waypoint whose name matches an airfield ICAO (e.g. `LLBG`), and the
 Possible causes, in order of likelihood:
 
 1. **Private / Incognito mode** - `localStorage` is cleared when the window closes.
-2. **`localStorage` quota exceeded** — NavAid alerts you when the quota is hit so you can export the route before continuing. Try exporting a few routes and clearing them.
+2. **`localStorage` quota exceeded** — NavAid alerts you when the quota is hit so you can export the route before continuing. **Settings → 💾 Storage** shows how full the store is and clears the rebuildable map/feed cache and any PR-preview leftovers; to free more, export or delete old routes and recordings in Saved routes.
 3. **You're on a different browser** - `localStorage` is per-browser, per-device.
 4. **Corrupt saved route** - current versions warn and preserve the original `localStorage["navaid.route"]` value instead of overwriting it. Export or inspect that value if you need to recover it manually.
 
