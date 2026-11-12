@@ -34,6 +34,27 @@ Open it with the **📋 Flight Plan** button in the **Charts** menu.
 
 A **Total** row sums distance, time and fuel; its ETA cell is the **arrival**.
 
+## Fuel check
+
+A **Fuel check** button in the tools row (beside **Columns**) — once an aircraft is set — carries the
+verdict on its face: the fuel remaining, or, when the route is over the tanks, a red button with a
+warning sign and the shortfall. Open it for the breakdown:
+
+- **Trip** — the Total fuel above (leg burn plus the taxi/take-off allowance).
+- **Reserve** — a VFR reserve held back, shown as gallons at the cruise burn. Its minutes are the
+  aircraft's **Reserve (min)** figure (30 min by default — VFR day; set 45 for night); the label says which, e.g. *Reserve
+  (45 min)*.
+- **Alternate (gal)** — an optional figure you type for a diversion. It is kept with the filing
+  profile (`navaid.fpl.altGal`, Drive-synced).
+- **Total required** — Trip + Reserve + Alternate.
+- **Remaining** — usable fuel minus the total required. It turns **red** when it goes negative.
+- **Endurance** — how long the tanks last at the cruise burn (`usable ÷ Gal/h`), as `H:MM`.
+
+When the total required is more than the usable fuel holds, the block shows a red **“Over tanks by
+N gal”** warning — spelt out, not colour alone. Set the aircraft's **usable fuel** for the tank
+comparison; without it, Remaining and Endurance read `—` and a note says so. The block is also
+written into the **CSV** export, as label/value rows under the table.
+
 ## Departure time, ETA and last light
 
 Beside **Columns** is the departure button — **ETD 10:00 ▾** (or **ETD --:--** when none is
@@ -80,7 +101,7 @@ plan. It is one aircraft, so a change in either place shows in the other.
   - **call sign** and **type** — the type is selected for the aircraft: a listed type (C152, C172,
     PA28, DA40, SR22, AT3, C42, EV97, ULAC) fills its typical manual figures, **Other…** takes any
     ICAO code;
-  - usable fuel, climb speed, **climb rate** (the rate the vertical profile and the map's **TOC**
+  - usable fuel, **reserve (min)** (the VFR reserve the fuel check holds back), climb speed, **climb rate** (the rate the vertical profile and the map's **TOC**
     are drawn with; it does not change leg times or fuel, and a line under it says so), **descent rate**;
   - **Restore C172 figures**, and **Delete** (asked in the app; the aircraft goes back to having no
     call sign, with its type).
@@ -144,7 +165,7 @@ The return table also shows Radial/DME when a VOR is active, calculated to the s
 ## Tips
 
 - Use the leg inspector for one-off edits, the Plan modal for bulk speed / altitude changes.
-- The Fuel column totals the burn; it does **not** check it against anything. NavAid has no tank-capacity or reserve field and will never warn you that a route exceeds your endurance — compare the total against your own aircraft's usable fuel and your reserve minimum yourself. See [Fuel Calculator](Fuel-Calculator).
+- The **Fuel check** button in the plan's tools row weighs Trip + Reserve + any Alternate against your aircraft's usable fuel; it turns red with the shortfall when the route exceeds what the tanks hold, and opens a breakdown. Set **usable fuel** and **Reserve (min)** on the aircraft for it to check. See [Fuel Calculator](Fuel-Calculator).
 - For long routes that span altitude changes, use **Highlight diff** in the **Chart** menu so you can spot climb / descent legs at a glance on the map while you edit the plan.
 
 ## Filing it

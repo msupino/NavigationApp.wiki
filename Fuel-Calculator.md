@@ -32,7 +32,7 @@ Leg time is distance ÷ speed, so fuel follows the same rule: **vertical speed n
 
 Be clear about this before you plan on it:
 
-- **No tank capacity, and no reserve check.** NavAid will not tell you the route exceeds your endurance. Compare the total against your own aircraft's usable fuel and your reserve minimum yourself.
+- **The burn, not the check.** This calculator shows fuel burn only. The go/no-go check — Trip + Reserve + Alternate against your usable fuel, with an over-tank warning — lives in the nav log's [Fuel check](Flight-Plan#fuel-check); set usable fuel and **Reserve (min)** on the aircraft to drive it.
 - **No aircraft presets** (C172 / PA28 / SR22 etc.) — you enter the burn figure for the aircraft you are flying.
 - **No fuel-type distinction** (AvGas / Jet-A1) — the number is gallons, whatever you burn.
 - **No taxi-in, run-up, or diversion allowance** beyond the single taxi/takeoff figure.
@@ -41,7 +41,7 @@ Be clear about this before you plan on it:
 
 - Enter the burn from your own aircraft's POH at the power setting you actually plan to use, not the book optimum.
 - Fill in per-leg **Speed** honestly — a speed that is 10 kt optimistic makes the fuel figure optimistic by the same proportion.
-- Add your reserve mentally, or add a final leg back to your alternate so its fuel appears in the total.
+- Set **Reserve (min)** and an **Alternate** on the aircraft so the plan's [Fuel check](Flight-Plan#fuel-check) adds them for you, rather than adding them in your head.
 
 ## See also
 
