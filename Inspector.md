@@ -233,7 +233,9 @@ accidental. The page frame (print layout) is not route data and stays free.
 and the inspector covers it. A tap meant to check where you are — or a stray one on a
 kneeboard-mounted phone — should not put a waypoint panel over the map. Where several things
 overlap, or on a frequency-change arrow, the *chooser* that would ask which one is refused too,
-rather than opening a modal over the chart in flight.
+rather than opening a modal over the chart in flight. A tap on an **aircraft** is the one
+exception — you asked for that plane by name — so a plane sitting over a point still opens the
+chooser, with the aeroplane among the choices.
 
 It says so once per tracking session rather than doing nothing, and it is a switch, not a rule:
 **Settings → "Panel while showing position"** (off). Your choice is remembered and travels with
