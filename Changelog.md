@@ -2,7 +2,18 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-11-11T08:38:20Z -->
+<!-- auto-changelog: last=2026-11-12T08:57:45Z -->
+
+## 2026-11-12 — merged this period _(auto-generated)_
+
+- NOTAMs: warn when the feed is stale ([#2947](https://github.com/msupino/NavigationApp/pull/2947))
+- NOTAMs: restore the feed via a worker; fix the Hebrew list title ([#2950](https://github.com/msupino/NavigationApp/pull/2950))
+- NOTAM border buffers: remove self-intersection spikes ([#2952](https://github.com/msupino/NavigationApp/pull/2952))
+- NOTAM title (Hebrew) + wiki-dispatch guard + airfield secondary frequencies ([#2957](https://github.com/msupino/NavigationApp/pull/2957))
+- Date-format setting, plane-over-airfield chooser, freq-table catalog follow-ups ([#2959](https://github.com/msupino/NavigationApp/pull/2959))
+- Drive: distinct labels for Sync, display-settings toggle, and Restore ([#2963](https://github.com/msupino/NavigationApp/pull/2963))
+- Settings: Storage window (usage + cache clear) and preview cache hygiene ([#2962](https://github.com/msupino/NavigationApp/pull/2962))
+- Fix: a plane over a point (incl. route waypoints, and in flight) opens the chooser ([#2965](https://github.com/msupino/NavigationApp/pull/2965))
 
 ## 2026-11-11 — merged this period _(auto-generated)_
 
