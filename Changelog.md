@@ -2,7 +2,17 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-11-12T08:57:45Z -->
+<!-- auto-changelog: last=2026-11-13T08:53:59Z -->
+
+## 2026-11-13 — merged this period _(auto-generated)_
+
+**Features**
+- fuel reserve & endurance check (#668) ([#2971](https://github.com/msupino/NavigationApp/pull/2971))
+- diversion planner — nearest airfields, direct re-route (#675) ([#2973](https://github.com/msupino/NavigationApp/pull/2973))
+
+**Other**
+- Deck: hide the duplicate Flight plan button in the Menu sheet ([#2967](https://github.com/msupino/NavigationApp/pull/2967))
+- refresh plate designations from the CAA index ([#2969](https://github.com/msupino/NavigationApp/pull/2969))
 
 ## 2026-11-12 — merged this period _(auto-generated)_
 
