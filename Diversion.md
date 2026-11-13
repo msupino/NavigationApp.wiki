@@ -2,9 +2,9 @@
 
 # Divert
 
-One button for deciding where to go **now**. **↱ Divert** sits in the footer beside **Comm
+One button for deciding where to go **now**. **Divert** (its icon: steps going down to a runway) sits in the footer beside **Comm
 failure** and **Location** — all three are in-flight decisions. On a phone it is the outlined
-**↱** button in the top [strip](Phone-Layout#the-strip), beside the red Comm fail; in flight (Location
+steps-down icon in the top [strip](Phone-Layout#the-strip), beside the red Comm fail icon; in flight (Location
 on) it takes the language switch's place there, so the speed, altitude and heading stay whole —
 the language stays in Settings and the globe returns when Location is off. Press it and NavAid:
 
