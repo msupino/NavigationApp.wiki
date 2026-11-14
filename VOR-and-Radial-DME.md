@@ -69,6 +69,8 @@ The Flight Plan modal has a VOR selector above the table. Once a VOR is selected
 
 CSV export includes the displayed radial/DME values. The print layout is compressed to fit the extra columns on an A4 landscape page.
 
+On the printed chart, the flight-plan card (**Place flight plan on the map**) names the station to tune on a line above its table: **VOR**, its ident and its frequency, e.g. **VOR NAT 112.40 MHz** (an edited frequency wins), and the Radial header keeps its ident (**Radial NAT**). When legs use different VORs the line lists each one (**VOR NAT 112.40 MHz · BGN 113.50 MHz**) and each radial names its station (**BGN R-035**). With no VOR selected the line is not printed.
+
 ## Persistence
 
 | Storage | Meaning |

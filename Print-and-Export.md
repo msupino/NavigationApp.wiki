@@ -80,12 +80,14 @@ A three-step **Image quality** slider in the dialog — **Low · Medium · High*
 - The limit is the largest image the browser can hold: Safari (iPhone / Mac) about 16.7 M pixels, the APK / Android 32 M (a phone's memory), a computer 48 M. A page larger than that is scaled down smoothly, never a whole level coarser. So on Safari an A3 at High is about 288 dpi.
 - **A rotated map** is cut from an upright square of map that contains the page — largest around 45°, back to the page itself at 90° — so where that square meets the limit, quality drops a little: on a computer only an A3 at High (394 at 0° and 90°, ~347 at 45°); on Safari more.
 - A High A3 takes about 15 s and the PNG is about 37 MB.
+- With a page chosen, the slider says the dpi the file will get at that step, e.g. **Medium · ≈295 dpi** — worked out the same way as the export, so it includes the browser limit and the map's rotation. No screen can show the difference, so this is how to tell the steps apart.
+- While the dialog is open the search panel steps aside, and it comes back as it was. Opening the [Flight Plan](Flight-Plan) closes the dialog (as Cancel), and opening the dialog closes the Flight Plan.
 
 ### Quality notes
 
 - The export preserves the on-screen map bearing and restores interaction when done.
 - The **Map opacity** slider is applied to the exported base map; route labels, notes, Navigation Waypoints, and Airfields remain full opacity.
-- **Optimized for a black-and-white printer** (a checkbox in the dialog, remembered on this device): the chart is printed in pale grey and the route in black on white — white kites, labels, waypoints and notes with black text and borders; black waypoint rings, airfields, VORs and frequency callouts; the way home in light grey so it stays told apart from the way out. On a mono printer the colours of the normal print turn into similar greys that sink into the chart; this keeps the route standing out. It applies to the saved PNG and to **Print** alike; the map on screen stays in colour.
+- **Optimized for a black-and-white printer** (a checkbox in the dialog, remembered on this device): the chart is printed in pale grey and the route in black on white — white kites, labels, waypoints and notes with black text and borders; black waypoint rings, airfields, VORs and frequency callouts; the way home in light grey so it stays told apart from the way out. On a mono printer the colours of the normal print turn into similar greys that sink into the chart; this keeps the route standing out. It applies to the saved PNG and to **Print** alike. While the dialog is open with the box ticked, the map on screen shows it too — the same grey chart and black-and-white route — and goes back to colour when the dialog closes.
 - Enabled **Show Navigation Waypoints**, **Show Airfields**, and route frequency callouts are included in the PNG overlay.
 - The View-section **Legend** is interface chrome and is not included in PNG export.
 - flight-maps.com tile requests are clipped to the published chart bounds. HTTP 404 tiles outside coverage are skipped silently as blank chart area; real failures still trigger a warning.
