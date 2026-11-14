@@ -71,6 +71,8 @@ CSV export includes the displayed radial/DME values. The print layout is compres
 
 On the printed chart, the flight-plan card (**Place flight plan on the map**) names the station to tune on a line above its table: **VOR**, its ident and its frequency, e.g. **VOR NAT 112.40 MHz** (an edited frequency wins), and the Radial header keeps its ident (**Radial NAT**). When legs use different VORs the line lists each one (**VOR NAT 112.40 MHz · BGN 113.50 MHz**) and each radial names its station (**BGN R-035**). With no VOR selected the line is not printed.
 
+The card also warns where a station is out of range: a point farther than the VOR's published coverage (AIP ENR 4.1, the same figure as the range ring on the map) gets **!** in its DME cell, and the VOR line says whether **all** or **some** waypoints are beyond it, e.g. **VOR BGN 113.50 MHz (! some waypoints beyond its 40 NM range)**. Stations that publish no coverage (LOT, RAM) get no warning.
+
 ## Persistence
 
 | Storage | Meaning |
