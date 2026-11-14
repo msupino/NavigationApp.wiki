@@ -123,8 +123,8 @@ SIGMET בינלאומיים (מערבולות, קרח, גל הרים, אפר ג�
   (<span dir="ltr"><code>DIVERTED VIA …</code></span>) בצבע נפרד.
 - **NOTAM של רצועות גבול** (למשל *"FM LEBANON BOUNDARY TO 8KM"*) חסרי קואורדינטות,
   ולכן מומרים לפוליגון חיץ ממאגר גבולות ישראל (<span dir="ltr"><code>data/notam-borders.json</code></span>).
-- **מקור:** אתר **IAA Mobile AeroInfo** (<span dir="ltr"><code>brin.iaa.gov.il/MobileAeroinfo</code></span>), המקור הלאומי הרשמי — מרוענן ע״י <span dir="ltr"><code>notam.yml</code></span> לענף
-  <span dir="ltr"><code>notam-data</code></span>. אמצעי תכנון בלבד — אמת מול תדריך רשמי.
+- **מקור:** **רשות שדות התעופה** (IAA AeroInfo), המקור הלאומי הרשמי. אפליקציות האנדרואיד והאייפון פונות ישירות לרשות בכל טעינת NOTAM, מהחיבור שלכם, ולכן הן עדכניות כמו הרשות עצמה; אם הרשות לא עונה, הן קוראות את העותק השעתי. דפדפן אינו יכול לפנות לרשות בעצמו, ולכן הוא קורא תמיד את העותק השעתי, ש-<span dir="ltr"><code>notam.yml</code></span> מפרסם לענף
+  <span dir="ltr"><code>notam-data</code></span>. שניהם מפוענחים באותו קוד (<span dir="ltr"><code>app/notam-iaa.js</code></span>). אמצעי תכנון בלבד — אמת מול תדריך רשמי.
 
 ### אילו NOTAM מוצגים בכל מפה
 

@@ -135,8 +135,11 @@ Toggle **Show NOTAMs** to overlay active NOTAMs for the Israel FIR (LLLL).
 - **Border-buffer NOTAMs** (e.g. *"FM LEBANON BOUNDARY TO 8KM"*) carry no
   coordinates, so they're geocoded from an Israel border dataset
   (`data/notam-borders.json`) into a buffer polygon.
-- **Source:** the **IAA Mobile AeroInfo** site (`brin.iaa.gov.il/MobileAeroinfo`), the
-  authoritative national source — refreshed by `notam.yml` to the `notam-data` branch. It
+- **Source:** the **Israel Airports Authority** (IAA AeroInfo), the authoritative national
+  source. The Android and iPhone apps ask IAA directly each time they load NOTAMs, from your own
+  connection, so they are as fresh as IAA's. If IAA does not answer, they read the hourly copy.
+  A browser cannot ask IAA itself, so it always reads that hourly copy, which `notam.yml`
+  publishes to the `notam-data` branch. Both are parsed by the same code (`app/notam-iaa.js`). It
   carries the domestic C-series (airfield / CVFR / UAS / airspace closures) that international
   feeds like autorouter and FAA SWIM do not. Planning aid only — confirm against an official
   briefing.
