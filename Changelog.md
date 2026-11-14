@@ -2,7 +2,11 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-11-13T08:53:59Z -->
+<!-- auto-changelog: last=2026-11-14T08:18:43Z -->
+
+## 2026-11-14 — merged this period _(auto-generated)_
+
+- App keeps its language across restarts; strip Comm fail icon-only ([#2975](https://github.com/msupino/NavigationApp/pull/2975))
 
 ## 2026-11-13 — merged this period _(auto-generated)_
 
