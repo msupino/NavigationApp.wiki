@@ -2,7 +2,19 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-11-14T08:18:43Z -->
+<!-- auto-changelog: last=2026-11-15T08:37:53Z -->
+
+## 2026-11-15 — merged this period _(auto-generated)_
+
+- Print: VOR frequency on the plan card, black-and-white preview, dpi per quality; Print closes the flight plan and hides search ([#2978](https://github.com/msupino/NavigationApp/pull/2978))
+- Android: no advertising ID (Facebook SDK left out of social login) ([#2981](https://github.com/msupino/NavigationApp/pull/2981))
+- Android: leave Facebook's SDK out at the plugin's real switch ([#2983](https://github.com/msupino/NavigationApp/pull/2983))
+- Print: warn on the plan card where the VOR is beyond its published range ([#2979](https://github.com/msupino/NavigationApp/pull/2979))
+- NOTAMs: the apps ask IAA directly; a browser keeps the hourly Action ([#2986](https://github.com/msupino/NavigationApp/pull/2986))
+- Android: offline chart store in 256 sub-folders (out-of-memory crashes) ([#2988](https://github.com/msupino/NavigationApp/pull/2988))
+- Print open hides live traffic and NavAid pilots ([#2991](https://github.com/msupino/NavigationApp/pull/2991))
+- Search: a waypoint of another chart is named with its chart, not "unknown" ([#2993](https://github.com/msupino/NavigationApp/pull/2993))
+- Live traffic from adsb.fi: the low-level light aircraft adsb.lol misses ([#2994](https://github.com/msupino/NavigationApp/pull/2994))
 
 ## 2026-11-14 — merged this period _(auto-generated)_
 
