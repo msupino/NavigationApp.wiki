@@ -93,7 +93,8 @@ straight from the IMS.
 Toggle **Show NOTAMs** to overlay active NOTAMs for the Israel FIR (LLLL).
 
 - **Map geometry** — polygons, circles, route-closure lines, and a count badge
-  at airfields for NOTAMs that carry no coordinates.
+  at each airfield with active NOTAMs. The badge counts **all** of the field's NOTAMs — those
+  drawn as an area or a line too — so it matches the field's NOTAM list; tapping it lists them.
 - **Click / hover** any area, line, or badge to open that NOTAM's text. Where a
   NOTAM overlaps another marker (VOR / airfield / nav-WP), it appears in the
   **Choose point** picker.
