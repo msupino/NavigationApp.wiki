@@ -381,7 +381,7 @@ the live app — the Traffic box is there, live in the apps, and live in a brows
 
 | Key | What it does |
 |---|---|
-| `trafficApiUrl` | Where to ask. `{lat}` / `{lon}` / `{dist}` are filled in; a URL without them gets them as query parameters. Default: adsb.lol. |
+| `trafficApiUrl` | Where to ask. `{lat}` / `{lon}` / `{dist}` are filled in; a URL without them gets them as query parameters. Default: adsb.fi — over Israel it carries every aircraft adsb.lol does, plus the low-level light aircraft and ground traffic adsb.lol misses. The browser relay stays on adsb.lol: adsb.fi refuses requests from Cloudflare. |
 | `trafficRadiusNm` | How far around you to ask for (40 nm). |
 | `trafficRefreshSec` | How often (8 s). |
 | `trafficFailsBeforeWarn` | Failed requests in a row before saying so (3). |

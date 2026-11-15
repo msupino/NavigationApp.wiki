@@ -324,7 +324,7 @@ adsb.lol ומוסיף את כותרת ה־CORS, לדפי NavAid בלבד. הוא
 
 | מפתח | מה הוא עושה |
 |---|---|
-| <span dir="ltr"><code>trafficApiUrl</code></span> | לאן פונים. <span dir="ltr"><code>{lat}</code></span> / <span dir="ltr"><code>{lon}</code></span> / <span dir="ltr"><code>{dist}</code></span> מוחלפים; כתובת בלעדיהם מקבלת אותם כפרמטרים. ברירת מחדל: adsb.lol. |
+| <span dir="ltr"><code>trafficApiUrl</code></span> | לאן פונים. <span dir="ltr"><code>{lat}</code></span> / <span dir="ltr"><code>{lon}</code></span> / <span dir="ltr"><code>{dist}</code></span> מוחלפים; כתובת בלעדיהם מקבלת אותם כפרמטרים. ברירת מחדל: <span dir="ltr">adsb.fi</span> — מעל ישראל הוא מכיל כל כלי טיס שיש ב-<span dir="ltr">adsb.lol</span>, ובנוסף את המטוסים הקלים בגובה נמוך ואת התנועה על הקרקע שחסרים בו. הממסר לדפדפן נשאר על <span dir="ltr">adsb.lol</span>: <span dir="ltr">adsb.fi</span> דוחה בקשות מ-Cloudflare. |
 | <span dir="ltr"><code>trafficRadiusNm</code></span> | מרחק הבקשה סביבכם (40 נ״מ). |
 | <span dir="ltr"><code>trafficRefreshSec</code></span> | תדירות הרענון (8 שניות). |
 | <span dir="ltr"><code>trafficFailsBeforeWarn</code></span> | כמה כשלונות רצופים לפני הודעה (3). |
