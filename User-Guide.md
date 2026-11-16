@@ -40,6 +40,7 @@ Double-click an existing route leg to insert a blank waypoint at that exact map 
 - A new waypoint snaps to a nearby published navigation waypoint or airfield when one is within snap radius - both on **drop** and on **drag**. Airfields take priority over navigation waypoints.
 - A snapped waypoint adopts the published name automatically: localized navigation-waypoint name, or ICAO code for airfields. You can rename it in the inspector.
 - The waypoint circle shows the **name** when "Show Waypoint names" is on, otherwise the sequence number.
+- Zoomed in, the circles grow with the chart and can cover the whole leg between two close points. A tap on the leg line still selects the **leg**; only the centre of a circle picks (and drags) the waypoint.
 - Double-click a leg to split it: NavAid inserts a new `WP #` waypoint at the clicked coordinate, selects it immediately, and turns the original leg into two legs. The new point is not snapped to published nav-waypoint / airfield data, so you can drag or rename it afterwards.
 - Splitting a leg copies the old leg's speed, altitude pair, return / one-way altitude flags, and per-leg VOR reference to both new legs. Leg-marker positions reset to their defaults so the labels fit the new geometry.
 - Editing a leg's altitude in the inspector **propagates** along the same cruise level until a different altitude already exists, so you don't have to click ten legs to change your cruise.
