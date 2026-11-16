@@ -2,7 +2,18 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-11-15T08:37:53Z -->
+<!-- auto-changelog: last=2026-11-16T08:46:43Z -->
+
+## 2026-11-16 — merged this period _(auto-generated)_
+
+- Live traffic: the read-out's track in magnetic and true (°M · °T) ([#2996](https://github.com/msupino/NavigationApp/pull/2996))
+- Follow traffic: a bottom sheet taller than half the map no longer hides the aircraft ([#2998](https://github.com/msupino/NavigationApp/pull/2998))
+- NOTAMs: an airfield's badge counts all its active NOTAMs, areas included ([#3000](https://github.com/msupino/NavigationApp/pull/3000))
+- Phone: the map clock sits above the legend dock, and its slider takes a drag again ([#3002](https://github.com/msupino/NavigationApp/pull/3002))
+- Phone: the map clock's hour in effect is readable (dark card, bold 13 px) ([#3004](https://github.com/msupino/NavigationApp/pull/3004))
+- Phone: a map button closes the open Menu, then does its own job ([#3005](https://github.com/msupino/NavigationApp/pull/3005))
+- Phone: the map clock opens from the hour in the top strip ([#3007](https://github.com/msupino/NavigationApp/pull/3007))
+- Phone strip: hour no longer cut off; language switch is name or globe, same in both languages ([#3010](https://github.com/msupino/NavigationApp/pull/3010))
 
 ## 2026-11-15 — merged this period _(auto-generated)_
 
