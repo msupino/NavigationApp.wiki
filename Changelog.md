@@ -2,7 +2,16 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-11-16T08:46:43Z -->
+<!-- auto-changelog: last=2026-11-17T09:53:36Z -->
+
+## 2026-11-17 — merged this period _(auto-generated)_
+
+- Map: leg between close waypoints is selectable (tap on line, and in Choose point) ([#3012](https://github.com/msupino/NavigationApp/pull/3012))
+- Choose point: list the leg between two crowded points ([#3014](https://github.com/msupino/NavigationApp/pull/3014))
+- Settings > Memory: live RAM use and what is loaded now ([#3016](https://github.com/msupino/NavigationApp/pull/3016))
+- Fix: inspector header hidden under the tablet menubar on iPad ([#3017](https://github.com/msupino/NavigationApp/pull/3017))
+- Add government data-source links and an independence disclaimer ([#3020](https://github.com/msupino/NavigationApp/pull/3020))
+- Open the notice's Terms/Privacy in-app, above the notice ([#3022](https://github.com/msupino/NavigationApp/pull/3022))
 
 ## 2026-11-16 — merged this period _(auto-generated)_
 
