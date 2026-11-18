@@ -2,7 +2,11 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-11-17T09:53:36Z -->
+<!-- auto-changelog: last=2026-11-18T09:28:39Z -->
+
+## 2026-11-18 — merged this period _(auto-generated)_
+
+- Disable the idle map time slider instead of only dimming it ([#3024](https://github.com/msupino/NavigationApp/pull/3024))
 
 ## 2026-11-17 — merged this period _(auto-generated)_
 
