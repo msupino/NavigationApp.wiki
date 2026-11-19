@@ -2,7 +2,13 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-11-18T09:28:39Z -->
+<!-- auto-changelog: last=2026-11-19T09:39:31Z -->
+
+## 2026-11-19 — merged this period _(auto-generated)_
+
+- Keep the map-clock slider usable for a route on a closure NOTAM ([#3027](https://github.com/msupino/NavigationApp/pull/3027))
+- Second reference VOR (VOR 2), like a cockpit's VOR2 receiver ([#3026](https://github.com/msupino/NavigationApp/pull/3026))
+- Opening the legend key or a chart window closes the inspector ([#3030](https://github.com/msupino/NavigationApp/pull/3030))
 
 ## 2026-11-18 — merged this period _(auto-generated)_
 
