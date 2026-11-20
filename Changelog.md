@@ -2,7 +2,12 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-11-19T09:39:31Z -->
+<!-- auto-changelog: last=2026-11-20T09:25:26Z -->
+
+## 2026-11-20 — merged this period _(auto-generated)_
+
+- VOR station inspector: name the station a slot would replace ([#3032](https://github.com/msupino/NavigationApp/pull/3032))
+- VOR inspector: pressing the other slot switches the station (swap), not disabled ([#3034](https://github.com/msupino/NavigationApp/pull/3034))
 
 ## 2026-11-19 — merged this period _(auto-generated)_
 
