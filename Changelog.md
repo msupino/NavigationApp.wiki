@@ -2,7 +2,12 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-11-20T09:25:26Z -->
+<!-- auto-changelog: last=2026-11-22T09:03:21Z -->
+
+## 2026-11-22 — merged this period _(auto-generated)_
+
+- Raise the fixed Zulu clock clear of the two-line VOR readout ([#3037](https://github.com/msupino/NavigationApp/pull/3037))
+- Keep the bottom-right controls in one column on short screens (flip) ([#3039](https://github.com/msupino/NavigationApp/pull/3039))
 
 ## 2026-11-20 — merged this period _(auto-generated)_
 
