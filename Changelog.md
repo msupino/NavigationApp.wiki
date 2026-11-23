@@ -2,7 +2,14 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-11-22T09:03:21Z -->
+<!-- auto-changelog: last=2026-11-23T09:59:19Z -->
+
+## 2026-11-23 — merged this period _(auto-generated)_
+
+- VOR 2: coverage ring + ring-on-press; idle map-clock slider inert on phone ([#3041](https://github.com/msupino/NavigationApp/pull/3041))
+- Map clock: pin Now + slider at every width (cross-midnight scrub) ([#3043](https://github.com/msupino/NavigationApp/pull/3043))
+- LLHZ: offer SFAIM from the ATS departure sheet ([#3045](https://github.com/msupino/NavigationApp/pull/3045))
+- LLHZ ATS departure sheet: fix georef (north-up) + keep SFAIM on every layer ([#3047](https://github.com/msupino/NavigationApp/pull/3047))
 
 ## 2026-11-22 — merged this period _(auto-generated)_
 
