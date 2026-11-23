@@ -488,7 +488,13 @@ toggle would stack twenty pictures of the same few miles.
 - **Picking a sheet takes the map to it** — unless a fix is driving the map.
 - **The positions the sheet prints in full become chart points** while it is showing: tap one
   for the inspector, or put it in a route. Twenty of them across thirteen sheets — a VOR, an
-  IAF, the field. A fix the sheet names *without* a position is not invented.
+  IAF, the field. A fix the sheet names *without* a position is not invented. They stay on
+  **every base layer** while the sheet shows: switching to the ATS layer, whose own points do
+  not include them, does not drop them.
+- **LLHZ's ATS departure** also offers **SFAIM**, the mandatory reporting point it departs to, at
+  the CVFR dataset's position — so it can be tapped and put in a route from the departure sheet.
+  The sheet is placed north-up from its own graticule; NAT, BGN and the field land on the app's
+  own stations and runway.
 
 Not every instrument sheet can be drawn. Every LLER SID, IAC and STAR, four LLBG STARs and
 Haifa's STAR are schematics with no graticule: nothing to place them by, and a plausible

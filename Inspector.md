@@ -13,6 +13,8 @@ The panel that opens when you select something on the map. What it shows depends
   would sit over the ground you are moving it across. A panel that was already open before the drag
   stays open. The same rule covers waypoints, notes, nav and cumulative-time kites, and leg lines.
 - **Esc**, or the ✕ in its header — closes it.
+- Opening the **Legend** or an airfield's **Charts** window closes it too: they open over the same
+  part of the screen, and the newer request is the one in front.
 - Drag the header to move it; the position is remembered per language (`navaid.inspPos.<lang>`).
 - **Resize** from the bottom-right corner (desktop). The size is remembered **per kind of panel**
   — waypoint, leg, airfield, VOR, bubble, airspace… — so a two-row bubble does not open in the

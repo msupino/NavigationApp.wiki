@@ -150,6 +150,12 @@ rather than leaving two layers quietly disagreeing about what "+3h" means.
 
 With nothing time-dependent on screen the control goes quiet rather than disappearing — dim,
 never hidden. An open airfield panel counts, because its density altitude answers to this clock.
+Dim is not disabled: the slider still moves, because the route answers to it too (a corridor a
+NOTAM closes, last light).
+
+The readout always carries the UTC date — `11-23 15:00Z`, today included — and keeps one width,
+so neither the slider nor **Now** moves as the hour label changes (`+9h` to `+10h`, or across
+midnight).
 
 **A phone is the exception**: there the strip lies across the chart itself, so an idle clock is
 not dim furniture but a bar over the map, and it is taken away instead

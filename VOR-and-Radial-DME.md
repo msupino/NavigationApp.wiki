@@ -13,7 +13,8 @@ In the **View** section:
 | Control | What it does |
 | --- | --- |
 | **Show VOR stations** | Shows or hides the VOR/DME station markers on the map. |
-| **VOR ref** | Selects the reference VOR used for radial/DME readouts. This selector stays available even when station markers are hidden. |
+| **VOR ref** (**VOR 1**) | Selects the reference VOR used for radial/DME readouts. This selector stays available even when station markers are hidden. |
+| **VOR 2** | A second reference, as on an aircraft with two NAV receivers (e.g. VOR 1 on NAT, VOR 2 on ROP). Optional; blank leaves it off. |
 
 The two controls are intentionally separate:
 
@@ -21,7 +22,12 @@ The two controls are intentionally separate:
 - **VOR ref** controls radial/DME calculations in readouts, inspectors and the Flight Plan.
 - The selected reference VOR is highlighted on the map when VOR markers are visible.
 
-You can also click a VOR station marker and choose **Use as reference VOR** in the inspector.
+You can also click a VOR station marker and choose **Use as VOR 1** or **Use as VOR 2** in the inspector.
+
+- One station is one reference: tuning a station as VOR 2 that is already VOR 1 **swaps** the two, and the button says so before you press it (**Use as VOR 2 — swaps with ROP**); tuning a station into a slot another station holds says **— replaces NAT**.
+- A tuned button reads **✓ VOR 1 (tap to clear)**; pressing it again clears that slot.
+- The station's **coverage ring** (its published range) is drawn for each reference — VOR 1 in blue, VOR 2 in purple — and appears or clears **on the press**, not when the inspector closes. Opening one station's inspector keeps the other reference's ring on the map.
+- Where a VOR stands within a few hundred metres of a waypoint or a field (Rosh Pina: LLIB and ROP), tapping there offers a choice of the point or the station.
 
 ## Map Symbols
 
@@ -40,8 +46,11 @@ A DME-only station gives distance but no radial, so the readouts show DME alone 
 When a reference VOR is selected, the bottom-right readout area shows a separate VOR box, for example:
 
 ```text
-NAT R-263° / 12.4 NM
+NAT R-263° / 12.4 NM  ✓
+ROP R-118° / 46.2 NM  ⚠
 ```
+
+The first line is VOR 1; a second line, in VOR 2's purple, appears when VOR 2 is tuned. Each line ends in a status mark: **✓** when the point is within that station's published coverage, **⚠** (and the line dimmed) when it is beyond it — the radial is still computed, but it is not one a receiver could hold. Hover a line for the reason, e.g. *This point is 46.2 NM out — beyond the published 40 NM coverage.* A station that publishes no coverage gets no mark. The marks sit in one column and the box keeps one width, so it does not shift as the distance gains a digit.
 
 This is separate from the coordinate readout so coordinates remain readable. The value follows the mouse position; when the mouse is not over the map, it follows the map centre.
 
@@ -59,12 +68,12 @@ The row does not require **Show VOR stations** to be enabled.
 
 ## Flight Plan
 
-The Flight Plan modal has a VOR selector above the table. Once a VOR is selected:
+The Flight Plan modal has **VOR 1** and **VOR 2** selectors above the table. Once a VOR is selected:
 
-- **Radial** and **DME** columns appear in the forward table.
+- **Radial 1** and **DME 1** columns appear in the forward table, and **Radial 2** / **DME 2** beside them when VOR 2 is set.
 - The values are calculated to the leg's **From** point, not the destination.
 - The return-route table uses the start point of each return leg.
-- Each Radial cell includes a small per-leg VOR dropdown. Leave it blank to use the global **VOR ref**, or choose a different VOR for that leg.
+- Each Radial cell includes a small per-leg VOR dropdown (VOR 1 and VOR 2 each have their own). Leave it blank to use the global reference, or choose a different VOR for that leg — the choice **carries forward to the following legs**, the way a pilot keeps a station tuned until they retune.
 - If no global VOR and no per-leg override are selected, the Radial/DME columns collapse.
 
 CSV export includes the displayed radial/DME values. The print layout is compressed to fit the extra columns on an A4 landscape page.
@@ -79,7 +88,8 @@ The card also warns where a station is out of range: a point farther than the VO
 | --- | --- |
 | `navaid.showVorStations` | Whether VOR station markers are shown (`navaid.showVor` is the migrated legacy key). |
 | `navaid.vorRef` | The selected global reference VOR ident. |
-| `state.legs[i].vorRef` | Optional per-leg reference VOR override, saved inside `navaid.route`. |
+| `navaid.vorRef2` | The selected VOR 2 ident. |
+| `state.legs[i].vorRef` / `state.legs[i].vorRef2` | Optional per-leg VOR 1 / VOR 2 override, saved inside `navaid.route`. |
 
 ## Notes
 
