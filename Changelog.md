@@ -2,7 +2,13 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-11-23T09:59:19Z -->
+<!-- auto-changelog: last=2026-11-24T11:48:35Z -->
+
+## 2026-11-24 — merged this period _(auto-generated)_
+
+- VOR readout: mark a line beyond the station's published coverage ([#3049](https://github.com/msupino/NavigationApp/pull/3049))
+- Production on Cloudflare Pages; PR previews stay on GitHub Pages ([#3052](https://github.com/msupino/NavigationApp/pull/3052))
+- Traffic relay: allow navaid-cf and navaid-pr hosts ([#3054](https://github.com/msupino/NavigationApp/pull/3054))
 
 ## 2026-11-23 — merged this period _(auto-generated)_
 
