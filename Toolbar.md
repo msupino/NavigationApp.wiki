@@ -55,7 +55,7 @@ compact — icon, dot and count, with words from 1440 px wide.
 | **🔍 Find** (Ctrl-F) | Opens the floating search overlay. Type any airfield ICAO, nav-WP code, or partial name (English or Hebrew). Multi-token query (e.g. `LLHZ BAZRA DEROR SHARO HADRA`) + Enter builds a full route. |
 | **⇄ Reverse route** (R) | Flips the waypoint order; swaps inbound / outbound altitudes per leg and rotates name labels 180°. Warns that a reversed route **might not match allowed routes** — the published network is directed, so corridors can be one-way. With no route drawn it says so instead. Unavailable once a [turning point](Route-and-Legs#turning-point) is marked: the route already flies out and back. |
 | **↶ Undo** (Ctrl-Z) | Steps back the last edit, move, or delete. |
-| **🗑 Clear map** (C) | Removes every waypoint and note after confirmation, and clears the print page frame with them. |
+| **🗑 Clear map** (C) | Removes every waypoint and note after confirmation, and clears the print page frame and the reference VORs (VOR 1, VOR 2) with them. With only a reference VOR set, the button is still live. |
 | **Auto-route through waypoints** | Off by default. Adding a point fills in the published reporting points between it and the previous one (CVFR); closed routes are avoided. |
 | **Snap to nearest point** (Force snap) | Every click snaps to the nearest airfield or nav-waypoint regardless of distance (otherwise an 18 px radius). |
 | **⌖ Fit to screen** (F) | Zooms the map so all waypoints are visible (capped so two close waypoints don't snap to a tight view). |

@@ -36,7 +36,7 @@ Below the sections you'll see live totals — **Waypoints**, **Legs**, **Distanc
 - **Reverse Route** — invert direction. Each leg's altitude pair swaps and waypoint name text is rotated 180° so a chart held the other way still reads upright.
 - **Snap to published points** - drop or drag a waypoint near a published Israeli VFR reporting point or airfield and NavAid snaps it to the exact coordinates. Airfields adopt the ICAO code; nav-waypoints adopt the localized name.
 - **Fit** — frame the entire route in the visible area.
-- **Clear map** — remove all waypoints and notes (with a confirmation prompt).
+- **Clear map** — remove all waypoints and notes (with a confirmation prompt), and the reference VORs (VOR 1 and VOR 2) chosen for that route.
 - **↶ Undo** (**Ctrl-Z**) — step back the last edit, move, or delete.
 - **↺ Reset all marker positions** — return every leg's info-marker offset (heading / altitude / time kite) to its default spot.
 - **↺ Reset all waypoint names** — set each name to its nearest reference point, or clear it when off-grid.
