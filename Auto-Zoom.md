@@ -63,7 +63,10 @@ Two panels have a zoom of their own, unrelated to the map's:
 
 - **Satellite preview** in the airfield inspector — `satellitePreviewZoom` 16, and
   `satelliteExpandedZoom` 17 when opened out. The slider is bounded by `satelliteMinZoom` 13
-  and `satelliteMaxZoom` 18.
+  and `satelliteMaxZoom` 18. On a chart layer (CVFR, Navigation, Low Alt, Helicopters, ATS routes)
+  it stops at the chart's own resolution plus `satelliteChartOverscale` 1 level, and opens there.
+  The ATS routes chart is one image, so its resolution is a tunable of its own:
+  `satelliteAtsNativeZoom` 10 (the view therefore stops at 11).
 - **Magnifier** — `magBaselineZoom` 12 is the zoom its magnification is measured against.
 
 ## Zoom by hand

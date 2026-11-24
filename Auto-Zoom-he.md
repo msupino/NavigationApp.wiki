@@ -62,6 +62,9 @@
 
 - **תצוגת הלוויין** בפאנל השדה — <span dir="ltr"><code>satellitePreviewZoom</code></span> 16, ו-<span dir="ltr"><code>satelliteExpandedZoom</code></span> 17
   כשהיא נפתחת. המחוון תחום בין <span dir="ltr"><code>satelliteMinZoom</code></span> 13 ל-<span dir="ltr"><code>satelliteMaxZoom</code></span> 18.
+  בשכבת מפה (CVFR, ניווט, גובה נמוך, מסוקים, נתיבי ATS) הוא נעצר ברזולוציה של המפה עצמה ועוד
+  <span dir="ltr"><code>satelliteChartOverscale</code></span> רמה אחת, ונפתח שם. מפת נתיבי ATS היא תמונה אחת, ולכן לרזולוציה
+  שלה הגדרה נפרדת: <span dir="ltr"><code>satelliteAtsNativeZoom</code></span> 10 (התצוגה נעצרת אפוא ב-11).
 - **זכוכית המגדלת** — <span dir="ltr"><code>magBaselineZoom</code></span> 12 הוא הזום שביחס אליו נמדדת ההגדלה.
 
 ## זום ידני
