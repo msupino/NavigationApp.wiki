@@ -2,7 +2,15 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-11-24T11:48:35Z -->
+<!-- auto-changelog: last=2026-11-25T10:41:24Z -->
+
+## 2026-11-25 — merged this period _(auto-generated)_
+
+- Clear map removes the reference VORs ([#3056](https://github.com/msupino/NavigationApp/pull/3056))
+- Embed ATC-IL radio in native app ([#3036](https://github.com/msupino/NavigationApp/pull/3036))
+- Waypoint zoom view: controls in the corners on the phone; ATS chart drawn correctly ([#3058](https://github.com/msupino/NavigationApp/pull/3058))
+- Satellite preview fills the phone inspector; taller zoom view ([#3060](https://github.com/msupino/NavigationApp/pull/3060))
+- Zoom view: layer picker at the top in the Android app ([#3062](https://github.com/msupino/NavigationApp/pull/3062))
 
 ## 2026-11-24 — merged this period _(auto-generated)_
 
