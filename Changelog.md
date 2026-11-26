@@ -2,7 +2,14 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-11-25T10:41:24Z -->
+<!-- auto-changelog: last=2026-11-26T10:12:14Z -->
+
+## 2026-11-26 — merged this period _(auto-generated)_
+
+- Cloudflare Pages: publish main only; staging stays on GitHub Pages ([#3064](https://github.com/msupino/NavigationApp/pull/3064))
+- Update zip reproducible: gist snapshot carries a content hash, not a fetch time ([#3066](https://github.com/msupino/NavigationApp/pull/3066))
+- Layers popover and Extra layers menu dismiss the inspector ([#3067](https://github.com/msupino/NavigationApp/pull/3067))
+- Boot: two app-script downloads instead of ~44; retry once; error overlay data-nosnippet ([#3070](https://github.com/msupino/NavigationApp/pull/3070))
 
 ## 2026-11-25 — merged this period _(auto-generated)_
 
