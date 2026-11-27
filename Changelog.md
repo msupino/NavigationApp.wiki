@@ -2,7 +2,12 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-11-26T10:12:14Z -->
+<!-- auto-changelog: last=2026-11-27T10:17:43Z -->
+
+## 2026-11-27 — merged this period _(auto-generated)_
+
+- CVFR flight-planning guide pages (English + Hebrew) for search ([#3072](https://github.com/msupino/NavigationApp/pull/3072))
+- SEO: canonical/sitemap URLs without .html; wind CSS off the critical path ([#3074](https://github.com/msupino/NavigationApp/pull/3074))
 
 ## 2026-11-26 — merged this period _(auto-generated)_
 
