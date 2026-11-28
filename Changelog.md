@@ -2,7 +2,11 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-11-27T10:17:43Z -->
+<!-- auto-changelog: last=2026-11-28T09:36:53Z -->
+
+## 2026-11-28 — merged this period _(auto-generated)_
+
+- refresh plate designations from the CAA index ([#3077](https://github.com/msupino/NavigationApp/pull/3077))
 
 ## 2026-11-27 — merged this period _(auto-generated)_
 
