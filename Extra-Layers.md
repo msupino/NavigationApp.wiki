@@ -631,3 +631,10 @@ relay — not ADS-B:
 
 A public share turned on in the Follow me dialog shows here as **Share & see** too: being seen is
 seeing. A line under the control says what the choice means — who you see, and whether they see you. See [Follow me → Public share](Follow-Me#public-share-see-and-be-seen-by-every-navaid-pilot).
+
+**Tap a pilot** for their panel, as for an ADS-B aircraft: the registration, then altitude, ground
+speed, track (magnetic, then true), heading, **last update** (amber once they have been silent a
+while) and position — what their own phone sent, nothing editable. **Follow pilot** keeps them in
+view as their fixes come in. The panel reads each new fix, and closes when they stop sharing. It
+opens even while your own position is showing (where other panels wait for Settings): you only see
+other pilots while you share yours.
