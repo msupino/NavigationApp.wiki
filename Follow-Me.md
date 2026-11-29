@@ -26,7 +26,9 @@ Follow me is **on** in the live app.
    The field is never empty when it opens: the code this device used last, or the flight it is
    about to fly (`LLHZ-LLHA`), or `NavAid`. The name is a label, not an address — nothing
    collides — and a blank field is a share nobody makes. It opens **selected**, so typing a
-   registration replaces the suggestion in one go.
+   registration replaces the suggestion in one go. Clear it and **Share** dims, with the reason
+   under the field, until a name is typed; an emptied field is never filled in with the name used
+   before.
 
    The question is asked in an app dialog, not `window.prompt`: a browser may suppress that
    after you dismiss one, and an Android WebView shows it only if the host app implements it —
