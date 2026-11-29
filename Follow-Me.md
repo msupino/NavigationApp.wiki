@@ -37,7 +37,8 @@ Follow me is **on** in the live app.
 
 The button then reads **Stop sharing**, and the map button turns solid (◉). Press either to
 stop. Stopping clears the last position from the relay, so the link goes blank rather than
-freezing on the place you landed.
+freezing on the place you landed. Turning **Location** off stops sharing too, with a short note
+saying so, unless the simulator is still flying (Follow me carries on from it).
 
 The button also reports what the connection is doing: *connecting*, *reconnecting* while the
 socket is re-establishing, and *stopping* while the last position is being cleared.
