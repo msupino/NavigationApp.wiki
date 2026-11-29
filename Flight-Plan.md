@@ -70,7 +70,9 @@ no arrival to judge, so the row gives the destination's **last landing** that da
 - **ETD** opens the departure: a date and a time in **quarter hours** (hour and 00 / 15 / 30 /
   45), with the other clock beside it. It is the **same departure the
   [filing dialog](Submit-Flight-Plan) uses**: set it here and the dialog starts from it (when it is
-  still ahead of the filing lead); change it there and the plan follows.
+  still ahead of the filing lead); change it there and the plan follows. A departure left from an
+  earlier day becomes **today's** when the app starts, same clock time, so an old date the button
+  does not show is never filed (a date you pick while working stays as picked).
 - **Times in UTC** switches every clock — the departure you type, the ETAs, last light — to UTC
   (`07:00Z`). The departure is stored in local time either way.
 - **Last light** is the end of evening civil twilight (sun 6° below the horizon) at the
