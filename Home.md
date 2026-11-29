@@ -9,7 +9,7 @@
 ## Quick links
 
 - 🌐 **Live (production):** https://navaid.supino.org/
-- 🧪 **Live (staging):** https://navaid.supino.org/staging/
+- 🧪 **Live (staging):** https://navaid-pr.supino.org/staging/
 - 📦 **Repo:** https://github.com/msupino/NavigationApp
 - 💡 **Ideas / bugs:** https://github.com/msupino/NavigationApp/issues
 

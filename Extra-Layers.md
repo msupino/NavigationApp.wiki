@@ -105,7 +105,10 @@ Toggle **Show NOTAMs** to overlay active NOTAMs for the Israel FIR (LLLL).
   at a future time — one unified slider also drives the wind-effect and wind-field
   look-ahead. Set forward, it points at a fixed Zulu instant and **counts itself
   back toward live as time passes** (+3 h → +2 h → … → now), snapping to live once
-  now catches up. The panel also shows the feed's last-update time — and when that feed is more
+  now catches up. Under the **Show NOTAMs** toggle an **Updated** line says when the feed was
+  fetched — with the layer on or off, so you know how old the list is before turning it on
+  (**Show AIRMETs** and **Show SIGMETs** carry the same line, and it turns to the same amber caution
+  once their feed is more than `metStaleHours`, 2 h, old: it refreshes every 20 minutes). When that feed is more
   than `notamStaleHours` (6 h) old, the **Updated** line turns to an amber caution, *Updated … — may
   be out of date*, in the panel and the list, so a feed that has wedged is not read as current.
 - **Live refresh** — the NOTAM feed is re-fetched in-app every ~10 min, so a NOTAM

@@ -353,6 +353,10 @@ looking current.
 
 The switch is remembered per device and syncs like the other layer toggles.
 
+**Printing** pauses the internet feed: while a print dialog is open (browser, or the app's own
+print) no traffic is fetched and the feed's aeroplanes are left off the printed page, and polling
+resumes when the dialog closes. A cockpit receiver's targets and your switch are not touched.
+
 ### In the app only
 
 The public ADS-B aggregators serve data to anyone and CORS headers to nobody: adsb.lol

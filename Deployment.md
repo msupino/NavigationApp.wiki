@@ -2,30 +2,36 @@
 
 # Deployment
 
-NavAid is a static GitHub Pages application assembled by
-`.github/workflows/deploy.yml`.
+NavAid is a static site assembled by `.github/workflows/deploy.yml`. One build is published to
+two hosts: production on **Cloudflare Pages**, and staging and the pull-request previews on
+**GitHub Pages**.
 
 ## Public URLs
 
-| Target | URL |
-| --- | --- |
-| `main` production | https://navaid.supino.org/ |
-| `dev` staging | https://navaid.supino.org/staging/ |
+| Target | Host | URL |
+| --- | --- | --- |
+| `main` production | Cloudflare Pages | https://navaid.supino.org/ |
+| `dev` staging | GitHub Pages | https://navaid-pr.supino.org/staging/ |
+| pull request preview | GitHub Pages | https://navaid-pr.supino.org/pr/NNN/ |
 
-`docs/CNAME` configures the `navaid.supino.org` custom domain. The trusted
-Pages artifact maps `main/docs/` to `/` and `dev/docs/` to `/staging/`.
+- `navaid.supino.org` is a CNAME to the Cloudflare Pages project. The `deploy-cloudflare` job runs
+  for `main` only (the Free plan allows 500 uploads a month). It publishes the same artifact as
+  GitHub Pages, without `/pr/` and `/staging/`, and adds `_headers` (no-cache for `sw.js` and the
+  update manifest) and a real `404.html`.
+- Cloudflare serves a page without its `.html`: `/about.html` redirects (308) to `/about`. So
+  canonical links and the sitemap name the bare path. Relative links keep `.html`: GitHub Pages
+  and the installed app open those directly.
+- The full app-update zip is over Cloudflare's 25 MiB file limit, so production's manifest points
+  at the identical zip on GitHub Pages. The build is reproducible, so both hosts' copies match.
+- A pull request **is** published at its preview URL, and the workflow comments the link on the
+  PR. It is rebuilt on every push and is not indexed.
 
-A pull request **is** published, at `https://navaid.supino.org/pr/NNN/`, and the
-workflow comments the link on the PR. It is rebuilt on every push and is not
-indexed.
-
-Read that URL as "this branch, running on the production origin". The preview gets
-its own storage namespace and no service worker, but a path prefix is not an origin
-boundary: same-origin code can still reach the live app's saved routes, settings and
-BYOK/Drive credentials. Open a preview the way you would run that branch locally —
-i.e. having looked at what it does. Chart tiles are the one thing it does not share:
-a preview draws them from our own mirror, never from `flight-maps.com` (see
-[Map Layers](Map-Layers#tile-sources-and-cors)).
+A preview runs on `navaid-pr.supino.org`, a different origin from the live app, so it cannot read
+the live app's saved routes, settings or BYOK/Drive credentials. It does share that origin with
+staging and with every other preview (each preview's storage is namespaced, which is not a
+boundary). So open a preview the way you would run that branch locally: having looked at what it
+does. Chart tiles are not shared: a preview draws them from our own mirror, never from
+`flight-maps.com` (see [Map Layers](Map-Layers#tile-sources-and-cors)).
 
 ## Branch workflow
 

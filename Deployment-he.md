@@ -4,26 +4,32 @@
 
 # פריסה
 
-NavAid הוא אתר סטטי שמורכב ומפורסם ל־GitHub Pages באמצעות
-<span dir="ltr"><code>.github/workflows/deploy.yml</code></span>.
+NavAid הוא אתר סטטי שמורכב באמצעות <span dir="ltr"><code>.github/workflows/deploy.yml</code></span>. אותה בנייה מתפרסמת בשני
+מארחים: הייצור ב־**Cloudflare Pages**, וה־staging והתצוגות המקדימות של Pull Requests ב־**GitHub Pages**.
 
-| יעד | כתובת |
-| --- | --- |
-| ייצור (<span dir="ltr"><code>main</code></span>) | https://navaid.supino.org/ |
-| staging (<span dir="ltr"><code>dev</code></span>) | https://navaid.supino.org/staging/ |
+| יעד | מארח | כתובת |
+| --- | --- | --- |
+| ייצור (<span dir="ltr"><code>main</code></span>) | Cloudflare Pages | https://navaid.supino.org/ |
+| staging (<span dir="ltr"><code>dev</code></span>) | GitHub Pages | https://navaid-pr.supino.org/staging/ |
+| תצוגה מקדימה של PR | GitHub Pages | https://navaid-pr.supino.org/pr/NNN/ |
 
-הדומיין המותאם מוגדר ב־<span dir="ltr"><code>docs/CNAME</code></span>. הפריסה המהימנה ממפה את <span dir="ltr"><code>main/docs/</code></span>
-לשורש ואת <span dir="ltr"><code>dev/docs/</code></span> ל־<span dir="ltr"><code>/staging/</code></span>.
+- <span dir="ltr"><code>navaid.supino.org</code></span> הוא CNAME לפרויקט ב־Cloudflare Pages. המשימה <span dir="ltr"><code>deploy-cloudflare</code></span> רצה
+  ל־<span dir="ltr"><code>main</code></span> בלבד (התוכנית החינמית מתירה 500 העלאות בחודש). היא מפרסמת את אותו תוצר כמו GitHub Pages,
+  בלי <span dir="ltr"><code>/pr/</code></span> ו־<span dir="ltr"><code>/staging/</code></span>, ומוסיפה <span dir="ltr"><code>_headers</code></span> (בלי מטמון ל־<span dir="ltr"><code>sw.js</code></span> ולמניפסט העדכונים)
+  ו־<span dir="ltr"><code>404.html</code></span> אמיתי.
+- Cloudflare מגיש דף בלי ה־<span dir="ltr"><code>.html</code></span> שלו: <span dir="ltr"><code>/about.html</code></span> מפנה (308) ל־<span dir="ltr"><code>/about</code></span>. לכן הקישורים
+  הקנוניים ומפת האתר נוקבים בנתיב בלי הסיומת. קישורים יחסיים שומרים על <span dir="ltr"><code>.html</code></span>: GitHub Pages
+  והאפליקציה המותקנת פותחים אותם ישירות.
+- קובץ ה־zip המלא של עדכון האפליקציה גדול ממגבלת 25 MiB לקובץ של Cloudflare, ולכן המניפסט של הייצור
+  מפנה לאותו zip ב־GitHub Pages. הבנייה ניתנת לשחזור, כך שהעותקים בשני המארחים זהים.
+- Pull Request **כן** מתפרסם בכתובת התצוגה המקדימה שלו, והתהליך מוסיף את הקישור כתגובה ב־PR. הוא נבנה
+  מחדש בכל דחיפה ואינו מאונדקס.
 
-Pull Request **כן** מתפרסם, בכתובת <span dir="ltr"><code>https://navaid.supino.org/pr/NNN/</code></span>, והתהליך
-מוסיף את הקישור כתגובה ב־PR. הוא נבנה מחדש בכל דחיפה ואינו מאונדקס.
-
-יש לקרוא את הכתובת הזו כ"הענף הזה, רץ על מקור הייצור". לתצוגה המקדימה יש מרחב שמות
-משלה ב־<span dir="ltr"><code>localStorage</code></span> ואין לה service worker, אבל קידומת נתיב אינה גבול מקור: קוד
-מאותו מקור עדיין יכול להגיע למסלולים השמורים, להגדרות ולמפתחות ה־BYOK/Drive של
-האפליקציה החיה. פתחו תצוגה מקדימה כפי שהייתם מריצים את הענף מקומית — כלומר אחרי
-שהסתכלתם מה הוא עושה. אריחי המפה הם הדבר היחיד שאינו משותף: תצוגה מקדימה מושכת אותם
-מהמראה שלנו, לעולם לא מ־<span dir="ltr"><code>flight-maps.com</code></span> (ראו [שכבות מפה](Map-Layers-he)).
+תצוגה מקדימה רצה ב־<span dir="ltr"><code>navaid-pr.supino.org</code></span>, מקור אחר מזה של האפליקציה החיה, ולכן אינה יכולה לקרוא
+את המסלולים השמורים, ההגדרות או מפתחות ה־BYOK/Drive של האפליקציה החיה. היא כן חולקת את המקור הזה עם
+ה־staging ועם כל תצוגה מקדימה אחרת (האחסון של כל תצוגה מקדימה במרחב שמות משלו, וזה אינו גבול). לכן
+פתחו תצוגה מקדימה כפי שהייתם מריצים את הענף מקומית — כלומר אחרי שהסתכלתם מה הוא עושה. אריחי המפה
+אינם משותפים: תצוגה מקדימה מושכת אותם מהמראה שלנו, לעולם לא מ־<span dir="ltr"><code>flight-maps.com</code></span> (ראו [שכבות מפה](Map-Layers-he)).
 
 ## תהליך ענפים
 

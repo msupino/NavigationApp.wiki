@@ -105,7 +105,9 @@ list beside the column:
 - **Chart**: the base maps. Picking one switches the map and closes the list.
 - **Overlays**: switches for NOTAMs, airspace, SIGMET, AIRMET, per-leg wind, airfield charts,
   traffic and [surface weather](Extra-Layers#surface-weather), each the same switch as in the
-  menu. A switch leaves the list open, so several can be flipped in one visit.
+  menu. A switch leaves the list open, so several can be flipped in one visit. NOTAM, AIRMET and
+  SIGMET carry their feed's **Updated** time under the name, as their menu cards do, amber when the
+  feed is out of date.
 - A layer this device cannot show (traffic in a browser), or with nothing in force (an idle AIRMET
   or SIGMET), is dimmed and says why when pressed. Only a layer the gist removed is left out.
 - Escape, a tap outside, Android Back or the button again closes it.

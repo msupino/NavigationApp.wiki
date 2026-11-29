@@ -13,7 +13,7 @@
 ## קישורים מהירים
 
 - 🌐 **חי (ייצור):** https://navaid.supino.org/
-- 🧪 **חי (staging):** https://navaid.supino.org/staging/
+- 🧪 **חי (staging):** https://navaid-pr.supino.org/staging/
 - 📦 **מאגר:** https://github.com/msupino/NavigationApp
 - 💡 **רעיונות / באגים:** https://github.com/msupino/NavigationApp/issues
 

@@ -58,7 +58,14 @@ written into the **CSV** export, as label/value rows under the table.
 ## Departure time, ETA and last light
 
 Beside **Columns** is the departure button — **ETD 10:00 ▾** (or **ETD --:--** when none is
-set) — and, always in view, **Last light 20:21** for the destination.
+set) — and, always in view, **Last light 20:21** for the destination. When the destination
+publishes operating hours and is open at the arrival, its last landing follows: **· Last landing
+~16:54** -- the end of the window the arrival falls in. That is the last landing its AIP page
+allows, which is not last light (Herzliya: 10 minutes before the end of evening twilight, or 19:30,
+whichever is earlier). **~** marks a time worked out from the sun, good to a couple of minutes. A field outside its hours at the arrival is the red
+finding instead, and an H24 field shows no closing time. With no departure time set there is
+no arrival to judge, so the row gives the destination's **last landing** that day instead:
+**· Last landing ~16:54**.
 
 - **ETD** opens the departure: a date and a time in **quarter hours** (hour and 00 / 15 / 30 /
   45), with the other clock beside it. It is the **same departure the

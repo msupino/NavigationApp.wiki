@@ -106,6 +106,6 @@
 ---
 
 🌐 [Live](https://navaid.supino.org/)
-🧪 [Staging](https://navaid.supino.org/staging/)
+🧪 [Staging](https://navaid-pr.supino.org/staging/)
 📦 [Repo](https://github.com/msupino/NavigationApp)
 💡 [Ideas / bugs](https://github.com/msupino/NavigationApp/issues)

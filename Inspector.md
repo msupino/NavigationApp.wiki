@@ -14,7 +14,9 @@ The panel that opens when you select something on the map. What it shows depends
   stays open. The same rule covers waypoints, notes, nav and cumulative-time kites, and leg lines.
 - **Esc**, or the ✕ in its header — closes it.
 - Opening the **Legend** or an airfield's **Charts** window closes it too: they open over the same
-  part of the screen, and the newer request is the one in front.
+  part of the screen, and the newer request is the one in front. So does opening the map's
+  **Layers** popover or the **Extra layers** menu: the inspector would otherwise stand over the
+  list, and over the chart being changed.
 - Drag the header to move it; the position is remembered per language (`navaid.inspPos.<lang>`).
 - **Resize** from the bottom-right corner (desktop). The size is remembered **per kind of panel**
   — waypoint, leg, airfield, VOR, bubble, airspace… — so a two-row bubble does not open in the
@@ -31,7 +33,7 @@ With no route on the map, clicking a chart point (nav waypoint, airfield, VOR) *
 | **Latitude** / **Longitude** | Read-only, in degrees + decimal minutes (`32°18.0'N`) |
 | **Nearest field** | The closest published airfield, its distance and magnetic bearing |
 | **Highest terrain** | The highest terrain in the ~1.2 × 1 NM grid square holding the point (the MSA grid) |
-| **Satellite** | A thumbnail of the point, with **Expand** for a larger view |
+| **Satellite** | A preview of the point as wide as the panel (up to `satellitePreviewMaxWidthPx`, 480 px), with **Expand** for the zoom view |
 | **VOR ref** | Optional per-waypoint VOR; overrides the global reference for this point's radial/DME |
 | **Add freq change (Z)** | Drops a frequency-change callout at this waypoint |
 | **🗑 Delete waypoint (D)** | Removes it, re-syncing the legs |
@@ -134,7 +136,8 @@ Arad, Gvulot, Kedem, Ein Vered) say *No hours published in the AIP* — never an
 would read as "no restriction". The text starts **folded**, so the frame is title and verdict; **Show the published hours ▾** opens it.
 
 Beside the title, a verdict for **right now**: *Within published hours · until 14:00*, or
-*Outside published hours · opens 16:00*, with *prior coordination required* where the AIP says
+*Outside published hours · opens 16:00*, then the day's **last landing** when it is not the time
+already said (*· last landing ~16:54*; **~** marks a time worked out from the sun), with *prior coordination required* where the AIP says
 so. It refreshes every minute while the panel is open, and follows the panel's **time slider**: slid
 ahead it answers for that hour — *At 15:00 local · Outside published hours · opens 16:00*. It says *published* hours, never
 "open/closed", and a *within* verdict always carries, unfolded, *Published hours only: weather,

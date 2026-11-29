@@ -171,7 +171,7 @@ PNG export renders each layer at its **maximum practical native tile zoom** (z13
 
 ## Expanded satellite view
 
-From a waypoint inspector you can open an **expanded satellite view** — a real Leaflet map centred on the point, with pan, a zoom control (the same black-on-white bottom-right control as the main map), a layer dropdown, and a recentre (⌖) button. The four flight-maps.com charts are only selectable up to their tile range; past that zoom they're disabled and the view falls back to Satellite. See [Inspector](Inspector).
+From a waypoint inspector you can open an **expanded satellite view** — a real Leaflet map centred on the point, with pan, a zoom control (the same black-on-white bottom-right control as the main map), a layer dropdown, and a recentre (⌖) button. The controls sit in the view's corners, clear of the point; on a phone they form one row along the bottom (zoom, the dial, recentre), and the layer picker stays at the map's top in the app too. The four flight-maps.com charts are only selectable up to their tile range; past that zoom they're disabled and the view falls back to Satellite. See [Inspector](Inspector).
 
 ## Attribution
 
