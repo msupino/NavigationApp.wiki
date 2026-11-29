@@ -2,7 +2,12 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-11-28T09:36:53Z -->
+<!-- auto-changelog: last=2026-11-29T09:38:37Z -->
+
+## 2026-11-29 — merged this period _(auto-generated)_
+
+- Update amended AIP airfield hours ([#3079](https://github.com/msupino/NavigationApp/pull/3079))
+- Pause live ADS-B traffic while printing ([#3083](https://github.com/msupino/NavigationApp/pull/3083))
 
 ## 2026-11-28 — merged this period _(auto-generated)_
 
