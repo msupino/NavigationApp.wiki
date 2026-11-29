@@ -170,19 +170,6 @@ After the frequencies, a **Phone** row gives the field's published number as a l
 it (☎), for a clearance by phone, a closed field or a dead radio. It is labelled *Phone*, not
 *Tower*, because most fields have no tower. A field with no number on file gets no row.
 
-**Listen live** — Herzliya (LLHZ) and Haifa (LLHA) have a small round ▶ button beside each
-frequency that is on the air: LLHZ Tower (the primary row) and Clearance; LLHA Tower (the primary
-row) and ATIS. Tap it to listen, tap ■ to stop; one channel plays at a
-time. The button pulses blue while connecting, turns green when live, and rings red when the
-channel is *Not on the air right now*. Closing the window keeps the
-audio playing. The same channels are listed together in the **ATC radio** window — opened by the
-headset button on the map — with **Pluto West**, the country-wide control, which belongs to
-no airfield. A [frequency change point](Frequency-Changes) plays them too: in its call-sign list,
-Pluto West, Haifa and Herzliya (their towers) each get the same button. A channel's state is the
-same everywhere it shows. The window lists the channels without frequencies:
-the airfield's own rows carry those, so a changed frequency is never shown twice. While a channel
-plays the headset button is green; tap it to stop.
-
 ## Airspace
 
 Tapping an area of [controlled or restricted airspace](Extra-Layers#controlled--restricted-airspace)
