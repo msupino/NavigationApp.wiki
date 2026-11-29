@@ -72,7 +72,9 @@ no arrival to judge, so the row gives the destination's **last landing** that da
   [filing dialog](Submit-Flight-Plan) uses**: set it here and the dialog starts from it (when it is
   still ahead of the filing lead); change it there and the plan follows. A departure left from an
   earlier day becomes **today's** when the app starts, same clock time, so an old date the button
-  does not show is never filed (a date you pick while working stays as picked).
+  does not show is never filed (a date you pick while working stays as picked). The date picker
+  starts at **today**: earlier days are not offered, and an earlier date typed in becomes today.
+  The filing dialog's date does the same.
 - **Times in UTC** switches every clock — the departure you type, the ETAs, last light — to UTC
   (`07:00Z`). The departure is stored in local time either way.
 - **Last light** is the end of evening civil twilight (sun 6° below the horizon) at the
