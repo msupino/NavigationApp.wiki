@@ -2,7 +2,22 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-11-29T09:38:37Z -->
+<!-- auto-changelog: last=2026-11-30T10:47:52Z -->
+
+## 2026-11-30 — merged this period _(auto-generated)_
+
+- Feed update times, last landing (plan + inspector), AIP 26 NOV 2026 refresh, CVFR runway frames, phone clipping, trackpad scroll; wiki sweep ([#3085](https://github.com/msupino/NavigationApp/pull/3085))
+- Inspector: the last landing carries its date ([#3087](https://github.com/msupino/NavigationApp/pull/3087))
+- ATC-IL embed gist-controlled on web too; NavAid pilot inspector ([#3089](https://github.com/msupino/NavigationApp/pull/3089))
+- refresh plate designations from the CAA index ([#3090](https://github.com/msupino/NavigationApp/pull/3090))
+- Follow me: turning Location off stops sharing too ([#3093](https://github.com/msupino/NavigationApp/pull/3093))
+- Follow me: empty identifier refused in the window; no silent fallback to the old name ([#3095](https://github.com/msupino/NavigationApp/pull/3095))
+- Flight plan: mail title wording, phone table swipes scroll, stale ETD date rolls to today ([#3097](https://github.com/msupino/NavigationApp/pull/3097))
+- Flight plan: date pickers today and forward; phone VOR pickers show the station name ([#3099](https://github.com/msupino/NavigationApp/pull/3099))
+- Flight plan: phone VOR pickers show the station name; desktop table fits at 1280 px ([#3101](https://github.com/msupino/NavigationApp/pull/3101))
+- Map (phone): route totals pill lifts clear of the VOR readout ([#3103](https://github.com/msupino/NavigationApp/pull/3103))
+- Airfields: frames narrow with the map; every civil field keeps its runway symbol zoomed out ([#3105](https://github.com/msupino/NavigationApp/pull/3105))
+- View menu: VOR 2 picker matches VOR 1's layout ([#3107](https://github.com/msupino/NavigationApp/pull/3107))
 
 ## 2026-11-29 — merged this period _(auto-generated)_
 
