@@ -228,7 +228,8 @@ the map.
   live: newly published valid times are added and the auto-selection advances as
   Zulu passes — no page reload — while a time you pick yourself is left alone, and
   is only released if it ages out of the feed.
-- **Opacity** slider (default 60 %, ↻ reset). In dark mode a footer backdrop
+- **Opacity** is fixed at 60 % for both weather charts (wind/temp and SIGWX); there is no
+  slider in the menu. The gist's `wxOpacity` changes it. In dark mode a footer backdrop
   band keeps the chart's footer legible.
 - **Source:** `ims-charts.yml` (hourly) → `ims-data` branch (`pwx.json`).
 - **Fine-tune** alignment in [Tuning Panel](Tuning-Panel) → *Weather (IMS)*

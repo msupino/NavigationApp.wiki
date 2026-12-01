@@ -166,7 +166,7 @@ Planning aids, layered on the map. Full detail in [Extra layers](Extra-Layers).
 | **Show wind effect** | Per-leg wind arrows, route-wide wind readout, wind-triangle row in the leg inspector. Default route wind is calm (`000/0`, tunable). |
 | **Fetch wind** | Pulls forecast winds aloft and sets a per-leg wind (midpoint + altitude). |
 | **Show wind field** | Animated live winds-aloft field (~3000 ft) with altitude / time / opacity — anywhere in the world: the grid follows the map. See [Extra layers](Extra-Layers#wind-field-live). |
-| **Show wind/temp** | Overlays the IMS PWX chart — all flight levels (FL030–FL180, default FL030), valid time auto-set to nearest now, opacity slider. |
+| **Show wind/temp** | Overlays the IMS PWX chart — all flight levels (FL030–FL180, default FL030), valid time auto-set to nearest now; opacity 60 % (set from the gist, `wxOpacity`). |
 | **Show SIGWX** | Overlays the IMS low-level significant-weather chart (map panel + table + header), base layer shows through in dark mode. |
 | **Airfield plates** | **Show airfield charts**, then **Which chart**: circuits, training areas, CVFR entry/exit, helicopter entry/exit, comm-failure joining, or **Aerodrome chart** (תרשים שדה, 11 airfields). One type at a time, with a shared opacity. See [Extra layers](Extra-Layers#aerodrome-chart). |
 | **Show LSA bubbles** | Overlays LSA airspace areas (bubbles) on the map. **Low Alt layer only** (hidden on other layers). Weekend / always types with distinct legend colours; the **📋 LSA bubbles** list (Charts section) zooms to any bubble. See [Extra layers](Extra-Layers#lsa-bubbles-low-alt-layer). |

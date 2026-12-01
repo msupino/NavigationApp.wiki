@@ -46,7 +46,7 @@ Constants are grouped into collapsible sections. Each control edits one constant
 - **Navigation** — magnetic variation, MSA buffer, altimetry correction and geoid undulation, the
   follow-resume delay, the live readout's font size, and the in-flight set below.
 - **NOTAMs** — area colour / fill alpha / line width, closed-route line width, diverted-route colour.
-- **Weather (IMS)** — PWX overlay opacity, lat/lng offset & scale, rotation, dark-mode footer backdrop.
+- **Weather (IMS)** — weather-chart opacity (`wxOpacity`, 60 %; wind/temp and SIGWX, no menu slider), lat/lng offset & scale, rotation, dark-mode footer backdrop.
 - **SIGWX overlay** — map-panel opacity, lat/lng offset & scale, rotation, white-knockout (lightness + saturation), and the legend: top edge, west edge, width, the quarter-turn step, square or not, the cut gap, and opacity. See [Extra layers](Extra-Layers#sigwx-on-the-map).
 - **Graph legs review** — colours for the `?graphlegs=1` overlay (army airway, ATC-approval, hint-closed, one-way, ordinary), plus line width, arrowhead size and the zoom at which altitude labels appear.
 - **Follow me** — whether live-position sharing is offered (`featureFollowMe`), the public
