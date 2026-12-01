@@ -203,7 +203,9 @@ SIGMET בינלאומיים (מערבולות, קרח, גל הרים, אפר ג�
 - **שקיפות** קבועה על 60% לשתי מפות מזג האוויר (רוח/טמפרטורה ו-SIGWX); אין לה מחוון בתפריט.
   ה-gist משנה אותה (<span dir="ltr"><code>wxOpacity</code></span>). במצב כהה רצועת רקע תחתונה שומרת על
   קריאות שורת הכותרת התחתונה.
-- **מקור:** <span dir="ltr"><code>ims-charts.yml</code></span> (שעתי) → ענף <span dir="ltr"><code>ims-data</code></span> (<span dir="ltr"><code>pwx.json</code></span>).
+- **מקור:** <span dir="ltr"><code>ims-charts.yml</code></span> (שעתי) → ענף <span dir="ltr"><code>ims-data</code></span> (<span dir="ltr"><code>pwx.json</code></span>). כל ריצה חדשה של השמ״ט
+  מתחילה בזמן התוקף הבא; המפה שבתוקף (עד 6 שעות אחורה) נשמרת מהריצה הקודמת עד שמפה חדשה יותר מחליפה אותה,
+  ו**ריצת מודל** מציגה את הריצה של המפה שבחרתם.
 - **כוונון** היישור ב[פאנל הכוונון](Tuning-Panel-he) → *Weather (IMS)*.
 
 המפות המקוריות נפתחות מ**דפיות → 🌬 מפות רוח/טמפ׳** (מציג לפי גובה + זמן תוקף).

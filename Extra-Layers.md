@@ -231,7 +231,9 @@ the map.
 - **Opacity** is fixed at 60 % for both weather charts (wind/temp and SIGWX); there is no
   slider in the menu. The gist's `wxOpacity` changes it. In dark mode a footer backdrop
   band keeps the chart's footer legible.
-- **Source:** `ims-charts.yml` (hourly) → `ims-data` branch (`pwx.json`).
+- **Source:** `ims-charts.yml` (hourly) → `ims-data` branch (`pwx.json`). IMS starts each new run at its
+  next valid time; the chart in force (valid up to 6 h ago) is kept from the run before until a newer
+  one takes over, and **Model run** shows the run of the chart you selected.
 - **Fine-tune** alignment in [Tuning Panel](Tuning-Panel) → *Weather (IMS)*
   (`imsPwxLatOffset/LngOffset`, `imsPwxLatScale/LngScale`, `imsPwxRotationDeg`).
 
