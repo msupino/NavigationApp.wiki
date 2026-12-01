@@ -224,16 +224,18 @@ the map.
 - **Flight levels** — all published levels: **FL030, FL050, FL100, FL180**,
   sorted low→high and defaulting to **FL030**.
 - **Valid time** — auto-selected to the forecast closest to **now (Zulu)**; the
-  period is kept when you switch level. The dropdown (shared with SIGWX) refreshes
-  live: newly published valid times are added and the auto-selection advances as
+  period is kept when you switch level. Wind/temp has its **own Valid time** dropdown
+  (above **Show wind/temp**, shown with the chart on or off), separate from SIGWX's, since the two feeds do not publish the
+  same hours: each lists only its own charts. It refreshes live: newly published valid times are added and the auto-selection advances as
   Zulu passes — no page reload — while a time you pick yourself is left alone, and
   is only released if it ages out of the feed.
 - **Opacity** is fixed at 60 % for both weather charts (wind/temp and SIGWX); there is no
   slider in the menu. The gist's `wxOpacity` changes it. In dark mode a footer backdrop
   band keeps the chart's footer legible.
 - **Source:** `ims-charts.yml` (hourly) → `ims-data` branch (`pwx.json`). IMS starts each new run at its
-  next valid time; the chart in force (valid up to 6 h ago) is kept from the run before until a newer
-  one takes over, and **Model run** shows the run of the chart you selected.
+  next valid time and lists only that run; the hours in force it skips (valid up to 6 h ago, e.g.
+  03:00Z and 06:00Z under an 08:11 run) are fetched from the run 12 h earlier, which IMS still
+  serves, and a chart already published is kept until a newer one takes over, and **Model run** shows the run of the chart you selected.
 - **Fine-tune** alignment in [Tuning Panel](Tuning-Panel) → *Weather (IMS)*
   (`imsPwxLatOffset/LngOffset`, `imsPwxLatScale/LngScale`, `imsPwxRotationDeg`).
 
@@ -243,7 +245,9 @@ viewer by level + valid time).
 ## SIGWX on the map
 
 Toggle **Show SIGWX** to overlay the IMS low-level significant-weather
-prog-chart on the map by valid time (also auto-set to nearest now).
+prog-chart on the map by valid time (also auto-set to nearest now). SIGWX has its **own
+Valid time** dropdown above the toggle (shown with the chart on or off), listing only SIGWX charts; the map clock moves both
+charts to the sheet nearest the hour.
 
 - The chart is split into two: the **map frame** is georeferenced over Israel
   (aligned to the LLHA, LLBS and LLIB airfields), and the **legend** — the
