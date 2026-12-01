@@ -2,7 +2,16 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-11-30T10:47:52Z -->
+<!-- auto-changelog: last=2026-12-01T18:18:45Z -->
+
+## 2026-12-01 — merged this period _(auto-generated)_
+
+- Cloudflare: request-log Pages Function, so production can be tailed ([#3109](https://github.com/msupino/NavigationApp/pull/3109))
+- Watch the CVFR sheets for new editions; hide the weather-chart opacity slider ([#3111](https://github.com/msupino/NavigationApp/pull/3111))
+- IMS charts: keep the chart in force when a new run starts later ([#3115](https://github.com/msupino/NavigationApp/pull/3115))
+- Weather charts: separate valid-time dropdowns for wind/temp and SIGWX ([#3117](https://github.com/msupino/NavigationApp/pull/3117))
+- CVFR South: re-read the route data against sheet 2/25 ([#3119](https://github.com/msupino/NavigationApp/pull/3119))
+- Airfield hours: the verdict wraps instead of being cut off ([#3121](https://github.com/msupino/NavigationApp/pull/3121))
 
 ## 2026-11-30 — merged this period _(auto-generated)_
 
