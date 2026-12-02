@@ -2,7 +2,12 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-12-01T18:18:45Z -->
+<!-- auto-changelog: last=2026-12-02T23:33:52Z -->
+
+## 2026-12-02 — merged this period _(auto-generated)_
+
+- retry relay fetch up to 3 times on failure ([#3123](https://github.com/msupino/NavigationApp/pull/3123))
+- retry degraded NOTAM lists, not just relay errors ([#3125](https://github.com/msupino/NavigationApp/pull/3125))
 
 ## 2026-12-01 — merged this period _(auto-generated)_
 
