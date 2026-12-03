@@ -575,6 +575,30 @@ Tunables: `defaultShowAirspace`, `airspaceProhibitedColor`, `airspaceRestrictedC
 `airspaceTmaColor`, `airspaceFillAlpha`, `airspaceLineWidthPx`, `airspaceLabelMinZoom`,
 `airspaceLabelFontPx`.
 
+## Airways (IFR)
+
+**Extra layers → Airways (IFR)**, beside the airspace, draws the 44 ATS routes of the AIP's
+**ENR 3.1** — 125 segments — in blue: dashed where the segment is **conditional** (only by
+ATC, or at published times), with an arrow where it is **one-way**. Designators (`J10`,
+`L53`…) appear from zoom 8, and each segment's lower–upper limits (`6000–FL370`) from zoom 10.
+Off by default; remembered and synced like the other layers.
+
+Tap a segment and the [Inspector](Inspector) reads its ENR 3.1 row: the track and
+flight-level series (odd / even, with any condition) **each way** it may be flown, *One way*
+where it is, distance, limits, lateral limits, controlling unit and frequencies, class, RNP
+and the route's remarks. ENR 3.1 prints no minimum en-route altitude, so the row says
+**not published** rather than a number nobody printed.
+
+The data is `docs/data/ats-airways.json`, built by `scripts/extract-ats-routes.py` from
+`docs/byop-enr/ENR-3.1_ATS-routes.pdf`. Every point is checked against the ATS route graph;
+the few coordinate misprints in the AIP are listed by name, and any other disagreement stops
+the build. Two segments whose ends are on no chart (Y143 VURDI–RAHAT, Y84 RAHAT–SOKET) are
+left out.
+
+Tunables: `defaultShowAirways`, `airwayColor`, `airwayLineWidthPx`, `airwayConditionalDashPx`,
+`airwayConditionalGapPx`, `airwayArrowPx`, `airwayArrowLabelOffsetPx`, `airwayLabelMinZoom`,
+`airwayLimitsMinZoom`, `airwayHitPx`.
+
 ## Putting a layer away (✕)
 
 Every overlay the map draws — a circuit, a CVFR sheet, an instrument chart, the ATS
