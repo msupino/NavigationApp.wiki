@@ -108,6 +108,7 @@ See [VOR and Radial/DME](VOR-and-Radial-DME).
 | --- | --- | --- | --- |
 | **Label Transparency** | 0-100 | Yes | Background opacity for label backgrounds (waypoint name, leg distance, notes). |
 | **Map opacity** | 10-100 | Yes | Base-map brightness on screen and in PNG export. |
+| **Map text size** | 0.6 – 2.0 | Yes | Text drawn on the map: weather and cloud ceiling, airspace limits, airfield and VOR names, NOTAM / SIGMET tags, wind. Screen only; a print keeps the standard size. |
 | **Waypoint size** | 0.6 – 2.0 | Yes | Waypoint circle and name size. |
 | **Leg arrow size** | 0.3 – 2.0 | Yes | Leg info marker (heading / altitude / time) size. |
 

@@ -166,6 +166,7 @@ passes without calling (`commChangeSuppressions`).
 - **Turn labels with the kites** (on by default) — every mark on a leg reads the way that leg's nav kite figures read, so when you turn the printed chart to fly a leg, all of them read with its kite, whatever the map's own rotation. Each waypoint's name lies along the bottom line of the kite of the leg flown into it (you read it while approaching; the departure point takes its first leg out): an arrow pointing 270 puts it on the 360–180 line. The cumulative times, minute numbers, mid-leg distance, identification points and frequency callouts turn the same way. A hidden kite (inside a CTR, before the clock) counts all the same. Off: names level and the rest upright on the screen, as before.
 - **Label Transparency** slider - opacity of every label background.
 - **Map opacity** slider - base map brightness on screen and in PNG export.
+- **Map text size** slider — enlarges the chart labels on the map (weather, cloud ceiling, airspace, airfields, VORs, NOTAM / SIGMET tags, wind); screen only.
 - **Waypoint size** slider — waypoint name / number font + circle size.
 - **Leg arrow size** slider — size of each leg's info marker (heading / altitude / time).
 - **Leg line width** slider — route line thickness.

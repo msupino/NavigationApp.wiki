@@ -93,6 +93,7 @@ compact — icon, dot and count, with words from 1440 px wide.
 |---|---|
 | **Label opacity** | Background opacity of waypoint and leg labels. |
 | **Map opacity** | Brightness of the base-map tiles (on screen and in PNG export). |
+| **Map text size** | Size of the text drawn on the map: weather and cloud ceiling, airspace limits, airfield and VOR names, NOTAM / SIGMET tags, wind. Screen only; a print keeps the standard size. |
 | **Waypoint size** | Scale of the waypoint circle and name label. |
 | **Leg arrow size** | Scale of the leg indicator (heading / altitude / time). |
 | **Leg line width** | Route line thickness. |
