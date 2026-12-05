@@ -167,6 +167,7 @@ passes without calling (`commChangeSuppressions`).
 - **Label Transparency** slider - opacity of every label background.
 - **Map opacity** slider - base map brightness on screen and in PNG export.
 - **Map text size** slider — enlarges the chart labels on the map (weather, cloud ceiling, airspace, airfields, VORs, NOTAM / SIGMET tags, wind); screen only.
+- **Text grows with zoom** (on by default) — the same labels grow gently as you zoom in, up to 1.6×; zoomed out they keep their size. A readout beside it shows the growth at the current zoom (the slider stays where you set it).
 - **Waypoint size** slider — waypoint name / number font + circle size.
 - **Leg arrow size** slider — size of each leg's info marker (heading / altitude / time).
 - **Leg line width** slider — route line thickness.
