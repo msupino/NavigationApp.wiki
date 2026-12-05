@@ -2,7 +2,19 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-12-02T23:33:52Z -->
+<!-- auto-changelog: last=2026-12-05T09:57:47Z -->
+
+## 2026-12-05 — merged this period _(auto-generated)_
+
+**Features**
+- Map text size slider ([#3134](https://github.com/msupino/NavigationApp/pull/3134))
+
+**Fixes**
+- retry the weather feeds like the NOTAM job ([#3129](https://github.com/msupino/NavigationApp/pull/3129))
+- Hebrew flight name keeps its start; speed clear of the clip edge ([#3132](https://github.com/msupino/NavigationApp/pull/3132))
+
+**Docs**
+- Drive sync includes recorded GPS tracks ([#3130](https://github.com/msupino/NavigationApp/pull/3130))
 
 ## 2026-12-02 — merged this period _(auto-generated)_
 
