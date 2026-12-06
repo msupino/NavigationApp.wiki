@@ -2,7 +2,13 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-12-05T09:57:47Z -->
+<!-- auto-changelog: last=2026-12-06T09:39:42Z -->
+
+## 2026-12-06 — merged this period _(auto-generated)_
+
+- chart labels grow gently with zoom ([#3136](https://github.com/msupino/NavigationApp/pull/3136))
+- Cloudflare Worker starts the data workflows on time ([#3138](https://github.com/msupino/NavigationApp/pull/3138))
+- Airways layer from AIP ENR 3.1 (IFR phase 1) ([#3128](https://github.com/msupino/NavigationApp/pull/3128))
 
 ## 2026-12-05 — merged this period _(auto-generated)_
 
