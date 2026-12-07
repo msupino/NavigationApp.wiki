@@ -188,6 +188,11 @@ A **third appears when you are landing at a known airfield**, naming it — the 
 
 That frequency is a *proxy* for a controlled field, not a declaration of one — the wording asks you to call the tower and never claims NavAid knows the airspace class. It is your declaration either way; the app verifies nothing. The **departure** field gets no box: you are standing on it.
 
+A **fourth appears when a document in your [pilot details](Flight-Plan#pilot-details) has expired
+by the departure date**, after a warning line naming it: *I know my documents above have expired,
+and I am filing anyway*. A document that only expires soon is a warning line, with no box. The
+cross-country form shows the same lines on screen; they are not printed.
+
 Press submit with any outstanding and it says *Confirm the checks above before submitting the plan.* and marks them.
 
 ## Requesting parking at the destination

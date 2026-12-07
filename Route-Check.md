@@ -26,6 +26,19 @@ flight. A hidden direction is excluded. Re-run the check after changing the plan
 “Nothing found” means no finding from the available data for that plan and time window.
 It does not establish that the flight is safe, legal, or free of restrictions.
 
+## Pilot documents
+
+When your [pilot details](Flight-Plan#pilot-details) are filled in, a **pilot documents** group
+joins the results, judged on the day of the checked window:
+
+- a document that has expired by then is red, with its own **⛔ Pilot** banner (it stops the
+  pilot, not a leg, so it is not counted as a blocked leg);
+- one that expires within 30 days is a warning;
+- a flight that lands after last light at the destination, when **Night** is not ticked in your
+  ratings, is red too.
+
+With nothing filled in, there is no group.
+
 ## Why does LLBG appear on an LLHZ–LLHA route?
 
 Weather selection includes named route airfields **and stations within 15 NM of sampled

@@ -55,6 +55,24 @@ N gal”** warning — spelt out, not colour alone. Set the aircraft's **usable 
 comparison; without it, Remaining and Endurance read `—` and a note says so. The block is also
 written into the **CSV** export, as label/value rows under the table.
 
+## Pilot details
+
+**Settings → Route → Pilot details** holds your own documents: pilot name, licence number, mobile number and
+email for the reply (the same fields the flight plan files, so either place edits both), licence type, ratings (Night, Instrument, Multi-engine), and
+the date each item stays valid until — licence, rating, medical (class 1 or 2) and English level
+(ELP). Type each date as written on the document; NavAid never works a validity out for you, and a
+blank date is never checked.
+
+A **Pilot** button sits beside **Fuel check**. It judges the documents against the plan's
+**departure date** (today when none is set): **Pilot ✓** when all are valid, an amber **⚠ Pilot**
+when one expires within 30 days, red when one has expired by then. Open it for the list and an
+**Edit pilot details** button. With no dates filled in, it is not shown.
+
+The same dates are also checked when the app opens (a notice once a day, tap it to update the
+details), in the [Route check](Route-Check), when you [submit a plan](Submit-Flight-Plan#before-it-can-be-sent)
+and when a recording starts. Nothing is ever blocked. The 30 days is the `pilotExpiryWarnDays`
+tunable. The details sync through Google Drive with your other settings, when sync is on.
+
 ## Departure time, ETA and last light
 
 Beside **Columns** is the departure button — **ETD 10:00 ▾** (or **ETD --:--** when none is
