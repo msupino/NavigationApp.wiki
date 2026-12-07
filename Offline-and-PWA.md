@@ -170,6 +170,7 @@ Restart now / Later*. **Restart now** switches in a couple of seconds and keeps 
 settings; **Later** leaves it for the next start. From 1.23, a **new APK** is announced the same
 way, once: *NavAid 1.24 is available — Download / Later*; Download opens its release page, the
 browser downloads it, and Android's installer puts it over the app (its **Open** is the restart).
+The app installed from Google Play never asks this: its new versions come through Google Play.
 Neither question is asked while recording, showing your location or connected to a simulator —
 it waits until that stops.
 
