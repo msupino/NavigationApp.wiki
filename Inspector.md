@@ -54,6 +54,7 @@ Every button in the inspector carries an icon, beside its text on the same line.
 | **Safe altitude (ft)** | Only with **Terrain vs altitude** on (Extra layers) and terrain data loaded: `ceil((highest terrain along the leg + msaBufferFt) / 100) × 100`, shown red if the planned altitude is below it. The map shading beside it uses the VFR clearance instead — see [Terrain vs altitude](Extra-Layers#terrain-vs-altitude) |
 | **↻ Reset marker position** | Returns the leg's labels to their default offsets |
 | **＋ Add identification point** | Anchors a reporting-point oval to this leg |
+| **🗑 Delete leg (D)** | On a one-leg route, removes both waypoints. The first leg takes the first waypoint with it, the last leg the last one. A middle leg is dimmed and says why: delete a waypoint to change it. Undo brings it back |
 | **NOTAMs** | The NOTAMs in force that cross this leg, by the same route test the plan uses. Each is a card with its number, an *until* time and its text; tap it to open it in the NOTAM list |
 
 > MSA here is a **planning aid built from an SRTM grid**, not a terrain-warning system.
