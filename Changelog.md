@@ -1584,7 +1584,7 @@ The authoritative changelog lives in [`CHANGELOG.md`](https://github.com/msupino
 - **Android APK** (`mobile/`): NavAid now ships as a self-updating Android APK (a
   Capacitor shell loading the live site) from GitHub Releases, adding lock-screen
   GPS recording (foreground service), offline chart packs, and native Google Drive
-  sign-in. See [Offline and PWA](Offline-and-PWA#mobile-app-android-apk).
+  sign-in. See [Offline and PWA](Offline-and-PWA#mobile-app-android).
 
 ## AI assistant (BYOK chat)
 

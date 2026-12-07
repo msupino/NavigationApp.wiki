@@ -118,12 +118,16 @@ CORS. ה-service worker מגיש בקשת אריח תואמת מהמטמון ת�
 adaptive בחמש צפיפויות, ומסכי הפתיחה — על ידי <span dir="ltr"><code>scripts/make-icons.mjs</code></span>, מתיאור אחד,
 כך שהם אינם יכולים להתפצל זה מזה.
 
-## אפליקציית מובייל (Android APK)
+## אפליקציית מובייל (Android)
 
-**התקנה.** ה־APK נמצא ב־[GitHub Releases](https://github.com/msupino/NavigationApp/releases)
-(<span dir="ltr"><code>android-v*</code></span>). פותחים אותו ומאשרים *התקנת אפליקציות לא מוכרות*; APK חדש מותקן מעל הישן
-ושומר את המסלולים — **אל תסירו קודם**, זה מוחק אותם. עם
-[Obtainium](https://github.com/ImranR98/Obtainium) מקבלים הודעה על כל גרסה חדשה (ראו README).
+**התקנה.** NavAid נמצאת ב־[Google Play](https://play.google.com/store/apps/details?id=org.supino.navaid) — חפשו **NavAid** באפליקציית Play Store.
+העדכונים מגיעים דרך Google Play כמו בכל אפליקציה אחרת.
+
+**מעבר מה־APK של GitHub.** אם התקנתם APK מ־GitHub Releases (ישירות או עם Obtainium) ואנדרואיד
+לא מתקין עליו את הגרסה מ־Google Play, צריך להסיר אותו קודם — וההסרה מוחקת את המסלולים וההגדרות
+בטלפון, אז גבו אותם לפני כן: **מסלולים שמורים ← סנכרן עם Google Drive** (או **ייצוא ← JSON** לכל
+מסלול). אחרי ההתקנה מ־Google Play, סנכרנו שוב ב**מסלולים שמורים**, והשתמשו ב**שחזר מכשיר זה
+מהגיבוי** להגדרות.
 
 **עולה בלי רשת בכלל.** מאז 1.9 כל האפליקציה בתוך ה־APK, יחד עם:
 

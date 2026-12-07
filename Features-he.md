@@ -343,6 +343,6 @@ NavAid יכול להקליט את הנתיב שבאמת טסתם מ-GPS המכש
 
 ## PWA / לא מקוון
 
-NavAid רושם service worker ו-Web App Manifest, כך שניתן להתקין אותו לטלפון או למחשב ולהשתמש בו ללא חיבור לאינטרנט. הוא מופץ גם כ-**APK מתעדכן-בעצמו לאנדרואיד** (קליפת Capacitor הטוענת את האתר החי) מ-GitHub Releases, שמוסיף הקלטת GPS במסך נעול, חבילות מפה לא-מקוונות והתחברות מקורית ל-Google Drive. ראו [לא מקוון ו-PWA](Offline-and-PWA-he).
+NavAid רושם service worker ו-Web App Manifest, כך שניתן להתקין אותו לטלפון או למחשב ולהשתמש בו ללא חיבור לאינטרנט. הוא מופץ גם כ**אפליקציית אנדרואיד ב-[Google Play](https://play.google.com/store/apps/details?id=org.supino.navaid)**, שמוסיפה הקלטת GPS במסך נעול, חבילות מפה לא-מקוונות והתחברות מקורית ל-Google Drive. ראו [לא מקוון ו-PWA](Offline-and-PWA-he).
 
 </div>

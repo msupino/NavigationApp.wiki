@@ -368,4 +368,4 @@ remains the source of truth; Drive is an opt-in mirror.
 
 ## PWA / Offline
 
-NavAid registers a service worker and a Web App Manifest, so you can install it to your phone or desktop and use it without an internet connection (the app shell + the last-loaded chart tiles are cached). It also ships as a self-updating **Android APK** (Capacitor shell loading the live site) from GitHub Releases, which adds lock-screen GPS recording, offline map packs, and native Google Drive sign-in. See [Offline and PWA](Offline-and-PWA).
+NavAid registers a service worker and a Web App Manifest, so you can install it to your phone or desktop and use it without an internet connection (the app shell + the last-loaded chart tiles are cached). It also ships as an **Android app on [Google Play](https://play.google.com/store/apps/details?id=org.supino.navaid)**, which adds lock-screen GPS recording, offline map packs, and native Google Drive sign-in. See [Offline and PWA](Offline-and-PWA).

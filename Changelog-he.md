@@ -86,7 +86,7 @@
 - **APK לאנדרואיד** (<span dir="ltr"><code>mobile/</code></span>): NavAid מופץ כעת כ-APK מתעדכן-בעצמו לאנדרואיד
   (קליפת Capacitor הטוענת את האתר החי) מ-GitHub Releases, ומוסיף הקלטת GPS במסך
   נעול (שירות חזית), חבילות מפה לא-מקוונות, והתחברות מקורית ל-Google Drive. ראו
-  [לא מקוון ו-PWA](Offline-and-PWA-he#אפליקציית-מובייל-android-apk).
+  [לא מקוון ו-PWA](Offline-and-PWA-he#אפליקציית-מובייל-android).
 
 ## עוזר AI (צ'אט עם מפתח משלכם)
 

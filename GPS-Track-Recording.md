@@ -134,7 +134,7 @@ altitude.
 
 ## On Android (the APK)
 
-Inside the [Android app](Offline-and-PWA#mobile-app-android-apk):
+Inside the [Android app](Offline-and-PWA#mobile-app-android):
 
 - recording holds a **screen wake-lock** so the phone doesn't sleep mid-track,
   and
@@ -230,7 +230,7 @@ repeats only when that course has genuinely moved.
 The **Voice alerts** speaker in the map's control column ([The map](The-Map#the-control-column-bottom-right)) reads the alerts aloud. Off by default — it talks
 in the cockpit, so it is opt-in.
 
-In the [Android app](Offline-and-PWA#mobile-app-android-apk) this uses the device's
+In the [Android app](Offline-and-PWA#mobile-app-android) this uses the device's
 own text-to-speech, which keeps working with the phone locked and the app in the
 background. In a plain browser it falls back to the browser's speech, which is
 **fine for testing but stops when the tab goes to the background** — so treat

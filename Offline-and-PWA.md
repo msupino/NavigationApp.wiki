@@ -119,14 +119,16 @@ favicon, both PWA icons (inside the maskable safe circle), the Android launcher
 square / round / adaptive foreground at five densities, and the splash screens —
 by `scripts/make-icons.mjs`, from one description, so they cannot drift apart.
 
-## Mobile app (Android APK)
+## Mobile app (Android)
 
-**Installing.** The APK is on [GitHub Releases](https://github.com/msupino/NavigationApp/releases)
-(`android-v*`). Open it and allow *Install unknown apps*; a new APK installs over the old one,
-keeping your routes — **don't uninstall first**, that erases them. With
-[Obtainium](https://github.com/ImranR98/Obtainium) you are told of every new release: add
-`https://github.com/msupino/NavigationApp`, filter release titles by `NavAid Android APK` and
-APKs by `navaid-.*\.apk` (see the README).
+**Installing.** NavAid is on [Google Play](https://play.google.com/store/apps/details?id=org.supino.navaid) — search **NavAid** in the Play Store app.
+Updates come through Google Play like any other app.
+
+**Moving from the GitHub APK.** If you installed an APK from GitHub Releases (directly or with
+Obtainium) and Android won't install the Google Play version over it, uninstall it first — that
+erases the routes and settings on the phone, so back them up before: **Saved routes → Sync with
+Google Drive** (or **Export → JSON** for each route). After installing from Google Play, sync
+again in **Saved routes**, and **Restore this device from backup** for your settings.
 
 **It starts with no network at all.** Since 1.9 the whole app is inside the APK, together with:
 

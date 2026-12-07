@@ -31,7 +31,7 @@
 - [Google Earth](Google-Earth) - KML tour with per-leg altitudes, how to fly the route
 - [GPS Track Recording](GPS-Track-Recording) - record the flown path, show live location, one-at-a-time track overlays
 - [Bilingual UI](Bilingual-UI) - Hebrew + English, RTL handling, language picker
-- [Offline and PWA](Offline-and-PWA) - install on phone, use without internet, offline map packs, Android APK
+- [Offline and PWA](Offline-and-PWA) - install on phone, use without internet, offline map packs, Android app
 - [Settings and Persistence](Settings-and-Persistence) - what's saved, where, and how to reset
 - [Keyboard and Touch](Keyboard-and-Touch) - shortcuts, drag, snap, long-press
 - [FAQ and Troubleshooting](FAQ-and-Troubleshooting)
@@ -64,7 +64,7 @@
 - **GPS track recording** — record the flown path (with lock-screen recording on Android), saved as a track overlay and exportable as GPX.
 - **Offline CVFR** — automatically maintains the CVFR chart on suitable connections, prioritizing the route; other base layers remain online-only.
 - **Google Drive sync** — optional backup of saved routes to your own private Drive app-data area.
-- **Offline-capable PWA** - installable on iOS, Android, desktop; also a self-updating Android APK.
+- **Offline-capable PWA** - installable on iOS, Android, desktop; also an Android app on Google Play.
 - **Privacy:** the public production website loads Google Analytics. Native apps, staging,
   previews and local runs are excluded. Live-data and remote-tuning requests also occur;
   see [Privacy and external data flows](Offline-and-PWA#privacy-and-external-data-flows).
