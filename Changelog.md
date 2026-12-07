@@ -2,7 +2,15 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-12-06T09:39:42Z -->
+<!-- auto-changelog: last=2026-12-07T10:44:46Z -->
+
+## 2026-12-07 — merged this period _(auto-generated)_
+
+**Features**
+- Delete leg ([#3144](https://github.com/msupino/NavigationApp/pull/3144))
+
+**Fixes**
+- empty ATC slot at the top of the map column ([#3142](https://github.com/msupino/NavigationApp/pull/3142))
 
 ## 2026-12-06 — merged this period _(auto-generated)_
 
