@@ -155,6 +155,9 @@ The **🔍 Magnifying glass** (toolbar button or the **M** key) opens a loupe �
 
 The **🧭 Templates** button in the Charts section opens a list of ready-made routes (from `data/route-templates.json`). Pick one, set a cruise speed, and **Build route** replaces the current route with the template (with a confirmation prompt if a route already exists).
 
+The window remembers your last **From / To / Via** and opens on it next time. The **⇄** button
+between **From** and **To** swaps them, and picks the same way back where a template flies it.
+
 A template carries no frequency changes of its own: its callouts are seeded from the chart's
 comm-change points exactly as for a route you draw (see [Frequency Changes](Frequency-Changes)),
 so they always match the CVFR map. A template can still skip chart points its route deliberately

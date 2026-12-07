@@ -46,6 +46,15 @@ route points**. LLBG is close enough to the LLHZ end to be included. It is nearb
 context, not an added waypoint or destination. Conditions at an aerodrome may differ from
 those along your route.
 
+## What counts as crossing an area
+
+- A leg is **inside** an area only when it goes more than **0.2 NM** past its edge. A route
+  that runs along a boundary (the coastal route beside Habonim, LLR20) is not flagged.
+  The figure is the `routeCheckAirspaceEdgeNm` tunable.
+- The **CTR of the departure or destination field** is not a finding: that is where you
+  are taking off or landing, and you will be talking to its tower. Another field's CTR on the
+  way still is.
+
 ## Cloud information
 
 The check considers METAR clouds and TAF periods overlapping the planned window. Forecast
