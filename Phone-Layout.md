@@ -63,12 +63,16 @@ green of a live fix.
 ## The edit column
 
 Top left, below the strip: **Route check** (a tick), then **Add waypoint**, **Add note**, **Undo**
-and **Clear map**, in the Edit menu's order, then **Fit** (a "[ ]" frame) and **Pilot details** (a
+and **Clear map**, in the Edit menu's order, then **Fit** (a "[ ]" frame), **Hide route** (a route, waypoints joined by legs) and **Pilot details** (a
 head-and-shoulders), as round dark-glass
 buttons like the in-flight column on the right.
 
 - **Fit** does what the **F** key does on a keyboard: it brings the selected A4 / A3 page frame
   to the screen, or the whole route when no page is selected. It is never dimmed.
+
+- **Hide route** hides everything you drew — legs, waypoints, notes and their labels — for a
+  clean look at the chart underneath, and shows it all again on a second tap. It lights up — and its icon shows the route struck through — while the route is hidden, and is
+  **dimmed when nothing is drawn** to hide.
 
 - **Pilot details**, the last button, opens [Settings → Pilot](Flight-Plan#pilot-details): your
   licence, ratings, medical and English level, with the date each is valid until. It is a settings
