@@ -189,6 +189,28 @@ time slider re-samples it without asking again.
 - Off by default (`defaultSurfaceWx`); the gist can withdraw it (`featureSurfaceWx`). It is also
   in the map's [quick layers](The-Map#quick-layers).
 
+## Airfield ceiling
+
+**Show airfield ceiling** (Weather) puts a cloud-ceiling read at every airfield, now and for the
+next 48 hours — one Open-Meteo request on switch-on, re-sampled by the time slider.
+
+- A small **dot** at each field: **green** likely OK, **amber** marginal, **red** below CVFR
+  minima, a grey **ring** where there is no data.
+- The ceiling is the lowest **BKN/OVC** base: **reported** from the METAR at the five fields that
+  publish one, **estimated** everywhere else — (T − Td) × 400 ft, the same rule as
+  [Route check](Route-Check) and the surface-weather cloud base. The estimate always says it is one.
+- The **VFR look** reads the ceiling against the CVFR rule (1,000 ft below cloud): *likely OK* at
+  or above 1,500 ft AGL, *marginal* down to 1,000 ft, *below CVFR minima* under that. Tunable
+  (`afCeilingOkFtAgl`, `afCeilingMarginFtAgl`).
+- While it is on — or on any airfield you tap — the [inspector](Inspector) adds a **Ceiling** row:
+  the figure, whether it is reported or estimated, the CVFR rule, and the VFR look. The
+  [flight plan](Flight-Plan#departure-time-eta-and-last-light) flags a route field that may be
+  below (or marginal for) CVFR minima at the time it is reached.
+- It is **weather only** — never the field's hours or a NOTAM. "Below CVFR minima" and "the field
+  is closed" are different claims; the hours/NOTAM closures stay where they are.
+- Off by default (`defaultAirfieldCeiling`); the gist can withdraw it (`featureAirfieldCeiling`).
+  It is also in the map's [quick layers](The-Map#quick-layers).
+
 ## Wind effect
 
 Toggle **Show wind effect** to draw per-leg wind arrows, the route-wide wind

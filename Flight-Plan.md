@@ -105,6 +105,7 @@ Two findings, kept apart:
 | --- | --- |
 | ⚠ red | A field is **outside its published operating hours** — the departure field at the ETD, or the destination at the arrival. Same AIP hours as the [inspector's Hours section](Inspector) (15 fields; e.g. Herzliya closes to fixed wing 14:00–16:00 and at the earlier of twilight − 10 min or 19:30). |
 | ☾ amber | The ETA is **after last light** — a night landing. A caution, not a ban: night VFR is legal for some pilots, and some fields are open after dark. |
+| ⚠ amber | A route airfield's **cloud ceiling may be below (or marginal for) CVFR minima** at the time it is reached — the departure at the ETD, the destination at the arrival. An estimate at the fields with no METAR (and it says so), reported at the five that publish one. Weather only, kept apart from the red hours finding. See [airfield ceiling](Extra-Layers#airfield-ceiling). |
 
 Times use the **planned speeds**, like the rest of the plan — the forecast wind is not
 in it (it is in the inspector and the in-flight alerts). On a phone the ETA column starts
