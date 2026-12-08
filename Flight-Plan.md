@@ -67,6 +67,9 @@ Your **home base** (any Israeli airfield) sets the default **From** in the [rout
 chooser, where it is marked with a **★**. The pilot name takes **Latin letters only** and the
 licence number **digits only** — the flight-plan message carries neither Hebrew nor a lettered licence.
 
+When you open the app with neither a name nor a licence number set, the **Pilot** button on the
+map's edit column blinks a few times to point you here.
+
 A **Pilot** button sits beside **Fuel check**. It judges the documents against the plan's
 **departure date** (today when none is set): **Pilot ✓** when all are valid, an amber **⚠ Pilot**
 when one expires within 30 days, red when one has expired by then. Open it for the list and an
