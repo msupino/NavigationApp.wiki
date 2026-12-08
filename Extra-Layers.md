@@ -202,6 +202,11 @@ next 48 hours — one Open-Meteo request on switch-on, re-sampled by the time sl
 - The **VFR look** reads the ceiling against the CVFR rule (1,000 ft below cloud): *likely OK* at
   or above 1,500 ft AGL, *marginal* down to 1,000 ft, *below CVFR minima* under that. Tunable
   (`afCeilingOkFtAgl`, `afCeilingMarginFtAgl`).
+- **Inside a control zone** the AIP is stricter: ENR 1.2 1.2 bars a VFR take-off, landing or
+  circuit at a CTR aerodrome when the **ceiling is below 1,500 ft** (or ground visibility below
+  5 km). So the fields that have a CTR read *below* under a 1,500 ft ceiling (tunable
+  `afCeilingCtrBelowFtAgl`), and the inspector shows that rule in place of the 1,000 ft one. A
+  clear sky is fine everywhere.
 - While it is on — or on any airfield you tap — the [inspector](Inspector) adds a **Ceiling** row:
   the figure, whether it is reported or estimated, the CVFR rule, and the VFR look. The
   [flight plan](Flight-Plan#departure-time-eta-and-last-light) flags a route field that may be
