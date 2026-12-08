@@ -2,7 +2,23 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-12-07T10:44:46Z -->
+<!-- auto-changelog: last=2026-12-08T12:36:32Z -->
+
+## 2026-12-08 — merged this period _(auto-generated)_
+
+- Pilot details: licence, ratings, medical and ELP dates, checked on opening, in the nav log, route check, filing and recording ([#3148](https://github.com/msupino/NavigationApp/pull/3148))
+- Route templates remember and swap; route check ignores area edges and the end fields' CTRs ([#3149](https://github.com/msupino/NavigationApp/pull/3149))
+- Airfields and reporting points shrink with the chart when zooming out ([#3151](https://github.com/msupino/NavigationApp/pull/3151))
+- Dates: every date box and day-month stamp follows the Date format setting ([#3152](https://github.com/msupino/NavigationApp/pull/3152))
+- ATC-IL radio in the apps only, with no referrer; the tune switch shows it at once ([#3153](https://github.com/msupino/NavigationApp/pull/3153))
+- Edit column: a Pilot details button under Fit ([#3157](https://github.com/msupino/NavigationApp/pull/3157))
+- Fields: one shared look for every form field ([#3159](https://github.com/msupino/NavigationApp/pull/3159))
+- ATC-IL radio: open in native WebView instead of iframe ([#3156](https://github.com/msupino/NavigationApp/pull/3156))
+- Checkbox: draw it so iOS can't oversize it ([#3162](https://github.com/msupino/NavigationApp/pull/3162))
+- Hide route toggle in the edit column ([#3165](https://github.com/msupino/NavigationApp/pull/3165))
+- Clear Dependabot tar alerts (build-only override to tar 8) ([#3167](https://github.com/msupino/NavigationApp/pull/3167))
+- Airfield cloud ceiling + VFR look ([#3169](https://github.com/msupino/NavigationApp/pull/3169))
+- Recover orphaned ceiling CTR wiki patch ([#3171](https://github.com/msupino/NavigationApp/pull/3171))
 
 ## 2026-12-07 — merged this period _(auto-generated)_
 
