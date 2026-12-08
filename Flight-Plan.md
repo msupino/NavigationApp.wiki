@@ -63,6 +63,10 @@ the date each item stays valid until — licence, rating, medical (class 1 or 2)
 (ELP). Type each date as written on the document; NavAid never works a validity out for you, and a
 blank date is never checked.
 
+Your **home base** (any Israeli airfield) sets the default **From** in the [route-template](Features#route-templates)
+chooser, where it is marked with a **★**. The pilot name takes **Latin letters only** and the
+licence number **digits only** — the flight-plan message carries neither Hebrew nor a lettered licence.
+
 A **Pilot** button sits beside **Fuel check**. It judges the documents against the plan's
 **departure date** (today when none is set): **Pilot ✓** when all are valid, an amber **⚠ Pilot**
 when one expires within 30 days, red when one has expired by then. Open it for the list and an
