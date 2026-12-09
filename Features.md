@@ -160,6 +160,8 @@ The window remembers your last **From / To / Via** and opens on it next time. If
 with it as the **From** instead, marked with a **★** in the list. The **⇄** button
 between **From** and **To** swaps them, and picks the same way back where a template flies it.
 
+Where a **From / To** pair has more than one route, **Via** names each — Herzliya to Masada, for example, goes by **Almog** (through Jerusalem and the Dead Sea) or **Beer Sheva** (down the coast, through the Negev). Where a pair has only one route, **Via** is dimmed.
+
 A template carries no frequency changes of its own: its callouts are seeded from the chart's
 comm-change points exactly as for a route you draw (see [Frequency Changes](Frequency-Changes)),
 so they always match the CVFR map. A template can still skip chart points its route deliberately
