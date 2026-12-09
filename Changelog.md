@@ -2,7 +2,28 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-12-08T12:36:32Z -->
+<!-- auto-changelog: last=2026-12-09T13:56:03Z -->
+
+## 2026-12-09 — merged this period _(auto-generated)_
+
+**Features**
+- Google Play in-app update (flexible) + bump to 1.31/code 31 ([#3184](https://github.com/msupino/NavigationApp/pull/3184))
+- Herzliya→Masada via the Negev (through BKAMA) ([#3183](https://github.com/msupino/NavigationApp/pull/3183))
+
+**Fixes**
+- no GitHub APK prompt in the Google Play install ([#3147](https://github.com/msupino/NavigationApp/pull/3147))
+
+**Docs**
+- install the Android app from Google Play ([#3146](https://github.com/msupino/NavigationApp/pull/3146))
+
+**CI**
+- manual Play upload workflow (mirror of iOS TestFlight) ([#3179](https://github.com/msupino/NavigationApp/pull/3179))
+
+**Other**
+- Pilot sheet: input limits + home base as template default ([#3174](https://github.com/msupino/NavigationApp/pull/3174))
+- bump both apps to 1.30 (code 30) ([#3177](https://github.com/msupino/NavigationApp/pull/3177))
+- enable R8 shrinking + obfuscation (Play code-optimization) ([#3180](https://github.com/msupino/NavigationApp/pull/3180))
+- enable resource shrinking (Play R8 optimization hint) ([#3182](https://github.com/msupino/NavigationApp/pull/3182))
 
 ## 2026-12-08 — merged this period _(auto-generated)_
 
