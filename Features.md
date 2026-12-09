@@ -162,6 +162,8 @@ between **From** and **To** swaps them, and picks the same way back where a temp
 
 Where a **From / To** pair has more than one route, **Via** names each — Herzliya to Masada, for example, goes by **Almog** (through Jerusalem and the Dead Sea) or **Beer Sheva** (down the coast, through the Negev). Where a pair has only one route, **Via** is dimmed.
 
+Reversing with the toolbar **⇄** does the same for a route you loaded from a template: it swaps to the published **return template** — the way back by its own CTR entries — rather than flipping the outbound points.
+
 A template carries no frequency changes of its own: its callouts are seeded from the chart's
 comm-change points exactly as for a route you draw (see [Frequency Changes](Frequency-Changes)),
 so they always match the CVFR map. A template can still skip chart points its route deliberately
