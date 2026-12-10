@@ -2,7 +2,16 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-12-09T13:56:03Z -->
+<!-- auto-changelog: last=2026-12-10T16:08:38Z -->
+
+## 2026-12-10 — merged this period _(auto-generated)_
+
+**Features**
+- open Menu section scrolls inside the sheet, not the whole sheet ([#3187](https://github.com/msupino/NavigationApp/pull/3187))
+
+**Fixes**
+- sticky section head background per theme (was white in dark mode) ([#3189](https://github.com/msupino/NavigationApp/pull/3189))
+- arm Android Back once (Layers panel back no longer also quits) ([#3191](https://github.com/msupino/NavigationApp/pull/3191))
 
 ## 2026-12-09 — merged this period _(auto-generated)_
 
