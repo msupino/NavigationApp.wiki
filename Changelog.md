@@ -2,7 +2,12 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-12-10T16:08:38Z -->
+<!-- auto-changelog: last=2026-12-11T17:21:25Z -->
+
+## 2026-12-11 — merged this period _(auto-generated)_
+
+- CVFR South: record same-edition re-upload (2026-12-10) ([#3196](https://github.com/msupino/NavigationApp/pull/3196))
+- Wear OS companion watch app (next waypoint + map) ([#3194](https://github.com/msupino/NavigationApp/pull/3194))
 
 ## 2026-12-10 — merged this period _(auto-generated)_
 
