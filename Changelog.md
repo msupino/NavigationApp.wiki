@@ -2,7 +2,11 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-12-11T17:21:25Z -->
+<!-- auto-changelog: last=2026-12-12T16:14:58Z -->
+
+## 2026-12-12 — merged this period _(auto-generated)_
+
+- Watch: Hebrew names, CVFR chart, #2926 features; Location first-tap fix ([#3198](https://github.com/msupino/NavigationApp/pull/3198))
 
 ## 2026-12-11 — merged this period _(auto-generated)_
 
