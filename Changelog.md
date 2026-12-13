@@ -2,7 +2,14 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-12-12T16:14:58Z -->
+<!-- auto-changelog: last=2026-12-13T15:13:54Z -->
+
+## 2026-12-13 — merged this period _(auto-generated)_
+
+- Watch: north-up, Satellite/OSM layers, range button, fading buttons; Play upload ([#3202](https://github.com/msupino/NavigationApp/pull/3202))
+- One Release workflow (phone, watch, iOS) with automatic versionCode ([#3204](https://github.com/msupino/NavigationApp/pull/3204))
+- Release: wear:internal track; iOS on Xcode 27 ([#3206](https://github.com/msupino/NavigationApp/pull/3206))
+- Apple Watch app, step 1: the next-waypoint card ([#3207](https://github.com/msupino/NavigationApp/pull/3207))
 
 ## 2026-12-12 — merged this period _(auto-generated)_
 
