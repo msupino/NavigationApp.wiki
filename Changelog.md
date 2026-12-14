@@ -2,7 +2,15 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-12-13T15:13:54Z -->
+<!-- auto-changelog: last=2026-12-14T16:36:18Z -->
+
+## 2026-12-14 — merged this period _(auto-generated)_
+
+- iOS release: revoke the development certificate each run creates ([#3210](https://github.com/msupino/NavigationApp/pull/3210))
+- Release: the version name follows the code (1.<code>) ([#3213](https://github.com/msupino/NavigationApp/pull/3213))
+- Apple Watch app, step 2: the map (+ restore brings back the theme) ([#3215](https://github.com/msupino/NavigationApp/pull/3215))
+- Release: commit Play uploads that Play will not send for review ([#3217](https://github.com/msupino/NavigationApp/pull/3217))
+- CVFR South: record same-edition re-upload (2026-12-13) ([#3219](https://github.com/msupino/NavigationApp/pull/3219))
 
 ## 2026-12-13 — merged this period _(auto-generated)_
 
