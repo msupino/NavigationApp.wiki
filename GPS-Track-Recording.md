@@ -152,7 +152,7 @@ Device extras, each with its own gist switch:
 | **Barometer** (`featureBarometer`) | on | Pressure, pressure altitude and vertical speed in [the GPS details](#the-gps-line). |
 | **Battery warning** (`featureBatteryWarn`) | off | In flight and not charging: a warning and a vibration at 20 % and 10 %. |
 | **Full screen in flight** (`featureFullscreenFlight`) | off | Hides the status bar while a position shows. |
-| **ADS-B receiver** (`featureGdl90`) | off | Traffic from a cockpit receiver (Stratux, SkyEcho, Sentry) over Wi-Fi, GDL90 on UDP 4000. Its targets join the [traffic layer](Features#live-traffic-app), and win over the internet feed for the same aircraft; a target unheard for 20 s is dropped. |
+| **ADS-B receiver** (`featureGdl90`) | off | Traffic from a cockpit receiver (Stratux, SkyEcho, Sentry) over Wi-Fi, GDL90 on UDP 4000. Its targets join the [traffic layer](Features#live-traffic-app), and win over the internet feed for the same aircraft; a target unheard for 20 s is dropped. The GPS details window (tap the location status line) shows the receiver's name (Stratux, Sentry, GDL 52...), whether it has a GPS fix, how many aircraft it hears and its GPS altitude; a receiver with an AHRS adds the attitude -- bank, pitch, heading -- and a small attitude indicator, as a cross-check, not an instrument to fly by. |
 | **Bluetooth GPS** (`featureBleGps`) | off | **Settings → Connect Bluetooth GPS** — see [Toolbar](Toolbar#settings). |
 
 The ADS-B receiver and Bluetooth GPS paths are tested with synthetic data, not yet with real
