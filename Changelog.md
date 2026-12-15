@@ -2,7 +2,30 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-12-14T16:36:18Z -->
+<!-- auto-changelog: last=2026-12-15T20:58:55Z -->
+
+## 2026-12-15 — merged this period _(auto-generated)_
+
+**Features**
+- reset the clock at any waypoint (on at airfields); setting to open the panel after adding a point ([#3257](https://github.com/msupino/NavigationApp/pull/3257))
+
+**Fixes**
+- tap the search mic again to stop listening ([#3252](https://github.com/msupino/NavigationApp/pull/3252))
+- send the route to the watch whether or not Location is on ([#3259](https://github.com/msupino/NavigationApp/pull/3259))
+
+**Other**
+- Android: AGP 8.13 → 9.5.3 (Play's R8 / resource-shrinking recommendation) ([#3221](https://github.com/msupino/NavigationApp/pull/3221))
+- Keep a native copy of the pilot's data (iOS can wipe web storage) ([#3240](https://github.com/msupino/NavigationApp/pull/3240))
+- Android: the live map over the lock screen in flight ([#3241](https://github.com/msupino/NavigationApp/pull/3241))
+- iPhone: in-flight Live Activity (next waypoint + route sketch on the lock screen) ([#3242](https://github.com/msupino/NavigationApp/pull/3242))
+- Orientation lock, keyboard handling, one copy for app and web ([#3243](https://github.com/msupino/NavigationApp/pull/3243))
+- Open GPX, KML and KMZ routes and tracks; Open in NavAid ([#3244](https://github.com/msupino/NavigationApp/pull/3244))
+- Unread NOTAMs on the route as the app icon's badge ([#3245](https://github.com/msupino/NavigationApp/pull/3245))
+- Speak the route into the waypoint search ([#3246](https://github.com/msupino/NavigationApp/pull/3246))
+- Watch: satellite zooms in past the charts' last level ([#3248](https://github.com/msupino/NavigationApp/pull/3248))
+- Wi-Fi ADS-B receiver and AHRS attitude in the GPS details ([#3247](https://github.com/msupino/NavigationApp/pull/3247))
+- Full screen in flight via SystemBars; drop @capacitor/status-bar (Play edge-to-edge warning) ([#3239](https://github.com/msupino/NavigationApp/pull/3239))
+- iOS: adopt UIScene life cycle (fix iOS 27 launch crash) ([#3255](https://github.com/msupino/NavigationApp/pull/3255))
 
 ## 2026-12-14 — merged this period _(auto-generated)_
 
