@@ -82,6 +82,7 @@ A leg with **no altitude** is flown level for timing, and drawn dashed on the pr
   tuning panel's **Route line** group.
 - **Leg kite** — heading / time / altitude, per leg.
 - **Cumulative kite** — running time. Its tip points at the waypoint it counts to, and its default offset clears that waypoint's circle. A leg inside the departure field's CTR draws no cumulative kite: it is flown on the field's procedure, not the route's stopwatch.
+- **The waypoint panel's buttons** are the same on every route waypoint, always in the same order: reset name, frequency change, hotspot, turning point, Direct to, start the clock, reset the clock, Delete. A button that does not apply to that point is dimmed, and hovering or long-pressing it says why — for example, the turning point on an airfield, or starting the clock at the departure. A button is removed only when the feature is switched off for everyone.
 - **Reset the clock here** — a button in a mid-route waypoint's panel. The cumulative time starts again from zero at that point, for example after a landing on the way. The legs before it keep their times. Any number of points can have one. It is **on by default at a known airfield** in the middle of the route and off everywhere else; press the button to switch it either way. The map kites, the nav log (marked ↺) and the planning form's cumulative column all restart there. The planning form shows no ETA after a reset, because the time on the ground is not planned. Cumulative fuel keeps counting from departure.
 - **Minute ticks** along the leg, from the planned speed: a tick every minute, every second one
   longer and numbered. **Display → Minute markers** sets their **Size** and colours (**To color**
@@ -120,7 +121,7 @@ flight** — and above all because that is how it is **filed**.
 - **The route proves it** when a leg flies back down a track already flown — the first such
   leg *is* the turn, and everything from there on is the return. On `A → B → A` the route
   turns at **B** and nowhere else, so there is nothing to choose: the inspector on B says
-  *"↻ Turning point — the route doubles back here"* and offers no button, and every other
+  *"↻ Turning point — the route doubles back here"*, and its **Mark as turning point** button is dimmed (lit on B), and every other
   waypoint on that route says where the turn is. **A proven turn cannot be moved or
   cleared** — clearing it would leave a route that visibly doubles back with no turn at all.
 - **You mark it** when nothing retraces. A loop repeats no leg, so the geometry has nothing
