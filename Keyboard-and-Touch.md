@@ -28,7 +28,7 @@ On a computer with a mouse, a right-click on the map opens a small menu at the p
 | Under the pointer | Menu |
 | --- | --- |
 | Open map | Add to route (*Start route here* on an empty route) · Direct to · Add note here · Point details · Distance from the aircraft |
-| Route waypoint | Insert waypoint after · Rename · then the waypoint panel's own buttons: reset name, add / delete frequency change, hotspot, turning point, Direct to, start the clock, Delete |
+| Route waypoint | Insert waypoint after · Rename · then the waypoint panel's own buttons: reset name, add / delete frequency change, hotspot, turning point, Direct to, start the clock, reset the clock, Delete |
 | Leg | Insert waypoint here (where you clicked) · then the leg's own buttons |
 | Leg kite (heading / time box) | The leg's menu, as on the leg line |
 | Chart point, airfield, VOR | Its panel's buttons: Direct to, Add to route, … |

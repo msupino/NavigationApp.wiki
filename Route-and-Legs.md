@@ -82,6 +82,7 @@ A leg with **no altitude** is flown level for timing, and drawn dashed on the pr
   tuning panel's **Route line** group.
 - **Leg kite** — heading / time / altitude, per leg.
 - **Cumulative kite** — running time. Its tip points at the waypoint it counts to, and its default offset clears that waypoint's circle. A leg inside the departure field's CTR draws no cumulative kite: it is flown on the field's procedure, not the route's stopwatch.
+- **Reset the clock here** — a button in a mid-route waypoint's panel. The cumulative time starts again from zero at that point, for example after a landing on the way. The legs before it keep their times. Any number of points can have one. It is **on by default at a known airfield** in the middle of the route and off everywhere else; press the button to switch it either way. The map kites, the nav log (marked ↺) and the planning form's cumulative column all restart there. The planning form shows no ETA after a reset, because the time on the ground is not planned. Cumulative fuel keeps counting from departure.
 - **Minute ticks** along the leg, from the planned speed: a tick every minute, every second one
   longer and numbered. **Display → Minute markers** sets their **Size** and colours (**To color**
   blue, **From color** red for the way back).
