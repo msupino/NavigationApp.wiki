@@ -72,6 +72,7 @@ human-readable map; the complete enforceable registry is
 - `navaid.showSigmet`, `navaid.showAdc` — the SIGMET map layer and the aerodrome-chart plate type.
   Synced with the other `navaid.show*` keys.
 - `navaid.notamSeen` — NOTAM ids this device has already been shown, with the time each was first seen, so the list can badge what is **new**. Marked on closing the sheet; entries older than `notamSeenDays` (90) are dropped. Device-local: it records what this pilot has read.
+- `navaid.notamAlerts` — `'1'` when **Settings → Notify me of new NOTAMs on my route** is on (installed app). Device-local: it needs this phone's permission to notify.
 - `navaid.routeLibraryFilter` — which half of the saved-route library is on screen
   (`all` / `route` / `gps`). A view choice made on this device while looking for something,
   not a setting worth carrying to another.

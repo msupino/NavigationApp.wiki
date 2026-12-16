@@ -53,6 +53,7 @@
 - <span dir="ltr"><code>navaid.showSigmet</code></span>, <span dir="ltr"><code>navaid.showAdc</code></span> — שכבת ה-SIGMET במפה וסוג התרשים "תרשים שדה". מסונכרנים עם
   שאר מפתחות <span dir="ltr"><code>navaid.show*</code></span>.
 - <span dir="ltr"><code>navaid.notamSeen</code></span> — מזהי NOTAM שכבר הוצגו במכשיר הזה, עם זמן ההצגה הראשונה, כדי שהרשימה תוכל לסמן מה **חדש**. מסומן בסגירת החלון; רשומות ישנות מ-<span dir="ltr"><code>notamSeenDays</code></span> (90 יום) נמחקות. מקומי למכשיר: מתעד מה הטייס הזה קרא.
+- <span dir="ltr"><code>navaid.notamAlerts</code></span> — <span dir="ltr"><code>'1'</code></span> כשההגדרה **הודעה על NOTAM חדש במסלול שלי** פעילה (באפליקציה המותקנת). מקומי למכשיר: דורש אישור הודעות בטלפון הזה.
 - <span dir="ltr"><code>navaid.routeLibraryFilter</code></span> — איזה חלק מספריית המסלולים מוצג (<span dir="ltr"><code>all</code></span> / <span dir="ltr"><code>route</code></span> / <span dir="ltr"><code>gps</code></span>).
   בחירת תצוגה שנעשתה במכשיר הזה תוך חיפוש, לא הגדרה ששווה להעביר למכשיר אחר.
 - <span dir="ltr"><code>navaid.selected</code></span>, <span dir="ltr"><code>navaid.fpOpen</code></span>, <span dir="ltr"><code>navaid.openChartModal</code></span> — מצב session זמני. כך גם
