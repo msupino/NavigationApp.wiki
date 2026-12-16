@@ -2,7 +2,25 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-12-15T20:58:55Z -->
+<!-- auto-changelog: last=2026-12-16T13:00:10Z -->
+
+## 2026-12-16 — merged this period _(auto-generated)_
+
+**Features**
+- green route, outlined waypoints, and the watch map's look from the gist ([#3261](https://github.com/msupino/NavigationApp/pull/3261))
+
+**Fixes**
+- panels never sit over or under the menu bar ([#3263](https://github.com/msupino/NavigationApp/pull/3263))
+- launch on iOS 15 again -- weak-link ActivityKit and SwiftUI ([#3265](https://github.com/msupino/NavigationApp/pull/3265))
+
+**Tests**
+- App Store screenshots for Ultra 3 and Series 11 ([#3267](https://github.com/msupino/NavigationApp/pull/3267))
+
+**Other**
+- NOTAM alerts for the route with the app closed (#3225) ([#3269](https://github.com/msupino/NavigationApp/pull/3269))
+- Watch: double tap the map to zoom in ([#3270](https://github.com/msupino/NavigationApp/pull/3270))
+- Android: no background location or exact alarms (from background-runner) ([#3273](https://github.com/msupino/NavigationApp/pull/3273))
+- Map: route lines stop at every waypoint disc ([#3276](https://github.com/msupino/NavigationApp/pull/3276))
 
 ## 2026-12-15 — merged this period _(auto-generated)_
 
