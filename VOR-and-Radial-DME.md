@@ -58,7 +58,7 @@ It is the **current** VOR: the chosen reference while the point is within 200 NM
 
 ## Radial/DME arrows at the waypoints
 
-With a reference VOR set, every route waypoint gets an arrow drawn the way the CAAI chart standard shows it. The arrow comes in from the station's direction and stops a little short of the waypoint's circle. Along it, from the far end:
+With a reference VOR set, every route waypoint gets an arrow drawn the way the CAAI chart standard shows it. Until you drag it, the arrow lies 230° clockwise from the direction of travel (the leg in, else the leg out; an identification point's own leg): behind you, on the left, the same side as a [frequency change](Frequency-Changes) callout. The gist's `vorFixDefaultHeadingDeg` sets that angle, and -1 lays it from the station instead. A waypoint with no VOR of its own shows, in its inspector, the station its arrow is drawn from. It stops a little short of the waypoint's circle. Along it, from the far end:
 
 - the station's ident over its frequency, with a short bar between them (`NAT` over `112.40`);
 - the radial, magnetic (`042`), on its own;
