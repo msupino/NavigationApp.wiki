@@ -74,6 +74,8 @@ Which station each waypoint uses:
 
 Drag the far end to move the arrow out of the way: the arrow under `D-` keeps its length, and the gaps between the station, the radial and the arrow grow evenly. The waypoint inspector's **Radial/DME arrow on the map** switch turns one waypoint's arrow off (saved with the route; dimmed while the Chart switch has them all off). Where you put it is saved with the route and moves with the waypoint. **Display → VOR text size** sets the size of the labels. A DME-only station shows the distance without a radial, and a waypoint on the station itself (closer than 0.5 NM) gets no arrow.
 
+An **identification point** (the oval on a leg) gets the same arrow, from its spot on the leg, stopping short of the oval. Its inspector has **VOR 1** and **VOR 2** like a waypoint's: VOR 1 picks the point's own station for the arrow (otherwise its leg's station, then VOR 1), and the same **Radial/DME arrow on the map** switch turns its arrow off. All of it is saved with the route.
+
 To turn the arrows off: **Chart → Radial/DME at waypoints** (on by default, synced with your other settings). Gist: `featureVorFixLines`, with the sizes under `vorFixLineLenPx`, `vorFixFontPx`, `vorFixLineWidthPx`, `vorFixArrowPx` and `vorFixTipGapPx` (the gap between the arrowhead and the circle, 6 px).
 
 ## Inspector Rows
