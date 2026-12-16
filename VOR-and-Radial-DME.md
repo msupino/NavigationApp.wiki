@@ -60,11 +60,11 @@ It is the **current** VOR: the chosen reference while the point is within 200 NM
 
 With a reference VOR set, every route waypoint gets an arrow drawn the way the CAAI chart standard shows it. The arrow comes in from the station's direction and stops a little short of the waypoint's circle. Along it, from the far end:
 
-- the station's ident over its frequency (`NAT` over `112.40`);
-- the radial, magnetic (`042`);
-- `D-` and the distance in NM, rounded (`D-12`).
+- the station's ident over its frequency, with a short bar between them (`NAT` over `112.40`);
+- the radial, magnetic (`042`), on its own;
+- the arrow itself, with `D-` and the distance in NM, rounded (`D-12`), written above it.
 
-All three sit together in a break at the middle of the line, the radial at its centre. The break is the same width on every arrow, sized for the longest labels there can be, and stays in the middle however long the arrow is drawn.
+Nothing is drawn past the station. The station and radial columns are the same width on every arrow, so the arrows line up.
 
 Which station each waypoint uses:
 
@@ -72,7 +72,7 @@ Which station each waypoint uses:
 - Otherwise, a per-leg VOR on the leg arriving at it or leaving it.
 - Otherwise, **VOR 1**.
 
-Drag the far end to move the arrow out of the way; the labels stay in the middle. The waypoint inspector's **Radial/DME arrow on the map** switch turns one waypoint's arrow off (saved with the route; dimmed while the Chart switch has them all off). Where you put it is saved with the route and moves with the waypoint. **Display → VOR text size** sets the size of the labels. A DME-only station shows the distance without a radial, and a waypoint on the station itself (closer than 0.5 NM) gets no arrow.
+Drag the far end to move the arrow out of the way: the arrow under `D-` keeps its length, and the gaps between the station, the radial and the arrow grow evenly. The waypoint inspector's **Radial/DME arrow on the map** switch turns one waypoint's arrow off (saved with the route; dimmed while the Chart switch has them all off). Where you put it is saved with the route and moves with the waypoint. **Display → VOR text size** sets the size of the labels. A DME-only station shows the distance without a radial, and a waypoint on the station itself (closer than 0.5 NM) gets no arrow.
 
 To turn the arrows off: **Chart → Radial/DME at waypoints** (on by default, synced with your other settings). Gist: `featureVorFixLines`, with the sizes under `vorFixLineLenPx`, `vorFixFontPx`, `vorFixLineWidthPx`, `vorFixArrowPx` and `vorFixTipGapPx` (the gap between the arrowhead and the circle, 6 px).
 
