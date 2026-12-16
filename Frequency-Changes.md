@@ -19,7 +19,7 @@ Use **Map → Show/Add Freq Changes**.
 
 When a route waypoint is snapped to, or within about 18 px of, a known comm-change point, NavAid creates a large black lightning-style callout:
 
-- The pointed end sits outside the waypoint circle so the waypoint remains selectable independently.
+- The end at the waypoint is a filled, pointed arrowhead (`commChangeArrowHeadLenPx`, `commChangeArrowHeadWidthPx`). It stops a little short of the waypoint circle (`commChangeArrowStartGapPx`, set in the gist), so the waypoint remains selectable independently.
 - The far tail can be dragged around the waypoint to rotate the callout and move it nearer or farther.
 - The call sign is drawn above the line and the frequency below it, aligned to the callout rotation.
 - Deleting the route waypoint deletes its linked frequency callout.

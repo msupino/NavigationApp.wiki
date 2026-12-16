@@ -62,7 +62,7 @@ With a reference VOR set, every route waypoint gets an arrow drawn the way the C
 
 - the station's ident over its frequency, with a short bar between them (`NAT` over `112.40`);
 - the radial, magnetic (`042`), on its own;
-- the arrow itself, with `D-` and the distance in NM, rounded (`D-12`), written above it.
+- the arrow itself, with `D-` and the distance in NM to one decimal, the same as the inspector's readout (`D-12.0`; `D-3.4` for R-254° / 3.4 NM), written above it.
 
 Nothing is drawn past the station. The station and radial columns are the same width on every arrow, so the arrows line up.
 

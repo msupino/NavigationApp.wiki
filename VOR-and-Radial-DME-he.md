@@ -68,7 +68,7 @@ ROP R-118° / 46.2 NM  ⚠
 
 - שם התחנה מעל התדר שלה, עם קו קצר ביניהם (<span dir="ltr"><code>NAT</code></span> מעל <span dir="ltr"><code>112.40</code></span>);
 - הרדיאל, מגנטי (<span dir="ltr"><code>042</code></span>), לבדו;
-- החץ עצמו, ומעליו <span dir="ltr"><code>D-</code></span> והמרחק במייל ימי, מעוגל (<span dir="ltr"><code>D-12</code></span>).
+- החץ עצמו, ומעליו <span dir="ltr"><code>D-</code></span> והמרחק במייל ימי בספרה אחת אחרי הנקודה, כמו בקריאה באינספקטור (<span dir="ltr"><code>D-12.0</code></span>; <span dir="ltr"><code>D-3.4</code></span> עבור <span dir="ltr">R-254° / 3.4 NM</span>).
 
 אחרי התחנה לא מצויר דבר. עמודות התחנה והרדיאל באותו רוחב בכל החצים, כך שהחצים מיושרים.
 
