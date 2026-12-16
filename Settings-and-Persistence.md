@@ -11,6 +11,13 @@ every key literal must be in the Drive settings allowlist or have a documented
 device-local reason. See [LocalStorage Schema](LocalStorage-Schema) for the
 families and sync protocol.
 
+**A second copy in the app.** iOS may clear a web view's storage when the phone is short of space,
+and every route, the library, the aircraft and the settings live there. The installed app (iPhone and
+Android) therefore keeps a copy of every `navaid.*` key in the phone's own app preferences, saved
+every 15 s after a change and on going to the background. If NavAid starts with its storage wiped,
+it writes the copy back and reloads once. Storage that is intact is never overwritten, and **Clear local
+store** forgets the copy too, so a deliberate wipe stays wiped. The browser version has no such copy.
+
 ## Google Drive
 
 Drive is opt-in: nothing goes to Drive until you press **Sync with Google Drive** in

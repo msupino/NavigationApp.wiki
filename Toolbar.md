@@ -142,6 +142,7 @@ The NOTAM, SIGMET and AIRMET lists move by their title bar and open again where 
 | **Open the panel after adding a point** | Off by default: adding a waypoint (a tap in add mode, a point inserted on a leg, or **Add to route**) leaves the panel closed and the chart clear; the new point is selected, so a tap on it opens its panel. Switch it on to have the panel open straight away. Remembered on this device only. |
 | **Show the tour** | Plays the map tour again, then the in-flight tour (with Location off, its buttons are shown for the tour). |
 | **Screen brightness** | *(Android app)* A slider for the cockpit at night, below the phone's own minimum if needed (a dark veil does the rest; in a browser the veil is all there is). **Brightness: back to the phone's setting** hands it back. Device-local (`navaid.brightness`). Gist: `featureBrightness`. |
+| **Screen orientation** | *(App)* **Auto**, **Portrait** or **Landscape**: keeps the screen from turning in turbulence. Kept on this device (`navaid.orientationLock`) and applied at start. Dimmed in a browser, which cannot lock the screen. Gist: `featureOrientationLock`. |
 | **Connect Bluetooth GPS** | *(Android app, off by default — `featureBleGps`)* An external GPS over Bluetooth LE (NMEA $..RMC/$..GGA). While it delivers, the phone's own fixes step aside and the GPS line shows **BT**. Dimmed, with its reason, outside the app. |
 | **App version** | The installed version, and in the APK what an update is waiting for — see [Offline and PWA](Offline-and-PWA#mobile-app-android). |
 

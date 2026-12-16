@@ -152,6 +152,9 @@ Device extras, each with its own gist switch:
 | **Barometer** (`featureBarometer`) | on | Pressure, pressure altitude and vertical speed in [the GPS details](#the-gps-line). |
 | **Battery warning** (`featureBatteryWarn`) | off | In flight and not charging: a warning and a vibration at 20 % and 10 %. |
 | **Full screen in flight** (`featureFullscreenFlight`) | off | Hides the status bar while a position shows. |
+| **Live map over the lock screen** (`featureLockScreenMap`) | on | *(Android app)* While a position shows, waking the phone shows the moving chart without unlocking it. Leaving NavAid still asks for the unlock. |
+| **Live Activity** (`featureLiveActivity`) | on | *(iPhone app)* While a position shows, the lock screen and the Dynamic Island show the next waypoint (n of m), its distance, bearing and time to go, the destination with its distance and ETA, GS, altitude and track, and a small north-up sketch of the route with the leg ahead highlighted. Ends when the position goes. |
+| **App icon badge** (`featureNotamBadge`) | on | *(App)* The app icon counts the NOTAMs in force now on the route (crossing it, or at its first or last field) that the NOTAM list has not shown you yet. Reading the list clears them. No route, no badge; on an iPhone without notifications allowed, no badge either (NavAid never asks for it). |
 | **ADS-B receiver** (`featureGdl90`) | off | Traffic from a cockpit receiver (Stratux, SkyEcho, Sentry) over Wi-Fi, GDL90 on UDP 4000. Its targets join the [traffic layer](Features#live-traffic-app), and win over the internet feed for the same aircraft; a target unheard for 20 s is dropped. The GPS details window (tap the location status line) shows the receiver's name (Stratux, Sentry, GDL 52...), whether it has a GPS fix, how many aircraft it hears and its GPS altitude; a receiver with an AHRS adds the attitude -- bank, pitch, heading -- and a small attitude indicator, as a cross-check, not an instrument to fly by. |
 | **Bluetooth GPS** (`featureBleGps`) | off | **Settings → Connect Bluetooth GPS** — see [Toolbar](Toolbar#settings). |
 
@@ -169,7 +172,7 @@ While a track is recording, or **Location** is on, or a simulator is
 connected, NavAid watches your position against the plan and raises alerts. They
 arrive as ordinary device notifications, so anything already mirroring your phone shows them —
 a paired smartwatch or fitness band (for example Garmin's Smart Notifications, or an Apple Watch),
-a car head unit, or the phone's own lock screen. There is no NavAid watch app, and none is needed.
+a car head unit, or the phone's own lock screen. NavAid also has its own watch app, with the next waypoint and a moving map: see [Watch App](Watch-App).
 
 **On the screen too.** While the app is in view, each alert also shows its text in a bubble at the
 bottom — *Next leg: BAZRA 095° 2500 ft* — and in the Android app the phone vibrates

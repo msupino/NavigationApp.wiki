@@ -10,7 +10,7 @@
 
 **Deleting** — **D**, or the Delete button in the inspector. The legs re-sync.
 
-**Drawing** — a pale-yellow disc (`waypointFillColor`), amber when selected (`selectedColor`), with the name alongside if **Show waypoint names** is on.
+**Drawing** — a pale-yellow disc (`waypointFillColor`), amber when selected (`selectedColor`), with the name alongside if **Show waypoint names** is on. Route lines (the leg, its drift cone, minute marks and the way back) stop at the disc's edge, so nothing is drawn inside it (`featureWaypointDiscClear`).
 
 ### Hotspots
 
@@ -74,7 +74,7 @@ by rule.
 
 ### Identification points
 
-A special note anchored to a **leg** rather than to the map: **＋ Add identification point** in the leg inspector drops an oval that shows the time from the leg's start, and it moves with the leg. Because it is anchored, replacing the whole route drops these (their leg no longer exists) while your free-standing notes survive.
+A special note anchored to a **leg** rather than to the map: **＋ Add identification point** in the leg inspector drops an oval across the leg, and it moves with the leg. The time from the leg's start is written, underlined, to the right of the oval, as on the CAAI chart; the oval itself stays empty unless you give it a label. When the leg's arrow would sit on that time, the arrow steps out along the leg to clear it. Like a waypoint, the point can carry the radial/DME arrow from VOR 1 and VOR 2 (see [VOR and Radial/DME](VOR-and-Radial-DME)). Because it is anchored, replacing the whole route drops these (their leg no longer exists) while your free-standing notes survive.
 
 ### Frequency-change callouts
 

@@ -11,6 +11,8 @@ A route is **waypoints** plus the **legs** between them. There is always exactly
 - **First click on an empty map** starts the route and arms add-mode, but only while the "click a point on the map to start a route" hint is up. Once you have learned the app, a plain click inspects instead of dropping a point.
 - **Add mode** (Edit menu, or **A**) keeps adding on each click. The mode chip shows what is happening and stops it.
 - **Search** — type space-separated codes (`LLHZ BAZRA DEROR`) and press Enter to build a whole route at once.
+- **Speak it** — the mic beside the search box listens (in the page's language) and writes what it heard into the box: the phonetic alphabet becomes codes (`lima lima hotel zulu` → `LLHZ`), names go upper case (`bazra` → `BAZRA`), numbers become figures (`one two two decimal eight` → `122.8`, Hebrew numbers too). Nothing is applied unseen: check it, then press Enter. Tap the mic again to stop listening. Where the device has no speech input the mic is dimmed, with the reason. Gist: `featureSpeechInput`.
+- In the app, the field being typed in scrolls above the keyboard, and a tap on the map closes the keyboard (`featureKeyboardScroll`).
   Codes come from the waypoints in use: the base chart's, or the set chosen in **Nav waypoints from**. A code that
   belongs to another chart (an ATS point while the CVFR waypoints are in use) is named with its chart instead of
   "Unknown waypoint", and searching it alone offers a row that switches **Nav waypoints from** to that chart.
