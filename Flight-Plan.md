@@ -67,8 +67,11 @@ Your **home base** (any Israeli airfield) sets the default **From** in the [rout
 chooser, where it is marked with a **★**. The pilot name takes **Latin letters only** and the
 licence number **digits only** — the flight-plan message carries neither Hebrew nor a lettered licence.
 
-When you open the app with neither a name nor a licence number set, the **Pilot** button on the
-map's edit column blinks a few times to point you here.
+When you open the app without a name or without a licence number, the **Pilot** button on the
+map's edit column blinks a few times, and a blue callout beside it, **Add your pilot details**,
+points at it with an arrow. On a first launch both wait until the tour is closed. Tap the callout
+to open this window. It goes away on any other tap or after 5 seconds (gist: `pilotNudgeMs`, 0
+turns it off).
 
 A **Pilot** button sits beside **Fuel check**. It judges the documents against the plan's
 **departure date** (today when none is set): **Pilot ✓** when all are valid, an amber **⚠ Pilot**
