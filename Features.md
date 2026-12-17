@@ -38,7 +38,7 @@ Below the sections you'll see live totals — **Waypoints**, **Legs**, **Distanc
 - **Fit** — frame the entire route in the visible area.
 - **Clear map** — remove all waypoints and notes (with a confirmation prompt), and the reference VORs (VOR 1 and VOR 2) chosen for that route.
 - **↶ Undo** (**Ctrl-Z**) — step back the last edit, move, or delete.
-- **↺ Reset all marker positions** — return every leg's info-marker offset (heading / altitude / time kite) to its default spot.
+- **↻ Reset all marker positions** — return every dragged marker to its default spot: each leg's info marker (heading / altitude / time kite), each frequency-change callout, and each radial/DME arrow, on waypoints and identification points alike.
 - **↺ Reset all waypoint names** — set each name to its nearest reference point, or clear it when off-grid.
 - **🔍 Magnifier** (**M**) — see [Magnifier](#magnifier) below.
 - **Go to coordinates** — click the bottom-right coordinate readout and type or paste a coordinate (e.g. `32°00'17"N 34°43'38"E`, or plain decimals) to recentre the map there.

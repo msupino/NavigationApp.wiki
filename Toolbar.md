@@ -59,7 +59,7 @@ compact — icon, dot and count, with words from 1440 px wide.
 | **Auto-route through waypoints** | Off by default. Adding a point fills in the published reporting points between it and the previous one (CVFR); closed routes are avoided. |
 | **Snap to nearest point** (Force snap) | Every click snaps to the nearest airfield or nav-waypoint regardless of distance (otherwise an 18 px radius). |
 | **⌖ Fit to screen** (F) | Zooms the map so all waypoints are visible (capped so two close waypoints don't snap to a tight view). |
-| **↺ Reset all marker positions** | Returns every leg's info-marker offset (heading / altitude / time kite) to its default spot. |
+| **↻ Reset all marker positions** | Returns every dragged marker to its default spot: each leg's info marker (heading / altitude / time kite), each frequency-change callout, and each radial/DME arrow, on waypoints and identification points alike. |
 | **↺ Reset all waypoint names** | Sets each name to its nearest reference point, or clears it when off-grid. |
 | **🗑 Clear local store** (danger) | Wipes all NavAid data on this device — saved routes, the current route, and settings — after confirmation, then reloads clean. |
 
