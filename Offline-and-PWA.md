@@ -208,7 +208,8 @@ public files served from the stable root `docs/byop/` Pages URL space.
 ## The App Store build carries the app inside it
 
 The remote development shell loads the live site. The Android APK (above) and the iOS App Store
-build bundle the app locally and fetch data and verified web updates over the network.
+build bundle the app locally and fetch data over the network. The Android app also fetches
+verified web updates; the iOS app does not (below).
 
 Two consequences worth knowing:
 
@@ -216,14 +217,18 @@ Two consequences worth knowing:
   own origin, so the downloaded CVFR tiles live in the app's container through the Filesystem
   plugin, and the map and the magnifier read them from there. Same chart, same download, no
   service worker involved.
-- **Web updates.** The bundled app checks for a newer web bundle, verifies
-  it, and arms it for the **next cold start** — never mid-flight, never on a metered
+- **Web updates (Android only).** The bundled Android app checks for a newer web bundle,
+  verifies it, and arms it for the **next cold start** — never mid-flight, never on a metered
   connection. A bundle that does not come up is rolled back to the one that did, ultimately to
-  the bundle Apple reviewed. Native changes — plugins, permissions, an SDK bump — still need a
-  release.
+  the bundle the app shipped with. Native changes — plugins, permissions, an SDK bump — still
+  need a release.
+- **The iOS app has no web updater.** Apple does not allow an App Store app to download code
+  (App Review guideline 2.5.2), so the iPhone and iPad app runs exactly the code Apple reviewed,
+  and every change reaches it through an App Store release. It still downloads data: charts,
+  weather, NOTAMs and the gist's settings.
 
 `featureOtaUpdates` (default `true`) is the gist switch for that check: turn it off and the
-embedded build stays on the bundle it shipped with until the next release. For maintainers:
+Android app stays on the bundle it shipped with until the next release. For maintainers:
 `docs/app/ota.js` holds the client, `mobile/scripts/build-ota.mjs` packs a bundle,
 `mobile/scripts/bundle-web.mjs` builds the embedded web root, and `tests/ota-updates.spec.js`
 and `tests/ota-bundle.spec.js` cover both ends. The one storage key involved is
