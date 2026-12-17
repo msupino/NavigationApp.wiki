@@ -2,7 +2,17 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-12-16T13:00:10Z -->
+<!-- auto-changelog: last=2026-12-17T07:55:03Z -->
+
+## 2026-12-17 — merged this period _(auto-generated)_
+
+- Map: radial/DME arrow at each waypoint (CAAI) ([#3279](https://github.com/msupino/NavigationApp/pull/3279))
+- Map: identification-point time beside the oval ([#3277](https://github.com/msupino/NavigationApp/pull/3277))
+- Radial/DME arrow drawn to the CAAI standard ([#3281](https://github.com/msupino/NavigationApp/pull/3281))
+- Identification points: radial/DME arrow and VOR 1/VOR 2, like a waypoint ([#3283](https://github.com/msupino/NavigationApp/pull/3283))
+- Frequency-change arrowhead (gap from the gist); radial/DME D- to one decimal ([#3285](https://github.com/msupino/NavigationApp/pull/3285))
+- Reset all marker positions: radial/DME arrows too ([#3287](https://github.com/msupino/NavigationApp/pull/3287))
+- Tap on a radial/DME arrow selects its waypoint ([#3289](https://github.com/msupino/NavigationApp/pull/3289))
 
 ## 2026-12-16 — merged this period _(auto-generated)_
 
