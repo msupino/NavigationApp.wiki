@@ -39,6 +39,11 @@ ringed. Top: track and leg timer. Bottom: the next waypoint (tap it for the card
   VoiceOver on, and the recenter button (after you drag the map) never fades.
 - **Apple Watch's own GPS**: while the phone sends no position, the watch's GPS centres the map
   (only while the app is on screen; it asks for permission the first time).
+- **Magnetic or true**: the track on the map and the bearing on the card say which they are
+  (`083°M` / `088°T`), magnetic by default as on the phone. **Tap** the track, or the distance and
+  bearing on the card, to switch; the watch remembers the choice for both. With the watch's own
+  GPS the track is made magnetic with the phone's last variation (Pixel Watch: its own magnetic
+  model if the phone has never sent one); until there is one, it shows true.
 
 ## The look, from the gist
 
