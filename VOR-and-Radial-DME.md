@@ -78,6 +78,8 @@ An **identification point** (the oval on a leg) gets the same arrow, from its sp
 
 To turn the arrows off: **Chart → Radial/DME at waypoints** (on by default, synced with your other settings). Gist: `featureVorFixLines`, with the sizes under `vorFixLineLenPx`, `vorFixFontPx`, `vorFixLineWidthPx`, `vorFixArrowPx` and `vorFixTipGapPx` (the gap between the arrowhead and the circle, 6 px).
 
+**Colour:** **Display → Radial/DME arrow color** colours the arrows and their labels (the route's ink by default; ↻ puts it back; synced). It is dimmed while the arrows are off. The printed chart (**Print**) draws the arrows too, in that colour, or black with **Optimized for a black-and-white printer** ticked.
+
 ## Inspector Rows
 
 Selecting a route waypoint, navigation waypoint or airfield shows a radial/DME row when a reference VOR is active:
