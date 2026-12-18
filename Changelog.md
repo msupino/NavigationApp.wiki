@@ -2,7 +2,17 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-12-17T07:55:03Z -->
+<!-- auto-changelog: last=2026-12-18T07:31:02Z -->
+
+## 2026-12-18 — merged this period _(auto-generated)_
+
+- Panel buttons three across on desktop, like the phone ([#3291](https://github.com/msupino/NavigationApp/pull/3291))
+- iOS: no over-the-air updater in the App Store build (App Review 2.5.2) ([#3293](https://github.com/msupino/NavigationApp/pull/3293))
+- iOS: add the "Always" location purpose string (ITMS-90683) ([#3295](https://github.com/msupino/NavigationApp/pull/3295))
+- Pilot: an arrow points at the Pilot button on app open; medical classes named ([#3297](https://github.com/msupino/NavigationApp/pull/3297))
+- Display: identification points get their own opacity and colour ([#3299](https://github.com/msupino/NavigationApp/pull/3299))
+- Phone: a vertical swipe on a slider scrolls, never moves it ([#3301](https://github.com/msupino/NavigationApp/pull/3301))
+- Android: the release build crashed at every start (Play Wear rejection) ([#3303](https://github.com/msupino/NavigationApp/pull/3303))
 
 ## 2026-12-17 — merged this period _(auto-generated)_
 
