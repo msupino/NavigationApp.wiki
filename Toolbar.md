@@ -106,7 +106,7 @@ compact — icon, dot and count, with words from 1440 px wide.
 
 | Control | What it does |
 |---|---|
-| **🧭 Templates** | Opens the route-templates picker: choose a ready-made route, set a cruise speed, **Build route** (replaces the current route after confirmation). |
+| **🧭 Templates** | Opens the route-templates picker: choose a ready-made route, set a cruise speed (it starts at your **Default speed (kt)** from Settings), **Build route** (replaces the current route after confirmation). |
 | **📋 NOTAM list** | Full active-NOTAM text list (decoded, with a Raw toggle). Appears once NOTAM data loads. |
 | **⚠ AIRMET** | List of active IMS AIRMETs for the Tel Aviv FIR, built the same way. Dimmed, saying why when tapped, while none is active; tapping an AIRMET area on the map opens it. See [Extra layers](Extra-Layers#airmet). |
 | **⚠ SIGMET** | List of active international SIGMETs for this FIR and its neighbours (NOAA). Built like the NOTAM list: a **Raw / Decoded** switch, an **Updated** line and one card per warning. Dimmed, saying why when tapped, while none is active. See [Extra layers](Extra-Layers#sigmet). |

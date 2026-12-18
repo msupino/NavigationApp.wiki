@@ -153,7 +153,7 @@ The **🔍 Magnifying glass** (toolbar button or the **M** key) opens a loupe �
 
 ## Route templates
 
-The **🧭 Templates** button in the Charts section opens a list of ready-made routes (from `data/route-templates.json`). Pick one, set a cruise speed, and **Build route** replaces the current route with the template (with a confirmation prompt if a route already exists).
+The **🧭 Templates** button in the Charts section opens a list of ready-made routes (from `data/route-templates.json`). Pick one, set a cruise speed (it starts at your **Default speed (kt)** from Settings), and **Build route** replaces the current route with the template (with a confirmation prompt if a route already exists).
 
 The window remembers your last **From / To / Via** and opens on it next time. If you have set a
 **home base** (Settings → Route → Pilot details) and a template starts there, the chooser opens
