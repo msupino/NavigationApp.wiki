@@ -63,7 +63,7 @@ Notes are free-standing map objects — text you place anywhere, independent of 
 
 **Opacity and frame** — each note has its own, in its inspector:
 - **Opacity** — the note's fill. Until you move it, it follows **Leg arrow opacity** in the Display menu, as every note did before; **↻** returns it to that.
-- **Frame** — the outline around the note, on by default. Switch it off for a label that should read as text on its fill. While the note is selected it still shows the selection outline, so you can see what is picked.
+- **Frame** — the outline around the note, on by default. Switch it off for a label that should read as text on its fill. The change shows at once, panel open or not. A frameless note that is selected gets a dashed ring in the selection colour around it instead, so two notes with the same text can still be told apart.
 
 Both are saved with the route. A black-and-white print fills every note solid, as before. Identification points keep their opacity and colour from the Display menu (**Identification point opacity** and **Identification point color**), and their oval always has its frame.
 
