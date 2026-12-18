@@ -129,15 +129,21 @@ SIGMET בינלאומיים (מערבולות, קרח, גל הרים, אפר ג�
 
 ### אילו NOTAM מוצגים בכל מפה
 
-הפיד הוא כלל-FIR (מקור <span dir="ltr"><code>LLLL</code></span> אחד, כ-120 הודעות) ואין בו שדה לפי מפה, אבל שני דברים
-כן תלויי-מפה:
+הפיד הוא כלל-FIR (מקור <span dir="ltr"><code>LLLL</code></span> אחד, כ-120 הודעות) ואין בו שדה לפי מפה, ולכן המפה של כל הודעה נקבעת מהטקסט שלה.
+המפה, רשימת ה-NOTAM וחלונית הקטע משתמשות באותו כלל:
 
-- **NOTAM של רחיפה קלה מוצגים במפת "גובה נמוך" בלבד.** הודעה שהטקסט שלה מזכיר בועת
-  ultralight (למשל <span dir="ltr"><code>ULTRALIGHT BUBBLE CLSD HAHULA (BHULA)</code></span>), מצנח ממונע, מיקרולייט או
-  רחפן — שייכת למפה הזו ומיותרת בתכנון CVFR. כל השאר מוצג בכל המפות.
-- **NOTAM של מסוקים לא מופרדים בכוונה.** רוב אזכורי <span dir="ltr"><code>HEL</code></span> בפיד הם סגירות כלליות שרק
-  מזכירות מסוקים ("AD CLSD TO ALL FLT INCLUDING HEL"), כך שסינון לפיהם היה מסתיר
-  הודעות כלל-FIR ממפת CVFR — גרוע יותר מהצגת סגירת נתיב מסוקים בכל המפות.
+- **סגירת נתיב שייכת למפות שהנתיבים שלהן נזכרים בה.** <span dir="ltr"><code>CVFR RTE CLSD</code></span> ← **CVFR**;
+  <span dir="ltr"><code>HEL RTE CLSD</code></span> ← **מסוקים**; <span dir="ltr"><code>CVFR AND HEL RTE CLSD</code></span> ← שתיהן. אותן שתי נקודות
+  יכולות להיות נתיב CVFR ונתיב מסוקים, וסגירת אחד לא סוגרת את השני.
+- **NOTAM של רחיפה קלה מוצגים במפת "גובה נמוך"**: בועה או נתיב ultralight (למשל
+  <span dir="ltr"><code>ULTRALIGHT BUBBLE CLSD HAHULA (BHULA)</code></span>, וגם הכתיב של הפיד עצמו
+  <span dir="ltr"><code>ULRALIGHT RTE CLSD</code></span>), מצנח ממונע, מיקרולייט או רחפן.
+- **נתיבי אוויר ונהלי מכשירים מוצגים במפת "נתיבי ATS"**: <span dir="ltr"><code>ATS RTE</code></span>, <span dir="ltr"><code>AWY</code></span>,
+  SID/STAR, ‏ILS/LOC/GP, גישות מכשירים או RNP.
+- **כל השאר מוצג בכל המפות**: אזורים, שדות תעופה, תדרים, תקלות במכשירי ניווט (גם טייסי VFR טסים
+  ברדיאלים), וסגירה **לכל הטיסות** גם כשהיא מזכירה חריגה של בועת ultralight
+  (<span dir="ltr">"CLSD TO ALL DOM FLT, EXC: ULTRALIGHT BUBBLE BZVUE"</span>). אזכור <span dir="ltr"><code>HEL</code></span> לבדו
+  אינו סימן: <span dir="ltr">"AD CLSD TO ALL FLT, OPS OF HEL AVBL"</span> נשאר בכל המפות.
 
 **הצג NOTAM נזכר לכל מפה בנפרד** (<span dir="ltr"><code>navaid.showNotam.&lt;cvfr|lsa|heli&gt;</code></span>): אפשר להשאיר את
 ההודעות דלוקות ב-CVFR ולטוס עם מפת גובה נמוך או מסוקים בלעדיהן. מפה שלא נגעת בה

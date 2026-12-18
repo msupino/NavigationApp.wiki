@@ -156,10 +156,12 @@ Toggle **Show NOTAMs** to overlay active NOTAMs for the Israel FIR (LLLL).
 
 ### Which NOTAMs each chart shows
 
-The feed is FIR-wide (one `LLLL` source, ~120 NOTAMs) with no per-chart field, but two things are now chart-aware:
+The feed is FIR-wide (one `LLLL` source, ~120 NOTAMs) with no per-chart field, so the chart a NOTAM belongs to is read from its text. The map, the NOTAM list and a leg's panel all use the same rule:
 
-- **Ultralight NOTAMs go to the Low Alt chart.** NOTAMs whose text names an ultralight bubble (`ULTRALIGHT BUBBLE CLSD HAHULA (BHULA)`, powered paragliding, microlight, hang gliding) are shown on **Low Alt** only — they are that chart's business and clutter a CVFR plan. Everything else appears on every chart.
-- **Helicopter NOTAMs are deliberately *not* separated.** Most `HEL` mentions in this feed are general closures that merely name it ("AD CLSD TO ALL FLT INCLUDING HEL"), so filtering on them would hide FIR-wide NOTAMs from CVFR — worse than showing a heli route closure everywhere.
+- **A route closure goes to the charts whose routes it names.** `CVFR RTE CLSD` → **CVFR**; `HEL RTE CLSD` → **Helicopters**; `CVFR AND HEL RTE CLSD` → both. The same two points can be a CVFR and a helicopter route, and closing one does not close the other.
+- **Ultralight NOTAMs go to the Low Alt chart**: an ultralight bubble or route (`ULTRALIGHT BUBBLE CLSD HAHULA (BHULA)`, and the feed's own spelling `ULRALIGHT RTE CLSD`), powered paragliding, microlight, hang gliding.
+- **Airways and instrument procedures go to the ATS chart**: `ATS RTE`, `AWY`, SID/STAR, ILS/LOC/GP, instrument or RNP approaches.
+- **Everything else is on every chart**: areas, aerodromes, frequencies, navaid outages (VFR pilots fly radials too), and a closure **to all flights** even when it names an ultralight exception ("CLSD TO ALL DOM FLT, EXC: ULTRALIGHT BUBBLE BZVUE"). A bare `HEL` is not a signal: "AD CLSD TO ALL FLT, OPS OF HEL AVBL" stays everywhere.
 
 **Show NOTAMs is remembered per chart** (`navaid.showNotam.<cvfr|lsa|heli>`): CVFR cross-country can keep the airspace NOTAMs up while an LSA or helicopter chart is flown without them. A chart you have never set **inherits** whatever you chose last, so nothing disappears the first time you switch; the charts diverge only once you actually toggle one. On Satellite / OSM / Navigation the choice follows whatever **Nav waypoints from** is showing.
 
