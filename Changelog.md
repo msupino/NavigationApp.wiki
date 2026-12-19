@@ -2,7 +2,20 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-12-18T07:31:02Z -->
+<!-- auto-changelog: last=2026-12-19T07:13:04Z -->
+
+## 2026-12-19 — merged this period _(auto-generated)_
+
+**Docs**
+- how to give an AI agent GitHub access to open pull requests ([#3313](https://github.com/msupino/NavigationApp/pull/3313))
+
+**Other**
+- Notes: own Opacity and Frame; Hebrew says שקיפות; docs brought up to date ([#3305](https://github.com/msupino/NavigationApp/pull/3305))
+- Notes: Frame switch shows at once, selected frameless note gets a dashed ring; app text no longer selectable ([#3308](https://github.com/msupino/NavigationApp/pull/3308))
+- NOTAMs: each chart shows its own route closures; the leg panel follows the map ([#3311](https://github.com/msupino/NavigationApp/pull/3311))
+- Route templates: speed starts at the pilot's Default speed, not a number in the file ([#3310](https://github.com/msupino/NavigationApp/pull/3310))
+- Watch: track and bearing in magnetic or true; a tap switches ([#3316](https://github.com/msupino/NavigationApp/pull/3316))
+- VOR arrow: its own colour in Display, and drawn on the printed chart ([#3318](https://github.com/msupino/NavigationApp/pull/3318))
 
 ## 2026-12-18 — merged this period _(auto-generated)_
 
