@@ -25,7 +25,7 @@ The two controls are intentionally separate:
 You can also click a VOR station marker and choose **Use as VOR 1** or **Use as VOR 2** in the inspector.
 
 - One station is one reference: tuning a station as VOR 2 that is already VOR 1 **swaps** the two, and the button says so before you press it (**Use as VOR 2 — swaps with ROP**); tuning a station into a slot another station holds says **— replaces NAT**.
-- A tuned button reads **✓ VOR 1 (tap to clear)**; pressing it again clears that slot.
+- A tuned button reads **✓ VOR 1**; pressing it again clears that slot (its tooltip says so). On the desktop the four buttons sit two a row: **Direct to** and **Add to route**, then **VOR 1** and **VOR 2**.
 - The station's **coverage ring** (its published range) is drawn for each reference — VOR 1 in blue, VOR 2 in purple — and appears or clears **on the press**, not when the inspector closes. Opening one station's inspector keeps the other reference's ring on the map.
 - Where a VOR stands within a few hundred metres of a waypoint or a field (Rosh Pina: LLIB and ROP), tapping there offers a choice of the point or the station.
 
@@ -79,6 +79,16 @@ An **identification point** (the oval on a leg) gets the same arrow, from its sp
 To turn the arrows off: **Chart → Radial/DME at waypoints** (on by default, synced with your other settings). Gist: `featureVorFixLines`, with the sizes under `vorFixLineLenPx`, `vorFixFontPx`, `vorFixLineWidthPx`, `vorFixArrowPx` and `vorFixTipGapPx` (the gap between the arrowhead and the circle, 6 px).
 
 **Colour:** **Display → Radial/DME arrow color** colours the arrows and their labels (the route's ink by default; ↻ puts it back; synced). It is dimmed while the arrows are off. The printed chart (**Print**) draws the arrows too, in that colour, or black with **Optimized for a black-and-white printer** ticked.
+
+With **Display → Turn labels with the kites** on, the arrow's labels read the way the leg's kite does, as the frequency callouts do: turn the printed chart to fly the leg and they read upright. Off, they read upright on the screen.
+
+## Courses from a VOR
+
+Tap a station and, in its inspector, type a course in **Add a course (°M)**, e.g. `042`. A line runs from the station out on that magnetic radial to its published range (the circle, e.g. 40 NM for NAT), labelled `NAT R-042`, and moves as you type. Each course gets its own **Course (°M)** row, where you can change it; add as many as you need, and **✕** removes one.
+
+- A station that publishes no range (LOT, RAM) has no length to draw to, so its field is dimmed and says so.
+- The courses belong to the route: saved with it, restored, undone, and printed (black with **Optimized for a black-and-white printer**). **Clear map** and loading another route clear them.
+- Gist: `vorCourseColor`, `vorCourseWidthPx`, `vorCourseFontPx`.
 
 ## Inspector Rows
 
