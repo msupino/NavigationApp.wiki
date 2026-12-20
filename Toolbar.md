@@ -12,7 +12,7 @@ Each header is a full-height row (52 px on a phone): a drawn icon, the title, a 
 
 | Order | Section | Hint | Contents |
 |---|---|---|---|
-| 1 | **Edit** | Add · undo · clear | Add waypoint, Add note, Find, Reverse route, Undo, Clear map, Fit to screen, Reset all marker positions, Reset all waypoint names, Auto-route through waypoints, Snap to nearest point, Clear local store |
+| 1 | **Edit** | Add · undo · clear | Add waypoint, Add note, Connect spots, Find, Reverse route, Undo, Clear map, Fit to screen, Reset all marker positions, Reset all waypoint names, Auto-route through waypoints, Snap to nearest point, Clear local store |
 | 2 | **Chart** | Base chart, overlays, route info | Base layer + overlay toggles (nav-WP, airfields, VOR + VOR ref, freq changes, waypoint names, cumulative time, drift lines, route direction, mid-leg distance, highlight diff, keep kites inside leg, hotspots, mandatory reports), magnifier |
 | 3 | **Display** | Labels, kites, opacity | Sliders: label opacity, map opacity, waypoint size, leg arrow size, leg line width, drift line width |
 | 4 | **Flight plan** | — | One button: opens the [Flight Plan](Flight-Plan) |
@@ -52,6 +52,7 @@ compact — icon, dot and count, with words from 1440 px wide.
 |---|---|
 | **✏️ Add waypoint** (A) | Click the map to drop a waypoint (snaps to a published nav-WP or airfield if the overlay is on). Click the button again to leave Add mode. |
 | **📝 Add note** (N) | Click the map to drop a free-text note (rectangle or oval shape, color picker in the inspector). Click again to leave Note mode. |
+| **Connect spots** | Drag between two chart locations, or click/tap twice, to draw a straight annotation line separate from route legs. Select it to move it, drag either end to change its direction or length, or recolor or delete it in the inspector. |
 | **🔍 Find** (Ctrl-F) | Opens the floating search overlay. Type any airfield ICAO, nav-WP code, or partial name (English or Hebrew). Multi-token query (e.g. `LLHZ BAZRA DEROR SHARO HADRA`) + Enter builds a full route. |
 | **⇄ Reverse route** (R) | Flips the waypoint order; swaps inbound / outbound altitudes per leg and rotates name labels 180°. Warns that a reversed route **might not match allowed routes** — the published network is directed, so corridors can be one-way. With no route drawn it says so instead. Unavailable once a [turning point](Route-and-Legs#turning-point) is marked: the route already flies out and back. |
 | **↶ Undo** (Ctrl-Z) | Steps back the last edit, move, or delete. |

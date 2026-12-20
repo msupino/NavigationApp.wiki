@@ -57,6 +57,8 @@ Notes are free-standing map objects — text you place anywhere, independent of 
 
 **Adding** — note mode from the Edit menu, then click where it should go.
 
+**Connector lines** — choose **Connect spots** in Edit. Drag between two chart locations, or click/tap twice to draw a straight line. It is an annotation, not a route leg. Select it to move it, drag either end to change its direction or length, or recolor or delete it from the inspector; it is saved with the route and included in print/export.
+
 **Shapes** — rectangle (the default), oval or arrow. Choose **Arrow** in the note inspector for the same pointed outline as a cumulative-time marker. Use the existing **Rotation** control to aim it; text, size and colour remain editable. The shape and direction are saved with the route and included in print/export.
 
 **Editing** — select it and type; drag to move it.

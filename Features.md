@@ -12,7 +12,7 @@ The toolbar (a menu bar on a computer, the deck's Menu sheet on a phone) is grou
 
 | Section | Purpose |
 | --- | --- |
-| **Edit** | Add waypoint, add note, search, reverse, **undo**, clear, fit, **reset all marker positions**, **reset all waypoint names**, **auto-route through waypoints**, **snap to nearest point** |
+| **Edit** | Add waypoint, add note, **Connect spots**, search, reverse, **undo**, clear, fit, **reset all marker positions**, **reset all waypoint names**, **auto-route through waypoints**, **snap to nearest point** |
 | **Chart** | Base layer, Show Nav-WP / Show Airfields / Show VOR stations + VOR ref / Show/Add Freq Changes, **Show cumulative time**, **Show drift lines**, **Show mandatory reports**, hotspots, **magnifier**, Show leg dist, Highlight diff |
 | **Display** | Label transparency, map opacity, waypoint size, leg arrow size, **leg line width**, **drift line width** |
 | **Flight plan** | Opens the flight plan table (+ CSV export) — see [Flight Plan](Flight-Plan) |
@@ -46,6 +46,7 @@ Below the sections you'll see live totals — **Waypoints**, **Legs**, **Distanc
 ## Notes
 
 - **Add Note** — drop a free-text annotation box at the click point.
+- **Connect spots** — drag between two chart locations, or click/tap twice, to draw a straight annotation line separate from route legs. Select it to move it, drag either end to change its direction or length, or recolor or delete it in the inspector; it is saved with the route and included in print/export.
 - Inspector lets you change the **shape** (rectangle or oval), **colour**, and **text**.
 - Notes can be dragged anywhere; their colour follows the same yellow-with-opacity styling as label backgrounds, or you can pick a custom colour.
 
