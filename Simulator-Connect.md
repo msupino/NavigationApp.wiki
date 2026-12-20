@@ -68,7 +68,7 @@ second device watching the same route. X-Plane 12 with the
 [navaid-sim-bridge](https://github.com/msupino/navaid-sim-bridge) plugin.
 
 **Opening it:** connect (**Simulator** at the foot of the page, **Connect to simulator**). A
-**sliders button** appears at the top of the map's left-hand column, above the layers button, while
+**sliders button** appears beside the layers button, at the top of the map's left-hand column, while
 the simulator answers: a tap opens the panel beside the map (lit while open), another closes it.
 
 **Putting the aircraft on a spot:** right-click the map (desktop) or long-press it (phone) and choose
