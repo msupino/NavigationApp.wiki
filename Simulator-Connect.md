@@ -61,6 +61,37 @@ that Record started on the device GPS before the simulator connected carries on 
 simulator, and Location goes off (one you turned on yourself stays on, and the GPS keeps
 precedence). Disconnecting the simulator ends its recording and saves it.
 
+## Instructor station
+
+Change the simulator while someone flies it: for a pilot practising alone, or for an instructor on a
+second device watching the same route. X-Plane 12 with the
+[navaid-sim-bridge](https://github.com/msupino/navaid-sim-bridge) plugin.
+
+**Opening it:** connect (**Simulator** at the foot of the page, **Connect to simulator**). A
+**sliders button** appears at the top of the map's left-hand column, above the layers button, while
+the simulator answers: a tap opens the panel beside the map (lit while open), another closes it.
+
+**Putting the aircraft on a spot:** right-click the map (desktop) or long-press it (phone) and choose
+**Put the sim aircraft here**. A flying aircraft keeps its altitude, heading and speed; one on the
+ground is put in the air at 3000 ft and 90 kt (tunable). Only shown while a simulator is connected.
+
+**Allowing it:** the bridge takes no changes until you allow them, because anyone on your network can
+reach it. In X-Plane tick **Plugins > navaid-sim-bridge > Allow NavAid to control the sim** (kept
+across runs); the Python bridge needs `--allow-control`. Until then the panel says which step is
+missing and every control is dimmed.
+
+| Section | What it does |
+|---------|--------------|
+| **Now** | What the simulator reports: wind, QNH, its clock, and what has failed |
+| **Weather** | Wind (°M), gusts, visibility, cloud and its base, QNH, temperature. **Set this weather** sends it. **Calm, clear**, **Planned wind** (the route's wind) and **Live weather at** the departure field (its METAR) fill the form first. Needs X-Plane 12.3 or later |
+| **Time** | **Set the time**: a local clock time on this device |
+| **Failures** | Engine, Vacuum, Pitot, Static port, GPS, Radios, Alternator. Tap to fail; tap again to restore. Lit while failed |
+| **Position** | **Put the aircraft here**: at a waypoint of the route or the centre of the map, flying at the altitude, heading and speed shown (the leg's, to start with). **On the runway at** puts it on a runway of the field a waypoint stands on |
+| **When the aircraft reaches…** | **Arm** a change for a waypoint: the weather above, or a failure. It happens when the aircraft comes within 1 NM of it (tunable). Armed changes last until you disconnect; ✕ cancels one |
+| **Reset** | Clears every failure and armed change and gives the simulator its own weather back |
+
+The Python bridge can set the time and failures only; weather and position need the plugin.
+
 ## Options
 
 | Control | Description |
@@ -119,7 +150,7 @@ mixed-content block. Enter the simulator computer's LAN address, for example
 
 ## Testing without a simulator
 
-`scripts/fake-sim-bridge.py` (in the NavigationApp repo: a fake simulator bridge, copied from the cvfr-bridge repo) serves the
+`scripts/fake-sim-bridge.py` (in the NavigationApp repo: a fake simulator bridge, copied from the navaid-sim-bridge repo) serves the
 bridge's JSON on port 2020 with a synthetic aircraft, so the connection and the in-flight features
 can be tried without X-Plane. Standard library Python only:
 
@@ -136,6 +167,6 @@ Then connect to `http://localhost:2020` (or the computer's LAN address from the 
 ## Compatible bridges
 
 - **[Little NavMap](https://albar965.github.io/littlenavmap.html)** (MSFS 2020/2024, X-Plane, P3D, FSX) — recommended
-- **[cvfr-bridge](https://github.com/msupino/cvfr-bridge)** — X-Plane 12 bridge (C plugin + Python UDP, maintained for NavAid)
+- **[navaid-sim-bridge](https://github.com/msupino/navaid-sim-bridge)** (formerly cvfr-bridge) — X-Plane 12 bridge (C plugin + Python UDP, maintained for NavAid); also takes the [instructor station](#instructor-station)'s changes
 - **[CVFR Map SimConnect](https://github.com/arielbider/cvfr-map)** — reference implementation
 - Any HTTP server returning `{ latitude, longitude, altitude, heading, ias }`

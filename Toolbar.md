@@ -182,7 +182,7 @@ Opened from the small plane icon in the toolbar footer — a vertical panel:
 
 | Control | What it does |
 |---|---|
-| **Connect to simulator** | Polls a local SimConnect bridge (e.g. Little NavMap / cvfr-bridge) for live aircraft position. Green when active. |
+| **Connect to simulator** | Polls a local SimConnect bridge (e.g. Little NavMap / navaid-sim-bridge) for live aircraft position. Green when active. |
 | **Bridge URL** | Bridge address (default `http://localhost:2020`). |
 | **Follow aircraft** | Keeps the map centred on the live aircraft. Green when active. |
 | **Center on aircraft** | One-shot recenter; flashes on click. |
