@@ -16,7 +16,8 @@ it on your wrist.
 
 ## The card
 
-The first page: an arrow to the next waypoint relative to your track, its name and n of m, the
+With nothing from the phone, the watch opens on the map instead (its own GPS and the last route),
+and turns to the card once the phone starts sending. The card, otherwise the first page: an arrow to the next waypoint relative to your track, its name and n of m, the
 distance and bearing, the time to go (it counts down by itself) and the ETA (Z), GS and altitude
 against the plan, and the destination. Data more than 20 s old is dimmed with its age; after 60 s
 the card says **No data from phone**. Off the route, it says so. English and Hebrew.
@@ -45,9 +46,41 @@ ringed. Top: track and leg timer. Bottom: the next waypoint (tap it for the card
   GPS the track is made magnetic with the phone's last variation (Pixel Watch: its own magnetic
   model if the phone has never sent one); until there is one, it shows true.
 
+## More pages
+
+Swipe on past the map; on the map itself (where a drag moves the chart) tap the **›** button at the
+bottom corner, or the page dots.
+
+- **Course needle.** The leg's desired track (DTK), a needle across five dots each side (2 NM at
+  full scale) that shows where the leg is -- fly toward it -- and the cross-track distance with the
+  side you are on (**XTK 0.4 NM R**). Below: your track and how far you are above or below the
+  planned altitude, and a prohibited or restricted area you are in or heading into.
+- **Radio, weather, times.** The frequency for this leg and the next change ahead (**Then 120.50 at
+  BAZRA**), the destination's tower and ATIS; the destination's METAR (wind in magnetic, visibility,
+  ceiling), the runway the wind favours and its crosswind -- in orange when it is below your
+  minimums; when you took off and how long you have been airborne, when the next fuel check is due,
+  and your last flights.
+- **Divert.** The three nearest airfields with bearing, distance and time at your ground speed. Tap
+  one, confirm, and the phone re-routes straight there, exactly like its **Divert** button.
+
+The phone works all of this out and sends it with each position; the watch only shows it.
+
+## Alerts
+
+The watch vibrates, with a line of text over whatever page is showing:
+
+- about a minute before each waypoint, and again when the next one becomes active;
+- when you have been more than 200 ft off the planned altitude for 15 s (in the air);
+- when you go off the route;
+- before you enter a prohibited or restricted area at your altitude (two minutes ahead on your
+  track), or when you are inside one;
+- every 30 minutes in the air, to check the fuel or switch tanks.
+
+Warnings (airspace, altitude, off route) vibrate harder than reminders. Each alert comes once.
+
 ## The look, from the gist
 
-The route's look on the watch is a set of gist settings, so a change reaches the watch with no new
+The route's look on the watch, and the alerts' thresholds, are gist settings, so a change reaches the watch with no new
 store build:
 
 | Setting | Default |
@@ -58,6 +91,13 @@ store build:
 | `watchNextWaypointColor`, `watchNextWaypointRadiusPx`, `watchNextRingColor` | `#ffffff`, 9, `#00ff00` |
 | `watchOwnshipColor` | `#0b62d6` |
 | `watchChartDim` | 0.25 (0 = none) |
+| `watchAlertWpAheadSec` | 60 s before a waypoint (0 = off) |
+| `watchAlertAltDevFt`, `watchAlertAltDevSec` | 200 ft, for 15 s (0 = off) |
+| `watchFuelReminderMin` | 30 min (0 = off) |
+| `watchAirspaceLookaheadSec` | 120 s ahead (0 = only inside) |
+| `watchMinCeilingFt`, `watchMinVisKm`, `watchMaxCrosswindKt` | 1500 ft, 5 km, 15 kt: the destination weather in orange |
+| `watchTakeoffKt`, `watchLandingKt`, `watchLandingSec` | the flight timer: starts above 40 kt, stops below 30 kt held 30 s |
+| `watchLogFieldNm` | 3 NM: a takeoff or landing this close to an airfield is logged at it |
 
 `featureWear` turns the phone's feed to the watch off.
 
