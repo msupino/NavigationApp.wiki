@@ -2,7 +2,16 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-12-19T07:13:04Z -->
+<!-- auto-changelog: last=2026-12-21T08:04:52Z -->
+
+## 2026-12-21 — merged this period _(auto-generated)_
+
+- VOR: courses from a station; arrow text turns with the kites; VOR buttons two a row; CVFR re-post check ([#3322](https://github.com/msupino/NavigationApp/pull/3322))
+- Desktop panel buttons two a row, no taller; shorter clock labels ([#3324](https://github.com/msupino/NavigationApp/pull/3324))
+- Instructor station: change the connected simulator during a flight ([#3326](https://github.com/msupino/NavigationApp/pull/3326))
+- Apple Watch: the map page fills the screen ([#3328](https://github.com/msupino/NavigationApp/pull/3328))
+- Instructor station: button beside Quick layers; menu path left to right ([#3330](https://github.com/msupino/NavigationApp/pull/3330))
+- Guide pages: the Android app link opens the Play Store ([#3332](https://github.com/msupino/NavigationApp/pull/3332))
 
 ## 2026-12-19 — merged this period _(auto-generated)_
 
