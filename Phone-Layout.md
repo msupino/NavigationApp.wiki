@@ -136,7 +136,7 @@ drag stays between the strip and the deck as well.
 
 Half a second on a spot that is not an airfield or a waypoint (those open their own panel) and
 the app answers what is there. **On the ground** it opens the same **inspector** a known point
-gets, titled *Point details*:
+gets, titled *What's here*:
 
 - the position, in the coordinate format the readout uses;
 - the nearest published field, with distance and magnetic bearing;

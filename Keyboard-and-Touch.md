@@ -27,7 +27,7 @@ On a computer with a mouse, a right-click on the map opens a small menu at the p
 
 | Under the pointer | Menu |
 | --- | --- |
-| Open map | Add to route (*Start route here* on an empty route) · Direct to · Add note here · Point details · VOR course from here · Distance from the aircraft |
+| Open map | Add to route (*Start route here* on an empty route) · Direct to · Add note here · What's here · VOR course from here · Distance from the aircraft |
 | Route waypoint | Insert waypoint after · Rename · then the waypoint panel's own buttons: reset name, add / delete frequency change, hotspot, turning point, Direct to, start the clock, reset the clock, Delete |
 | Leg | Insert waypoint here (where you clicked) · then the leg's own buttons |
 | Leg kite (heading / time box) | The leg's menu, as on the leg line |
@@ -36,9 +36,9 @@ On a computer with a mouse, a right-click on the map opens a small menu at the p
 
 - Right-clicking an item **selects it**, as a click does, so its [inspector](Inspector) opens beside the menu. The menu carries that panel's own buttons with the same icons, the same pressed look (red with a white ring) and the same dimming, so the two always agree.
 - **Dimmed, never hidden:** a dimmed item says why when pressed — the route is locked, the last point has no leg after it, no position for *Direct to* or the distance.
-- **VOR course from here:** two dropdowns under the item: the station (those in reach, nearest first, with their distance; VOR 1 first choice when it is in reach) and **TO** or **FROM**. Press the item and *Point details* opens for the spot with the course — FROM is the radial the spot is on, TO is that radial −180, the course to fly to the station — e.g. `077°M TO NAT · 13.8 NM`. The map shows it as a dashed arrow: TO from the spot to the station, FROM out of the station through the spot, with a filled circle on the spot — drag the circle to move the spot, and the course follows. Change the station or TO / FROM in the panel; the arrow goes when the panel closes. *Point details* opened any other way (the menu, a long press, a typed coordinate) has the same **VOR course** row, set to *none* until you pick a station. Its spot is a filled dot on the map either way; drag it to move the spot, and the panel's satellite picture follows.
+- **VOR course from here:** two dropdowns under the item: the station (those in reach, nearest first, with their distance; VOR 1 first choice when it is in reach) and **TO** or **FROM**. Press the item and *What's here* opens for the spot with the course — FROM is the radial the spot is on, TO is that radial −180, the course to fly to the station — e.g. `077°M TO NAT · 13.8 NM`. The map shows it as a dashed arrow: TO from the spot to the station, FROM out of the station through the spot, with a filled circle on the spot — drag the circle to move the spot, and the course follows. When the spot is farther than the station's published coverage, an amber note under the course says it is out of range, with both distances (e.g. *Out of range: BGN covers 40 NM, this spot is 50.0 NM away*); the course is still given. Change the station or TO / FROM in the panel; the arrow goes when the panel closes. *What's here* opened any other way (the menu, a long press, a typed coordinate) has the same **VOR course** row, set to *none* until you pick a station. Its spot is a filled dot on the map either way; drag it to move the spot, and the panel's satellite picture follows.
 - **Keyboard:** ↑ / ↓, Home / End, Enter. **Esc**, a click elsewhere, a pan or a zoom closes it.
-- Mouse only. On a touch screen a long press opens *Point details* ([Phone Layout](Phone-Layout#press-and-hold-the-chart)).
+- Mouse only. On a touch screen a long press opens *What's here* ([Phone Layout](Phone-Layout#press-and-hold-the-chart)).
 
 ## Touch
 
