@@ -20,8 +20,7 @@ times, and Divert.
 
 ## The card
 
-The watch opens on the card when the phone is sending, else on the map, and turns to the card once
-there is a position. The card: an arrow to the next waypoint relative to your track, its name and n of m, the
+The watch always opens on the map, whether or not the phone is sending; swipe to the card. The card: an arrow to the next waypoint relative to your track, its name and n of m, the
 distance and bearing, the time to go (it counts down by itself) and the ETA (Z), GS and altitude
 against the plan, and the destination. Data more than 20 s old is dimmed with its age; after 60 s
 the card says **No data from phone**. Off the route, it says so. English and Hebrew.
