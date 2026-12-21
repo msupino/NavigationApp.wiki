@@ -4,7 +4,11 @@
 
 NavAid has a watch app for **Wear OS** (for example a Pixel Watch, installed from Google Play) and
 for **Apple Watch** (it comes with the iPhone app). The phone does the navigation; the watch shows
-it on your wrist.
+it on your wrist -- and while the phone sends no position (in a pocket, screen off, NavAid in the
+background), the watch navigates on its own GPS from the route the phone sent (below).
+
+The pages, swiped sideways: **the map** first, then the card, the course needle, radio / weather /
+times, and Divert.
 
 ## What the phone sends
 
@@ -16,8 +20,8 @@ it on your wrist.
 
 ## The card
 
-With nothing from the phone, the watch opens on the map instead (its own GPS and the last route),
-and turns to the card once the phone starts sending. The card, otherwise the first page: an arrow to the next waypoint relative to your track, its name and n of m, the
+The watch opens on the card when the phone is sending, else on the map, and turns to the card once
+there is a position. The card: an arrow to the next waypoint relative to your track, its name and n of m, the
 distance and bearing, the time to go (it counts down by itself) and the ETA (Z), GS and altitude
 against the plan, and the destination. Data more than 20 s old is dimmed with its age; after 60 s
 the card says **No data from phone**. Off the route, it says so. English and Hebrew.
@@ -48,8 +52,9 @@ ringed. Top: track and leg timer. Bottom: the next waypoint (tap it for the card
 
 ## More pages
 
-Swipe on past the map; on the map itself (where a drag moves the chart) tap the **›** button at the
-bottom corner, or the page dots.
+Swipe on past the card. On the map (where a drag moves the chart) the **›** button at the bottom
+corner goes to the card; the page dots also step through the pages. With no position at all, each
+page says so, with a reminder to turn on Location in NavAid on the phone.
 
 - **Course needle.** The leg's desired track (DTK), a needle across five dots each side (2 NM at
   full scale) that shows where the leg is -- fly toward it -- and the cross-track distance with the
@@ -63,7 +68,11 @@ bottom corner, or the page dots.
 - **Divert.** The three nearest airfields with bearing, distance and time at your ground speed. Tap
   one, confirm, and the phone re-routes straight there, exactly like its **Divert** button.
 
-The phone works all of this out and sends it with each position; the watch only shows it.
+The phone works all of this out and sends it with each position. While it sends none, the watch
+works the same figures out itself on its own GPS, from what the phone sends with the route: each
+leg's planned altitude and frequency, the destination's frequencies and METAR, the airfields and
+prohibited / restricted areas near the route, and the alert settings below. The phone's figures
+always win when it sends them.
 
 ## Alerts
 
