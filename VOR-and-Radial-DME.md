@@ -86,7 +86,7 @@ With **Display → Turn labels with the kites** on, the arrow's labels read the 
 
 Tap a station and, in its inspector, type a course in **Add a course (°M)**, e.g. `042`. A line runs from the station out on that magnetic radial to its published range (the circle, e.g. 40 NM for NAT), labelled `NAT R-042`, and moves as you type. Each course gets its own **Course (°M)** row, where you can change it; add as many as you need, and **✕** removes one.
 
-- A station that publishes no range (LOT, RAM) has no length to draw to, so its field is dimmed and says so.
+- Ramon (RAM) publishes no range in the AIP, so its courses are drawn to a default length, 40 NM, and the panel says so (*Range not published: drawn to 40 NM*). A DME-only station (LOT) gives no radial, so its field is dimmed and says why.
 - The courses belong to the route: saved with it, restored, undone, and printed (black with **Optimized for a black-and-white printer**). **Clear map** and loading another route clear them.
 - Gist: `vorCourseColor`, `vorCourseWidthPx`, `vorCourseFontPx`.
 
