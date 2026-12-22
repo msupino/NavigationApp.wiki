@@ -166,6 +166,18 @@ On a tablet or a phone in a standalone window, the status bar and the home indic
 **on** the page. Every edge-anchored surface reserves the room it needs — the strip at the top
 and sides, the deck at the bottom and sides, the map controls in their corners.
 
+## Home-screen widget
+
+*(iPhone and Android app.)* Add the **NavAid** widget to the home screen (long-press the home screen → Widgets). It shows:
+
+- your **home base** (Pilot details): open or closed now, by the airfield's published hours, and until or from when;
+- the home base's wind and ceiling from its METAR, with **Below minima** when the ceiling, visibility or crosswind is under the watch minima;
+- the home base's new NOTAMs, the ones you haven't read yet;
+- the loaded **route**, its departure time (ETD) and its new NOTAMs (on the medium size);
+- **Updated HH:MM**: when the app last refreshed it.
+
+The widget runs no app code. The app refreshes it whenever it runs: at once when something changes, and at least every 15 minutes. With no home base set, it asks you to set one in Pilot details. It reads in the app's language, not the phone's. A tap opens the app.
+
 ## Tunables
 
 | Key | Live value | What it does |
