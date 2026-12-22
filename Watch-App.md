@@ -73,6 +73,21 @@ leg's planned altitude and frequency, the destination's frequencies and METAR, t
 prohibited / restricted areas near the route, and the alert settings below. The phone's figures
 always win when it sends them.
 
+## On the watch face
+
+- **Wear OS**: the NavAid **tile** (swipe from the watch face) and **complication** (on any watch
+  face) show the next waypoint, its distance, bearing, ETE and ETA in flight. With no flight they
+  show your **home base** (Pilot details): open or closed now and until or from when, the wind and
+  ceiling, **Below minima**, and its new NOTAMs. Before the phone has sent anything: *No data from
+  phone*.
+- **Apple Watch**: add the **NavAid** complication to a watch face or the Smart Stack
+  (rectangular, inline or round). It works the same way: in flight, the next waypoint with its ETE
+  counting down and its ETA (or *Off route*); with no flight, the home base: open or closed, wind
+  and ceiling, new NOTAMs.
+
+The home-base summary is the one on the phone's [home-screen widget](Phone-Layout#home-screen-widget):
+the app sends it to the watch whenever it runs, in the app's language. A tap opens the watch app.
+
 ## Alerts
 
 The watch vibrates, with a line of text over whatever page is showing:
