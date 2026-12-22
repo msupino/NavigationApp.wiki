@@ -10,6 +10,9 @@ background), the watch navigates on its own GPS from the route the phone sent (b
 The pages, swiped sideways: **the map** first, then the card, the course needle, radio / weather /
 times, and Divert.
 
+The app opens on NavAid's logo with a small plane circling it, for about a second (on Wear OS until
+the phone's data has loaded, at most 2.5 seconds), then fades to the map.
+
 ## What the phone sends
 
 - **The route** is sent as soon as it is made, changed or deleted, when the app starts and when the
@@ -87,6 +90,18 @@ always win when it sends them.
 
 The home-base summary is the one on the phone's [home-screen widget](Phone-Layout#home-screen-widget):
 the app sends it to the watch whenever it runs, in the app's language. A tap opens the watch app.
+The complications carry NavAid's logo in the watch face's colour (on Apple Watch the round and
+rectangular ones; inline has room only for text), and the tile shows it on top.
+
+### The NavAid watch face (Wear OS)
+
+**NavAid watch face** is a watch face of its own, installed from Google Play (it is a separate
+listing, as Google Play requires for watch faces). A dashed route runs round the edge and a small
+plane flies it as the seconds hand, the part flown this minute drawn solid. In the middle: the logo,
+the date, the local time large and the **Zulu** (UTC) time under it, in blue with a *Z*.
+Three complication slots: left and bottom start on NavAid's complication (home base or next
+waypoint; the bottom one as a single line), right on the battery. Touch and hold the face to change
+any of them. Always-on draws only the outlines and the time, without the plane.
 
 ## Alerts
 
