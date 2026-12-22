@@ -28,6 +28,10 @@ When a route waypoint is snapped to, or within about 18 px of, a known comm-chan
 
 These callouts are saved inside `navaid.route` as note entries tagged with `cc`, plus editable `freqName` and `freq` fields.
 
+### At any route point
+
+**Add frequency change** is in the inspector of every route point, not only the chart's reporting points. A point you placed yourself (*WP 2*) gets a callout that says *Freq change* until you pick a call sign or type a frequency. The callout belongs to that point: it stays with it when you drag the point, when points are added or removed before it (and *WP 2* becomes *WP 3*), and in a saved, reloaded or shared route. The point keeps a short id for this (`ccId`).
+
 ### Which station: by the leg actually flown
 
 A point served by two stations names the one for the direction flown, from the waypoint drawn
