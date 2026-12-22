@@ -211,7 +211,7 @@ next 48 hours — one Open-Meteo request on switch-on, re-sampled by the time sl
   clear sky is fine everywhere.
 - While it is on — or on any airfield you tap — the [inspector](Inspector) adds a **Ceiling** row:
   the figure, whether it is reported or estimated, the CVFR rule, and the VFR look. The
-  [flight plan](Flight-Plan#departure-time-eta-and-last-light) flags a route field that may be
+  [flight plan](Flight-Plan#departure-time-eta-and-last-landing) flags a route field that may be
   below (or marginal for) CVFR minima at the time it is reached.
 - It is **weather only** — never the field's hours or a NOTAM. "Below CVFR minima" and "the field
   is closed" are different claims; the hours/NOTAM closures stay where they are.

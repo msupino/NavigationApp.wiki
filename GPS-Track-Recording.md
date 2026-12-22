@@ -187,7 +187,7 @@ watch show.
 | **Off course** | Track-angle error past 10°, on its own two-minute timer. Before the leg's midpoint it gives the classic double-the-error intercept; past it, the correction direct to the waypoint. Stays quiet for 30 s after a TOP, while the turn onto the new leg settles. |
 | **Off route** | You are outside every leg (see below) for 15 s. Names the nearest waypoint still ahead and the course to it. |
 | **Destination hours** | The planned arrival falls **outside the destination's published operating hours** (the same AIP hours the inspector shows). Once per flight. |
-| **Last light** | The planned arrival is **after, or within 15 minutes of, last light** at the destination (`lastLightMarginMin`) — said while turning back is still by day. A caution: night VFR is not always forbidden. Once per flight. |
+| **Last landing** | The planned arrival is **after, or within 15 minutes of, the destination's last landing** (its published hours; `lastLandingMarginMin`) — said while there is still time to make it or turn back. Once per flight. |
 
 All of them come from the **plan**, not from live GPS speed: flying faster or
 slower than planned still gets the alert relative to what you filed.

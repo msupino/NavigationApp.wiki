@@ -34,8 +34,8 @@ joins the results, judged on the day of the checked window:
 - a document that has expired by then is red, with its own **⛔ Pilot** banner (it stops the
   pilot, not a leg, so it is not counted as a blocked leg);
 - one that expires within 30 days is a warning;
-- a flight that lands after last light at the destination, when **Night** is not ticked in your
-  ratings, is red too.
+- a flight that lands after the destination's last landing (its published hours), when **Night**
+  is not ticked in your ratings, is red too.
 
 With nothing filled in, there is no group.
 
