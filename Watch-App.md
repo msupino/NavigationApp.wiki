@@ -76,6 +76,13 @@ leg's planned altitude and frequency, the destination's frequencies and METAR, t
 prohibited / restricted areas near the route, and the alert settings below. The phone's figures
 always win when it sends them.
 
+## Staying on screen in flight
+
+While a flight is running (the phone sends a picture with a next waypoint or a destination), the app doesn't give way to the watch face when the screen dims. It shows the next-waypoint card, dimmed, on black, without the chart. Raise your wrist or tap and the pages are back where you left them. With no route it goes back to the watch face as before.
+
+- **Pixel Watch (Wear OS):** stays on through the whole flight.
+- **Apple Watch:** watchOS returns to the clock after 2 minutes, and an app can't change that. You can: **Settings › General › Return to Clock › NavAid › After 1 hour**. The app reminds you of this once, on your first flight.
+
 ## On the watch face
 
 - **Wear OS**: the NavAid **tile** (swipe from the watch face) and **complication** (on any watch
