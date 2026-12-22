@@ -2,7 +2,17 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-12-21T08:04:52Z -->
+<!-- auto-changelog: last=2026-12-22T08:13:58Z -->
+
+## 2026-12-22 — merged this period _(auto-generated)_
+
+- Watch: course needle, radio and weather, Divert, and alerts on the wrist ([#3334](https://github.com/msupino/NavigationApp/pull/3334))
+- Watch: navigate on the watch's own GPS; map first; location hint ([#3336](https://github.com/msupino/NavigationApp/pull/3336))
+- Watch: whole distances without .0, range one line, › fades; Play uploads use tracks ([#3340](https://github.com/msupino/NavigationApp/pull/3340))
+- Right-click menu: VOR course from here, TO or FROM a station ([#3337](https://github.com/msupino/NavigationApp/pull/3337))
+- Watch: always open on the map, no jump to the card ([#3343](https://github.com/msupino/NavigationApp/pull/3343))
+- VOR course from here: out-of-range note; "Point details" → "What's here" ([#3345](https://github.com/msupino/NavigationApp/pull/3345))
+- VOR courses: Ramon (no published range) gets a default length; What's here always warns ([#3346](https://github.com/msupino/NavigationApp/pull/3346))
 
 ## 2026-12-21 — merged this period _(auto-generated)_
 
