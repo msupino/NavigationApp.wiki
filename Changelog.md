@@ -2,7 +2,21 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-12-22T08:13:58Z -->
+<!-- auto-changelog: last=2026-12-23T08:01:45Z -->
+
+## 2026-12-23 — merged this period _(auto-generated)_
+
+- Home base at a glance: phone home-screen widget, watch tile and complications ([#3350](https://github.com/msupino/NavigationApp/pull/3350))
+- Store submit workflow; watches: NavAid logo, opening screen and watch face ([#3352](https://github.com/msupino/NavigationApp/pull/3352))
+- Route totals: the pill fits its text (a saved width stretched it across the desktop map) ([#3357](https://github.com/msupino/NavigationApp/pull/3357))
+- Owner approval: approve the owner's own PRs before dev/main require one approval ([#3360](https://github.com/msupino/NavigationApp/pull/3360))
+- Frequency change at any route point; release uploads the watch face ([#3359](https://github.com/msupino/NavigationApp/pull/3359))
+- Watches: stay on screen, dimmed, during a flight ([#3363](https://github.com/msupino/NavigationApp/pull/3363))
+- Store submit: use the App Store version that is already open ([#3366](https://github.com/msupino/NavigationApp/pull/3366))
+- Watches: QNH on the face, the face in every release; last landing instead of last light; Store submit drafts only ([#3369](https://github.com/msupino/NavigationApp/pull/3369))
+- Watches: QNH fetched by the watch itself; battery on the NavAid face ([#3372](https://github.com/msupino/NavigationApp/pull/3372))
+- Play release: retry a refused upload as it was before adding the flag ([#3374](https://github.com/msupino/NavigationApp/pull/3374))
+- NOTAM alerts: home base, SIGMETs on the route, and instant alerts via a push server ([#3348](https://github.com/msupino/NavigationApp/pull/3348))
 
 ## 2026-12-22 — merged this period _(auto-generated)_
 
