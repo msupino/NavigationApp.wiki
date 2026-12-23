@@ -102,8 +102,11 @@ rectangular ones; inline has room only for text), and the tile shows it on top.
 
 **QNH** is a complication of its own on both watches — **NavAid: QNH (nearest METAR)** on Wear OS,
 **NavAid QNH** on Apple Watch (round, corner or inline): the QNH of the nearest airfield with a
-current METAR, in inches with its ICAO (**LLHA 29.92**). Nearest to the phone while it has a GPS
-fix, to your home base otherwise. It goes blank once the report is 90 minutes old.
+current METAR, in inches with its ICAO (**LLHA 29.92**). The watch fetches it itself about every
+15 minutes, over Wi-Fi, LTE or the phone's Bluetooth, so it keeps a setting with the NavAid phone
+app closed; the phone sends one too, and the newer report is shown. Nearest to where the watch last
+was: its own GPS or the phone's position (within the last 6 hours), else the airfield the phone
+last took its QNH from, else your home base. It goes blank once the report is 90 minutes old.
 
 ### The NavAid watch face (Wear OS)
 
@@ -112,9 +115,10 @@ listing, as Google Play requires for watch faces). A dashed route runs round the
 plane flies it as the seconds hand, the part flown this minute drawn solid. In the middle: the logo,
 the date, the local time large and the **Zulu** (UTC) time under it, in blue with a *Z*.
 Three complication slots: left and bottom start on NavAid's complication (home base or next
-waypoint; the bottom one as a single line), right on the **QNH** (the battery when there is none
-to show). Touch and hold the face to change
-any of them. Always-on draws only the outlines and the time, without the plane.
+waypoint; the bottom one as a single line), right on the **QNH**. The battery level is always shown under them, a
+battery filled to the level and the number. Touch and hold the face to change any of the slots. If
+the right slot shows something else (a face chosen before the QNH existed keeps its old choice),
+pick another face and NavAid again, or set the slot to **NavAid: QNH (nearest METAR)**. Always-on draws only the outlines and the time, without the plane.
 
 ## Alerts
 
