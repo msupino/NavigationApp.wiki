@@ -145,14 +145,17 @@ ahead it answers for that hour — *At 15:00 local · Outside published hours ·
 security, NOTAMs or the operator may still close the field.*
 
 - **Israel local time**, including summer time (Rosh Pina's Saturdays depend on it).
-- **The sun** — sunrise, sunset and civil twilight are computed for the field (to within about two
-  minutes), so Herzliya's *10 minutes before the end of evening civil twilight or 19:30, whichever
-  is earlier* is decided — read from Ben Gurion's twilight, as the AIP says.
+- **The sun** — at Ben Gurion it is read from the AIP's own sunrise/sunset table (GEN 2.7), so
+  Herzliya's *10 minutes before the end of evening civil twilight or 19:30, whichever is earlier* is
+  the AIP's number exactly, from the Ben Gurion table its rules name: on 22 December, *last landing
+  16:58*, with no **~**. Haifa and Eilat take sunrise and sunset from the same table with its monthly
+  correction. Anywhere else the sun is computed for the field (to within about two minutes) and the
+  time carries **~**.
 - **Holidays** come from the device's Hebrew calendar: Rosh Hashana, Yom Kippur, Sukkot, Shemini
   Atzeret, Pesach (first and seventh days) and Shavuot, each with its eve — so Haifa, Herzliya and
   Rosh Pina close early on the eve and stay closed on Yom Kippur.
 - **No verdict** where the rules do not decide it: civil twilight at a daytime-only field, three
-  minutes either side of a sun-based edge, Yom HaAtzmaut's week (2–6 Iyar) and Purim, and the
+  minutes either side of a computed sun edge, Yom HaAtzmaut's week (2–6 Iyar) and Purim, and the
   evening after Yom Kippur. The text is still there; only the verdict is withheld.
 
 The hours live in `docs/data/airfield-hours.json`, read by hand from each field's AIP page, with
