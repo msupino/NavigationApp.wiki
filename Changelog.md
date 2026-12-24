@@ -2,7 +2,18 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-12-23T08:01:45Z -->
+<!-- auto-changelog: last=2026-12-24T08:01:22Z -->
+
+## 2026-12-24 — merged this period _(auto-generated)_
+
+- Last landing: Ben Gurion's sun from the AIP table (GEN 2.7) ([#3377](https://github.com/msupino/NavigationApp/pull/3377))
+- NOTAM alerts: find the background runner by its real plugin name ([#3379](https://github.com/msupino/NavigationApp/pull/3379))
+- Watch map: the buttons out at the screen's edges ([#3381](https://github.com/msupino/NavigationApp/pull/3381))
+- Map: connect chart spots without changing route legs ([#3361](https://github.com/msupino/NavigationApp/pull/3361))
+- NOTAM alerts: offer them once, when there is a route or home base ([#3383](https://github.com/msupino/NavigationApp/pull/3383))
+- Wear: nothing runs off a round screen (Play rejection of 1.50) ([#3385](https://github.com/msupino/NavigationApp/pull/3385))
+- Watch map: track and leg time at the screen's edge; phone: Legend button clear of the button column ([#3387](https://github.com/msupino/NavigationApp/pull/3387))
+- CI: keep waiting for a Mac runner instead of failing after 15 minutes ([#3389](https://github.com/msupino/NavigationApp/pull/3389))
 
 ## 2026-12-23 — merged this period _(auto-generated)_
 
