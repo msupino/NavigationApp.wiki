@@ -174,9 +174,15 @@ and sides, the deck at the bottom and sides, the map controls in their corners.
 - the home base's wind and ceiling from its METAR, with **Below minima** when the ceiling, visibility or crosswind is under the watch minima;
 - the home base's new NOTAMs, the ones you haven't read yet;
 - the loaded **route**, its departure time (ETD) and its new NOTAMs (on the medium size);
-- **Updated HH:MM**: when the app last refreshed it.
+- **Updated HH:MM**: when it was last refreshed, with the day if that was not today.
 
-The widget runs no app code. The app refreshes it whenever it runs: at once when something changes, and at least every 15 minutes. With no home base set, it asks you to set one in Pilot details. It reads in the app's language, not the phone's. A tap opens the app.
+The app refreshes it whenever it runs: at once when something changes, and at least every 15 minutes. With the app closed, the widget keeps itself current:
+
+- it goes from open to closed, and back, by the published hours, for up to three days without the app; after that it says *Hours not known*;
+- about every half hour it reads the home base's weather and NOTAMs (the phone decides exactly when, and it needs a connection);
+- weather too old to be current is not shown: it says *No current weather*.
+
+The route's NOTAM count is updated only when the app runs. With no home base set, it asks you to set one in Pilot details. It reads in the app's language, not the phone's. A tap opens the app.
 
 ## Tunables
 
