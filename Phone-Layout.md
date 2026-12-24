@@ -171,7 +171,7 @@ and sides, the deck at the bottom and sides, the map controls in their corners.
 *(iPhone and Android app.)* Add the **NavAid** widget to the home screen (long-press the home screen → Widgets). It shows:
 
 - your **home base** (Pilot details): open or closed now, by the airfield's published hours, and until or from when;
-- the home base's wind and ceiling from its METAR, with **Below minima** when the ceiling, visibility or crosswind is under the watch minima;
+- the home base's wind, ceiling and QNH (in your pressure unit) from its METAR, with **Below minima** when the ceiling, visibility or crosswind is under the watch minima;
 - the home base's new NOTAMs, the ones you haven't read yet;
 - the loaded **route**, its departure time (ETD) and its new NOTAMs (on the medium size);
 - **Updated HH:MM**: when it was last refreshed, with the day if that was not today.
@@ -180,7 +180,7 @@ The app refreshes it whenever it runs: at once when something changes, and at le
 
 - it goes from open to closed, and back, by the published hours, for up to three days without the app; after that it says *Hours not known*;
 - about every half hour it reads the home base's weather and NOTAMs (the phone decides exactly when, and it needs a connection);
-- weather too old to be current is not shown: it says *No current weather*.
+- when the home base has no current METAR, the wind is the **forecast** for the home base itself (*Wind 290° 12 kt (forecast)*), and the ceiling and QNH are the nearest airfield's, under its code (*LLBG: Ceiling 3500 ft · QNH 29.97″*). Neither is judged against your minima. With nothing at all to show, it says *No current weather*.
 
 The route's NOTAM count is updated only when the app runs. With no home base set, it asks you to set one in Pilot details. It reads in the app's language, not the phone's. A tap opens the app.
 
