@@ -172,9 +172,10 @@ and sides, the deck at the bottom and sides, the map controls in their corners.
 
 - your **home base** (Pilot details): open or closed now, by the airfield's published hours, and until or from when;
 - the home base's wind, ceiling and QNH (in your pressure unit) from its METAR, with **Below minima** when the ceiling, visibility or crosswind is under the watch minima;
+- a **runway with a plane climbing away**, with the number of the runway the wind favours, an arrow the way you take off and, when there is a side wind, an arrow from the side it blows from with its knots (on the gust), in red above 15 kt. It is worked out from the home base's own wind, reported or forecast; it is **not** the runway in use, which the tower decides. In calm or variable wind it shows both numbers. **Closed** is a white cross at each end, as ICAO marks it: a runway closed for take-off by NOTAM (*Runway closed*; another runway into the wind is shown instead if there is one), or the field outside its hours (*Field closed*), until 15 minutes before it opens, when engine start is usually allowed. Left out on a small widget;
 - the home base's new NOTAMs, the ones you haven't read yet;
 - the loaded **route**, its departure time (ETD) and its new NOTAMs (on the medium size);
-- **Updated HH:MM**: when it was last refreshed, with the day if that was not today.
+- **Updated HH:MM**: when it was last refreshed, with the day if that was not today. The **refresh button** beside it fetches the home base's weather and NOTAMs at once (on iPhone, from iOS 17).
 
 The app refreshes it whenever it runs: at once when something changes, and at least every 15 minutes. With the app closed, the widget keeps itself current:
 
