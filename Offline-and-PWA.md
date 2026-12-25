@@ -160,6 +160,8 @@ shows the build and says what the update is waiting for:
 - *Update ready: restart is offered when your position stops showing, or at the next start*
   (**Restart now**).
 
+**From Google Play:** when Play has a newer version of the app, that one comes first, and the over-the-air update is not downloaded beside it: one download, one restart. If you decline it, small updates still arrive, without a question, at the next start.
+
 It looks again **whenever Wi-Fi arrives** — including just after start, before a flight — and
 when the app comes back to the screen after 30 minutes, not only once at start; the row
 refreshes on every network change, so it says what is true now. A new APK is needed only for
