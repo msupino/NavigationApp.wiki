@@ -98,6 +98,8 @@ compact — icon, dot and count, with words from 1440 px wide.
 | **Map text size** | Size of the text drawn on the map: weather and cloud ceiling, airspace limits, airfield and VOR names, NOTAM / SIGMET tags, wind. Screen only; a print keeps the standard size. |
 | **Text grows with zoom** | On by default. Zooming in makes the text on the map larger, up to 1.6 times. Airfields and reporting points, and their names, shrink as you zoom out below zoom 12, partly with the chart (names never under 9 px), so they do not crowd it. Beside it, *×1.32 at this zoom* shows what the current zoom adds; the slider itself never moves. Screen only; a print keeps the standard size. |
 | **Waypoint size** | Scale of the waypoint circle and name label. |
+| **Waypoint line width** | Thickness of the outline of the route's waypoint circles, on screen and in print. |
+| **Identification point line width** | Thickness of the outline of the identification-point ovals on the legs, on screen and in print. |
 | **Leg arrow size** | Scale of the leg indicator (heading / altitude / time). |
 | **Leg line width** | Route line thickness. |
 | **Drift line width** | Thickness of the 10° drift reference lines. |
