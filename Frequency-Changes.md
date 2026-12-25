@@ -187,7 +187,7 @@ The station is written above the line, always in Hebrew, and the frequency below
 - **A published station.** Its frequency is shown, not edited, and is always the current one: your change in the frequency table, then a NOTAM in force, then the published frequency. The panel says when it is your change or a NOTAM. To correct a station's frequency, change it in the frequency table, once for the whole app.
 - **Custom.** Your own name (in Hebrew) and frequency, for a temporary frequency or a station that is not in the list. It never changes by itself, even when the name is that of a published station.
 
-On the chart, drag the arrow to move it, or the round handle at its tail to turn it and make it longer or shorter. The text always reads the right way up, however the arrow or the chart is turned.
+On the chart, drag the arrow to move it, or the round handle at its tail to turn it and make it longer or shorter. The text is upright on the screen; with **Turn labels with the kites** on and a route loaded, it reads the way of the nearest leg, as the route's own frequency arrows do, so a printed page turned to fly that leg reads right all over.
 
 The arrows are saved with the route and printed with it. A share link does not carry them, and Share says so when the route has any. **Show/Add Freq Changes** does not hide them.
 
