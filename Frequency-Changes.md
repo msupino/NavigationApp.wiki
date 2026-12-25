@@ -178,6 +178,19 @@ A frequency a NOTAM states outright is the value **in force**, and the table sho
 - **Reset undoes your edit, not the NOTAM.** ↻ returns the row to the frequency in force, which is the NOTAM's while one is in force.
 - Nothing is stored: when the NOTAM leaves the feed the row returns to the published value on its own, and a row a NOTAM created stops existing.
 
+## Your own frequency arrows
+
+A frequency can be written anywhere on the chart, not only at a route point. Choose **Frequency arrow** in Edit (or tap the line button in the map's edit column, then **Frequency arrow**) and tap the chart: the same arrow the route's frequency changes use appears, with its point on the spot you tapped. One tap places one arrow.
+
+The station is written above the line, always in Hebrew, and the frequency below it. In the panel, **Station** is one of:
+
+- **A published station.** Its frequency is shown, not edited, and is always the current one: your change in the frequency table, then a NOTAM in force, then the published frequency. The panel says when it is your change or a NOTAM. To correct a station's frequency, change it in the frequency table, once for the whole app.
+- **Custom.** Your own name (in Hebrew) and frequency, for a temporary frequency or a station that is not in the list. It never changes by itself, even when the name is that of a published station.
+
+On the chart, drag the arrow to move it, or the round handle at its tail to turn it and make it longer or shorter. The text always reads the right way up, however the arrow or the chart is turned.
+
+The arrows are saved with the route and printed with it. A share link does not carry them, and Share says so when the route has any. **Show/Add Freq Changes** does not hide them.
+
 ## Data source
 
 The CVFR data lives in `docs/data/cvfr-route-graph.json`; LSA and helicopter

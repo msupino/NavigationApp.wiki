@@ -62,7 +62,8 @@ green of a live fix.
 
 ## The edit column
 
-Top left, below the strip: **Route check** (a tick), then **Add waypoint**, **Add note**, **Undo**
+Top left, below the strip: **Route check** (a tick), then **Add waypoint**, **Add note**, the line button
+(opens **Connect spots** and [**Frequency arrow**](Frequency-Changes#your-own-frequency-arrows)), **Undo**
 and **Clear map**, in the Edit menu's order, then **Fit** (a "[ ]" frame), **Hide route** (a route, waypoints joined by legs) and **Pilot details** (a
 head-and-shoulders), as round dark-glass
 buttons like the in-flight column on the right.
