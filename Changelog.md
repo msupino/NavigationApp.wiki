@@ -2,7 +2,17 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-12-24T08:01:22Z -->
+<!-- auto-changelog: last=2026-12-25T08:20:28Z -->
+
+## 2026-12-25 — merged this period _(auto-generated)_
+
+- Site: store badges on the guide pages; the store apps in the structured data ([#3392](https://github.com/msupino/NavigationApp/pull/3392))
+- Airfields: short fields no longer drawn oversized when zoomed out ([#3393](https://github.com/msupino/NavigationApp/pull/3393))
+- Home-screen widget: current with the app closed (#3226) ([#3395](https://github.com/msupino/NavigationApp/pull/3395))
+- Pilot details: say that the name takes English letters only ([#3398](https://github.com/msupino/NavigationApp/pull/3398))
+- Widget: load the opening hours, so it no longer says "Hours not known" ([#3400](https://github.com/msupino/NavigationApp/pull/3400))
+- Widget: QNH, and the home base's own wind when it has no METAR ([#3401](https://github.com/msupino/NavigationApp/pull/3401))
+- Widget: the runway the wind favours with a plane and side wind, and a refresh button ([#3404](https://github.com/msupino/NavigationApp/pull/3404))
 
 ## 2026-12-24 — merged this period _(auto-generated)_
 
