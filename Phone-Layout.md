@@ -132,6 +132,8 @@ covering. They hang from the strip's actual **bottom edge**, so in the app, wher
 can push the strip down, a panel's title and close button are never under it — and a panel you
 drag stays between the strip and the deck as well.
 
+Every section of the menu is a list: each row has its name at the start and its value, switch or arrow at the end. **Settings** is in groups: General, Flying, Recording and alerts, Details panel, Aircraft and pilot, Tables, App, Screen.
+
 ## Press and hold the chart
 
 Half a second on a spot that is not an airfield or a waypoint (those open their own panel) and
