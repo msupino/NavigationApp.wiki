@@ -166,6 +166,18 @@ On a tablet or a phone in a standalone window, the status bar and the home indic
 **on** the page. Every edge-anchored surface reserves the room it needs — the strip at the top
 and sides, the deck at the bottom and sides, the map controls in their corners.
 
+## Landing card
+
+In flight, within 10 NM or 5 minutes of the route's destination, a line above the bottom bar says which runway the wind favours for landing and the crosswind (red above 15 kt). With no route it appears for a field you are descending to, within 5 NM. Tap it to open the card:
+
+- the runway as you see it on final, with its number and the crosswind from the side you feel it;
+- wind (the airfield's report, or the forecast, which says so), QNH, runway length and width, elevation, tower frequency, last landing near sunset, and the airfield's NOTAMs;
+- **Runway given**: tap the runway the tower gave you, and the picture and crosswind follow. **By wind** goes back.
+
+Everything is for your **arrival time**. *Closed when you arrive* with two white crosses means outside the published hours or closed by NOTAM; a runway closed for take-off only still counts for landing. *Landing by prior permission only* is a NOTAM that bans landing without it. A NOTAM that applies only part of each day is read as in force for its whole period.
+
+The wind picks the runway shown, not the tower: always use the one you are given. The ✕ on the card shrinks it to the line; the ✕ on the line hides it for this landing.
+
 ## Home-screen widget
 
 *(iPhone and Android app.)* Add the **NavAid** widget to the home screen (long-press the home screen → Widgets). It shows:
