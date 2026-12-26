@@ -552,18 +552,20 @@ the list. A text page or a parking chart has nothing to draw, so it has no butto
 
 ## Controlled & restricted airspace
 
-**Extra layers → Controlled & restricted airspace** draws 50 areas from the AIP: the 15
-prohibited areas (`LLP*`) and 22 restricted areas (`LLR*`) of **ENR 5.1**, the nine
-Ben-Gurion TMA sectors of **ENR 2.1**, and the four CTRs of **AD 2.17** — Haifa,
-Ben-Gurion, and Eilat Ramon north and south. Prohibited red, restricted amber, TMA blue,
-CTR teal, each labelled with its identifier and vertical limits from zoom 9 up.
+**Extra layers → Controlled & restricted airspace** draws 106 areas: the 46
+prohibited (`LLP*`), 26 restricted (`LLR*`) and 21 danger areas (`LLD*`) of the domestic AIP,
+**chapter A-17** (update 2/26, 26 November 2026), the nine Ben-Gurion TMA sectors of **ENR 2.1**, and the four CTRs of **AD 2.17** — Haifa,
+Ben-Gurion, and Eilat Ramon north and south. Prohibited red, restricted amber, danger purple,
+TMA blue, CTR teal, each labelled with its identifier and vertical limits from zoom 9 up, once the
+area is large enough on the screen to carry them.
 
-Four different things share the layer, which is why it is not called "blocked airspace":
+Five different things share the layer, which is why it is not called "blocked airspace":
 
 | | Means |
 |---|---|
 | `LLP12` | **Prohibited** — closed |
 | `LLR24` | **Restricted** — conditional: published hours, an activating NOTAM, or a live-fire / parachuting window |
+| `LLD51` | **Danger** — hazardous activity: parachuting, drones, model aircraft |
 | `BG TMA W` | **Controlled** — Ben-Gurion's own airspace, entered with a clearance |
 | `LLHA CTR` | **Controlled** — the airspace around a field, entered with a clearance from its tower |
 
@@ -589,10 +591,24 @@ its limits*, or *crosses it, below the base (4000 ft)*.
 or the holiday calendar shows nothing rather than guessing — a confident "not active" over a
 live-fire area is the one wrong answer that matters.
 
+### What is not on it
+
+- **LLR107, LLR120 and LLR601**: drawn on A-17's map only, with no coordinates.
+- **Distances to keep from the borders** (6 km from Gaza and Syria, 3 km from Egypt and Lebanon) and the
+  rule for flying north of 33°00'N.
+- **Nature reserves and national parks** (A-17 annex E lists names and heights, no boundaries).
+- **The LLU circles**, which close small areas to drones, light sport aviation and helicopters off
+  the published routes.
+- Temporary closures: those are NOTAMs.
+
+A-17 also says that where a published route meets a closed area, the route prevails. The route check
+still names the area.
+
 ### Where the data comes from
 
 `docs/data/airspace.json`, built by `scripts/extract-airspace.py` from the AIP PDFs kept in
-`docs/byop-enr/`. The AIP describes a boundary the way a controller reads it out — corner
+`docs/byop-enr/`, then by `scripts/extract-a17.py` from A-17's coordinate tables. A daily check of the
+CAA's page opens an issue when a new edition is posted. The AIP describes a boundary the way a controller reads it out — corner
 lists, *"A circle radius 6 KM centered on…"*, *"then a clockwise arc radius 47 NM centered
 on…"* — and the script turns that into closed rings.
 
@@ -601,8 +617,8 @@ and a boundary that follows a national border is reported instead of invented. R
 after an AIRAC update and bump `?v=` in `loadAirspace()`.
 
 Tunables: `defaultShowAirspace`, `airspaceProhibitedColor`, `airspaceRestrictedColor`,
-`airspaceTmaColor`, `airspaceFillAlpha`, `airspaceLineWidthPx`, `airspaceLabelMinZoom`,
-`airspaceLabelFontPx`.
+`airspaceDangerColor`, `airspaceTmaColor`, `airspaceFillAlpha`, `airspaceLineWidthPx`, `airspaceLabelMinZoom`,
+`airspaceLabelMinPx`, `airspaceLabelFontPx`.
 
 ## Airways (IFR)
 

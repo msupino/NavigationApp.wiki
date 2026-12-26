@@ -50,7 +50,10 @@ those along your route.
 
 - A leg is **inside** an area only when it goes more than **0.2 NM** past its edge. A route
   that runs along a boundary (the coastal route beside Habonim, LLR20) is not flagged.
-  The figure is the `routeCheckAirspaceEdgeNm` tunable.
+  The figure is the `routeCheckAirspaceEdgeNm` tunable; on a small area it is at most a quarter of
+  the way in, so a leg through a circle a few hundred metres wide is still caught.
+- A **danger area** (LLD) is a warning, not a stop. LLR31 is closed to balloon flights only and is
+  not checked.
 - The **CTR of the departure or destination field** is not a finding: that is where you
   are taking off or landing, and you will be talking to its tower. Another field's CTR on the
   way still is.
