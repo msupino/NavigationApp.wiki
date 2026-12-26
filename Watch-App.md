@@ -26,7 +26,9 @@ the phone's data has loaded, at most 2.5 seconds), then fades to the map.
 The watch always opens on the map, whether or not the phone is sending; swipe to the card. The card: an arrow to the next waypoint relative to your track, its name and n of m, the
 distance and bearing, the time to go (it counts down by itself) and the ETA (Z), GS and altitude
 against the plan, and the destination. Data more than 20 s old is dimmed with its age; after 60 s
-the card says **No data from phone**. Off the route, it says so. English and Hebrew.
+the watch goes over to its own GPS: **Getting position…** while it looks, then the figures again, or
+**No route** on the ground with nothing to fly. **No data from phone** is shown only when NavAid may not use
+the watch's location. Off the route, it says so. English and Hebrew.
 
 ## The map
 
