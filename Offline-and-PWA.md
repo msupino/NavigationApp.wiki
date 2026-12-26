@@ -230,6 +230,11 @@ Two consequences worth knowing:
   (App Review guideline 2.5.2), so the iPhone and iPad app runs exactly the code Apple reviewed,
   and every change reaches it through an App Store release. It still downloads data: charts,
   weather, NOTAMs and the gist's settings.
+- **Its data files do refresh between releases**: airspace, airfields and their hours, VORs, the CVFR, light
+  sport and helicopter routes, airways, comm failure and route templates. On a start with a connection the
+  app asks the site which of them changed, fetches those, checks each against the site's fingerprint, and
+  uses them from the **next** start. Offline, or if anything is wrong, it uses its own copies. A new App
+  Store version starts from its own files again. `featureDataRefresh` is the gist switch.
 
 `featureOtaUpdates` (default `true`) is the gist switch for that check: turn it off and the
 Android app stays on the bundle it shipped with until the next release. For maintainers:
