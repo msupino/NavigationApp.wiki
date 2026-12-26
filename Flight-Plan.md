@@ -156,6 +156,8 @@ set in the nav log itself (500 fpm for every listed type).
 Stored as `navaid.aircraft` (the aircraft in use) and `navaid.aircraftProfiles` (your own aircraft);
 both sync with Drive when **Sync settings too** is on.
 
+**The aircraft register.** Under the call sign NavAid shows what the Israeli civil aircraft register says it is: maker, model, year and maximum weight (*CESSNA 172P · 1981 · 1,157 kg*). A new aircraft also gets its type from there when the model leaves no doubt; you can change it. The live-traffic panel shows the same line. The data is from data.gov.il (August 2025); it changes no fuel or speed figure.
+
 ## Radial / DME
 
 When a global VOR reference or a per-leg VOR override is selected, the table shows **Radial** and **DME** columns.
