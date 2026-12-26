@@ -149,7 +149,7 @@ The NOTAM, SIGMET and AIRMET lists move by their title bar and open again where 
 | **Screen brightness** | *(Android app)* A slider for the cockpit at night, below the phone's own minimum if needed (a dark veil does the rest; in a browser the veil is all there is). **Brightness: back to the phone's setting** hands it back. Device-local (`navaid.brightness`). Gist: `featureBrightness`. |
 | **Screen orientation** | *(App)* **Auto**, **Portrait** or **Landscape**: keeps the screen from turning in turbulence. Kept on this device (`navaid.orientationLock`) and applied at start. Dimmed in a browser, which cannot lock the screen. Gist: `featureOrientationLock`. |
 | **Connect Bluetooth GPS** | *(Android app, off by default — `featureBleGps`)* An external GPS over Bluetooth LE (NMEA $..RMC/$..GGA). While it delivers, the phone's own fixes step aside and the GPS line shows **BT**. Dimmed, with its reason, outside the app. |
-| **App version** | The installed version, and in the APK what an update is waiting for — see [Offline and PWA](Offline-and-PWA#mobile-app-android). |
+| **Version and build** (at the foot of the menu, installed app) | The store version (1.66) and the build of the web app in it (849107e), which an over-the-air update changes, and what an update is waiting for — see [Offline and PWA](Offline-and-PWA#mobile-app-android). |
 
 The aircraft and its figures are in the flight plan's **Aircraft** row now, not here — see
 [Flight Plan](Flight-Plan#aircraft-inputs).
