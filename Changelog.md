@@ -2,7 +2,22 @@
 
 # Changelog
 
-<!-- auto-changelog: last=2026-12-25T08:20:28Z -->
+<!-- auto-changelog: last=2026-12-26T07:57:48Z -->
+
+## 2026-12-26 — merged this period _(auto-generated)_
+
+- Landing card: the runway for landing, near the destination in flight ([#3405](https://github.com/msupino/NavigationApp/pull/3405))
+- Widget: "מסלול משוער" under the runway ([#3408](https://github.com/msupino/NavigationApp/pull/3408))
+- Phone menus: every section is one clean list ([#3411](https://github.com/msupino/NavigationApp/pull/3411))
+- Sliders: scrolling over one no longer changes it (Screen brightness) ([#3413](https://github.com/msupino/NavigationApp/pull/3413))
+- Release: a switch to send the iOS build to TestFlight's external testers ([#3415](https://github.com/msupino/NavigationApp/pull/3415))
+- Widget: the runway picture stays at the top, beside the text ([#3416](https://github.com/msupino/NavigationApp/pull/3416))
+- Watches: stay open in the air without a route ([#3419](https://github.com/msupino/NavigationApp/pull/3419))
+- Frequency arrows: place your own anywhere on the chart ([#3410](https://github.com/msupino/NavigationApp/pull/3410))
+- Frequency arrows: placed ones read the way of the nearest leg ([#3421](https://github.com/msupino/NavigationApp/pull/3421))
+- Android: Google Play's version comes before the over-the-air update ([#3423](https://github.com/msupino/NavigationApp/pull/3423))
+- Display menu: line width of waypoints and identification points ([#3422](https://github.com/msupino/NavigationApp/pull/3422))
+- Airspace: A-17 update 2/26 (91 areas, with danger areas), and watched for changes ([#3428](https://github.com/msupino/NavigationApp/pull/3428))
 
 ## 2026-12-25 — merged this period _(auto-generated)_
 
