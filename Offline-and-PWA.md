@@ -157,8 +157,8 @@ shows the build and says what the update is waiting for:
 - *Downloading… 45%*, with its progress bar and nothing to press — whether you pressed
   **Download now** or the app started it by itself on Wi-Fi; asking again meanwhile joins that
   download instead of fetching the same bundle twice;
-- *Update ready: restart is offered when your position stops showing, or at the next start*
-  (**Restart now**).
+- *Update ready: installs the next time NavAid starts, or when you come back to it after a while*,
+  or *… waits until your position stops showing* (**Restart now** takes it at once).
 
 **From Google Play:** when Play has a newer version of the app, that one comes first, and the over-the-air update is not downloaded beside it: one download, one restart. If you decline it, small updates still arrive, without a question, at the next start.
 
@@ -167,13 +167,15 @@ when the app comes back to the screen after 30 minutes, not only once at start; 
 refreshes on every network change, so it says what is true now. A new APK is needed only for
 native changes.
 
-**It asks.** Once an update has downloaded, the app asks once per version: *Update ready —
-Restart now / Later*. **Restart now** switches in a couple of seconds and keeps the route and
-settings; **Later** leaves it for the next start. From 1.23, a **new APK** is announced the same
-way, once: *NavAid 1.24 is available — Download / Later*; Download opens its release page, the
+**It does not ask.** A downloaded update goes in by itself when you come back to NavAid after ten
+minutes or more away, or at the next start. The opening screen shows for a moment; the route, the map's
+place and zoom, and the Undo steps stay. It never happens while recording, showing your location,
+connected to a simulator or following someone, with a window open or while you type; then it waits for
+the next time. From 1.23, a **new APK** is announced
+once: *NavAid 1.24 is available — Download / Later*; Download opens its release page, the
 browser downloads it, and Android's installer puts it over the app (its **Open** is the restart).
 The app installed from Google Play never asks this: its new versions come through Google Play.
-Neither question is asked while recording, showing your location or connected to a simulator —
+The question is not asked while recording, showing your location or connected to a simulator —
 it waits until that stops.
 
 **Font size.** The phone's font size (Settings → Display) scales all of the app's text by the
